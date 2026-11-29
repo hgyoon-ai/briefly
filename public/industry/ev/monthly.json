@@ -1,79 +1,107 @@
 {
   "range": {
-    "from": "2026-10-30",
-    "to": "2026-11-28"
+    "from": "2026-10-31",
+    "to": "2026-11-29"
   },
   "kpis": {
-    "collected": 42,
-    "deduped": 42,
+    "collected": 44,
+    "deduped": 44,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
       "Competition": 24,
-      "Investment": 19,
+      "Investment": 20,
       "Demand": 17,
       "Policy": 12,
-      "Other": 1
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (10/30-11/05)",
+      "week": "Week 1 (10/31-11/06)",
       "topicCounts": {
-        "Roadmap": 1,
-        "Competition": 1,
-        "Investment": 1,
-        "Demand": 2,
-        "Policy": 1
+        "Roadmap": 2,
+        "Competition": 3,
+        "Investment": 2,
+        "Demand": 3,
+        "Policy": 2
       }
     },
     {
-      "week": "Week 2 (11/06-11/12)",
+      "week": "Week 2 (11/07-11/13)",
       "topicCounts": {
         "Roadmap": 8,
         "Competition": 8,
-        "Investment": 7,
-        "Demand": 6,
-        "Policy": 1
+        "Investment": 9,
+        "Demand": 5,
+        "Policy": 3
       }
     },
     {
-      "week": "Week 3 (11/13-11/19)",
+      "week": "Week 3 (11/14-11/20)",
       "topicCounts": {
-        "Roadmap": 12,
-        "Competition": 9,
-        "Investment": 6,
+        "Roadmap": 11,
+        "Competition": 7,
+        "Investment": 7,
         "Demand": 5,
         "Policy": 7
       }
     },
     {
-      "week": "Week 4 (11/20-11/26)",
+      "week": "Week 4 (11/21-11/27)",
       "topicCounts": {
-        "Roadmap": 8,
+        "Roadmap": 7,
         "Competition": 7,
-        "Investment": 5,
+        "Investment": 7,
         "Demand": 4,
-        "Policy": 3
+        "Policy": 2
       }
     },
     {
-      "week": "Week 5 (11/27-11/28)",
+      "week": "Week 5 (11/28-11/29)",
       "topicCounts": {
         "Roadmap": 2,
-        "Competition": 2,
-        "Investment": 1,
-        "Demand": 0,
-        "Policy": 0
+        "Competition": 1,
+        "Investment": 2,
+        "Demand": 2,
+        "Policy": 1
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "SHIFTING",
+      "title": "재난 대응 수단으로서 EV 회복력 부각",
+      "summary": "허리케인으로 정전과 주유 대란을 겪은 조지아 사례를 통해, 주유소 의존도가 높은 내연기관 대비 EV가 태양광·가정용 충전·분산 전원 등 다양한 방식으로 전력을 확보할 수 있어 재난·비상 상황에서 더 회복력 있는 이동 수단이라는 점이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+          "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "전기 상용차 업체 하빈저, 대형 수주에 이어 3.4억달러 추가 조달",
+      "summary": "전기 트럭 스타트업 하빈저가 최신 라운드에서 3억4천만 달러를 확보하며 성장 자금을 대거 확보했다. FedEx의 3억 달러 규모 주문과 미군 방산 계약 수주에 이어 투자까지 잇따르며 북미 전기 상용차 시장에서 사업 확장과 생산 능력 확대가 가속되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harbinger scores $340M in latest funding rounds [update]",
+          "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "토요타, 2027년 첫 EREV ‘하이랜더 9X’로 전동화·빅테크 협업 가속",
-      "summary": "토요타가 2027년 초 출시를 목표로 첫 EREV 모델인 하이랜더 9X를 공식화하면서 화웨이·CATL과의 협업을 통해 차량 전동화 성능과 커넥티드·소프트웨어 역량을 대폭 강화하려는 로드맵이 부각되고 있습니다.",
+      "title": "토요타, 2027년 첫 EREV 하이랜더 9X로 전동화 전략 재정비",
+      "summary": "토요타가 2027년 초 첫 EREV 모델 하이랜더 9X 출시를 공식화하며, 화웨이·CATL 기술을 채택해 전비와 커넥티비티 성능을 높인 플러그인 계열로 전동화 포트폴리오를 재정비하고 있다. 하이브리드 중심 전략에서 점진적으로 고전압 전동화로 이동하는 신호로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +112,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "ONGOING",
-      "title": "TSMC 3nm 공급 제약 속 테슬라 AI5 칩, 차량보다 로봇 Optimus 우선 배치",
-      "summary": "TSMC 3nm 생산능력이 구글·마이크로소프트 데이터센터용 칩에 우선 배정되면서, 테슬라는 차세대 AI5 칩을 차량이 아닌 Optimus 로봇에 우선 투입하는 전략을 택해 향후 자율주행·차량용 칩 공급 지연 리스크가 지속적으로 모니터링 포인트가 되고 있습니다.",
+      "title": "TSMC 3nm 수급난, 테슬라 AI5 칩·로봇·차량 로드맵에 부담",
+      "summary": "테슬라가 차세대 AI5 칩을 우선 Optimus 로봇에 투입하겠다고 밝힌 배경에는 TSMC 3nm 생산능력이 구글·MS 데이터센터 칩에 우선 배정된 공급난이 있는 것으로 분석된다. 한정된 첨단 공정 캐파가 자율주행·로보틱스·차량용 AI 스택 개발 일정 전반에 제약을 주는 구조가 드러난 셈이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,38 +126,10 @@
       ]
     },
     {
-      "id": 3,
-      "status": "ONGOING",
-      "title": "로보락 잔디 로봇·Yozma e-더트 바이크, 블랙프라이데이서 ZEV 레저 수요 재확인",
-      "summary": "아마존 블랙프라이데이에서 Roborock RockMow 로봇 잔디 깎이와 Yozma IN 10 Pro 전기 더트 바이크가 대폭 할인·역대 최저가를 기록하며, 레저·가사 영역까지 전동화 제품군에 대한 소비자 가격 민감 수요가 크게 형성되어 있음을 보여주고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Roborock RockMow robot mowers up to $2,249 off at best prices, Yozma IN 10 Pro e-dirt bike exclusive new $1,519 low, more",
-          "url": "https://electrek.co/2026/11/26/roborock-rockmow-robot-mowers-yozma-in-10-pro-electric-dirt-bike-more/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "BYD, 프랑스 이네오스 공장 인수 협상으로 EU 현지 생산·공장 M&A 본격화",
-      "summary": "BYD가 프랑스 앙바흐 이네오스 오토모티브 공장 인수를 위한 독점 협상에 돌입하면서, 헝가리에 이은 EU 내 두 번째 승용차 거점 확보와 함께 중국 OEM의 유럽 기존 공장 M&A 진출이라는 새로운 제조·투자 패턴이 부상하고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "BYD in talks to buy Ineos’ French factory as Grenadier moves to US",
-          "url": "https://electrek.co/2026/11/24/byd-ineos-hambach-factory-france-grenadier-us/"
-        }
-      ]
-    },
-    {
       "id": 5,
       "status": "NEW",
-      "title": "일리노이 클린 포트 프로그램, 항만 장비·철도까지 대규모 ZEV 전환 착수",
-      "summary": "일리노이주는 1억 400만 달러 규모 클린 포트 프로그램을 통해 포크리프트·리치스태커·스위처 기관차 등 항만 중장비와 충전 인프라를 전기화하며, 화물·항만 부문의 ZEV 전환과 관련 인프라 투자가 본격 확대되는 흐름을 보여주고 있습니다.",
+      "title": "미 일리노이 항만, 1.04억달러 투입해 장비·선박·철도를 ZEV로 전환",
+      "summary": "일리노이 클린 포트 프로그램이 1억 400만 달러 규모 예산을 포크리프트, 리치 스태커, 스위처 기관차와 충전 인프라 전기화에 투입한다. 항만 장비·페리·철도 등 물류 핵심 자산의 ZEV 전환이 대기오염 감축과 함께 상용·산업용 전동화 수요를 견인하는 정책 축으로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {

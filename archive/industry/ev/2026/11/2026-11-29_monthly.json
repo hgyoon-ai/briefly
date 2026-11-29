@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-10-31",
+    "to": "2026-11-29"
+  },
+  "kpis": {
+    "collected": 44,
+    "deduped": 44,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 24,
+      "Investment": 20,
+      "Demand": 17,
+      "Policy": 12,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (10/31-11/06)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 3,
+        "Investment": 2,
+        "Demand": 3,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/07-11/13)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 8,
+        "Investment": 9,
+        "Demand": 5,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 3 (11/14-11/20)",
+      "topicCounts": {
+        "Roadmap": 11,
+        "Competition": 7,
+        "Investment": 7,
+        "Demand": 5,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 4 (11/21-11/27)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Investment": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 5 (11/28-11/29)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 1,
+        "Investment": 2,
+        "Demand": 2,
+        "Policy": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "재난 대응 수단으로서 EV 회복력 부각",
+      "summary": "허리케인으로 정전과 주유 대란을 겪은 조지아 사례를 통해, 주유소 의존도가 높은 내연기관 대비 EV가 태양광·가정용 충전·분산 전원 등 다양한 방식으로 전력을 확보할 수 있어 재난·비상 상황에서 더 회복력 있는 이동 수단이라는 점이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+          "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "전기 상용차 업체 하빈저, 대형 수주에 이어 3.4억달러 추가 조달",
+      "summary": "전기 트럭 스타트업 하빈저가 최신 라운드에서 3억4천만 달러를 확보하며 성장 자금을 대거 확보했다. FedEx의 3억 달러 규모 주문과 미군 방산 계약 수주에 이어 투자까지 잇따르며 북미 전기 상용차 시장에서 사업 확장과 생산 능력 확대가 가속되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harbinger scores $340M in latest funding rounds [update]",
+          "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "토요타, 2027년 첫 EREV 하이랜더 9X로 전동화 전략 재정비",
+      "summary": "토요타가 2027년 초 첫 EREV 모델 하이랜더 9X 출시를 공식화하며, 화웨이·CATL 기술을 채택해 전비와 커넥티비티 성능을 높인 플러그인 계열로 전동화 포트폴리오를 재정비하고 있다. 하이브리드 중심 전략에서 점진적으로 고전압 전동화로 이동하는 신호로 해석된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
+          "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "TSMC 3nm 수급난, 테슬라 AI5 칩·로봇·차량 로드맵에 부담",
+      "summary": "테슬라가 차세대 AI5 칩을 우선 Optimus 로봇에 투입하겠다고 밝힌 배경에는 TSMC 3nm 생산능력이 구글·MS 데이터센터 칩에 우선 배정된 공급난이 있는 것으로 분석된다. 한정된 첨단 공정 캐파가 자율주행·로보틱스·차량용 AI 스택 개발 일정 전반에 제약을 주는 구조가 드러난 셈이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "미 일리노이 항만, 1.04억달러 투입해 장비·선박·철도를 ZEV로 전환",
+      "summary": "일리노이 클린 포트 프로그램이 1억 400만 달러 규모 예산을 포크리프트, 리치 스태커, 스위처 기관차와 충전 인프라 전기화에 투입한다. 항만 장비·페리·철도 등 물류 핵심 자산의 ZEV 전환이 대기오염 감축과 함께 상용·산업용 전동화 수요를 견인하는 정책 축으로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "From equipment to ferries to locomotives, Illinois ports are getting a ZEV makeover",
+          "url": "https://electrek.co/2026/11/22/from-equipment-to-ferries-to-locomotives-illinois-ports-are-getting-a-zev-makeover/"
+        }
+      ]
+    }
+  ]
+}

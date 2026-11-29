@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-11-29"
+  },
+  "kpis": {
+    "collected": 7,
+    "deduped": 7,
+    "uniqueTopics": 9
+  },
+  "topTopics": [
+    {
+      "name": "Tooling",
+      "count": 6
+    },
+    {
+      "name": "Inference",
+      "count": 4
+    },
+    {
+      "name": "Models",
+      "count": 4
+    },
+    {
+      "name": "Infra",
+      "count": 3
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-11-24",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-11-24",
+      "dayOfWeek": "Tue",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-24",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-11-24",
+      "dayOfWeek": "Tue",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 3
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Inference",
+      "count": 2
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Infra",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Inference",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Infra",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "AMD 하드웨어용 llama.cpp 벤치마크 대시보드 공개",
+      "summary": "Hugging Face가 AMD Ryzen CPU와 Radeon GPU에서의 llama.cpp 추론 성능을 시각화하는 전용 벤치마크 대시보드를 발표했다. 다양한 설정별 성능 비교와 최적화 지표를 제공해 로컬·온프렘 LLM 인퍼런스 튜닝에 활용도가 높다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "Nemotron 3.5 Parse: 오픈 데이터 기반 커스터마이징 및 고속 추론 강화",
+      "summary": "Nemotron 3.5 Parse에 오픈 데이터와 미세조정 도구를 결합해 도메인 특화 모델을 쉽게 만들 수 있도록 했고, 추론 최적화를 통해 비용과 지연 시간을 줄이는 업데이트가 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "게임 개발자를 위한 AI 애니메이션·RTX 제작 툴 업데이트",
+      "summary": "NVIDIA가 게임 엔진에 통합 가능한 AI 애니메이션 기능과 RTX 그래픽 툴을 업데이트해, 로컬 AI 기반 캐릭터 동작 생성과 고품질 실시간 렌더링 워크플로우를 강화했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "What’s New for Game Developers: AI Animation and RTX Tools",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "NVIDIA Cosmos 3 Nano: 로컬 디퓨전 모델 실행 최적화 기법",
+      "summary": "Cosmos 3 Nano를 Hugging Face Diffusers로 로컬 GPU에서 실행하는 방법이 소개되었으며, 메모리 오프로딩, 양자화, 파이프라인 최적화 등 경량·저비용 이미지 생성 환경 구축을 위한 실전 팁이 정리됐다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+          "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "Sim2Real 로보틱스: Microduck 장애물 회피 워크플로우 공개",
+      "summary": "NVIDIA Isaac Lab과 Newton을 활용해 시뮬레이션에서 실제 로봇까지 이식 가능한 Microduck 장애물 회피 Sim2Real 파이프라인이 소개되었으며, 로봇 제어 정책의 학습·검증·배포 과정을 통합적으로 다룬다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
+          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
+        }
+      ]
+    }
+  ]
+}

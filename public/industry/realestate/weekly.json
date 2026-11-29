@@ -1,79 +1,55 @@
 {
   "range": {
-    "from": "2026-11-22",
-    "to": "2026-11-28"
+    "from": "2026-11-23",
+    "to": "2026-11-29"
   },
   "kpis": {
-    "collected": 19,
-    "deduped": 19,
+    "collected": 17,
+    "deduped": 17,
     "uniqueTopics": 10
   },
   "topTopics": [
     {
       "name": "Market",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Supply",
       "count": 9
     },
     {
-      "name": "Construction",
-      "count": 9
+      "name": "Policy",
+      "count": 7
     },
     {
-      "name": "Policy",
-      "count": 8
+      "name": "Rental",
+      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
       "topic": "Market",
       "count": 0
     },
     {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
       "topic": "Supply",
       "count": 0
     },
     {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
-      "topic": "Construction",
-      "count": 0
-    },
-    {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
       "topic": "Policy",
       "count": 0
     },
     {
       "date": "2026-11-23",
       "dayOfWeek": "Mon",
-      "topic": "Market",
-      "count": 3
-    },
-    {
-      "date": "2026-11-23",
-      "dayOfWeek": "Mon",
-      "topic": "Supply",
-      "count": 1
-    },
-    {
-      "date": "2026-11-23",
-      "dayOfWeek": "Mon",
-      "topic": "Construction",
-      "count": 3
-    },
-    {
-      "date": "2026-11-23",
-      "dayOfWeek": "Mon",
-      "topic": "Policy",
-      "count": 2
+      "topic": "Rental",
+      "count": 0
     },
     {
       "date": "2026-11-24",
@@ -90,13 +66,13 @@
     {
       "date": "2026-11-24",
       "dayOfWeek": "Tue",
-      "topic": "Construction",
+      "topic": "Policy",
       "count": 0
     },
     {
       "date": "2026-11-24",
       "dayOfWeek": "Tue",
-      "topic": "Policy",
+      "topic": "Rental",
       "count": 0
     },
     {
@@ -114,13 +90,13 @@
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
-      "topic": "Construction",
-      "count": 3
+      "topic": "Policy",
+      "count": 2
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
-      "topic": "Policy",
+      "topic": "Rental",
       "count": 2
     },
     {
@@ -138,14 +114,14 @@
     {
       "date": "2026-11-26",
       "dayOfWeek": "Thu",
-      "topic": "Construction",
-      "count": 0
+      "topic": "Policy",
+      "count": 1
     },
     {
       "date": "2026-11-26",
       "dayOfWeek": "Thu",
-      "topic": "Policy",
-      "count": 1
+      "topic": "Rental",
+      "count": 0
     },
     {
       "date": "2026-11-27",
@@ -162,46 +138,98 @@
     {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
-      "topic": "Construction",
+      "topic": "Policy",
       "count": 3
     },
     {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
+      "topic": "Rental",
       "count": 3
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Market",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Construction",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Policy",
+      "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Rental",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Market",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Rental",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "NEW",
+      "title": "전월세안심신탁 1호 계약 임박…임대·임차 동시 보호 상품 본격 도입",
+      "summary": "전월세안심신탁의 첫 계약자가 다음 달 등장하면서, 전세사기 방지와 임대인의 월 단위 약정수익·세제혜택을 동시에 제공하는 새로운 임대차 금융·신탁 모델이 시장에 본격 도입된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10952264"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "강남3구 고가 아파트 매물 급증과 30억 호가 붕괴로 매수자 우위 심화",
+      "summary": "강남3구에서 1년 새 매물이 3배로 늘고 대장 단지 중심으로 30억 원대 호가가 속속 깨지면서 가격 하방 압력이 커지고, 고가 아파트 시장 구조가 매도자 우위에서 매수자 우위로 뚜렷이 재편되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10952101"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "ONGOING",
-      "title": "강남 고가아파트 매수자, 대규모 주식 매각 후 주택 매입 가속",
-      "summary": "강남 3구 아파트 매수자들이 집값 고점 국면에서 1인당 평균 6.4억원 규모의 주식을 처분해 매입 자금을 확보한 것으로 나타났다. 주식·부동산 간 자금 이동이 본격화되며 자산 재배분 흐름과 강남 고가아파트 수요의 ‘현금 동원력’을 동시에 보여주는 지표로 해석된다.",
+      "title": "고가 주택 매수자, 대규모 주식 매각 통해 아파트 매입…자산 재편 가속",
+      "summary": "강남3구 아파트 매수자들이 1인당 평균 6.4억 원 규모로 보유 주식을 처분해 주택 자금으로 전환한 것으로 나타나, 증시 자금이 고가 주택 시장으로 이동하는 자산 포트폴리오 재편 흐름이 이어지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,10 +240,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "ONGOING",
-      "title": "강남권 ‘집주인 대출’ 급증…세제·대출규제 부작용으로 새로운 매물 구조 확산",
-      "summary": "압구정에서 시작된 ‘집주인 대출’ 매물이 넉 달 사이 100배 수준으로 불어나며 강남권 고가아파트 전역으로 퍼지고 있다. 대출 규제로 매수 여력이 줄고, 세제 개편으로 매도세 부담이 커지자 집을 내놓기보다 집주인이 직접 대출을 제공하는 방식이 늘어 거래 구조 왜곡과 리스크 전가 우려가 커지고 있다.",
+      "title": "‘집주인 대출’ 매물 100배 급증…세제·대출 규제가 만든 새로운 매도 방식",
+      "summary": "압구정에서 시작된 ‘집주인 대출’ 매물이 강남권 고가 아파트 전역으로 번지며 넉 달 새 100배 늘어, 강화된 대출 규제와 세제 개편에 따른 세 부담 회피 수단으로 집주인 대출이 빠르게 확산되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,44 +254,16 @@
       ]
     },
     {
-      "id": 3,
+      "id": 5,
       "status": "NEW",
-      "title": "한국부동산원·대형 건설사, 2027년까지 온실가스 감축 협약 체결",
-      "summary": "한국부동산원이 4개 건설사와 2027년까지 온실가스 감축을 위한 업무협약을 맺고, 공법·시공 개선과 건설기계 에너지 효율화 등 현장 중심 저감 활동을 추진하기로 했다. 부동산·건설 업계에도 ESG·탄소중립 규제가 본격화되는 신호로, 향후 분양가·설계·자재 선택 등에 영향을 줄 수 있는 구조 변화 이슈다.",
+      "title": "한국부동산원·대형 건설사, 2027년까지 온실가스 감축 공동 추진",
+      "summary": "한국부동산원이 4개 건설사와 2027년 온실가스 감축 협약을 체결해, 건설 공법 개선과 시공·장비 에너지 효율화 등 현장 중심의 저탄소 전략을 부동산·건설 업계 전반으로 확산하려는 움직임이 본격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
           "title": "한국부동산원, 건설사 4곳과 ‘2027년 온실가스 감축 협약’",
           "url": "https://biz.heraldcorp.com/article/10951821"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "세종 국가시범도시 첫 대단지 ‘엘 수자인’ 분양 가시화",
-      "summary": "세종 국가시범도시에 2,191가구 규모의 대단지 아파트 ‘엘 수자인’ 견본주택이 공개되며 첫 공급이 본격화됐다. 자족기능·스마트시티를 표방하는 국가시범도시의 실질적인 주거 수요 유입 시험대가 되는 분양으로, 세종시 주택시장과 인근 배후지 수요에 영향을 줄 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "세종 국가시범도시 첫 대단지 견본주택…'엘 수자인' 2191가구",
-          "url": "https://www.hankyung.com/article/202611274321i"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "종부세 급증, 한강벨트 임대료 인상 압력으로 전가 우려",
-      "summary": "서울 한강변 아파트값 급등으로 종합부동산세 부담이 크게 늘면서, 집주인들이 이를 월세·전세 인상으로 전가할 가능성이 커지고 있다. 세 부담 확대가 실거주자·임차인 비용 상승으로 이어지는 구조가 재확인되며, 보유세와 임대료 규제 간 정책 조정 필요성이 다시 부각되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "종부세 덮친 한강벨트…월세인상 부메랑 되나 [이슈&뷰]",
-          "url": "https://biz.heraldcorp.com/article/10951685"
         }
       ]
     }

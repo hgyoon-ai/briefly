@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-10-31",
+    "to": "2026-11-29"
+  },
+  "kpis": {
+    "collected": 99,
+    "deduped": 99,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 31,
+      "Supply": 23,
+      "Regulation": 16,
+      "Policy": 15,
+      "Construction": 15,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (10/31-11/06)",
+      "topicCounts": {
+        "Market": 11,
+        "Supply": 6,
+        "Regulation": 7,
+        "Policy": 4,
+        "Construction": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/07-11/13)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 12,
+        "Regulation": 7,
+        "Policy": 9,
+        "Construction": 7
+      }
+    },
+    {
+      "week": "Week 3 (11/14-11/20)",
+      "topicCounts": {
+        "Market": 15,
+        "Supply": 16,
+        "Regulation": 12,
+        "Policy": 7,
+        "Construction": 11
+      }
+    },
+    {
+      "week": "Week 4 (11/21-11/27)",
+      "topicCounts": {
+        "Market": 11,
+        "Supply": 8,
+        "Regulation": 4,
+        "Policy": 6,
+        "Construction": 6
+      }
+    },
+    {
+      "week": "Week 5 (11/28-11/29)",
+      "topicCounts": {
+        "Market": 2,
+        "Supply": 1,
+        "Regulation": 0,
+        "Policy": 1,
+        "Construction": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "전월세안심신탁 1호 계약 임박…임대·임차 동시 보호하는 새로운 임대차 금융상품 부상",
+      "summary": "전월세안심신탁의 첫 계약자가 내달 등장하면서, 임차인은 전세사기 위험을 줄이고 임대인은 맡긴 보증금에 대해 월 단위 약정수익과 세제 혜택을 받는 새로운 주거 금융·임대 모델이 본격 도입된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10952264"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "강남3구 고가 아파트 시장, 매수자 우위 전환과 ‘30억선 붕괴’로 가격 하방 압력 확대",
+      "summary": "강남3구 아파트 매물이 1년 새 3배로 늘며 매수자 우위 시장이 형성되고, 대장 단지들을 중심으로 30억 원대 호가가 깨지는 사례가 늘어나면서 고가 아파트 가격 조정 압력이 뚜렷해지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10952101"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "강남3구 매수, 주식 매각 통한 자금조달 확산…자산 재배분 흐름 가속",
+      "summary": "강남3구 아파트 매수자들이 1인 평균 6.4억 원 규모의 주식을 매각해 매입 자금을 마련한 것으로 나타나, 주식 등 금융자산에서 부동산으로의 자금 이동이 고가 주택 시장의 중요한 수요 기반으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘고점일 때 팔아 아파트 사 놨다’…강남3구 매수자, 집 살 때 1인 평균 6.4억원어치 주식 매각 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10952334"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "‘집주인 대출’ 매물 급증…세제·대출 규제가 결합된 고가주택 매도 전략으로 확산",
+      "summary": "압구정에서 시작된 ‘집주인 대출’ 활용 매물이 넉 달 새 100배 가까이 늘며 강남권 고가 아파트 전역으로 퍼지고 있고, 대출 규제에 따른 매수 위축과 세제 개편으로 인한 세 부담 증가가 맞물리며 새로운 매도·자금조달 방식으로 자리잡고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "\"세금 날벼락 피하자\"…'집주인 대출' 매물 넉달새 100배",
+          "url": "https://www.mk.co.kr/news/realestate/12220408"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "대출 규제, 집값 안정 효과 제한…실수요·투자수요 왜곡과 거래 행태 변화 심화",
+      "summary": "현행 대출 규제가 주택 가격 안정에는 뚜렷한 성과를 내지 못하는 반면, 실수요자의 자금 조달을 어렵게 하고 투자 수요의 우회·편법을 유도하는 등 시장 왜곡과 거래 행태 변화를 키우고 있다는 비판이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"대출 규제, 집값 못 잡고 수요 왜곡\"",
+          "url": "https://www.hankyung.com/article/2026112631111"
+        }
+      ]
+    }
+  ]
+}

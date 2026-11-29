@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-22",
-    "to": "2026-11-28"
+    "from": "2026-11-23",
+    "to": "2026-11-29"
   },
   "kpis": {
     "collected": 8,
@@ -10,11 +10,11 @@
   },
   "topTopics": [
     {
-      "name": "Roadmap",
+      "name": "Investment",
       "count": 7
     },
     {
-      "name": "Investment",
+      "name": "Roadmap",
       "count": 7
     },
     {
@@ -23,44 +23,20 @@
     },
     {
       "name": "Demand",
-      "count": 3
+      "count": 4
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
-      "topic": "Roadmap",
-      "count": 2
-    },
-    {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
-      "topic": "Investment",
-      "count": 2
-    },
-    {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
-      "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-11-22",
-      "dayOfWeek": "Sun",
-      "topic": "Demand",
-      "count": 1
-    },
-    {
       "date": "2026-11-23",
       "dayOfWeek": "Mon",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 0
     },
     {
       "date": "2026-11-23",
       "dayOfWeek": "Mon",
-      "topic": "Investment",
+      "topic": "Roadmap",
       "count": 0
     },
     {
@@ -78,13 +54,13 @@
     {
       "date": "2026-11-24",
       "dayOfWeek": "Tue",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 1
     },
     {
       "date": "2026-11-24",
       "dayOfWeek": "Tue",
-      "topic": "Investment",
+      "topic": "Roadmap",
       "count": 1
     },
     {
@@ -102,13 +78,13 @@
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 1
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
-      "topic": "Investment",
+      "topic": "Roadmap",
       "count": 1
     },
     {
@@ -126,13 +102,13 @@
     {
       "date": "2026-11-26",
       "dayOfWeek": "Thu",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 0
     },
     {
       "date": "2026-11-26",
       "dayOfWeek": "Thu",
-      "topic": "Investment",
+      "topic": "Roadmap",
       "count": 0
     },
     {
@@ -150,13 +126,13 @@
     {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 2
     },
     {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
-      "topic": "Investment",
+      "topic": "Roadmap",
       "count": 2
     },
     {
@@ -174,34 +150,86 @@
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Roadmap",
-      "count": 1
+      "topic": "Investment",
+      "count": 2
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Investment",
-      "count": 1
+      "topic": "Roadmap",
+      "count": 2
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Competition",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Competition",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Demand",
+      "count": 1
     }
   ],
   "topIssues": [
     {
-      "id": "ev-1",
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "허리케인 정전 사태로 드러난 EV의 비상 전력·복원력 가치 부각",
+      "summary": "조지아 허리케인 피해 사례에서 EV가 정전 시에도 태양광·비상 전력 등 분산 전원과 결합해 연료 접근성을 유지할 수 있다는 점이 부각됐다. 주유소 펌프가 멈추는 내연기관 대비, 재난 대응 자산으로서 EV의 전략적 가치가 재조명되며 비상 대비용 전기차·양방향 충전 인프라 논의가 확산되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+          "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "하빈저, 대형 전기 트럭 시장 공략 위해 3.4억 달러 추가 투자 유치",
+      "summary": "전기 트럭 스타트업 하빈저가 최근 라운드에서 총 3억4천만 달러를 확보하며 상용 EV 부문 투자 열기를 이어가고 있다. FedEx의 대규모 주문과 미군 방산 계약에 힘입어 생산·R&D 확대에 탄력이 붙고 있으며, 기존 OEM 중심이던 중·대형 상용차 시장에서 신생 EV 업체의 경쟁 구도가 본격화되는 양상이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harbinger scores $340M in latest funding rounds [update]",
+          "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "토요타 첫 EREV ‘하이랜더 9X’, 2027년 출시 로드맵 확정",
-      "summary": "토요타가 2027년 초 출시를 목표로 첫 EREV 모델 ‘하이랜더 9X’를 공식화했습니다. 화웨이·CATL 등 중국 파트너의 첨단 전동화·커넥티비티 기술을 대거 채택해, 하이브리드 중심이던 토요타가 본격적으로 플러그인·EREV 시장으로 이동하는 전환점으로 평가됩니다.",
+      "title": "토요타, 2027년 첫 EREV ‘하이랜더 9X’로 전동화 전략 재정렬",
+      "summary": "토요타가 2027년 초 첫 EREV 모델 하이랜더 9X 출시를 공식화하며 순수 BEV 외에 EREV를 핵심 전동화 축으로 삼는 전략을 드러냈다. 화웨이·CATL의 첨단 기술을 도입해 주행 효율과 커넥티비티 경쟁력을 강화하려는 움직임으로, 하이브리드 강점을 살리면서 중국 기술과의 협업을 통해 글로벌 EV 경쟁 구도를 재편하려는 포석으로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,10 +240,10 @@
       ]
     },
     {
-      "id": "ev-2",
+      "id": 4,
       "status": "ONGOING",
-      "title": "TSMC 3nm 공급 제약 속 테슬라 AI5 칩 우선순위 변화",
-      "summary": "TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터용 칩에 우선 배정되면서, 테슬라는 차세대 AI5 칩을 우선 차량이 아닌 Optimus 로봇에 투입하는 전략을 취하고 있습니다. 이는 자율주행 차량용 칩 확보 지연 리스크와 로봇 사업의 우선 성장 전략이 맞물린 결정으로, 중장기 EV·FSD 로드맵의 타이밍 조정 이슈로 계속 주시가 필요합니다.",
+      "title": "테슬라 AI5 칩 우선 배분 이슈, 차량용 자율주행 로드맵에 불확실성",
+      "summary": "테슬라가 차세대 AI5 칩을 우선 Optimus 로봇에 투입하려는 배경에는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 우선 배정된 공급 제약이 있는 것으로 분석된다. 이는 FSD·차량용 AI 칩 양산 일정과 원가 구조에 변수를 만들며, 로봇 사업과 자동차 사업 간 자원 배분 전략이 EV 경쟁력에도 직접적 영향을 줄 수 있다는 점을 시사한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,44 +254,16 @@
       ]
     },
     {
-      "id": "ev-3",
+      "id": 5,
       "status": "ONGOING",
-      "title": "프리미엄 e-모빌리티 및 전동 레저 수요 확대",
-      "summary": "블랙프라이데이 기간 Roborock 로봇 잔디 깎이와 Yozma IN 10 Pro 전기 더트 바이크가 대규모 할인과 함께 역대 최저가를 기록했습니다. 가정용·레저용 전동 장비까지 프로모션을 통한 수요 창출이 확대되며, EV 생태계가 자동차를 넘어 생활·레저 영역으로 빠르게 저변을 넓히는 흐름이 지속되고 있습니다.",
+      "title": "블랙프라이데이에서 소형 전동 모빌리티·에코 가전 할인 확대",
+      "summary": "Roborock 로봇 잔디 깎이와 Yozma IN 10 Pro 전기 더트 바이크가 블랙프라이데이에서 역대 최저가를 기록하며, 소형 전동화 제품과 가정용 에코 디바이스로 수요가 확산되는 흐름이 나타났다. 이는 승용차 중심이던 전동화가 레저·정원 관리·마이크로 모빌리티까지 생활 전반으로 확대되는 수요 패턴 변화를 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Roborock RockMow robot mowers up to $2,249 off at best prices, Yozma IN 10 Pro e-dirt bike exclusive new $1,519 low, more",
           "url": "https://electrek.co/2026/11/26/roborock-rockmow-robot-mowers-yozma-in-10-pro-electric-dirt-bike-more/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
-      "status": "NEW",
-      "title": "BYD, 프랑스 이네오스 공장 인수 협상으로 EU 생산 거점 확대",
-      "summary": "BYD가 프랑스 앙바흐 이네오스 오토모티브 공장 인수를 위한 독점 협상에 돌입하며, 헝가리에 이어 두 번째 EU 승용차 공장 확보를 추진하고 있습니다. 중국 완성차 업체의 첫 유럽 기존 공장 인수 사례가 될 수 있어, 유럽 내 현지 생산·고용·정치 리스크를 고려한 공격적 현지화 전략으로 해석됩니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "BYD in talks to buy Ineos’ French factory as Grenadier moves to US",
-          "url": "https://electrek.co/2026/11/24/byd-ineos-hambach-factory-france-grenadier-us/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
-      "status": "NEW",
-      "title": "일리노이 항만 ZEV 전환에 1억 달러 규모 공공투자 집행",
-      "summary": "일리노이 클린 포트 프로그램이 항만 장비와 충전 인프라 전동화를 위해 1억 400만 달러를 투입합니다. 포크리프트·리치 스태커·스위처 기관차·페리 등 중장비까지 ZEV로 전환해 항만 배출 저감과 함께 상용·중대형 전기차 수요와 충전 인프라 시장 확대를 견인하는 정책 사례로 주목됩니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "From equipment to ferries to locomotives, Illinois ports are getting a ZEV makeover",
-          "url": "https://electrek.co/2026/11/22/from-equipment-to-ferries-to-locomotives-illinois-ports-are-getting-a-zev-makeover/"
         }
       ]
     }

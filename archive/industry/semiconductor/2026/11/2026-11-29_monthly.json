@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-10-31",
+    "to": "2026-11-29"
+  },
+  "kpis": {
+    "collected": 47,
+    "deduped": 47,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 25,
+      "Manufacturing": 18,
+      "Investment": 17,
+      "Demand": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (10/31-11/06)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Competition": 2,
+        "Manufacturing": 3,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/07-11/13)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Competition": 9,
+        "Manufacturing": 4,
+        "Investment": 5,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/14-11/20)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 12,
+        "Manufacturing": 7,
+        "Investment": 4,
+        "Demand": 7
+      }
+    },
+    {
+      "week": "Week 4 (11/21-11/27)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 0,
+        "Manufacturing": 3,
+        "Investment": 4,
+        "Demand": 1
+      }
+    },
+    {
+      "week": "Week 5 (11/28-11/29)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Competition": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Demand": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "콘솔·게임용 반도체 수요 구조 변화",
+      "summary": "GTA 6의 기록적 판매에도 불구하고 콘솔 시장은 더 이상 저비용 하드웨어, 범용 메모리, 장기간 고정 플랫폼이라는 전제에 기반하지 않게 되었다. 이는 콘솔 SoC·메모리·스토리지 구조와 수익모델 재설계를 요구하며, 고성능·고용량 메모리 채택과 세대 전환 가속 등으로 반도체 수요 패턴이 질적으로 변화하고 있음을 시사한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "GTA: Grand Three Assumptions",
+          "url": "https://www.eetimes.com/gta-grand-three-assumptions/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "ASML 이후의 수율 경쟁: 비노광 공정 장비·소프트웨어 각축",
+      "summary": "미국 MATCH Act 논의는 첨단 노광 장비를 넘어 식각, 증착, 계측, 공정 제어 소프트웨어 등 전 공정 장비에서의 수율 경쟁이 전략 자산임을 드러냈다. 수율 결정 요소가 장비·알고리즘·데이터 인프라로 확장되며, 공정 전반의 기술·공급망을 자국 내로 끌어들이려는 정책 경쟁이 심화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
+          "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "캐나다의 반도체 연구-제조 격차 해소 시도",
+      "summary": "캐나다는 양자컴퓨팅, 주권 AI, 해양 전자, 첨단 소재 등 강점을 지닌 연구 성과를 실제 반도체 제조와 양산으로 연결하기 위한 인프라와 투자 전략을 모색 중이다. 중소 규모 생태계의 한계를 보완하기 위해 파일럿 라인, 공공-민간 협력, 해외 파운드리 연계 등 단계적 산업화 모델이 강조되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
+          "url": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "엔비디아 실적이 보여주는 AI 인프라 반도체 초호황",
+      "summary": "엔비디아가 분기 매출 1,158억 달러를 기록하며 GPU·가속기·네트워크·HBM 등 AI 인프라용 반도체 수요가 폭발적으로 확대되고 있음을 입증했다. 임시 CEO 체제에서도 데이터센터·클라우드·온프레미스 AI 구축 투자가 지속되며, 관련 공급망 전반에 장기적인 설비 투자와 기술 경쟁 압력을 가하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "유럽 미상용 반도체·딥테크 발굴 경쟁",
+      "summary": "인텔의 패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 원천 기술을 발굴해 상용화하려는 움직임을 강화하고 있다. 이는 유럽 내 반도체·딥테크 연구를 미국 자본·제조 생태계와 연결해 새로운 팹리스, IP, 시스템 기업을 만들어내려는 시도로, 기술 패권 경쟁의 무대가 연구 단계까지 확대되고 있음을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    }
+  ]
+}
