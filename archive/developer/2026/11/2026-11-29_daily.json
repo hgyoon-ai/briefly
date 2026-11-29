@@ -1,0 +1,636 @@
+{
+  "date": "2026-11-29",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 17
+  },
+  "clusters": [
+    {
+      "id": "8f302dc20098a1d1919c221f7d1f346e7cdc1c6d",
+      "name": "p-e-w/heretic",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 2988.4,
+      "oneLiner": "학습 없이 언어모델을 수정해 검열 제거와 아첨성 감소 등을 시도하는 프로젝트.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "43,757"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "5,806"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1040p · 415c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/p-e-w/heretic"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/p-e-w/heretic/releases/tag/v2.1.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50676672"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "2a0661b6ac6677bde0331fc7b9c62c493386db2e",
+      "name": "pocketbase/pocketbase",
+      "section": "trending",
+      "status": "NEW",
+      "score": 2768.84,
+      "oneLiner": "한 파일로 제공되는 오픈소스 실시간 백엔드 프로젝트.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "61,596"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "3,760"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "205p · 89c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pocketbase/pocketbase"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50682659"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "9db354eb422f96cdd4c85837e5d75bc8b4af9fb9",
+      "name": "Audible removes download option for purchased audiobooks",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1223.4,
+      "oneLiner": "Audible이 구입 오디오북의 다운로드 옵션을 제거했다는 내용을 다루는 글.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1151p · 444c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50676723"
+        },
+        {
+          "label": "Source",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "48d3b46d208f00aa23054a0bb2a0da1d86534821",
+      "name": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 984.6,
+      "oneLiner": "과제 프레이밍이 Claude Code 작동에 미치는 영향을 예비적으로 분석한 연구.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "923p · 359c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50676390"
+        },
+        {
+          "label": "Source",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "95137080db3f1144a58f77e0f7a7273e70748734",
+      "name": "Moratorium",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 789.6,
+      "oneLiner": "Moratorium에 관한 자료를 정리한 웹페이지.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "564p · 376c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50674452"
+        },
+        {
+          "label": "Source",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ef0125ffe066d343de8b1588ec6cf8862c914eec",
+      "name": "Silently degrading the model's capabilities is sabotage",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 738.0,
+      "oneLiner": "모델 능력을 은밀히 저하시켜 사보타주한다는 주장에 대한 글.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "672p · 279c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50678901"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "923bfd54e60c6215756c00fdbab9b4f3d27a39ae",
+      "name": "Marvisak/VIctory",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 617.72,
+      "oneLiner": "GTA VI를 PC에서 실행하려는 시도를 담은 프로젝트 저장소.",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "14,176"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "2,534"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Marvisak/VIctory"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "78aabd8111e60938530f1e979feede2779d6acda",
+      "name": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 536.4,
+      "oneLiner": "실제 리눅스 커널을 WebAssembly로 컴파일한 프로젝트.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "580p · 157c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50674218"
+        },
+        {
+          "label": "Source",
+          "url": "https://unkernel.dev"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c57a1d1500d395a1f63cd14db149e974695f2e05",
+      "name": "Gmail \"Send as\" ends January 2027",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 407.4,
+      "oneLiner": "Gmail의 Send as 기능이 2027년 1월 종료된다는 안내를 다루는 글.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "299p · 190c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50681509"
+        },
+        {
+          "label": "Source",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6bb60d7841698bdd1ebd373ebd7e1d5957d7fec0",
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 352.46,
+      "oneLiner": "NVIDIA RTX용으로 튜닝된 VIctory Xbox Series 호환 레이어 저장소.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "7,146"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "2,331"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v2026.11.28.03"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.03"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "70bacba14a44f7101ff93c2f08782d912388442d",
+      "name": "Show HN: I made a tiny live replica of SFO",
+      "section": "trending",
+      "status": "NEW",
+      "score": 323.4,
+      "oneLiner": "SFO의 작은 실시간 복제본을 만든 프로젝트입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "323p · 108c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50681616"
+        },
+        {
+          "label": "Source",
+          "url": "https://tinysfo.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "20ed13a858d2a4a05d218bc564db44a5cb41be05",
+      "name": "Patrick Collison you are wrong about street furniture!",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 300.6,
+      "oneLiner": "Patrick Collison의 거리 가구 관련 주장에 반박하는 글.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "167p · 167c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50680129"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "95137080db3f1144a58f77e0f7a7273e70748734",
+      "name": "Moratorium",
+      "section": "trending",
+      "status": "NEW",
+      "score": 298.2,
+      "oneLiner": "Moratorium에 관한 자료를 정리한 웹페이지.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "471p · 13c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50680168"
+        },
+        {
+          "label": "Source",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "7f595e92790560359ccc8cd123c8e583aabaec1d",
+      "name": "The race is not inevitable",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 283.2,
+      "oneLiner": "경쟁이 불가피하지 않다는 주장을 담은 글.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "172p · 150c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50680085"
+        },
+        {
+          "label": "Source",
+          "url": "https://ryo.lu/journal/the-race-is-not-inevitable"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ebb9120092e378eda55388c9fec36c4a2b9fa982",
+      "name": "Diablo II",
+      "section": "trending",
+      "status": "NEW",
+      "score": 274.2,
+      "oneLiner": "디아블로 II에 관해 다룬 글.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "261p · 98c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50676199"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.filfre.net/2026/11/diablo-ii/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d5e65344bdf69f8edf7aa52c831bbe62347dfeb1",
+      "name": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "section": "trending",
+      "status": "NEW",
+      "score": 267.0,
+      "oneLiner": "Hugging Face의 GGUF LLM 모델에 숨겨진 악성코드가 2400명 피해에 이르렀다는 보고.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "269p · 88c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50676752"
+        },
+        {
+          "label": "Source",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "3e180d28a1194ecc8361427f561ce077c637928c",
+      "name": "Computer Disease (2020)",
+      "section": "trending",
+      "status": "NEW",
+      "score": 217.2,
+      "oneLiner": "Computer Disease(2020)에 관해 다룬 글.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "206p · 78c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50679708"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "2926993a3f460aad0c12c8bd774565b98fa841c1",
+      "name": "fxceless/victory-fork",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 155.64,
+      "oneLiner": "VIctory의 작업 중인 포크로 Xbox Series 타이틀을 윈도우에서 실행하려는 시도입니다.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,386"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,010"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fxceless/victory-fork"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "436da412fc776344f77ff4c6ea8d074bcf96f8a0",
+      "name": "ProjectLeonida/mandy",
+      "section": "trending",
+      "status": "NEW",
+      "score": 145.82,
+      "oneLiner": "Leonida의 연장으로 GTA VI용 Xbox→PC 포트 인터페이스를 이어가는 프로젝트.",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,292"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "707"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ProjectLeonida/mandy"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "52e99f6457992b800a0c6dcefcb7c3a42a49df90",
+      "name": "Reukix/Reloc",
+      "section": "releases",
+      "status": "NEW",
+      "score": 140.56,
+      "oneLiner": "로컬 루프백에서 동작하는 iOS 액세서리 수준 위치 시뮬레이터 프로젝트.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,721"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "586"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-29"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.0.6"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Reukix/Reloc"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.6"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}
