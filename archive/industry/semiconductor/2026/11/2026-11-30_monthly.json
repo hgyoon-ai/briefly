@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "kpis": {
+    "collected": 47,
+    "deduped": 47,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 25,
+      "Manufacturing": 18,
+      "Investment": 17,
+      "Demand": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/01-11/07)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 3,
+        "Manufacturing": 3,
+        "Investment": 6,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/08-11/14)",
+      "topicCounts": {
+        "Roadmap": 11,
+        "Competition": 11,
+        "Manufacturing": 6,
+        "Investment": 5,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 3 (11/15-11/21)",
+      "topicCounts": {
+        "Roadmap": 14,
+        "Competition": 17,
+        "Manufacturing": 10,
+        "Investment": 7,
+        "Demand": 8
+      }
+    },
+    {
+      "week": "Week 4 (11/22-11/28)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 2,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (11/29-11/30)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Competition": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Demand": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "차세대 콘솔·게임이 드러낸 반도체 플랫폼 전략의 한계",
+      "summary": "GTA 6 흥행에도 불구하고 콘솔 시장에서 저비용 하드웨어, 범용 메모리, 장기간 고정 플랫폼이라는 기존 전제가 깨지며, 고성능 메모리·맞춤형 칩·유연한 플랫폼 설계 등 새로운 반도체 전략 필요성이 부각되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "GTA: Grand Three Assumptions",
+          "url": "https://www.eetimes.com/gta-grand-three-assumptions/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "노광을 넘어서는 수율 경쟁: 반도체 제조 장비·공정 기술 리스크 부상",
+      "summary": "미국 MATCH 법안 논의 과정에서 ASML EUV 노광 장비 외에도 에칭, 증착, 계측·검사, 생산성 향상 소프트웨어 등 전 공정 장비·수율 기술이 지정학·공급망 리스크에 노출되어 있음이 드러나며, 비노광 공정의 기술 자립과 투자 전략이 핵심 이슈로 부상했습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
+          "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "캐나다의 연구-제조 간극 해소 시도와 차세대 반도체 산업 전략",
+      "summary": "캐나다는 규모의 한계를 극복하기 위해 대학·연구소 성과를 반도체 제조로 연결하는 인프라와 정책을 강화하고 있으며, 양자컴퓨팅·주권 AI·해양 전자·첨단 소재 등 틈새 고부가가치 분야에 집중하는 산업·투자 로드맵을 추진하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
+          "url": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "엔비디아 AI 인프라 수요 폭발과 반도체 투자·경쟁 구도 변화",
+      "summary": "엔비디아가 임시 CEO 체제에서도 분기 매출 1,158억 달러를 기록하면서 AI 가속기·데이터센터용 GPU 수요가 반도체 업계 수익성과 설비 투자, 경쟁사 제품·공정 전략을 재편하는 핵심 동인으로 작용하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "유럽 미상용 반도체 기술 발굴 경쟁과 글로벌 자본의 역할",
+      "summary": "인텔의 패트 겔싱어와 Playground Global이 CEA 등 유럽 연구소에 축적된 반도체·컴퓨팅 원천 기술을 스타트업으로 전환하려는 시도를 본격화하면서, 기술 상용화 역량과 미국·글로벌 자본 유치가 유럽 반도체 생태계 경쟁력의 핵심 변수로 떠오르고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    }
+  ]
+}

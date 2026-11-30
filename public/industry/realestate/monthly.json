@@ -1,141 +1,141 @@
 {
   "range": {
-    "from": "2026-10-31",
-    "to": "2026-11-29"
+    "from": "2026-11-01",
+    "to": "2026-11-30"
   },
   "kpis": {
-    "collected": 99,
-    "deduped": 99,
+    "collected": 102,
+    "deduped": 102,
     "uniqueTopics": 10,
     "marketShare": {
       "Market": 31,
       "Supply": 23,
       "Regulation": 16,
+      "Construction": 16,
       "Policy": 15,
-      "Construction": 15,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (10/31-11/06)",
+      "week": "Week 1 (11/01-11/07)",
       "topicCounts": {
-        "Market": 11,
-        "Supply": 6,
+        "Market": 14,
+        "Supply": 9,
         "Regulation": 7,
-        "Policy": 4,
-        "Construction": 3
+        "Construction": 6,
+        "Policy": 6
       }
     },
     {
-      "week": "Week 2 (11/07-11/13)",
+      "week": "Week 2 (11/08-11/14)",
+      "topicCounts": {
+        "Market": 18,
+        "Supply": 12,
+        "Regulation": 9,
+        "Construction": 9,
+        "Policy": 10
+      }
+    },
+    {
+      "week": "Week 3 (11/15-11/21)",
+      "topicCounts": {
+        "Market": 17,
+        "Supply": 19,
+        "Regulation": 15,
+        "Construction": 12,
+        "Policy": 8
+      }
+    },
+    {
+      "week": "Week 4 (11/22-11/28)",
       "topicCounts": {
         "Market": 16,
-        "Supply": 12,
-        "Regulation": 7,
-        "Policy": 9,
-        "Construction": 7
+        "Supply": 10,
+        "Regulation": 6,
+        "Construction": 9,
+        "Policy": 8
       }
     },
     {
-      "week": "Week 3 (11/14-11/20)",
+      "week": "Week 5 (11/29-11/30)",
       "topicCounts": {
-        "Market": 15,
-        "Supply": 16,
-        "Regulation": 12,
-        "Policy": 7,
-        "Construction": 11
-      }
-    },
-    {
-      "week": "Week 4 (11/21-11/27)",
-      "topicCounts": {
-        "Market": 11,
-        "Supply": 8,
-        "Regulation": 4,
-        "Policy": 6,
-        "Construction": 6
-      }
-    },
-    {
-      "week": "Week 5 (11/28-11/29)",
-      "topicCounts": {
-        "Market": 2,
-        "Supply": 1,
-        "Regulation": 0,
-        "Policy": 1,
-        "Construction": 0
+        "Market": 5,
+        "Supply": 3,
+        "Regulation": 1,
+        "Construction": 3,
+        "Policy": 3
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "전월세안심신탁 1호 계약 임박…임대·임차 동시 보호하는 새로운 임대차 금융상품 부상",
-      "summary": "전월세안심신탁의 첫 계약자가 내달 등장하면서, 임차인은 전세사기 위험을 줄이고 임대인은 맡긴 보증금에 대해 월 단위 약정수익과 세제 혜택을 받는 새로운 주거 금융·임대 모델이 본격 도입된다.",
+      "status": "SHIFTING",
+      "title": "외국인 서울 아파트 거래, 매매 꺾이고 증여 급증",
+      "summary": "올해 1~10월 서울 집합건물 기준 외국인 직접 매수는 12.5% 줄어든 반면, 외국인을 수혜자로 한 증여가 70% 이상 급증했다. 보유·세제·규제 리스크를 줄이기 위해 매매 대신 가족 간 증여로 거래 방식이 빠르게 전환되는 흐름이 뚜렷해지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
-          "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10952264"
+          "title": "외국인 서울 아파트 매수 12.5% 줄었는데, 증여는 71% 급증",
+          "url": "https://biz.heraldcorp.com/article/10953825"
         }
       ]
     },
     {
       "id": 2,
       "status": "SHIFTING",
-      "title": "강남3구 고가 아파트 시장, 매수자 우위 전환과 ‘30억선 붕괴’로 가격 하방 압력 확대",
-      "summary": "강남3구 아파트 매물이 1년 새 3배로 늘며 매수자 우위 시장이 형성되고, 대장 단지들을 중심으로 30억 원대 호가가 깨지는 사례가 늘어나면서 고가 아파트 가격 조정 압력이 뚜렷해지고 있다.",
+      "title": "서울 주택 인허가 급증에도 준공 감소…단기 입주 물량 부족 심화",
+      "summary": "서울의 주택 인허가 물량이 전년 대비 44% 늘었지만, 실제 준공 물량은 15% 감소해 당장 입주 가능한 공급이 줄었다. 중장기 공급선은 확대되는 대신, 단기적으로는 전월세·매매 시장의 물량 부족과 가격 불안 요인이 이어질 수 있다는 우려가 나온다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10952101"
+          "source": "매일경제(부동산)",
+          "title": "서울 주택 인허가 44% 늘었지만 준공은 15% 감소",
+          "url": "https://www.mk.co.kr/news/economy/12221511"
         }
       ]
     },
     {
       "id": 3,
       "status": "ONGOING",
-      "title": "강남3구 매수, 주식 매각 통한 자금조달 확산…자산 재배분 흐름 가속",
-      "summary": "강남3구 아파트 매수자들이 1인 평균 6.4억 원 규모의 주식을 매각해 매입 자금을 마련한 것으로 나타나, 주식 등 금융자산에서 부동산으로의 자금 이동이 고가 주택 시장의 중요한 수요 기반으로 작용하고 있다.",
+      "title": "초고가 아파트 종부세 부담 논란 재점화",
+      "summary": "220억대 아파트 보유자의 종합부동산세 사례가 소개되며 초고가 주택 종부세 부담이 다시 도마에 올랐다. 공시가격, 공정시장가액비율, 세부담 상한 등 산정 구조가 어떻게 실제 세액으로 이어지는지에 대한 관심이 커지며, 향후 세제 개편 논의에도 영향을 줄 수 있는 분위기다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "‘고점일 때 팔아 아파트 사 놨다’…강남3구 매수자, 집 살 때 1인 평균 6.4억원어치 주식 매각 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10952334"
+          "source": "한국경제(부동산)",
+          "title": "220억 아파트 살던 김우리, 종부세 폭탄 맞았나",
+          "url": "https://www.hankyung.com/article/202611308122H"
         }
       ]
     },
     {
       "id": 4,
-      "status": "ONGOING",
-      "title": "‘집주인 대출’ 매물 급증…세제·대출 규제가 결합된 고가주택 매도 전략으로 확산",
-      "summary": "압구정에서 시작된 ‘집주인 대출’ 활용 매물이 넉 달 새 100배 가까이 늘며 강남권 고가 아파트 전역으로 퍼지고 있고, 대출 규제에 따른 매수 위축과 세제 개편으로 인한 세 부담 증가가 맞물리며 새로운 매도·자금조달 방식으로 자리잡고 있다.",
+      "status": "NEW",
+      "title": "LH, 수도권 공공주택 50만가구 추진…182조원 역대급 발주",
+      "summary": "LH가 향후 5년간 수도권 공공주택 약 50만가구 착공 계획을 내놓고, 총 182조원 규모의 건설·용역을 발주하겠다고 밝혔다. 재정·입지·인허가 등 실행 과정에 따라 수도권 장기 공급 안정과 건설 경기, 인근 토지가격에 큰 영향을 줄 수 있는 대형 프로젝트다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "\"세금 날벼락 피하자\"…'집주인 대출' 매물 넉달새 100배",
-          "url": "https://www.mk.co.kr/news/realestate/12220408"
+          "source": "헤럴드경제(부동산)",
+          "title": "LH, 5년간 수도권 공공주택 50만가구 착공…182조원 발주 ‘역대 최대’ [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10953483"
         }
       ]
     },
     {
       "id": 5,
-      "status": "ONGOING",
-      "title": "대출 규제, 집값 안정 효과 제한…실수요·투자수요 왜곡과 거래 행태 변화 심화",
-      "summary": "현행 대출 규제가 주택 가격 안정에는 뚜렷한 성과를 내지 못하는 반면, 실수요자의 자금 조달을 어렵게 하고 투자 수요의 우회·편법을 유도하는 등 시장 왜곡과 거래 행태 변화를 키우고 있다는 비판이 커지고 있다.",
+      "status": "NEW",
+      "title": "전월세안심신탁 1호 계약 임박…전세사기 대안으로 부상",
+      "summary": "전월세안심신탁의 첫 계약자가 다음 달 등장하면서 제도가 본격 가동될 전망이다. 임대인은 목돈 대신 매월 약정 수익과 세제 혜택을 받고, 임차인은 신탁 구조를 통해 전세사기와 보증금 미반환 리스크를 줄일 수 있어, 임대차 시장의 새로운 안전장치로 주목된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "\"대출 규제, 집값 못 잡고 수요 왜곡\"",
-          "url": "https://www.hankyung.com/article/2026112631111"
+          "source": "헤럴드경제(부동산)",
+          "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10952264"
         }
       ]
     }

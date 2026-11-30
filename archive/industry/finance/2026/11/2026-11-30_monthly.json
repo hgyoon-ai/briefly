@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-01",
+    "to": "2026-11-30"
+  },
+  "kpis": {
+    "collected": 46,
+    "deduped": 46,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 36,
+      "Policy": 23,
+      "Security": 15,
+      "Compliance": 14,
+      "Regulation": 11,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/01-11/07)",
+      "topicCounts": {
+        "MarketInfra": 3,
+        "Policy": 2,
+        "Security": 3,
+        "Compliance": 3,
+        "Regulation": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/08-11/14)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 5,
+        "Security": 3,
+        "Compliance": 4,
+        "Regulation": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/15-11/21)",
+      "topicCounts": {
+        "MarketInfra": 11,
+        "Policy": 8,
+        "Security": 7,
+        "Compliance": 2,
+        "Regulation": 2
+      }
+    },
+    {
+      "week": "Week 4 (11/22-11/28)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 5,
+        "Security": 2,
+        "Compliance": 2,
+        "Regulation": 3
+      }
+    },
+    {
+      "week": "Week 5 (11/29-11/30)",
+      "topicCounts": {
+        "MarketInfra": 2,
+        "Policy": 1,
+        "Security": 1,
+        "Compliance": 1,
+        "Regulation": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "증안펀드 자금 납입 개시와 코스피 방어 정책 드라이브",
+      "summary": "정부와 금융당국이 증권시장안정펀드에 대한 출자금을 실제 납입 단계로 신속히 전환하고, 외국인 대규모 순매도로 약세인 코스피 방어에 정책 역량을 집중하고 있습니다. 총 10조7600억원 규모의 증안펀드 가동과 추가 확충 검토는 단기 수급 안정과 시장 심리 회복을 겨냥한 것으로, 향후 지수 변동성과 정책 의존도 확대가 주요 관전 포인트입니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
+          "url": "https://www.mk.co.kr/news/economy/12221471"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
+          "url": "https://www.mk.co.kr/news/stock/12220735"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "금융 인프라를 노린 해킹 확산과 개인정보 유출 리스크",
+      "summary": "한국거래소 상장공시시스템과 한양증권 등 핵심 금융 인프라를 겨냥한 해킹이 연이어 발생하며 투자자 개인정보와 계좌 정보 유출 우려가 커지고 있습니다. 공시 시스템 악성코드 삽입으로 인한 정보 노출과 공통 그룹웨어 취약점을 통한 증권사 침해 사례는 금융 IT 보안 체계 전반의 점검과 규제·감독 강화를 요구하는 신호로 해석됩니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+          "url": "https://www.mk.co.kr/news/stock/12221342"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "한양증권서도 개인정보 유출…금투업권 해킹 비상",
+          "url": "https://www.mk.co.kr/news/stock/12194338"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "디지털자산기본법 공개로 본 코인·거래소 규제 전환점",
+      "summary": "디지털자산기본법 제정안이 공개되며 국내 가상자산 시장의 규율 체계가 전면 재편될 전망입니다. 거래소 인가·상장 심사·수탁 규율과 투자자 보호 장치가 법제화 수순에 들어가면서, 기존 코인 상장 유지 가능성과 거래소 사업 모델, 투자자 자산 보호 범위가 중장기적으로 크게 달라질 수 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "코인법 드디어 나왔다…내 거래소·내 코인 괜찮을까?",
+          "url": "https://www.mk.co.kr/news/stock/12217777"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "금융시장 불공정거래에 대한 수사·제재 강화 기조",
+      "summary": "대통령이 금융시장 불공정행위에 대해 중대범죄수사청에 별도 지시를 내리며 전담 수사 체계를 강화하기로 하면서, 시세조종·미공개정보 이용·허위공시 등 불공정거래에 대한 수사와 처벌 수위가 높아질 가능성이 커졌습니다. 향후 자본시장 참여자들의 내부통제와 준법 리스크 관리 부담이 크게 확대될 전망입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[속보] 李대통령 “금융시장 불공정행위 엄정단속, 중수청에 별도 지시”",
+          "url": "https://www.mk.co.kr/news/economy/12207754"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "스테이블코인 기반 해외 결제 실험과 핀테크 결제 혁신",
+      "summary": "국내 카드사가 글로벌 거래소·운용사와 손잡고 스테이블코인을 활용한 해외 결제 방식을 검증하면서, 관광·전자상거래 분야에서 디지털 자산을 활용한 크로스보더 결제 상용화 가능성이 부각되고 있습니다. 이용자는 달러 스테이블코인으로 결제하고 국내 가맹점은 원화로 정산받는 구조가 실험되며, 기존 카드 네트워크와의 경쟁·협업 구도가 향후 관전 포인트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+          "url": "https://www.mk.co.kr/news/economy/12220665"
+        }
+      ]
+    }
+  ]
+}

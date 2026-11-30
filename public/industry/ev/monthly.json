@@ -1,66 +1,66 @@
 {
   "range": {
-    "from": "2026-10-31",
-    "to": "2026-11-29"
+    "from": "2026-11-01",
+    "to": "2026-11-30"
   },
   "kpis": {
-    "collected": 44,
-    "deduped": 44,
+    "collected": 46,
+    "deduped": 46,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
-      "Competition": 24,
+      "Competition": 23,
       "Investment": 20,
-      "Demand": 17,
+      "Demand": 18,
       "Policy": 12,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (10/31-11/06)",
+      "week": "Week 1 (11/01-11/07)",
       "topicCounts": {
-        "Roadmap": 2,
-        "Competition": 3,
+        "Roadmap": 4,
+        "Competition": 4,
         "Investment": 2,
+        "Demand": 5,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/08-11/14)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 9,
+        "Investment": 7,
+        "Demand": 6,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 3 (11/15-11/21)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 8,
+        "Investment": 7,
+        "Demand": 6,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 4 (11/22-11/28)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Investment": 7,
         "Demand": 3,
         "Policy": 2
       }
     },
     {
-      "week": "Week 2 (11/07-11/13)",
+      "week": "Week 5 (11/29-11/30)",
       "topicCounts": {
-        "Roadmap": 8,
-        "Competition": 8,
-        "Investment": 9,
-        "Demand": 5,
-        "Policy": 3
-      }
-    },
-    {
-      "week": "Week 3 (11/14-11/20)",
-      "topicCounts": {
-        "Roadmap": 11,
-        "Competition": 7,
-        "Investment": 7,
-        "Demand": 5,
-        "Policy": 7
-      }
-    },
-    {
-      "week": "Week 4 (11/21-11/27)",
-      "topicCounts": {
-        "Roadmap": 7,
-        "Competition": 7,
-        "Investment": 7,
-        "Demand": 4,
-        "Policy": 2
-      }
-    },
-    {
-      "week": "Week 5 (11/28-11/29)",
-      "topicCounts": {
-        "Roadmap": 2,
+        "Roadmap": 1,
         "Competition": 1,
         "Investment": 2,
         "Demand": 2,
@@ -71,9 +71,37 @@
   "topIssues": [
     {
       "id": 1,
+      "status": "NEW",
+      "title": "니산, 보디온프레임 4x4 PHEV로 중형 SUV 전동화 재도전",
+      "summary": "중국 인증 자료에서 유출된 보디온프레임 4×4 PHEV를 통해 니산이 엑스테라급 오프로더를 플러그인 하이브리드로 부활시키려는 정황이 드러났다. 고유가와 로그 PHEV의 흥행을 바탕으로, 니산은 본격적인 PHEV 전략 강화에 나서며 전통적 오프로더 세그먼트까지 전동화 경쟁이 확대되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+          "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "미 민주당 의회 장악 이후 EV 정책 우선순위 논의 가속",
+      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 EV 보조금, 충전 인프라, 산업 정책 등 전기차 관련 입법·규제 방향에 대한 기대가 커지고 있다. Electrek 설문에서 2,500명 이상의 응답자는 세제 혜택 강화, 공공 충전 확대, 국내 배터리·부품 생산 지원 등을 주요 우선 과제로 꼽으며 향후 EV 시장 정책 환경 변화 가능성을 시사했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+          "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "SHIFTING",
-      "title": "재난 대응 수단으로서 EV 회복력 부각",
-      "summary": "허리케인으로 정전과 주유 대란을 겪은 조지아 사례를 통해, 주유소 의존도가 높은 내연기관 대비 EV가 태양광·가정용 충전·분산 전원 등 다양한 방식으로 전력을 확보할 수 있어 재난·비상 상황에서 더 회복력 있는 이동 수단이라는 점이 부각되고 있다.",
+      "title": "재난 대비 자산으로서 EV 부각: 허리케인 사례",
+      "summary": "허리케인 피해를 입은 조지아 사례에서, 장기 정전으로 주유소 펌프가 멈춘 상황에서도 EV는 태양광, 비상 발전기, V2L·V2H 등의 분산 전원을 활용해 이동성과 전력을 유지했다. 극단적 기후·재난이 잦아지는 가운데 EV가 단순 이동수단을 넘어 비상 전력 인프라의 핵심 요소로 재조명되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +112,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "ONGOING",
-      "title": "전기 상용차 업체 하빈저, 대형 수주에 이어 3.4억달러 추가 조달",
-      "summary": "전기 트럭 스타트업 하빈저가 최신 라운드에서 3억4천만 달러를 확보하며 성장 자금을 대거 확보했다. FedEx의 3억 달러 규모 주문과 미군 방산 계약 수주에 이어 투자까지 잇따르며 북미 전기 상용차 시장에서 사업 확장과 생산 능력 확대가 가속되는 흐름이다.",
+      "title": "하빈저, 3.4억 달러 추가 확보로 상용 전기 트럭 성장 가속",
+      "summary": "전기 트럭 스타트업 하빈저가 최근 라운드에서 3억4천만 달러를 유치하며 누적 투자와 수주 기반을 확대했다. FedEx의 3억 달러 규모 주문과 미군 방산 계약에 이어 대형 상용차 전동화 시장에서 입지를 공고히 하고 있어, 상용 EV 부문의 투자와 수요가 구조적으로 강화되는 흐름을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +126,16 @@
       ]
     },
     {
-      "id": 3,
-      "status": "NEW",
-      "title": "토요타, 2027년 첫 EREV 하이랜더 9X로 전동화 전략 재정비",
-      "summary": "토요타가 2027년 초 첫 EREV 모델 하이랜더 9X 출시를 공식화하며, 화웨이·CATL 기술을 채택해 전비와 커넥티비티 성능을 높인 플러그인 계열로 전동화 포트폴리오를 재정비하고 있다. 하이브리드 중심 전략에서 점진적으로 고전압 전동화로 이동하는 신호로 해석된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
-          "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/"
-        }
-      ]
-    },
-    {
-      "id": 4,
+      "id": 5,
       "status": "ONGOING",
-      "title": "TSMC 3nm 수급난, 테슬라 AI5 칩·로봇·차량 로드맵에 부담",
-      "summary": "테슬라가 차세대 AI5 칩을 우선 Optimus 로봇에 투입하겠다고 밝힌 배경에는 TSMC 3nm 생산능력이 구글·MS 데이터센터 칩에 우선 배정된 공급난이 있는 것으로 분석된다. 한정된 첨단 공정 캐파가 자율주행·로보틱스·차량용 AI 스택 개발 일정 전반에 제약을 주는 구조가 드러난 셈이다.",
+      "title": "테슬라 AI5 칩, 로봇 우선 배치로 드러난 반도체 공급 병목",
+      "summary": "테슬라는 차세대 AI5 칩을 차량보다 Optimus 로봇에 우선 투입하겠다고 밝혔는데, 이는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 선배정된 칩 공급 제약과 맞물려 있다. 차량용 고성능 칩 확보 경쟁이 심화되면서, 테슬라의 로드맵·제품 출시 속도와 자율주행·AI 전략에도 조정이 불가피해지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
           "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "미 일리노이 항만, 1.04억달러 투입해 장비·선박·철도를 ZEV로 전환",
-      "summary": "일리노이 클린 포트 프로그램이 1억 400만 달러 규모 예산을 포크리프트, 리치 스태커, 스위처 기관차와 충전 인프라 전기화에 투입한다. 항만 장비·페리·철도 등 물류 핵심 자산의 ZEV 전환이 대기오염 감축과 함께 상용·산업용 전동화 수요를 견인하는 정책 축으로 부상하고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "From equipment to ferries to locomotives, Illinois ports are getting a ZEV makeover",
-          "url": "https://electrek.co/2026/11/22/from-equipment-to-ferries-to-locomotives-illinois-ports-are-getting-a-zev-makeover/"
         }
       ]
     }
