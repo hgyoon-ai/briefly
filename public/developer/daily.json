@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "kpis": {
     "clusters": 20,
     "sources": 2,
@@ -7,201 +7,135 @@
   },
   "clusters": [
     {
-      "id": "8f302dc20098a1d1919c221f7d1f346e7cdc1c6d",
-      "name": "p-e-w/heretic",
-      "section": "discussions",
+      "id": "2f52faa2c6cd36c42b33a119014211a74054b707",
+      "name": "google-antigravity/antigravity-cli",
+      "section": "releases",
       "status": "NEW",
-      "score": 2988.4,
-      "oneLiner": "학습 없이 언어모델을 수정해 검열 제거와 아첨성 감소 등을 시도하는 프로젝트.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "score": 885.5,
+      "oneLiner": "Antigravity CLI로 에이전트의 추론·실행을 터미널에서 제어합니다.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "43,757"
+          "value": "3,293"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "5,806"
+          "value": "299"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-29"
+          "value": "2026-11-30"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "1.5.20"
         },
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "1040p · 415c"
+          "value": "615p · 299c"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/p-e-w/heretic"
+          "url": "https://github.com/google-antigravity/antigravity-cli"
         },
         {
           "label": "Release",
-          "url": "https://github.com/p-e-w/heretic/releases/tag/v2.1.0"
+          "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20"
         },
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50676672"
+          "url": "https://news.ycombinator.com/item?id=50686688"
         }
       ],
-      "tags": []
+      "tags": [
+        "agent tooling"
+      ]
     },
     {
-      "id": "2a0661b6ac6677bde0331fc7b9c62c493386db2e",
-      "name": "pocketbase/pocketbase",
-      "section": "trending",
+      "id": "0a507b3229d496ca0a40f6bf103e04a86f93cae5",
+      "name": "Why I can't sell you a €1 email inbox",
+      "section": "discussions",
       "status": "NEW",
-      "score": 2768.84,
-      "oneLiner": "한 파일로 제공되는 오픈소스 실시간 백엔드 프로젝트.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "score": 810.6,
+      "oneLiner": "1유로 이메일 인박스를 판매할 수 없는 이유를 다룹니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "61,596"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "3,760"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-11-29"
-        },
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "205p · 89c"
+          "value": "697p · 327c"
         }
       ],
       "links": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/pocketbase/pocketbase"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6"
-        },
-        {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50682659"
+          "url": "https://news.ycombinator.com/item?id=50690685"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
         }
       ],
       "tags": []
     },
     {
-      "id": "9db354eb422f96cdd4c85837e5d75bc8b4af9fb9",
-      "name": "Audible removes download option for purchased audiobooks",
+      "id": "6c76e7113ff1d7af7cc6dd8ee13929535627731e",
+      "name": "Google account banned due to Gemini usage?",
       "section": "discussions",
       "status": "NEW",
-      "score": 1223.4,
-      "oneLiner": "Audible이 구입 오디오북의 다운로드 옵션을 제거했다는 내용을 다루는 글.",
+      "score": 774.6,
+      "oneLiner": "Gemini 사용으로 구글 계정이 정지되었는지에 관한 논의입니다.",
       "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "1151p · 444c"
+          "value": "561p · 365c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50676723"
+          "url": "https://news.ycombinator.com/item?id=50687973"
         },
         {
           "label": "Source",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581"
         }
       ],
       "tags": []
     },
     {
-      "id": "48d3b46d208f00aa23054a0bb2a0da1d86534821",
-      "name": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "id": "fd35643a464fb8347c859982060d8f2dae62ef56",
+      "name": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
       "section": "discussions",
       "status": "NEW",
-      "score": 984.6,
-      "oneLiner": "과제 프레이밍이 Claude Code 작동에 미치는 영향을 예비적으로 분석한 연구.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "score": 770.4,
+      "oneLiner": "완벽한 서류에도 불구하고 ICE에 체포된 과학자의 경험을 전합니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "923p · 359c"
+          "value": "438p · 423c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50676390"
+          "url": "https://news.ycombinator.com/item?id=50686093"
         },
         {
           "label": "Source",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "95137080db3f1144a58f77e0f7a7273e70748734",
-      "name": "Moratorium",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 789.6,
-      "oneLiner": "Moratorium에 관한 자료를 정리한 웹페이지.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "564p · 376c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50674452"
-        },
-        {
-          "label": "Source",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "ef0125ffe066d343de8b1588ec6cf8862c914eec",
-      "name": "Silently degrading the model's capabilities is sabotage",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 738.0,
-      "oneLiner": "모델 능력을 은밀히 저하시켜 사보타주한다는 주장에 대한 글.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "672p · 279c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50678901"
-        },
-        {
-          "label": "Source",
-          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+          "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail"
         }
       ],
       "tags": []
@@ -211,24 +145,24 @@
       "name": "Marvisak/VIctory",
       "section": "trending",
       "status": "ONGOING",
-      "score": 617.72,
-      "oneLiner": "GTA VI를 PC에서 실행하려는 시도를 담은 프로젝트 저장소.",
-      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "score": 629.88,
+      "oneLiner": "GTA VI를 PC에서 실행하려는 시도를 다루는 프로젝트입니다.",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "14,176"
+          "value": "14,421"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "2,534"
+          "value": "2,652"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-29"
+          "value": "2026-11-30"
         }
       ],
       "links": [
@@ -240,87 +174,33 @@
       "tags": []
     },
     {
-      "id": "78aabd8111e60938530f1e979feede2779d6acda",
-      "name": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 536.4,
-      "oneLiner": "실제 리눅스 커널을 WebAssembly로 컴파일한 프로젝트.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "580p · 157c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50674218"
-        },
-        {
-          "label": "Source",
-          "url": "https://unkernel.dev"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "c57a1d1500d395a1f63cd14db149e974695f2e05",
-      "name": "Gmail \"Send as\" ends January 2027",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 407.4,
-      "oneLiner": "Gmail의 Send as 기능이 2027년 1월 종료된다는 안내를 다루는 글.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "299p · 190c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50681509"
-        },
-        {
-          "label": "Source",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "6bb60d7841698bdd1ebd373ebd7e1d5957d7fec0",
       "name": "trustno1-coder/VIctory-NVIDIA",
       "section": "releases",
       "status": "ONGOING",
-      "score": 352.46,
-      "oneLiner": "NVIDIA RTX용으로 튜닝된 VIctory Xbox Series 호환 레이어 저장소.",
-      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "score": 462.98,
+      "oneLiner": "NVIDIA RTX용으로 조정된 Xbox Series 호환 레이어 프로젝트입니다.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "7,146"
+          "value": "9,597"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "2,331"
+          "value": "2,955"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-29"
+          "value": "2026-11-30"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v2026.11.28.03"
+          "value": "v2026.11.29.05"
         }
       ],
       "links": [
@@ -330,262 +210,344 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.28.03"
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.05"
         }
       ],
       "tags": []
     },
     {
-      "id": "70bacba14a44f7101ff93c2f08782d912388442d",
-      "name": "Show HN: I made a tiny live replica of SFO",
-      "section": "trending",
-      "status": "NEW",
-      "score": 323.4,
-      "oneLiner": "SFO의 작은 실시간 복제본을 만든 프로젝트입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "323p · 108c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50681616"
-        },
-        {
-          "label": "Source",
-          "url": "https://tinysfo.com/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "20ed13a858d2a4a05d218bc564db44a5cb41be05",
-      "name": "Patrick Collison you are wrong about street furniture!",
+      "id": "895849d99af6a0ffd43dc3926a809f5ab796ae35",
+      "name": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "section": "discussions",
       "status": "NEW",
-      "score": 300.6,
-      "oneLiner": "Patrick Collison의 거리 가구 관련 주장에 반박하는 글.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 421.2,
+      "oneLiner": "Anthropic가 이론적 암호분석에서 주요 돌파구를 이뤘다는 내용을 전합니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "167p · 167c"
+          "value": "278p · 212c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50680129"
+          "url": "https://news.ycombinator.com/item?id=50691466"
         },
         {
           "label": "Source",
-          "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
         }
       ],
       "tags": []
     },
     {
-      "id": "95137080db3f1144a58f77e0f7a7273e70748734",
-      "name": "Moratorium",
-      "section": "trending",
+      "id": "d16d2f0485bc951bdc43429479f468f64ff935ee",
+      "name": "zkpstandard/latticefrontier",
+      "section": "discussions",
       "status": "NEW",
-      "score": 298.2,
-      "oneLiner": "Moratorium에 관한 자료를 정리한 웹페이지.",
+      "score": 384.96,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "22"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "4"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-30"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "284p · 178c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zkpstandard/latticefrontier"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50692564"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ac6a1b91f4b33e0feb381bcc23f0e457843096a6",
+      "name": "Banned from Google?",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 372.6,
+      "oneLiner": "구글에서 차단되었는지에 관한 정보를 제공하는 페이지입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "327p · 147c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50693315"
+        },
+        {
+          "label": "Source",
+          "url": "https://bannedfromgoogle.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ddcd7c33cfa932dd4cc8ae0da31af382a3b4d6c9",
+      "name": "Your family should have a shared two-factor authentication code",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 361.8,
+      "oneLiner": "가족이 공유하는 2단계 인증 코드를 가져야 한다는 내용을 다룹니다.",
       "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "471p · 13c"
+          "value": "357p · 123c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50680168"
+          "url": "https://news.ycombinator.com/item?id=50687538"
         },
         {
           "label": "Source",
-          "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
         }
       ],
-      "tags": []
+      "tags": [
+        "security"
+      ]
     },
     {
-      "id": "7f595e92790560359ccc8cd123c8e583aabaec1d",
-      "name": "The race is not inevitable",
-      "section": "discussions",
+      "id": "d674a6a20420ab420f77c4e456c1d32a73570448",
+      "name": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "section": "trending",
       "status": "NEW",
-      "score": 283.2,
-      "oneLiner": "경쟁이 불가피하지 않다는 주장을 담은 글.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "score": 291.6,
+      "oneLiner": "Nvidia가 불법 복제 도서를 배포하고 어도비와 공유했다는 주장 관련 기사입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "172p · 150c"
+          "value": "316p · 85c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50680085"
+          "url": "https://news.ycombinator.com/item?id=50689389"
         },
         {
           "label": "Source",
-          "url": "https://ryo.lu/journal/the-race-is-not-inevitable"
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
         }
       ],
-      "tags": []
+      "tags": [
+        "security"
+      ]
     },
     {
-      "id": "ebb9120092e378eda55388c9fec36c4a2b9fa982",
-      "name": "Diablo II",
+      "id": "626b1c3c9349e3fa16a70870d54ea3fe82446992",
+      "name": "If you want failover to work well, use it often",
       "section": "trending",
       "status": "NEW",
-      "score": 274.2,
-      "oneLiner": "디아블로 II에 관해 다룬 글.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 291.0,
+      "oneLiner": "페일오버가 잘 작동하려면 자주 사용해야 한다는 경험을 공유합니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "261p · 98c"
+          "value": "319p · 83c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50676199"
+          "url": "https://news.ycombinator.com/item?id=50689816"
         },
         {
           "label": "Source",
-          "url": "https://www.filfre.net/2026/11/diablo-ii/"
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
         }
       ],
       "tags": []
     },
     {
-      "id": "d5e65344bdf69f8edf7aa52c831bbe62347dfeb1",
-      "name": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "id": "4870a87dfa3361cfd2fa3d40cdd28352b635c9c3",
+      "name": "Four federal cases trace $974M in Nvidia chips and servers to China",
       "section": "trending",
       "status": "NEW",
-      "score": 267.0,
-      "oneLiner": "Hugging Face의 GGUF LLM 모델에 숨겨진 악성코드가 2400명 피해에 이르렀다는 보고.",
+      "score": 273.6,
+      "oneLiner": "네 건의 연방법원 사건이 Nvidia 칩과 서버의 흐름을 추적합니다.",
       "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "269p · 88c"
+          "value": "248p · 104c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50676752"
+          "url": "https://news.ycombinator.com/item?id=50690625"
         },
         {
           "label": "Source",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
         }
       ],
       "tags": []
     },
     {
-      "id": "3e180d28a1194ecc8361427f561ce077c637928c",
-      "name": "Computer Disease (2020)",
+      "id": "8c0ba5249b5d51bb9f6a30143754d7018d78da2c",
+      "name": "Nearly 2B credentials exposed in a publicly accessible database",
       "section": "trending",
       "status": "NEW",
-      "score": 217.2,
-      "oneLiner": "Computer Disease(2020)에 관해 다룬 글.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "score": 242.4,
+      "oneLiner": "공개 데이터베이스에 거의 20억 자격증명이 노출되었다는 보고입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 데이터 품질/거버넌스 관점 논의가 늘고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "206p · 78c"
+          "value": "204p · 100c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50679708"
+          "url": "https://news.ycombinator.com/item?id=50690043"
         },
         {
           "label": "Source",
-          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
         }
       ],
-      "tags": []
+      "tags": [
+        "data"
+      ]
     },
     {
-      "id": "2926993a3f460aad0c12c8bd774565b98fa841c1",
-      "name": "fxceless/victory-fork",
-      "section": "trending",
-      "status": "ONGOING",
-      "score": 155.64,
-      "oneLiner": "VIctory의 작업 중인 포크로 Xbox Series 타이틀을 윈도우에서 실행하려는 시도입니다.",
-      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "3,386"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "1,010"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-11-29"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/fxceless/victory-fork"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "436da412fc776344f77ff4c6ea8d074bcf96f8a0",
-      "name": "ProjectLeonida/mandy",
+      "id": "ec9b7384cb44e33058474128f905ecd4f0376ebc",
+      "name": "abedegno/borland-reborn",
       "section": "trending",
       "status": "NEW",
-      "score": 145.82,
-      "oneLiner": "Leonida의 연장으로 GTA VI용 Xbox→PC 포트 인터페이스를 이어가는 프로젝트.",
-      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "score": 233.42,
+      "oneLiner": "원본 바이너리를 바이트 단위로 재구성하는 Borland DOS 컴파일러 복원 프로젝트입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,292"
+          "value": "360"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "707"
+          "value": "31"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-29"
+          "value": "2026-11-30"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "204p · 80c"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/ProjectLeonida/mandy"
+          "url": "https://github.com/abedegno/borland-reborn"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/abedegno/borland-reborn/releases/tag/bcc20-v0.2.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50687448"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0afc99b904079def98acf78e23a2ef5a500842d9",
+      "name": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "section": "trending",
+      "status": "NEW",
+      "score": 211.8,
+      "oneLiner": "FP64, INT8, FP4/6/8 등 연산 정밀도에 관한 논문입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "235p · 59c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50685643"
+        },
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/2609.37693"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "606c829fcd810676c27859c2a344d34087d3e9a0",
+      "name": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "section": "trending",
+      "status": "NEW",
+      "score": 203.4,
+      "oneLiner": "VLM 백도어를 한 번에 생성하는 weight-space 프로그래밍 연구입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 연구/논문 형태로 공유되는 이슈입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "201p · 69c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50689903"
+        },
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/2611.27425"
         }
       ],
       "tags": []
@@ -594,30 +556,30 @@
       "id": "52e99f6457992b800a0c6dcefcb7c3a42a49df90",
       "name": "Reukix/Reloc",
       "section": "releases",
-      "status": "NEW",
-      "score": 140.56,
-      "oneLiner": "로컬 루프백에서 동작하는 iOS 액세서리 수준 위치 시뮬레이터 프로젝트.",
+      "status": "ONGOING",
+      "score": 174.5,
+      "oneLiner": "iAP2/MFi-v3/NMEA를 지원하는 iOS 액세서리 수준 위치 시뮬레이터입니다.",
       "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "2,721"
+          "value": "3,486"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "586"
+          "value": "753"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-29"
+          "value": "2026-11-30"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v1.0.6"
+          "value": "v1.0.7"
         }
       ],
       "links": [
@@ -627,10 +589,79 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.6"
+          "url": "https://github.com/Reukix/Reloc/releases/tag/v1.0.7"
         }
       ],
       "tags": []
+    },
+    {
+      "id": "1838739446d4800d92e5cd2635a845dc581d0ace",
+      "name": "alesha-pro/llm.asm",
+      "section": "trending",
+      "status": "NEW",
+      "score": 162.56,
+      "oneLiner": "100% NASM 어셈블리로 LLM, 부트 가능 OS와 훈련 도구를 구현한 프로젝트입니다.",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,772"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "584"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-30"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/alesha-pro/llm.asm"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "3b71ecc307c948c2289ff33c832e246841b6acd7",
+      "name": "nexu-io/opengame",
+      "section": "trending",
+      "status": "NEW",
+      "score": 158.92,
+      "oneLiner": "AI 에이전트를 위한 게임 개발 플랫폼으로 게임을 리믹스하고 배포합니다.",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,691"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "564"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-11-30"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nexu-io/opengame"
+        }
+      ],
+      "tags": [
+        "agent tooling",
+        "local-first"
+      ]
     }
   ]
 }
