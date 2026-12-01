@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-02",
+    "to": "2026-12-01"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 23,
+      "Investment": 20,
+      "Demand": 18,
+      "Policy": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/02-11/08)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 6,
+        "Investment": 4,
+        "Demand": 6,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/09-11/15)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Competition": 8,
+        "Investment": 5,
+        "Demand": 6,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/16-11/22)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 8,
+        "Investment": 7,
+        "Demand": 6,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 4 (11/23-11/29)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Investment": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 5 (11/30-12/01)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 1,
+        "Investment": 2,
+        "Demand": 1,
+        "Policy": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "미국 재생에너지 및 저장 설비, 2026년 신규 용량에서 화석·원전의 20배 확대",
+      "summary": "EIA에 따르면 2026년 미국에서 재생에너지와 에너지저장 설비의 신규 설비용량이 화석연료·원전의 약 20배 규모로 추가되었고, 1~9월 재생에너지 발전량은 전년 대비 약 11% 증가했다. 이는 EV 보급과 연계된 청정 전력 인프라 확대가 본격 궤도에 올랐음을 시사하며, 향후 EV 충전 인프라의 탄소 배출 감소와 전기요금 구조 변화에 중요한 기반이 된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "테슬라-스페이스X 합병 가속과 AI5 칩 이슈: EV·로봇·AI 전략 재편",
+      "summary": "테슬라 주가는 스페이스X와의 전량 주식 교환 방식 합병 기대감으로 한 주 동안 약 16% 급등하며 18개월 내 최고 상승 주간을 기록했다. 동시에 테슬라는 차세대 AI5 칩을 차량보다 Optimus 로봇에 우선 투입할 계획인데, 이는 TSMC 3nm 생산능력이 구글·MS 데이터센터 칩에 우선 배정되며 칩 공급이 빠듯해진 상황과 연관된 것으로 해석된다. 두 이슈는 테슬라의 자본조달·밸류에이션, 자율주행 및 로보택시 로드맵, 제조 우선순위에 중장기적인 변화를 줄 수 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+        },
+        {
+          "source": "Electrek",
+          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "니산 차세대 보디온프레임 4×4 PHEV, 엑스테라 부활로 북미·중국 PHEV 전략 강화",
+      "summary": "중국 정부 자료 유출로 니산의 보디온프레임 4×4 PHEV 차량이 포착되며 엑스테라 PHEV로 추정되는 모델의 디자인과 콘셉트가 드러났다. 고유가 환경과 PHEV 로그의 판매 성과를 바탕으로 니산이 플러그인 하이브리드 전략을 강화하고 있으며, 이는 대형·레저용 세그먼트에서 내연기관 SUV 수요를 PHEV로 전환시키는 촉매가 될 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+          "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "미 의회 민주당 다수 재편 이후 EV 정책 우선순위 논쟁 확대",
+      "summary": "미 연방 의회에서 민주당이 다수당을 차지하면서 EV 보조금, 충전 인프라 투자, 상용·버스 전동화 등 어떤 정책을 우선 추진해야 하는지에 대한 논의가 확대되고 있다. Electrek가 독자 2,500여 명을 대상으로 실시한 설문조사에서는 EV 구매 인센티브의 지속·강화, 충전망 품질 개선, 그리드·재생에너지 연계 정책이 핵심 요구로 떠올랐다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+          "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "르노, 2만 달러 이하 Twingo E-Tech로 유럽 EV 가격 경쟁 본격화",
+      "summary": "르노가 약 2만 달러 미만(영국 기준 £14,745) 가격의 Twingo E-Tech를 출시하며 BYD 등 중국산 저가 전기차와 정면 경쟁에 나섰다. 유럽 B세그먼트 소형차 시장에서 초기가형 EV의 가격 기준을 낮추면서, OEM들의 원가 절감·배터리 전략과 EU의 대중 EV 견제 정책에 압박을 가할 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Renault undercuts BYD with a new EV that costs less than $20,000",
+          "url": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/"
+        }
+      ]
+    }
+  ]
+}

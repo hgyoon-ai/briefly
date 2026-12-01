@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
   "kpis": {
     "collected": 10,
@@ -18,61 +18,37 @@
       "count": 8
     },
     {
-      "name": "Competition",
-      "count": 8
+      "name": "Demand",
+      "count": 7
     },
     {
-      "name": "Demand",
-      "count": 6
+      "name": "Competition",
+      "count": 7
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
       "topic": "Investment",
-      "count": 1
+      "count": 0
     },
     {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
       "topic": "Roadmap",
-      "count": 1
+      "count": 0
     },
     {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
       "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
-      "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
       "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Demand",
       "count": 0
     },
     {
@@ -90,13 +66,13 @@
     {
       "date": "2026-11-26",
       "dayOfWeek": "Thu",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-11-26",
       "dayOfWeek": "Thu",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
@@ -109,6 +85,12 @@
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
       "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Demand",
       "count": 2
     },
     {
@@ -118,12 +100,6 @@
       "count": 3
     },
     {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Demand",
-      "count": 2
-    },
-    {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Investment",
@@ -134,6 +110,12 @@
       "dayOfWeek": "Sat",
       "topic": "Roadmap",
       "count": 2
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Demand",
+      "count": 1
     },
     {
       "date": "2026-11-28",
@@ -142,12 +124,6 @@
       "count": 2
     },
     {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Demand",
-      "count": 1
-    },
-    {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
       "topic": "Investment",
@@ -157,6 +133,12 @@
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
       "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Demand",
       "count": 1
     },
     {
@@ -166,56 +148,107 @@
       "count": 0
     },
     {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Demand",
-      "count": 1
-    },
-    {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Investment",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Competition",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Demand",
       "count": 2
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 0
     }
   ],
   "topIssues": [
     {
-      "id": 1,
-      "status": "NEW",
-      "title": "니산, 보디온프레임 4×4 PHEV로 플러그인 하이브리드 전략 재정비",
-      "summary": "중국 정부 자료 유출을 통해 니산의 보디온프레임 4×4 PHEV가 포착되며, 엑스테라 PHEV로 이어질 수 있는 새로운 전동화 SUV 로드맵이 구체화되고 있다. 고유가 환경과 로그 PHEV 성공을 기반으로, 니산은 오프로더·레저 수요를 겨냥한 PHEV 라인업 확대에 속도를 내며 EV·PHEV 시장에서의 입지 강화를 모색한다.",
+      "id": "ev-1",
+      "status": "ONGOING",
+      "title": "미국 전력 시장: 재생에너지·저장 설비가 화석연료 신규용량을 압도",
+      "summary": "EIA에 따르면 2026년 미국 전력 시장에서 재생에너지와 에너지저장 설비의 신규 설비용량이 화석연료·원전을 합친 것보다 약 20배 많았다. 1~9월 재생에너지 발전량도 전년 동기 대비 약 11% 증가해, EV 보급에 유리한 저탄소 전력 기반이 빠르게 확대되고 있다.",
       "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "ONGOING",
+      "title": "테슬라·스페이스X 합병 가속, EV·우주·AI 시너지 기대",
+      "summary": "테슬라 주가가 스페이스X와의 전량 주식 교환 방식 합병 기대감으로 한 주 만에 약 15.7% 급등했다. 연말~내년 초 합병 타결을 목표로 협상이 진행 중이며, 이는 테슬라의 자본 조달, 배터리·로켓 물류, 자율주행·우주 통신 등에서 새로운 성장 축을 만들 수 있다는 관측을 키우고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "니산·토요타, PHEV·EREV로 EV 전략 다변화",
+      "summary": "니산은 중국 자료 유출을 통해 차세대 보디온프레임 4×4 PHEV 모델이 포착되면서 엑스테라 PHEV 부활과 새로운 플러그인 하이브리드 전략 강화 가능성을 드러냈다. 동시에 토요타는 2027년 초 첫 EREV인 하이랜더 9X 출시를 공식화하며 CATL·화웨이 기술을 접목, 순수 BEV 외에도 PHEV·EREV 포지셔닝을 강화하고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
           "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
+          "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/"
         }
       ]
     },
     {
-      "id": 2,
-      "status": "NEW",
-      "title": "미 민주당 다수 의회 출범, EV 친화 정책 기대감 확대",
-      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 세액공제, 충전 인프라 투자, 상용·상하수 운송 부문 전동화 확대 등 EV 친화 입법이 가속될 것이란 기대가 커지고 있다. Electrek 설문에서 2,500명 이상 응답자는 보조금 안정성, 충전망 확충, 제조 인센티브를 우선 과제로 꼽으며 정책 방향성에 영향을 줄 여론을 형성했다.",
+      "id": "ev-4",
+      "status": "ONGOING",
+      "title": "민주당 다수 의회 출범 앞두고 EV 정책 우선순위 재편 논의",
+      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 EV 인센티브, 충전 인프라 투자, 상용차 전동화 지원 등 정책 변화를 둘러싼 기대와 요구가 커지고 있다. Electrek 설문(2,500명 이상 참여)에서는 소비자 구매 보조 확대와 공공 충전망 확충 같은 즉시 체감 가능한 조치를 우선하자는 의견이 두드러졌다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,38 +259,10 @@
       ]
     },
     {
-      "id": 3,
-      "status": "SHIFTING",
-      "title": "재난 대응 수단으로서의 EV 재조명: 허리케인 사례 확산",
-      "summary": "허리케인 피해를 입은 미국 조지아 사례를 통해, 정전 시 주유소 펌프 가동 중단으로 연료 공급이 막히는 반면 EV는 가정용 전원, 태양광, 비상 발전 등 분산 전원과 연계해 회복력을 발휘한다는 점이 부각되고 있다. EV가 단순한 교통수단을 넘어 비상 전력 자산으로 인식되면서, 정책·보험·인프라 설계에서 재난 레질리언스 요소로 반영하려는 논의가 확산 중이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
-          "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/"
-        }
-      ]
-    },
-    {
-      "id": 4,
+      "id": "ev-5",
       "status": "ONGOING",
-      "title": "하빈저, 3억4천만 달러 추가 확보로 전기 트럭 상용화 가속",
-      "summary": "전기 트럭 스타트업 하빈저가 최근 라운드까지 총 3억4천만 달러의 자금을 유치하며 상용 물류·군수용 EV 시장 공략에 속도를 내고 있다. FedEx의 3억 달러 규모 주문과 미군 방산 계약에 더해 대규모 투자를 확보함으로써, 생산능력 확장·제품 포트폴리오 다각화·서비스 네트워크 구축 등 상용 EV 트럭 대중화의 기반을 마련하는 단계로 진입했다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Harbinger scores $340M in latest funding rounds [update]",
-          "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "TSMC 3nm 공급 제약, 테슬라 AI5·로봇·차량용 칩 전략에 영향",
-      "summary": "테슬라는 차세대 AI5 칩을 우선 Optimus 로봇에 배치하겠다고 밝혔지만, 실제로는 TSMC 3nm 생산능력이 구글·마이크로소프트 데이터센터 칩에 우선 배정되면서 칩 공급 부족을 관리하기 위한 조정으로 해석된다. 차량용 FSD·로보택시·로봇 개발 간 리소스 배분 이슈가 부각되며, 테슬라의 자율주행·로보틱스 로드맵과 생산 타이밍에 변수가 되고 있다.",
+      "title": "테슬라 AI5·TSMC 3nm 병목: 차량용·로봇용 AI 칩 전략 전환",
+      "summary": "테슬라는 차세대 AI5 칩을 우선 Optimus 로봇에 투입하겠다고 밝혔는데, 이는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 우선 배정되면서 칩 수급이 제한된 데 따른 전략적 선택으로 해석된다. 단기적으로 차량용 FSD·로보택시 일정에 변수가 될 수 있지만, 장기 로봇·AI 사업 비중 확대 신호이기도 하다.",
       "articleCount": 1,
       "relatedArticles": [
         {

@@ -1,5 +1,144 @@
 [
   {
+    "id": "2026-12-01T19:01:28.121699+09:00",
+    "ts": "2026-12-01T19:01:28.121699+09:00",
+    "timezone": "Asia/Seoul",
+    "selectedTabs": [
+      "ai",
+      "finance",
+      "semiconductor",
+      "ev",
+      "realestate"
+    ],
+    "pipeline": {
+      "rawTotal": 207,
+      "rawClamped": 150,
+      "rawByTabBeforeClamp": {
+        "ai": 100,
+        "finance": 30,
+        "semiconductor": 45,
+        "ev": 15,
+        "realestate": 17
+      },
+      "rawByTabAfterClamp": {
+        "ai": 70,
+        "finance": 15,
+        "semiconductor": 35,
+        "ev": 15,
+        "realestate": 15
+      },
+      "deduped": 150,
+      "dedupedSelected": 150,
+      "enriched": 150
+    },
+    "sources": {
+      "rss": {
+        "total": 177,
+        "bySource": {
+          "OpenAI Blog": 15,
+          "Google DeepMind Blog": 15,
+          "Microsoft Research Blog": 10,
+          "NVIDIA Developer Blog": 15,
+          "Hugging Face Blog": 15,
+          "Samsung Newsroom": 15,
+          "SK hynix Newsroom": 10,
+          "EE Times": 10,
+          "TechInsights": 10,
+          "Electrek": 15,
+          "매일경제(증권)": 15,
+          "벤처스퀘어": 15,
+          "한국경제(부동산)": 2,
+          "매일경제(부동산)": 5,
+          "헤럴드경제(부동산)": 10
+        }
+      },
+      "hf": {
+        "total": 0
+      },
+      "hn": {
+        "total": 0
+      }
+    },
+    "llm": {
+      "itemCalls": 150,
+      "highlightsCalls": 5,
+      "issueCalls": 10
+    },
+    "errors": [],
+    "tabs": {
+      "ai": {
+        "daily": {
+          "raw": 7,
+          "cards": 4
+        },
+        "weekly": {
+          "items": 6,
+          "issues": 5
+        },
+        "monthly": {
+          "items": 65,
+          "issues": 5
+        }
+      },
+      "finance": {
+        "daily": {
+          "raw": 15,
+          "cards": 2
+        },
+        "weekly": {
+          "items": 10,
+          "issues": 5
+        },
+        "monthly": {
+          "items": 48,
+          "issues": 5
+        }
+      },
+      "semiconductor": {
+        "daily": {
+          "raw": 7,
+          "cards": 3
+        },
+        "weekly": {
+          "items": 8,
+          "issues": 5
+        },
+        "monthly": {
+          "items": 49,
+          "issues": 5
+        }
+      },
+      "ev": {
+        "daily": {
+          "raw": 13,
+          "cards": 2
+        },
+        "weekly": {
+          "items": 10,
+          "issues": 5
+        },
+        "monthly": {
+          "items": 48,
+          "issues": 5
+        }
+      },
+      "realestate": {
+        "daily": {
+          "raw": 15,
+          "cards": 5
+        },
+        "weekly": {
+          "items": 22,
+          "issues": 5
+        },
+        "monthly": {
+          "items": 106,
+          "issues": 5
+        }
+      }
+    }
+  },
+  {
     "id": "2026-11-30T11:48:21.203615+09:00",
     "ts": "2026-11-30T11:48:21.203615+09:00",
     "timezone": "Asia/Seoul",
@@ -827,144 +966,6 @@
         },
         "monthly": {
           "items": 104,
-          "issues": 5
-        }
-      }
-    }
-  },
-  {
-    "id": "2026-11-22T10:28:10.831601+09:00",
-    "ts": "2026-11-22T10:28:10.831601+09:00",
-    "timezone": "Asia/Seoul",
-    "selectedTabs": [
-      "ai",
-      "finance",
-      "semiconductor",
-      "ev",
-      "realestate"
-    ],
-    "pipeline": {
-      "rawTotal": 197,
-      "rawClamped": 150,
-      "rawByTabBeforeClamp": {
-        "ai": 100,
-        "finance": 30,
-        "semiconductor": 45,
-        "ev": 15,
-        "realestate": 7
-      },
-      "rawByTabAfterClamp": {
-        "ai": 70,
-        "finance": 15,
-        "semiconductor": 43,
-        "ev": 15,
-        "realestate": 7
-      },
-      "deduped": 150,
-      "dedupedSelected": 150,
-      "enriched": 150
-    },
-    "sources": {
-      "rss": {
-        "total": 167,
-        "bySource": {
-          "OpenAI Blog": 15,
-          "Google DeepMind Blog": 15,
-          "Microsoft Research Blog": 10,
-          "NVIDIA Developer Blog": 15,
-          "Hugging Face Blog": 15,
-          "Samsung Newsroom": 15,
-          "SK hynix Newsroom": 10,
-          "EE Times": 10,
-          "TechInsights": 10,
-          "Electrek": 15,
-          "매일경제(증권)": 15,
-          "벤처스퀘어": 15,
-          "한국경제(부동산)": 1,
-          "헤럴드경제(부동산)": 6
-        }
-      },
-      "hf": {
-        "total": 0
-      },
-      "hn": {
-        "total": 0
-      }
-    },
-    "llm": {
-      "itemCalls": 150,
-      "highlightsCalls": 5,
-      "issueCalls": 10
-    },
-    "errors": [],
-    "tabs": {
-      "ai": {
-        "daily": {
-          "raw": 0,
-          "cards": 0
-        },
-        "weekly": {
-          "items": 19,
-          "issues": 5
-        },
-        "monthly": {
-          "items": 67,
-          "issues": 5
-        }
-      },
-      "finance": {
-        "daily": {
-          "raw": 7,
-          "cards": 2
-        },
-        "weekly": {
-          "items": 12,
-          "issues": 5
-        },
-        "monthly": {
-          "items": 46,
-          "issues": 5
-        }
-      },
-      "semiconductor": {
-        "daily": {
-          "raw": 0,
-          "cards": 0
-        },
-        "weekly": {
-          "items": 18,
-          "issues": 5
-        },
-        "monthly": {
-          "items": 52,
-          "issues": 5
-        }
-      },
-      "ev": {
-        "daily": {
-          "raw": 10,
-          "cards": 2
-        },
-        "weekly": {
-          "items": 12,
-          "issues": 4
-        },
-        "monthly": {
-          "items": 44,
-          "issues": 5
-        }
-      },
-      "realestate": {
-        "daily": {
-          "raw": 1,
-          "cards": 1
-        },
-        "weekly": {
-          "items": 24,
-          "issues": 5
-        },
-        "monthly": {
-          "items": 102,
           "issues": 5
         }
       }

@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-11-25",
+    "to": "2026-12-01"
+  },
+  "kpis": {
+    "collected": 8,
+    "deduped": 8,
+    "uniqueTopics": 6
+  },
+  "topTopics": [
+    {
+      "name": "Manufacturing",
+      "count": 7
+    },
+    {
+      "name": "Competition",
+      "count": 5
+    },
+    {
+      "name": "Roadmap",
+      "count": 4
+    },
+    {
+      "name": "Policy",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Manufacturing",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Manufacturing",
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Policy",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "양자컴퓨팅 확산을 위한 양자 칩 테스트 인프라 부상",
+      "summary": "QuantaMap과 OrangeQS가 양자칩의 대규모 상용화를 위해 서로 다른 테스트 영역을 담당하며 생태계를 구축하고 있다. QuantaMap은 큐비트 개별 성능과 신뢰성 측정에, OrangeQS는 공정 상 물리적 결함과 수율에 초점을 맞춰 양자 반도체 전용 테스트·계측 시장을 형성 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+          "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "CIM(Compute-in-Memory) 기반 엣지 AI 칩의 상용화 가속과 경쟁 지형 변화",
+      "summary": "Actions Technology의 CIM 칩이 수백만 개 출하를 기록하며 메모리-연산 통합 구조를 앞세운 엣지 AI 전용 반도체의 상용화가 본격화되고 있다. 이를 통해 전력 효율과 지연 시간을 줄이면서 경쟁사 대비 우위를 확보했고, 차세대 엣지 AI용 반도체 아키텍처 경쟁이 한층 심화되는 양상이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
+          "url": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "노광 이후 공정까지 확산되는 반도체 수율 경쟁과 MATCH Act 논의",
+      "summary": "MATCH Act 제안은 ASML 노광장비 의존도를 넘어, 식각·증착·계측·공정 제어 등 전 공정에서의 수율·생산성 기술 취약성을 부각시키고 있다. 미국·EU를 중심으로 노광 외 공정 장비, 소프트웨어, 메트롤로지까지 포함하는 공급망 강화 및 투자 전략 재조정이 진행되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
+          "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "캐나다의 연구-제조 간극 해소를 통한 반도체 산업화 전략",
+      "summary": "캐나다는 소규모 시장과 제한된 제조 인프라를 보완하기 위해 연구성과의 양산·패키징·검증 역량을 키우는 데 초점을 두고 있다. 양자컴퓨팅, 주권 AI, 해양 전자, 첨단 소재 등 특화 분야에서 연구-제조 연계를 강화해 글로벌 반도체 가치사슬에서 틈새 제조·설계 거점으로 자리잡으려는 시도가 지속되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
+          "url": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "콘솔 게임 수요 변화가 드러낸 메모리·플랫폼 전략의 재검토",
+      "summary": "GTA 6 흥행에도 불구하고 콘솔 시장에서는 저가형 하드웨어, 범용 메모리 사용, 장기간 고정 플랫폼이라는 기존 전제가 흔들리고 있다. 이는 콘솔용 SoC와 메모리 수요 패턴, 수명 주기, 제조 원가 구조에 변화를 예고하며, 반도체 업체의 제품 기획과 공정·패키징 전략 재조정을 촉발하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "GTA: Grand Three Assumptions",
+          "url": "https://www.eetimes.com/gta-grand-three-assumptions/"
+        }
+      ]
+    }
+  ]
+}

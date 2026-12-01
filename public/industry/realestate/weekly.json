@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
   "kpis": {
     "collected": 22,
@@ -11,7 +11,7 @@
   "topTopics": [
     {
       "name": "Market",
-      "count": 19
+      "count": 20
     },
     {
       "name": "Supply",
@@ -23,57 +23,33 @@
     },
     {
       "name": "Construction",
-      "count": 9
+      "count": 8
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
       "topic": "Market",
-      "count": 1
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Supply",
-      "count": 1
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Construction",
       "count": 0
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
-      "topic": "Market",
-      "count": 2
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
       "topic": "Supply",
-      "count": 3
+      "count": 0
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
       "topic": "Policy",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
       "topic": "Construction",
-      "count": 3
+      "count": 0
     },
     {
       "date": "2026-11-26",
@@ -194,76 +170,100 @@
       "dayOfWeek": "Mon",
       "topic": "Construction",
       "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Market",
+      "count": 4
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Supply",
+      "count": 4
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Construction",
+      "count": 2
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "SHIFTING",
-      "title": "외국인 서울 아파트 거래, 매수 감소·증여 급증으로 패턴 전환",
-      "summary": "올해 1~10월 서울 집합건물 기준 외국인 매수는 줄었지만, 외국인을 수혜자로 한 증여가 70% 이상 급증했다. 세제·규제 환경 변화 속에 외국인 관련 거래가 매매에서 증여 중심으로 이동하는 흐름이 뚜렷해지고 있다.",
+      "status": "ONGOING",
+      "title": "3기 신도시 대규모 공급 앞둔 일산, 일자리 부족으로 수요 불확실",
+      "summary": "창릉·대곡지구에 5만 가구 수준의 공급이 대기 중이지만, 일산 지역은 일자리·산업 인프라가 뒷받침되지 않아 ‘잠만 자는 도시’ 우려가 재부각되고 있다. 공급 자체는 진행되나 자족기능 확보 여부가 중장기 가격·수요의 핵심 변수로 떠올랐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "외국인 서울 아파트 매수 12.5% 줄었는데, 증여는 71% 급증",
-          "url": "https://biz.heraldcorp.com/article/10953825"
+          "source": "한국경제(부동산)",
+          "title": "창릉·대곡에 5만가구 대기…'일자리 없는 공급'에 갇힌 일산",
+          "url": "https://www.hankyung.com/article/2026120126301"
         }
       ]
     },
     {
       "id": 2,
       "status": "SHIFTING",
-      "title": "서울 주택 인허가 급증 vs 준공 감소, 중장기 공급 불균형 우려",
-      "summary": "서울의 올해 주택 인허가 물량은 전년 대비 40% 이상 늘었지만 실제 준공 물량은 15% 감소해, 당분간 입주 가능한 실질 공급은 줄어드는 구조가 형성되고 있다. 인허가 통계와 체감 공급 사이의 괴리가 커지며 중장기 공급 리스크가 부각된다.",
+      "title": "군인 장기복무자 특별공급 청약통장 매매 브로커 확산, 제도 신뢰도 흔들",
+      "summary": "군인 장기복무자 특별공급 청약통장을 매입해 ‘합법, 본인 부담 0원’을 내세우는 브로커들이 등장하며, 특정 계층 보호를 위한 특별공급 제도가 투기·알선 창구로 악용되는 문제가 불거지고 있다. AI를 활용한 비대면 중개까지 동원되면서 정부의 자격 검증·단속 강화 필요성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "서울 주택 인허가 44% 늘었지만 준공은 15% 감소",
-          "url": "https://www.mk.co.kr/news/economy/12221511"
+          "title": "군인 청약통장 사들여 반포 당첨 … 특별공급 구멍",
+          "url": "https://www.mk.co.kr/news/realestate/12222962"
         }
       ]
     },
     {
       "id": 3,
       "status": "NEW",
-      "title": "LH, 수도권 공공주택 50만가구 추진…182조원 발주로 공급·수주 모멘텀",
-      "summary": "LH가 향후 5년간 수도권 공공주택 약 50만가구를 착공하고, 총 182조원 규모의 공사·용역을 발주하기로 하면서 공공주택 공급 확대와 건설사 수주 환경 개선이 동시에 기대된다. 대규모 공공 재개발·신도시 사업의 속도 조절 여부가 향후 관건이다.",
+      "title": "부동산 등기 데이터 전면 공개 추진, AI 기반 부동산 정보환경 전환 신호탄",
+      "summary": "대통령이 부동산 등기 정보를 건별 수수료·주소 단위 열람 방식에서 벗어나 일반 국민에게 전면 공개하라고 주문하면서, AI 분석·빅데이터를 활용한 실거래·소유 구조 파악이 가능해질 전망이다. 거래 투명성은 높아지는 반면, 개인정보·사생활 침해와 투기적 활용에 대한 새로운 규제 논의가 불가피해졌다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "LH, 5년간 수도권 공공주택 50만가구 착공…182조원 발주 ‘역대 최대’ [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10953483"
+          "source": "매일경제(부동산)",
+          "title": "이 대통령 “AI 시대에 주소 하나씩 열람이라니”…부동산 등기 전면 공개 주문",
+          "url": "https://www.mk.co.kr/news/realestate/12222752"
         }
       ]
     },
     {
       "id": 4,
+      "status": "SHIFTING",
+      "title": "반도체 공장으로 쏠리는 내국인 기술인력, 주택 건설현장 외국인 의존 심화",
+      "summary": "반도체 생산시설 건설이 본격화되면서 숙련 건설인력이 상대적으로 보수가 높은 하이테크 현장으로 이동하는 ‘빨대효과’가 나타나고 있다. 보안상 내국인 위주 채용이 요구되는 반도체 공사와 달리, 아파트 등 일반 건축 현장은 외국인 근로자 비중이 더 커질 것으로 보여 공기 지연·품질 관리·노무비 상승이 주택 공급 변수로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "반도체 공장 가는 한국인…아파트 공사현장 남는 외국인 [건설인력 쟁탈전]",
+          "url": "https://biz.heraldcorp.com/article/10955082"
+        }
+      ]
+    },
+    {
+      "id": 5,
       "status": "ONGOING",
-      "title": "초고가 주택 보유세 부담 재조명…종부세 체계 논쟁 확산",
-      "summary": "220억원대 아파트 사례를 계기로 초고가 주택 보유자의 종합부동산세 부담이 다시 쟁점이 되고 있다. 공시가격·공정시장가액비율·세부담 상한 등 종부세 산정 구조가 부동산 시장과 자산가 조세 형평성 논쟁으로 이어지고 있다.",
+      "title": "초고가 아파트 보유층 종부세 부담 논쟁, 보유세 형평성 이슈 재점화",
+      "summary": "220억원대 초고가 아파트 보유 사례를 둘러싸고 종합부동산세 부담 수준과 과세 기준의 적정성을 두고 논란이 이어지고 있다. 고가 자산가의 ‘세금 폭탄’ 불만과 서민·중산층과의 보유세 형평성 요구가 부딪치며 향후 보유세·공정가액비율 조정 논의에 영향을 줄 수 있다는 분석이 나온다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "220억 아파트 살던 김우리, 종부세 폭탄 맞았나",
           "url": "https://www.hankyung.com/article/202611308122H"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "전월세안심신탁 1호 계약 임박…전세사기 대안형 임대차 상품 부상",
-      "summary": "전월세안심신탁의 첫 계약이 내달 성사될 예정으로, 전세사기를 우려하는 임차인은 보증 위험을 줄이고 임대인은 일정 수익과 세제 혜택을 월 단위로 받을 수 있는 구조가 현실화되고 있다. 제도 정착 시 임대차 시장 내 신탁형 상품 비중 확대가 예상된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“3억 맡기면 월 109만원” 전월세안심신탁 내달 1호 계약자 나온다 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10952264"
         }
       ]
     }

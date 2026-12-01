@@ -1,54 +1,54 @@
 {
   "range": {
-    "from": "2026-11-01",
-    "to": "2026-11-30"
+    "from": "2026-11-02",
+    "to": "2026-12-01"
   },
   "kpis": {
-    "collected": 47,
-    "deduped": 47,
+    "collected": 49,
+    "deduped": 49,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
-      "Competition": 25,
-      "Manufacturing": 18,
-      "Investment": 17,
-      "Demand": 13,
-      "Other": 0
+      "Competition": 26,
+      "Manufacturing": 19,
+      "Investment": 15,
+      "Demand": 12,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/01-11/07)",
+      "week": "Week 1 (11/02-11/08)",
       "topicCounts": {
-        "Roadmap": 8,
+        "Roadmap": 7,
         "Competition": 3,
         "Manufacturing": 3,
-        "Investment": 6,
+        "Investment": 5,
         "Demand": 2
       }
     },
     {
-      "week": "Week 2 (11/08-11/14)",
+      "week": "Week 2 (11/09-11/15)",
       "topicCounts": {
-        "Roadmap": 11,
-        "Competition": 11,
+        "Roadmap": 12,
+        "Competition": 12,
         "Manufacturing": 6,
         "Investment": 5,
-        "Demand": 5
+        "Demand": 6
       }
     },
     {
-      "week": "Week 3 (11/15-11/21)",
+      "week": "Week 3 (11/16-11/22)",
       "topicCounts": {
-        "Roadmap": 14,
-        "Competition": 17,
+        "Roadmap": 12,
+        "Competition": 15,
         "Manufacturing": 10,
-        "Investment": 7,
-        "Demand": 8
+        "Investment": 6,
+        "Demand": 7
       }
     },
     {
-      "week": "Week 4 (11/22-11/28)",
+      "week": "Week 4 (11/23-11/29)",
       "topicCounts": {
         "Roadmap": 3,
         "Competition": 2,
@@ -58,11 +58,11 @@
       }
     },
     {
-      "week": "Week 5 (11/29-11/30)",
+      "week": "Week 5 (11/30-12/01)",
       "topicCounts": {
-        "Roadmap": 0,
-        "Competition": 0,
-        "Manufacturing": 0,
+        "Roadmap": 3,
+        "Competition": 3,
+        "Manufacturing": 3,
         "Investment": 0,
         "Demand": 0
       }
@@ -71,9 +71,23 @@
   "topIssues": [
     {
       "id": 1,
+      "status": "ONGOING",
+      "title": "양자 컴퓨팅 확산을 위한 양자칩 테스트 인프라 구축",
+      "summary": "QuantaMap과 OrangeQS가 각각 큐비트 성능 측정과 물리적 결함 탐지에 특화된 솔루션을 제시하며, 양자칩 제조·시험 공정의 필수 인프라로 부상하고 있다. 이는 향후 양자 컴퓨터 상용화를 위한 반도체 테스트 장비·서비스 시장의 새로운 성장축으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+          "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/"
+        }
+      ]
+    },
+    {
+      "id": 2,
       "status": "SHIFTING",
-      "title": "차세대 콘솔·게임이 드러낸 반도체 플랫폼 전략의 한계",
-      "summary": "GTA 6 흥행에도 불구하고 콘솔 시장에서 저비용 하드웨어, 범용 메모리, 장기간 고정 플랫폼이라는 기존 전제가 깨지며, 고성능 메모리·맞춤형 칩·유연한 플랫폼 설계 등 새로운 반도체 전략 필요성이 부각되고 있습니다.",
+      "title": "콘솔 게임 수요 변화가 가져오는 메모리·반도체 아키텍처 재검토",
+      "summary": "GTA 6의 기록적 판매에도 불구하고 저비용 하드웨어, 범용 메모리, 고정형 플랫폼이라는 기존 콘솔 전제가 흔들리면서, 고대역폭 메모리·커스텀 SoC 등 반도체 구조 재설계 필요성이 부각되고 있다. 이는 콘솔 및 고성능 그래픽용 칩 설계·공급전략의 변화를 예고한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,38 +98,24 @@
       ]
     },
     {
-      "id": 2,
-      "status": "SHIFTING",
-      "title": "노광을 넘어서는 수율 경쟁: 반도체 제조 장비·공정 기술 리스크 부상",
-      "summary": "미국 MATCH 법안 논의 과정에서 ASML EUV 노광 장비 외에도 에칭, 증착, 계측·검사, 생산성 향상 소프트웨어 등 전 공정 장비·수율 기술이 지정학·공급망 리스크에 노출되어 있음이 드러나며, 비노광 공정의 기술 자립과 투자 전략이 핵심 이슈로 부상했습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Beyond Lithography: The Battle for Semiconductor Manufacturing Yield",
-          "url": "https://www.eetimes.com/beyond-lithography-the-battle-for-semiconductor-manufacturing-yield/"
-        }
-      ]
-    },
-    {
       "id": 3,
-      "status": "ONGOING",
-      "title": "캐나다의 연구-제조 간극 해소 시도와 차세대 반도체 산업 전략",
-      "summary": "캐나다는 규모의 한계를 극복하기 위해 대학·연구소 성과를 반도체 제조로 연결하는 인프라와 정책을 강화하고 있으며, 양자컴퓨팅·주권 AI·해양 전자·첨단 소재 등 틈새 고부가가치 분야에 집중하는 산업·투자 로드맵을 추진하고 있습니다.",
+      "status": "SHIFTING",
+      "title": "인텔의 유럽 딥테크 발굴과 반도체 생태계 재편",
+      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 비상용화 기술을 발굴하며, 차세대 반도체·컴퓨팅 IP를 조기 선점하려는 움직임을 강화하고 있다. 이는 유럽 R&D와 글로벌 자본을 연계해 새로운 반도체 스타트업과 공급망 거점을 만들려는 전략적 시도로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Bridging the Research-to-Manufacturing Gap in Canada’s Semiconductor Industry",
-          "url": "https://www.eetimes.com/bridging-the-research-to-manufacturing-gap-in-canadas-semiconductor-industry/"
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
         }
       ]
     },
     {
       "id": 4,
       "status": "SHIFTING",
-      "title": "엔비디아 AI 인프라 수요 폭발과 반도체 투자·경쟁 구도 변화",
-      "summary": "엔비디아가 임시 CEO 체제에서도 분기 매출 1,158억 달러를 기록하면서 AI 가속기·데이터센터용 GPU 수요가 반도체 업계 수익성과 설비 투자, 경쟁사 제품·공정 전략을 재편하는 핵심 동인으로 작용하고 있습니다.",
+      "title": "엔비디아 AI 인프라 수요 급증과 고성능 반도체 시장 지형 변화",
+      "summary": "엔비디아가 분기 매출 1,158억 달러를 기록하며 AI 인프라 수요가 GPU·가속기 중심의 고성능 반도체 수요를 견인하고 있다. 이는 파운드리 캐파 배분, HBM 및 첨단 패키징 공급, 경쟁사의 AI 칩 투자 전략에 직접적인 압력을 가하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -127,15 +127,15 @@
     },
     {
       "id": 5,
-      "status": "SHIFTING",
-      "title": "유럽 미상용 반도체 기술 발굴 경쟁과 글로벌 자본의 역할",
-      "summary": "인텔의 패트 겔싱어와 Playground Global이 CEA 등 유럽 연구소에 축적된 반도체·컴퓨팅 원천 기술을 스타트업으로 전환하려는 시도를 본격화하면서, 기술 상용화 역량과 미국·글로벌 자본 유치가 유럽 반도체 생태계 경쟁력의 핵심 변수로 떠오르고 있습니다.",
+      "status": "NEW",
+      "title": "삼성 One UI 9.5 베타: 모바일 SoC·AI 기능 활용 강화를 위한 소프트웨어 로드맵",
+      "summary": "삼성이 One UI 9.5 베타를 통해 카메라 정밀 제어, 개인화된 건강 인사이트, 접근성 및 개인정보 보호 기능을 확장하며, 모바일 SoC의 ISP·NPU 역량을 적극 활용하는 소프트웨어 로드맵을 제시하고 있다. 이는 단말용 애플리케이션 프로세서 경쟁에서 기능 차별화를 뒷받침하는 요소로 작용한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "EE Times",
-          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
-          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+          "source": "Samsung Newsroom",
+          "title": "Samsung Begins One UI 9.5 Beta Program",
+          "url": "https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program"
         }
       ]
     }

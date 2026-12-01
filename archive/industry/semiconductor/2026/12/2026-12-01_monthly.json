@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-02",
+    "to": "2026-12-01"
+  },
+  "kpis": {
+    "collected": 49,
+    "deduped": 49,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 26,
+      "Manufacturing": 19,
+      "Investment": 15,
+      "Demand": 12,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/02-11/08)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 3,
+        "Manufacturing": 3,
+        "Investment": 5,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/09-11/15)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 12,
+        "Manufacturing": 6,
+        "Investment": 5,
+        "Demand": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/16-11/22)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 15,
+        "Manufacturing": 10,
+        "Investment": 6,
+        "Demand": 7
+      }
+    },
+    {
+      "week": "Week 4 (11/23-11/29)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 2,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (11/30-12/01)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 3,
+        "Manufacturing": 3,
+        "Investment": 0,
+        "Demand": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "양자 컴퓨팅 확산을 위한 양자칩 테스트 인프라 구축",
+      "summary": "QuantaMap과 OrangeQS가 각각 큐비트 성능 측정과 물리적 결함 탐지에 특화된 솔루션을 제시하며, 양자칩 제조·시험 공정의 필수 인프라로 부상하고 있다. 이는 향후 양자 컴퓨터 상용화를 위한 반도체 테스트 장비·서비스 시장의 새로운 성장축으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+          "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "콘솔 게임 수요 변화가 가져오는 메모리·반도체 아키텍처 재검토",
+      "summary": "GTA 6의 기록적 판매에도 불구하고 저비용 하드웨어, 범용 메모리, 고정형 플랫폼이라는 기존 콘솔 전제가 흔들리면서, 고대역폭 메모리·커스텀 SoC 등 반도체 구조 재설계 필요성이 부각되고 있다. 이는 콘솔 및 고성능 그래픽용 칩 설계·공급전략의 변화를 예고한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "GTA: Grand Three Assumptions",
+          "url": "https://www.eetimes.com/gta-grand-three-assumptions/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "인텔의 유럽 딥테크 발굴과 반도체 생태계 재편",
+      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 비상용화 기술을 발굴하며, 차세대 반도체·컴퓨팅 IP를 조기 선점하려는 움직임을 강화하고 있다. 이는 유럽 R&D와 글로벌 자본을 연계해 새로운 반도체 스타트업과 공급망 거점을 만들려는 전략적 시도로 해석된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "엔비디아 AI 인프라 수요 급증과 고성능 반도체 시장 지형 변화",
+      "summary": "엔비디아가 분기 매출 1,158억 달러를 기록하며 AI 인프라 수요가 GPU·가속기 중심의 고성능 반도체 수요를 견인하고 있다. 이는 파운드리 캐파 배분, HBM 및 첨단 패키징 공급, 경쟁사의 AI 칩 투자 전략에 직접적인 압력을 가하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "삼성 One UI 9.5 베타: 모바일 SoC·AI 기능 활용 강화를 위한 소프트웨어 로드맵",
+      "summary": "삼성이 One UI 9.5 베타를 통해 카메라 정밀 제어, 개인화된 건강 인사이트, 접근성 및 개인정보 보호 기능을 확장하며, 모바일 SoC의 ISP·NPU 역량을 적극 활용하는 소프트웨어 로드맵을 제시하고 있다. 이는 단말용 애플리케이션 프로세서 경쟁에서 기능 차별화를 뒷받침하는 요소로 작용한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Samsung Newsroom",
+          "title": "Samsung Begins One UI 9.5 Beta Program",
+          "url": "https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program"
+        }
+      ]
+    }
+  ]
+}

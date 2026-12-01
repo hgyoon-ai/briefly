@@ -1,44 +1,44 @@
 {
   "range": {
-    "from": "2026-11-01",
-    "to": "2026-11-30"
+    "from": "2026-11-02",
+    "to": "2026-12-01"
   },
   "kpis": {
-    "collected": 46,
-    "deduped": 46,
+    "collected": 48,
+    "deduped": 48,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
       "Competition": 23,
       "Investment": 20,
       "Demand": 18,
-      "Policy": 12,
+      "Policy": 13,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/01-11/07)",
+      "week": "Week 1 (11/02-11/08)",
       "topicCounts": {
-        "Roadmap": 4,
-        "Competition": 4,
-        "Investment": 2,
-        "Demand": 5,
-        "Policy": 2
-      }
-    },
-    {
-      "week": "Week 2 (11/08-11/14)",
-      "topicCounts": {
-        "Roadmap": 10,
-        "Competition": 9,
-        "Investment": 7,
+        "Roadmap": 5,
+        "Competition": 6,
+        "Investment": 4,
         "Demand": 6,
         "Policy": 3
       }
     },
     {
-      "week": "Week 3 (11/15-11/21)",
+      "week": "Week 2 (11/09-11/15)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Competition": 8,
+        "Investment": 5,
+        "Demand": 6,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/16-11/22)",
       "topicCounts": {
         "Roadmap": 12,
         "Competition": 8,
@@ -48,32 +48,65 @@
       }
     },
     {
-      "week": "Week 4 (11/22-11/28)",
+      "week": "Week 4 (11/23-11/29)",
       "topicCounts": {
         "Roadmap": 7,
         "Competition": 7,
         "Investment": 7,
-        "Demand": 3,
+        "Demand": 4,
         "Policy": 2
       }
     },
     {
-      "week": "Week 5 (11/29-11/30)",
+      "week": "Week 5 (11/30-12/01)",
       "topicCounts": {
-        "Roadmap": 1,
+        "Roadmap": 2,
         "Competition": 1,
         "Investment": 2,
-        "Demand": 2,
-        "Policy": 1
+        "Demand": 1,
+        "Policy": 2
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "ONGOING",
+      "title": "미국 재생에너지 및 저장 설비, 2026년 신규 용량에서 화석·원전의 20배 확대",
+      "summary": "EIA에 따르면 2026년 미국에서 재생에너지와 에너지저장 설비의 신규 설비용량이 화석연료·원전의 약 20배 규모로 추가되었고, 1~9월 재생에너지 발전량은 전년 대비 약 11% 증가했다. 이는 EV 보급과 연계된 청정 전력 인프라 확대가 본격 궤도에 올랐음을 시사하며, 향후 EV 충전 인프라의 탄소 배출 감소와 전기요금 구조 변화에 중요한 기반이 된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "테슬라-스페이스X 합병 가속과 AI5 칩 이슈: EV·로봇·AI 전략 재편",
+      "summary": "테슬라 주가는 스페이스X와의 전량 주식 교환 방식 합병 기대감으로 한 주 동안 약 16% 급등하며 18개월 내 최고 상승 주간을 기록했다. 동시에 테슬라는 차세대 AI5 칩을 차량보다 Optimus 로봇에 우선 투입할 계획인데, 이는 TSMC 3nm 생산능력이 구글·MS 데이터센터 칩에 우선 배정되며 칩 공급이 빠듯해진 상황과 연관된 것으로 해석된다. 두 이슈는 테슬라의 자본조달·밸류에이션, 자율주행 및 로보택시 로드맵, 제조 우선순위에 중장기적인 변화를 줄 수 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+        },
+        {
+          "source": "Electrek",
+          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "니산, 보디온프레임 4x4 PHEV로 중형 SUV 전동화 재도전",
-      "summary": "중국 인증 자료에서 유출된 보디온프레임 4×4 PHEV를 통해 니산이 엑스테라급 오프로더를 플러그인 하이브리드로 부활시키려는 정황이 드러났다. 고유가와 로그 PHEV의 흥행을 바탕으로, 니산은 본격적인 PHEV 전략 강화에 나서며 전통적 오프로더 세그먼트까지 전동화 경쟁이 확대되고 있다.",
+      "title": "니산 차세대 보디온프레임 4×4 PHEV, 엑스테라 부활로 북미·중국 PHEV 전략 강화",
+      "summary": "중국 정부 자료 유출로 니산의 보디온프레임 4×4 PHEV 차량이 포착되며 엑스테라 PHEV로 추정되는 모델의 디자인과 콘셉트가 드러났다. 고유가 환경과 PHEV 로그의 판매 성과를 바탕으로 니산이 플러그인 하이브리드 전략을 강화하고 있으며, 이는 대형·레저용 세그먼트에서 내연기관 SUV 수요를 PHEV로 전환시키는 촉매가 될 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +117,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "NEW",
-      "title": "미 민주당 의회 장악 이후 EV 정책 우선순위 논의 가속",
-      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 EV 보조금, 충전 인프라, 산업 정책 등 전기차 관련 입법·규제 방향에 대한 기대가 커지고 있다. Electrek 설문에서 2,500명 이상의 응답자는 세제 혜택 강화, 공공 충전 확대, 국내 배터리·부품 생산 지원 등을 주요 우선 과제로 꼽으며 향후 EV 시장 정책 환경 변화 가능성을 시사했다.",
+      "title": "미 의회 민주당 다수 재편 이후 EV 정책 우선순위 논쟁 확대",
+      "summary": "미 연방 의회에서 민주당이 다수당을 차지하면서 EV 보조금, 충전 인프라 투자, 상용·버스 전동화 등 어떤 정책을 우선 추진해야 하는지에 대한 논의가 확대되고 있다. Electrek가 독자 2,500여 명을 대상으로 실시한 설문조사에서는 EV 구매 인센티브의 지속·강화, 충전망 품질 개선, 그리드·재생에너지 연계 정책이 핵심 요구로 떠올랐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +131,16 @@
       ]
     },
     {
-      "id": 3,
-      "status": "SHIFTING",
-      "title": "재난 대비 자산으로서 EV 부각: 허리케인 사례",
-      "summary": "허리케인 피해를 입은 조지아 사례에서, 장기 정전으로 주유소 펌프가 멈춘 상황에서도 EV는 태양광, 비상 발전기, V2L·V2H 등의 분산 전원을 활용해 이동성과 전력을 유지했다. 극단적 기후·재난이 잦아지는 가운데 EV가 단순 이동수단을 넘어 비상 전력 인프라의 핵심 요소로 재조명되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
-          "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "ONGOING",
-      "title": "하빈저, 3.4억 달러 추가 확보로 상용 전기 트럭 성장 가속",
-      "summary": "전기 트럭 스타트업 하빈저가 최근 라운드에서 3억4천만 달러를 유치하며 누적 투자와 수주 기반을 확대했다. FedEx의 3억 달러 규모 주문과 미군 방산 계약에 이어 대형 상용차 전동화 시장에서 입지를 공고히 하고 있어, 상용 EV 부문의 투자와 수요가 구조적으로 강화되는 흐름을 보여준다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Harbinger scores $340M in latest funding rounds [update]",
-          "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round/"
-        }
-      ]
-    },
-    {
       "id": 5,
-      "status": "ONGOING",
-      "title": "테슬라 AI5 칩, 로봇 우선 배치로 드러난 반도체 공급 병목",
-      "summary": "테슬라는 차세대 AI5 칩을 차량보다 Optimus 로봇에 우선 투입하겠다고 밝혔는데, 이는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 선배정된 칩 공급 제약과 맞물려 있다. 차량용 고성능 칩 확보 경쟁이 심화되면서, 테슬라의 로드맵·제품 출시 속도와 자율주행·AI 전략에도 조정이 불가피해지고 있다.",
+      "status": "NEW",
+      "title": "르노, 2만 달러 이하 Twingo E-Tech로 유럽 EV 가격 경쟁 본격화",
+      "summary": "르노가 약 2만 달러 미만(영국 기준 £14,745) 가격의 Twingo E-Tech를 출시하며 BYD 등 중국산 저가 전기차와 정면 경쟁에 나섰다. 유럽 B세그먼트 소형차 시장에서 초기가형 EV의 가격 기준을 낮추면서, OEM들의 원가 절감·배터리 전략과 EU의 대중 EV 견제 정책에 압박을 가할 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
-          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+          "title": "Renault undercuts BYD with a new EV that costs less than $20,000",
+          "url": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/"
         }
       ]
     }

@@ -1,207 +1,249 @@
 {
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
   "kpis": {
-    "collected": 7,
-    "deduped": 7,
+    "collected": 6,
+    "deduped": 6,
     "uniqueTopics": 9
   },
   "topTopics": [
     {
+      "name": "Models",
+      "count": 5
+    },
+    {
       "name": "Tooling",
-      "count": 6
+      "count": 4
     },
     {
       "name": "Inference",
-      "count": 4
+      "count": 3
     },
     {
-      "name": "Models",
-      "count": 4
-    },
-    {
-      "name": "Infra",
+      "name": "Product",
       "count": 3
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Tooling",
-      "count": 1
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
       "topic": "Models",
-      "count": 2
-    },
-    {
-      "date": "2026-11-24",
-      "dayOfWeek": "Tue",
-      "topic": "Infra",
       "count": 0
     },
     {
       "date": "2026-11-25",
       "dayOfWeek": "Wed",
       "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Inference",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Inference",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
       "count": 3
     },
     {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Inference",
-      "count": 2
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Models",
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
       "count": 1
     },
     {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Infra",
-      "count": 2
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Tooling",
-      "count": 2
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
       "topic": "Inference",
-      "count": 2
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Models",
       "count": 1
     },
     {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Infra",
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
       "count": 1
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Infra",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Infra",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Infra",
-      "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Infra",
-      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "SHIFTING",
+      "title": "Hugging Face 오픈소스 생태계 성숙과 상용 활용 가속",
+      "summary": "Hugging Face 모델 허브와 커뮤니티 중심으로 오픈소스 AI 생태계가 빠르게 확대되고 있으며, 추론·경량화·호스팅 인프라가 개선되면서 기업·개발자가 대형 모델을 실제 서비스에 도입하는 장벽이 눈에 띄게 낮아지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        }
+      ]
+    },
+    {
+      "id": 2,
       "status": "NEW",
-      "title": "AMD Ryzen/Radeon용 llama.cpp 성능 벤치마크 대시보드 공개",
-      "summary": "Hugging Face가 AMD Ryzen CPU와 Radeon GPU 환경에서 llama.cpp 추론 성능을 비교·시각화하는 전용 벤치마크 대시보드를 공개했다. 다양한 하드웨어·설정별 성능 차이를 한눈에 파악해 최적의 추론 구성과 튜닝 포인트를 찾을 수 있어, 온프레미스·로컬 AI 인프라 계획에 실질적인 참고 지표를 제공한다.",
+      "title": "AI 언러닝 평가의 한계와 잊혀진 정보의 재노출 위험",
+      "summary": "마이크로소프트 연구는 기존 언러닝 평가가 모델 내부에서 정보가 실제로 제거됐는지를 제대로 반영하지 못할 수 있음을 보여준다. 질문 양식이나 프롬프트 전략을 바꾸면 삭제된 것처럼 보였던 민감 정보가 다시 드러날 수 있어, 규제 대응·개인정보 보호 측면에서 보다 강건한 언러닝 검증 기준과 툴이 요구되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "실패 사례 중심의 자동화된 모델 개선 워크플로우 부상",
+      "summary": "Hugging Face의 AutoFA는 실제 실패 사례를 수집·분석해 우선순위를 정하고 반복적으로 모델을 개선하는 자동화 파이프라인을 제안한다. 벤치마크 점수 중심에서 벗어나, 제품·서비스 환경에서 발생하는 오류를 체계적으로 줄이는 방향의 ‘목표 지향형 튜닝’이 중요해지고 있음을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "AMD 플랫폼용 llama.cpp 벤치마크로 로컬 추론 최적화 가속",
+      "summary": "AMD Ryzen·Radeon 환경에 특화된 llama.cpp 벤치마크 대시보드가 공개되면서 CPU·GPU별 설정 차이에 따른 성능을 시각적으로 비교하고, 파라미터 조합별 최적 구성을 손쉽게 찾을 수 있게 됐다. 이를 통해 개인·기업의 온디바이스 및 온프레미스 LLM 배포 전략 수립이 한층 정교해질 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,58 +254,16 @@
       ]
     },
     {
-      "id": 2,
-      "status": "ONGOING",
-      "title": "Nemotron 3.5 Parse: 오픈 데이터 기반 커스텀 LLM 파이프라인 강화",
-      "summary": "Nemotron 3.5 Parse 위에 오픈 데이터와 미세조정 도구를 결합한 업데이트가 진행 중이다. 표준화된 공개 데이터셋과 손쉬운 파인튜닝 워크플로를 제공해, 도메인 특화 언어모델을 빠르게 구축·배포할 수 있도록 하며 추론 최적화까지 포함한 엔드투엔드 커스텀 LLM 스택을 지향한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Hugging Face Blog",
-          "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-          "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "status": "NEW",
-      "title": "게임 개발을 위한 AI 애니메이션 및 RTX 개발툴 업데이트",
-      "summary": "NVIDIA가 게임 엔진에 통합 가능한 AI 애니메이션 기능과 RTX 기반 그래픽 툴을 대거 업데이트했다. 로컬 실행 가능한 AI로 애니메이션 제작을 자동화하고, 고품질 실시간 렌더링과 결합해 개발 워크플로를 단축시키는 등 게임 제작 파이프라인 전반의 생산성 향상이 핵심이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "What’s New for Game Developers: AI Animation and RTX Tools",
-          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "로컬 장치에서 NVIDIA Cosmos 3 Nano 실행을 위한 Diffusers 기반 최적화",
-      "summary": "NVIDIA Cosmos 3 Nano를 Hugging Face Diffusers로 로컬 GPU에서 효율적으로 돌리는 방법이 정리되었다. 메모리 오프로딩, 양자화, 파이프라인 최적화 등 경량화 기법을 통해 제한된 GPU 메모리 환경에서도 고품질 생성 모델을 활용할 수 있는 실전 인퍼런스 가이드를 제공한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
-          "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/"
-        }
-      ]
-    },
-    {
       "id": 5,
       "status": "NEW",
-      "title": "Sim2Real 로보틱스: Microduck 장애물 회피 워크플로우",
-      "summary": "Hugging Face가 NVIDIA Isaac Lab과 Newton을 활용한 Microduck 장애물 회피용 Sim2Real 파이프라인을 공개했다. 시뮬레이션 기반 학습에서 실제 로봇 배포까지의 전체 워크플로를 정리해, 로컬·엣지 로봇 AI 개발에서 시뮬레이션-현실 간 성능 전이를 체계적으로 구현하는 사례를 제시한다.",
+      "title": "브라우저 작업에 특화된 컴퓨터-사용 에이전트 포스트 트레이닝",
+      "summary": "NVIDIA는 Nemotron 3.5 Super VL을 NeMo Gym·NeMo RL로 포스트 트레이닝해, 양식 입력 등 실제 브라우저 상의 상호작용을 수행할 수 있는 컴퓨터-사용 에이전트로 조정하는 방법을 제시했다. 일반 언어 모델을 구체적인 UI·워크플로우 작업에 맞춘 행동형 에이전트로 전환하는 실용적 레시피가 축적되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-          "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"
+          "source": "NVIDIA Developer Blog",
+          "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+          "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
         }
       ]
     }

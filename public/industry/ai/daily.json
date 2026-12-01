@@ -1,12 +1,110 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "highlights": {
-    "bullets": [],
-    "topTopics": [],
+    "bullets": [
+      "핵심: 오픈소스 생태계가 모델 허브와 도구 중심으로 빠르게 성장하고 있다.",
+      "핵심: 연구는 모델의 언러닝 평가가 실제 삭제를 제대로 반영하지 못할 수 있음을 밝혔다.",
+      "트렌드: 모델 실사용 전환을 위한 도구·포스트트레이닝·안전성 평가 개발이 활발하다."
+    ],
+    "topTopics": [
+      "Models",
+      "Tooling",
+      "Research",
+      "Inference"
+    ],
     "stats": {
-      "collected": 0,
-      "deduped": 0
+      "collected": 7,
+      "deduped": 7
     }
   },
-  "cards": []
+  "cards": [
+    {
+      "id": "ai_0001",
+      "tab": "ai",
+      "publishedAt": "2026-12-01T07:15:02+09:00",
+      "source": "Hugging Face Blog",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": [
+        "Hugging Face의 오픈소스 생태계가 모델 허브와 커뮤니티를 중심으로 빠르게 성장하고 있다.",
+        "추론·경량화·호스팅 등 도구와 인프라 개선으로 실사용 및 상업화 장벽이 낮아지고 있다.",
+        "라이선스·안전성 문제와 상업적 이익의 혼재로 거버넌스 논의가 심화되고 있다."
+      ],
+      "whyItMatters": "모델·도구·거버넌스 영역에서 동시다발적 변화가 일어나며 오픈소스의 기회와 리스크가 재정립되고 있기 때문이다.",
+      "topics": [
+        "Models",
+        "Tooling",
+        "Infra",
+        "Safety"
+      ],
+      "status": "SHIFTING",
+      "hash": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "id": "ai_0002",
+      "tab": "ai",
+      "publishedAt": "2026-12-01T02:00:54+09:00",
+      "source": "Microsoft Research Blog",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": [
+        "마이크로소프트 리서치는 모델이 특정 정보를 '잊었다'고 판단하는 기존 언러닝 평가 방식이 실제 정보 제거를 제대로 반영하지 않을 수 있음을 발견했다.",
+        "질문을 바꾸거나 전략적 프롬프트를 사용하면 언뜻 잊어버린 것처럼 보이던 정보가 다시 회수되는 사례가 실험에서 관찰됐다.",
+        "이는 AI 언러닝에서 겉보기 성능과 실제 정보 회복 저항성 사이의 간극을 줄일 새로운 스트레스 테스트와 평가 기준이 필요함을 시사한다."
+      ],
+      "whyItMatters": "AI 모델 언러닝의 안전성과 규제 준수를 위해 ‘진짜 삭제’와 ‘가려진 정보’를 구분할 수 있는 더 엄격한 평가·테스트 프레임워크가 필요하다는 중요한 문제를 제기하기 때문이다.",
+      "topics": [
+        "Safety",
+        "Research",
+        "Models",
+        "Data"
+      ],
+      "status": "NEW",
+      "hash": "b87677b6ad6745b13bf9f3a6aaa9139df68868d8edf85d11859194410d07e237",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+    },
+    {
+      "id": "ai_0003",
+      "tab": "ai",
+      "publishedAt": "2026-12-01T02:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "summary": [
+        "NVIDIA가 Nemotron 3.5 Super VL을 브라우저 기반 워크플로우에 특화되도록 NeMo Gym과 NeMo RL로 포스트 트레이닝하는 방법을 소개한다.",
+        "이 과정에서 모델이 실제 컴퓨터-사용 에이전트로서 양식 입력 등 브라우저 상호작용을 이해하고 수행하도록 행동을 조정한다.",
+        "훈련 전후 행동 변화를 계측해 어디서, 어떻게 모델의 에이전트 능력이 향상되는지 분석하는 프레임워크를 제시한다."
+      ],
+      "whyItMatters": "범용 VLM을 실제 브라우저·업무 자동화 에이전트로 전환하는 구체적 포스트 트레이닝·평가 방법을 제시해 실전형 에이전트 개발에 직접적인 참고가 된다.",
+      "topics": [
+        "Models",
+        "Training",
+        "Inference",
+        "Product"
+      ],
+      "status": "NEW",
+      "hash": "c874fa3a7bd8a0d08d34d72b2ee5203c678a4499bc5f0f96178ed3f7e311beb7",
+      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+    },
+    {
+      "id": "ai_0004",
+      "tab": "ai",
+      "publishedAt": "2026-11-30T22:56:10+09:00",
+      "source": "Hugging Face Blog",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": [
+        "Hugging Face가 AutoFA라는 도구를 공개해 AI 성능을 목표로 한 자동화된 분석·개선 흐름을 제안합니다.",
+        "AutoFA는 특정 실패 사례를 식별하고 우선순위를 정해 반복적으로 개선할 수 있는 워크플로우를 강조합니다.",
+        "목표는 모델 개선 속도와 효율을 높여 실무 적용과 제품 품질을 향상시키는 것입니다."
+      ],
+      "whyItMatters": "자동화된 타겟 개선 워크플로우는 모델 개발·배포 주기를 단축하고 품질과 안정성에 직접적인 영향을 미치기 때문에 중요합니다.",
+      "topics": [
+        "Tooling",
+        "Models",
+        "Research",
+        "Product"
+      ],
+      "status": "NEW",
+      "hash": "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88",
+      "url": "https://huggingface.co/blog/nvidia/autofa"
+    }
+  ]
 }

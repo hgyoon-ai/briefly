@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-02",
+    "to": "2026-12-01"
+  },
+  "kpis": {
+    "collected": 106,
+    "deduped": 106,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 31,
+      "Supply": 23,
+      "Construction": 16,
+      "Regulation": 15,
+      "Policy": 15,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/02-11/08)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 11,
+        "Construction": 6,
+        "Regulation": 7,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 2 (11/09-11/15)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 11,
+        "Construction": 8,
+        "Regulation": 8,
+        "Policy": 9
+      }
+    },
+    {
+      "week": "Week 3 (11/16-11/22)",
+      "topicCounts": {
+        "Market": 15,
+        "Supply": 16,
+        "Construction": 10,
+        "Regulation": 14,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 4 (11/23-11/29)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 9,
+        "Construction": 6,
+        "Regulation": 5,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 5 (11/30-12/01)",
+      "topicCounts": {
+        "Market": 4,
+        "Supply": 4,
+        "Construction": 2,
+        "Regulation": 2,
+        "Policy": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "창릉·대곡 5만가구 대기 속 ‘일자리 없는 공급’에 갇힌 일산",
+      "summary": "창릉·대곡지구에 약 5만 가구 신규 공급이 예정됐지만, 자족 기능과 일자리 창출이 뒤따르지 못해 일산 일대가 ‘베드타운화’와 집값·수요 왜곡 우려에 직면했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "창릉·대곡에 5만가구 대기…'일자리 없는 공급'에 갇힌 일산",
+          "url": "https://www.hankyung.com/article/2026120126301"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "군인 청약통장 매입 브로커 등장…특별공급 제도 신뢰 흔들",
+      "summary": "장기복무 군인 특별공급 자격을 노린 브로커들이 군인 명의 청약통장을 매입해 대신 청약·당첨을 주선하며, AI 활용 홍보까지 동원한 편법 시장이 커지자 특별공급 제도의 공정성과 관리·규제 강화 필요성이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "군인 청약통장 사들여 반포 당첨 … 특별공급 구멍",
+          "url": "https://www.mk.co.kr/news/realestate/12222962"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "부동산 등기 데이터 전면 공개 추진…AI 기반 부동산 정보 혁신 신호탄",
+      "summary": "대통령이 부동산 등기 데이터를 국민에게 전면 공개하라고 주문하면서, 건별 수수료 방식의 제한적 열람 구조를 바꾸고 AI를 활용한 시세·권리분석 서비스 등 부동산 정보 인프라의 디지털 전환이 본격화될 가능성이 커졌다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "이 대통령 “AI 시대에 주소 하나씩 열람이라니”…부동산 등기 전면 공개 주문",
+          "url": "https://www.mk.co.kr/news/realestate/12222752"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "반도체 공장에 쏠리는 내국인 인력…주택 건설현장 외국인 의존 심화",
+      "summary": "대규모 반도체 공장 건설로 숙련 내국인 건설인력이 하이테크 현장으로 이동하면서 주택·일반 건축 현장은 외국인 근로자 의존도가 높아지고, 인건비 상승과 공기 지연 등 주택 공급 차질 우려가 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "반도체 공장 가는 한국인…아파트 공사현장 남는 외국인 [건설인력 쟁탈전]",
+          "url": "https://biz.heraldcorp.com/article/10955082"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "초고가 아파트 보유자의 종부세 부담 논쟁 지속",
+      "summary": "수백억 원대 아파트 보유 사례를 계기로 초고가 주택에 대한 종합부동산세 산정 방식과 ‘세금 폭탄’ 논란이 재부각되며, 자산가 조세 형평성과 부동산 보유세 체계 개편 논의가 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "220억 아파트 살던 김우리, 종부세 폭탄 맞았나",
+          "url": "https://www.hankyung.com/article/202611308122H"
+        }
+      ]
+    }
+  ]
+}
