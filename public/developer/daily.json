@@ -1,174 +1,247 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "kpis": {
     "clusters": 20,
     "sources": 2,
-    "new": 17
+    "new": 16
   },
   "clusters": [
     {
-      "id": "2f52faa2c6cd36c42b33a119014211a74054b707",
-      "name": "google-antigravity/antigravity-cli",
+      "id": "8a1029aeaeadb58a3abb982933a4d1188e850fdf",
+      "name": "We Must Pace the Frontier, Part 2",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1523.4,
+      "oneLiner": "연구 전진의 속도 조절을 논하는 글 2부",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "509p · 1015c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50699609"
+        },
+        {
+          "label": "Source",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ab7506489d867be5111eaad50a370b658faffa6b",
+      "name": "Cryptanalytic result from Anthropic: paper title leaked",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1237.2,
+      "oneLiner": "Anthropic의 암호해독 결과 논문 제목 유출을 다룬 글",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "550p · 756c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50701252"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "04917adfb5f6e56e74d28114423098a61148796d",
+      "name": "QuixiAI/nvdriver",
       "section": "releases",
       "status": "NEW",
-      "score": 885.5,
-      "oneLiner": "Antigravity CLI로 에이전트의 추론·실행을 터미널에서 제어합니다.",
-      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "score": 1186.82,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,293"
+          "value": "2,559"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "299"
+          "value": "243"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-30"
+          "value": "2026-12-01"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "1.5.20"
+          "value": "v0.1.0"
         },
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "615p · 299c"
+          "value": "890p · 438c"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/google-antigravity/antigravity-cli"
+          "url": "https://github.com/QuixiAI/nvdriver"
         },
         {
           "label": "Release",
-          "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20"
+          "url": "https://github.com/QuixiAI/nvdriver/releases/tag/v0.1.0"
         },
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50686688"
-        }
-      ],
-      "tags": [
-        "agent tooling"
-      ]
-    },
-    {
-      "id": "0a507b3229d496ca0a40f6bf103e04a86f93cae5",
-      "name": "Why I can't sell you a €1 email inbox",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 810.6,
-      "oneLiner": "1유로 이메일 인박스를 판매할 수 없는 이유를 다룹니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "697p · 327c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50690685"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+          "url": "https://news.ycombinator.com/item?id=50698903"
         }
       ],
       "tags": []
     },
     {
-      "id": "6c76e7113ff1d7af7cc6dd8ee13929535627731e",
-      "name": "Google account banned due to Gemini usage?",
+      "id": "a3e3b9876262dd3847ccecf082b26d009e2691cc",
+      "name": "People report Claude sabotages any ML-related projects/tasks",
       "section": "discussions",
       "status": "NEW",
-      "score": 774.6,
-      "oneLiner": "Gemini 사용으로 구글 계정이 정지되었는지에 관한 논의입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 1075.2,
+      "oneLiner": "Claude가 ML 관련 작업을 방해한다는 보고를 정리한 글",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "561p · 365c"
+          "value": "1070p · 361c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50687973"
+          "url": "https://news.ycombinator.com/item?id=50698797"
         },
         {
           "label": "Source",
-          "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
         }
       ],
       "tags": []
     },
     {
-      "id": "fd35643a464fb8347c859982060d8f2dae62ef56",
-      "name": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "id": "5fae372c1da968d1cc36fb52cbe3e7a36990ebcd",
+      "name": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "section": "discussions",
       "status": "NEW",
-      "score": 770.4,
-      "oneLiner": "완벽한 서류에도 불구하고 ICE에 체포된 과학자의 경험을 전합니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "score": 786.0,
+      "oneLiner": "Anthropic의 격자암호 관련 결과에 대한 초기 평가",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "438p · 423c"
+          "value": "658p · 326c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50686093"
+          "url": "https://news.ycombinator.com/item?id=50707834"
         },
         {
           "label": "Source",
-          "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail"
+          "url": "https://cirg.org/statements/1/"
         }
       ],
       "tags": []
     },
     {
-      "id": "923bfd54e60c6215756c00fdbab9b4f3d27a39ae",
-      "name": "Marvisak/VIctory",
-      "section": "trending",
-      "status": "ONGOING",
-      "score": 629.88,
-      "oneLiner": "GTA VI를 PC에서 실행하려는 시도를 다루는 프로젝트입니다.",
-      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
+      "id": "dd326835f12714a3330597e6f232b4acd154b799",
+      "name": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 741.6,
+      "oneLiner": "Jensen Huang의 복귀를 비판하는 의견 글",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "14,421"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "2,652"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-11-30"
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "326p · 455c"
         }
       ],
       "links": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/Marvisak/VIctory"
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50700582"
+        },
+        {
+          "label": "Source",
+          "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "bedb036ba9ea5b89529ceec3da9a20c899338b98",
+      "name": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 606.0,
+      "oneLiner": "Best Buy가 4K UHD 디스크를 매장에 재진열한다는 소식",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "430p · 290c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50707866"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "a09843acd91e16edec6114f2d50c011a65a91d9d",
+      "name": "Philip Emanuel Weidmann has died",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 583.2,
+      "oneLiner": "Philip Emanuel Weidmann의 사망을 알리는 게시물",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "514p · 229c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50704546"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
         }
       ],
       "tags": []
@@ -178,29 +251,29 @@
       "name": "trustno1-coder/VIctory-NVIDIA",
       "section": "releases",
       "status": "ONGOING",
-      "score": 462.98,
-      "oneLiner": "NVIDIA RTX용으로 조정된 Xbox Series 호환 레이어 프로젝트입니다.",
+      "score": 532.78,
+      "oneLiner": "NVIDIA RTX용으로 조정한 VIctory Xbox Series 호환 레이어 저장소",
       "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "9,597"
+          "value": "11,169"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "2,955"
+          "value": "3,301"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-30"
+          "value": "2026-12-01"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v2026.11.29.05"
+          "value": "v2026.11.30.03"
         }
       ],
       "links": [
@@ -210,371 +283,226 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.05"
+          "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.30.03"
         }
       ],
       "tags": []
     },
     {
-      "id": "895849d99af6a0ffd43dc3926a809f5ab796ae35",
-      "name": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "id": "b2897df0f3e3e41eb5fc8c8be80b114d47d7b9a8",
+      "name": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "section": "discussions",
       "status": "NEW",
-      "score": 421.2,
-      "oneLiner": "Anthropic가 이론적 암호분석에서 주요 돌파구를 이뤘다는 내용을 전합니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 515.4,
+      "oneLiner": "Gemini 4가 초기 가중치를 코드로 작성한 LLM 구축 사례",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "278p · 212c"
+          "value": "513p · 173c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50691466"
+          "url": "https://news.ycombinator.com/item?id=50699217"
         },
         {
           "label": "Source",
-          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+          "url": "https://weights-as-code.pages.dev/"
         }
       ],
       "tags": []
     },
     {
-      "id": "d16d2f0485bc951bdc43429479f468f64ff935ee",
-      "name": "zkpstandard/latticefrontier",
+      "id": "709ff99a68cefae0f4f59332b8c4317e0a6b8c65",
+      "name": "CrowdGPT – A Collaboratively Trained AI",
       "section": "discussions",
       "status": "NEW",
-      "score": 384.96,
-      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "22"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "4"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-11-30"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "284p · 178c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/zkpstandard/latticefrontier"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50692564"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "ac6a1b91f4b33e0feb381bcc23f0e457843096a6",
-      "name": "Banned from Google?",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 372.6,
-      "oneLiner": "구글에서 차단되었는지에 관한 정보를 제공하는 페이지입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "327p · 147c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50693315"
-        },
-        {
-          "label": "Source",
-          "url": "https://bannedfromgoogle.com/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "ddcd7c33cfa932dd4cc8ae0da31af382a3b4d6c9",
-      "name": "Your family should have a shared two-factor authentication code",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 361.8,
-      "oneLiner": "가족이 공유하는 2단계 인증 코드를 가져야 한다는 내용을 다룹니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "357p · 123c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50687538"
-        },
-        {
-          "label": "Source",
-          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
-        }
-      ],
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "d674a6a20420ab420f77c4e456c1d32a73570448",
-      "name": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "section": "trending",
-      "status": "NEW",
-      "score": 291.6,
-      "oneLiner": "Nvidia가 불법 복제 도서를 배포하고 어도비와 공유했다는 주장 관련 기사입니다.",
+      "score": 492.0,
+      "oneLiner": "협업으로 학습된 AI인 CrowdGPT를 소개하는 페이지",
       "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "316p · 85c"
+          "value": "466p · 177c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50689389"
+          "url": "https://news.ycombinator.com/item?id=50705136"
         },
         {
           "label": "Source",
-          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"
+          "url": "https://www.crowdgpt.net/"
         }
       ],
-      "tags": [
-        "security"
-      ]
+      "tags": []
     },
     {
-      "id": "626b1c3c9349e3fa16a70870d54ea3fe82446992",
-      "name": "If you want failover to work well, use it often",
-      "section": "trending",
+      "id": "72755645e372f3d98ef5e334347eda6f88c52fd9",
+      "name": "Roc version 0.1.0, eight years in the making",
+      "section": "discussions",
       "status": "NEW",
-      "score": 291.0,
-      "oneLiner": "페일오버가 잘 작동하려면 자주 사용해야 한다는 경험을 공유합니다.",
+      "score": 435.6,
+      "oneLiner": "8년 개발 끝에 공개된 Roc 버전 0.1.0 발표 글",
       "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "319p · 83c"
+          "value": "468p · 129c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50689816"
+          "url": "https://news.ycombinator.com/item?id=50698834"
         },
         {
           "label": "Source",
-          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+          "url": "https://rtfeldman.com/roc-0.1.0"
         }
       ],
       "tags": []
     },
     {
-      "id": "4870a87dfa3361cfd2fa3d40cdd28352b635c9c3",
-      "name": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "section": "trending",
+      "id": "52e5eece396773009b72e180fa78122ccd5a7345",
+      "name": "A 5090 has more transistors than existed on the planet in 1972",
+      "section": "discussions",
       "status": "NEW",
-      "score": 273.6,
-      "oneLiner": "네 건의 연방법원 사건이 Nvidia 칩과 서버의 흐름을 추적합니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 404.4,
+      "oneLiner": "5090의 트랜지스터 수를 1972년 전체 수와 비교한 글",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "248p · 104c"
+          "value": "372p · 151c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50690625"
+          "url": "https://news.ycombinator.com/item?id=50703799"
         },
         {
           "label": "Source",
-          "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+          "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/"
         }
       ],
       "tags": []
     },
     {
-      "id": "8c0ba5249b5d51bb9f6a30143754d7018d78da2c",
-      "name": "Nearly 2B credentials exposed in a publicly accessible database",
-      "section": "trending",
+      "id": "5538c5315ff0ce8458da46117a3b38ef315d88ea",
+      "name": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "section": "discussions",
       "status": "NEW",
-      "score": 242.4,
-      "oneLiner": "공개 데이터베이스에 거의 20억 자격증명이 노출되었다는 보고입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 데이터 품질/거버넌스 관점 논의가 늘고 있습니다.",
+      "score": 357.0,
+      "oneLiner": "조지아 Waffle House가 소금 기반 에어컨으로 냉방 에너지 40% 절감",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "204p · 100c"
+          "value": "279p · 158c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50690043"
+          "url": "https://news.ycombinator.com/item?id=50701050"
         },
         {
           "label": "Source",
-          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
-        }
-      ],
-      "tags": [
-        "data"
-      ]
-    },
-    {
-      "id": "ec9b7384cb44e33058474128f905ecd4f0376ebc",
-      "name": "abedegno/borland-reborn",
-      "section": "trending",
-      "status": "NEW",
-      "score": 233.42,
-      "oneLiner": "원본 바이너리를 바이트 단위로 재구성하는 Borland DOS 컴파일러 복원 프로젝트입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "360"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "31"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-11-30"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "204p · 80c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/abedegno/borland-reborn"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/abedegno/borland-reborn/releases/tag/bcc20-v0.2.0"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50687448"
+          "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html"
         }
       ],
       "tags": []
     },
     {
-      "id": "0afc99b904079def98acf78e23a2ef5a500842d9",
-      "name": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "id": "391749a7c2995a61a3c4715f601b40cec2c21e6f",
+      "name": "Uncovering Hidden TCP Throttling in the Linux Kernel",
       "section": "trending",
       "status": "NEW",
-      "score": 211.8,
-      "oneLiner": "FP64, INT8, FP4/6/8 등 연산 정밀도에 관한 논문입니다.",
+      "score": 283.2,
+      "oneLiner": "리눅스 커널의 숨겨진 TCP 쓰로틀링을 분석한 글",
       "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "235p · 59c"
+          "value": "382p · 45c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50685643"
+          "url": "https://news.ycombinator.com/item?id=50699391"
         },
         {
           "label": "Source",
-          "url": "https://arxiv.org/abs/2609.37693"
+          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
         }
       ],
       "tags": []
     },
     {
-      "id": "606c829fcd810676c27859c2a344d34087d3e9a0",
-      "name": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "id": "8d80cc206920fcccbeae5727482da8e1b1f66d87",
+      "name": "A Visual Guide to Agent Harnesses",
       "section": "trending",
       "status": "NEW",
-      "score": 203.4,
-      "oneLiner": "VLM 백도어를 한 번에 생성하는 weight-space 프로그래밍 연구입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 연구/논문 형태로 공유되는 이슈입니다.",
+      "score": 246.6,
+      "oneLiner": "에이전트 하니스를 시각적으로 정리한 가이드",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "201p · 69c"
+          "value": "303p · 54c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50689903"
+          "url": "https://news.ycombinator.com/item?id=50702171"
         },
         {
           "label": "Source",
-          "url": "https://arxiv.org/abs/2611.27425"
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
         }
       ],
-      "tags": []
+      "tags": [
+        "agent tooling",
+        "editor"
+      ]
     },
     {
       "id": "52e99f6457992b800a0c6dcefcb7c3a42a49df90",
       "name": "Reukix/Reloc",
       "section": "releases",
       "status": "ONGOING",
-      "score": 174.5,
-      "oneLiner": "iAP2/MFi-v3/NMEA를 지원하는 iOS 액세서리 수준 위치 시뮬레이터입니다.",
-      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "score": 218.14,
+      "oneLiner": "iOS 액세서리 수준 위치 시뮬레이터 Reloc 저장소",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,486"
+          "value": "4,360"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "753"
+          "value": "1,187"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-30"
+          "value": "2026-12-01"
         },
         {
           "source": "GitHub",
@@ -598,25 +526,25 @@
       "id": "1838739446d4800d92e5cd2635a845dc581d0ace",
       "name": "alesha-pro/llm.asm",
       "section": "trending",
-      "status": "NEW",
-      "score": 162.56,
-      "oneLiner": "100% NASM 어셈블리로 LLM, 부트 가능 OS와 훈련 도구를 구현한 프로젝트입니다.",
-      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "status": "ONGOING",
+      "score": 189.46,
+      "oneLiner": "100% NASM x86-64 어셈블리로 구현한 LLM과 도구들 저장소",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,772"
+          "value": "4,399"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "584"
+          "value": "675"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-30"
+          "value": "2026-12-01"
         }
       ],
       "links": [
@@ -631,25 +559,25 @@
       "id": "3b71ecc307c948c2289ff33c832e246841b6acd7",
       "name": "nexu-io/opengame",
       "section": "trending",
-      "status": "NEW",
-      "score": 158.92,
-      "oneLiner": "AI 에이전트를 위한 게임 개발 플랫폼으로 게임을 리믹스하고 배포합니다.",
-      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "status": "ONGOING",
+      "score": 187.24,
+      "oneLiner": "AI 에이전트로 Unity·Unreal 게임 제작과 배포를 돕는 저장소",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,691"
+          "value": "4,349"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "564"
+          "value": "664"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-11-30"
+          "value": "2026-12-01"
         }
       ],
       "links": [
@@ -662,6 +590,39 @@
         "agent tooling",
         "local-first"
       ]
+    },
+    {
+      "id": "2926993a3f460aad0c12c8bd774565b98fa841c1",
+      "name": "fxceless/victory-fork",
+      "section": "trending",
+      "status": "NEW",
+      "score": 155.86,
+      "oneLiner": "Xbox Series 타이틀을 Windows에서 실행하도록 시도하는 VIctory 포크",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,393"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,007"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-01"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fxceless/victory-fork"
+        }
+      ],
+      "tags": []
     }
   ]
 }
