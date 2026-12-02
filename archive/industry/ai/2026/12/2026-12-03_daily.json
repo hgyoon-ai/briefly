@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-03",
+  "highlights": {
+    "bullets": [
+      "핵심: 논문을 구조화된 데이터와 검증된 원고로 변환해 인용 검증과 데이터 큐레이션을 지원하는 기능이 발표되었습니다.",
+      "핵심: 시각적 웹 에이전트에 강화학습을 도입해 웹 탐색과 조작 및 자동화 품질을 개선하는 업데이트가 공개되었습니다.",
+      "트렌드: 도구와 인프라를 중심으로 모델 성능, 신뢰성 및 자동화를 개선하려는 움직임이 공통적으로 관찰됩니다."
+    ],
+    "topTopics": [
+      "Research",
+      "Tooling",
+      "Data",
+      "Infra"
+    ],
+    "stats": {
+      "collected": 10,
+      "deduped": 10
+    }
+  },
+  "cards": [
+    {
+      "id": "ai_0001",
+      "tab": "ai",
+      "publishedAt": "2026-12-02T01:58:29+09:00",
+      "source": "Google DeepMind Blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": [
+        "Google Antigravity가 논문을 데이터셋과 검증된 원고로 변환하는 Scientific Literature 맞춤형 기능을 발표했습니다.",
+        "인용 검증과 정교한 데이터 큐레이션으로 연구 재현성과 신뢰도를 높이는 것을 목표로 합니다.",
+        "학계와 데이터 중심 연구 워크플로우에 즉각적인 영향과 활용 가능성을 제시합니다."
+      ],
+      "whyItMatters": "논문을 구조화된 데이터와 검증된 원고로 바꿔 연구 투명성과 인용 신뢰도를 크게 개선할 수 있기 때문입니다.",
+      "topics": [
+        "Data",
+        "Research",
+        "Tooling"
+      ],
+      "status": "NEW",
+      "hash": "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "id": "ai_0002",
+      "tab": "ai",
+      "publishedAt": "2026-12-03T00:59:23+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": [
+        "MolmoWeb 2는 시각적 웹 에이전트의 성능과 상호작용 능력을 강화하기 위한 메이저 업데이트입니다.",
+        "강화학습(RL)을 도입해 웹 상 탐색·조작·추론 품질을 개선하고 자동화된 작업 수행을 고도화했습니다.",
+        "오픈소스 및 Hugging Face 생태계와의 통합으로 연구·개발 적용과 확산이 쉬워졌습니다."
+      ],
+      "whyItMatters": "강화학습 기반의 공개 시각적 웹 에이전트는 웹 자동화와 멀티모달 상호작용 연구 및 실용적 응용을 크게 가속화하기 때문입니다.",
+      "topics": [
+        "Models",
+        "Training",
+        "Tooling",
+        "Research",
+        "Safety"
+      ],
+      "status": "NEW",
+      "hash": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+    },
+    {
+      "id": "ai_0003",
+      "tab": "ai",
+      "publishedAt": "2026-12-03T00:10:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "summary": [
+        "NVIDIA Groq 3 LPX의 언어 처리 유닛(LPU)은 저지연 AI 추론을 위해 설계되어 양자 오류 수정 디코딩에 적용됩니다.",
+        "LPUs를 통해 실시간에 가까운 디코딩이 가능해져 양자 제어 루프의 지연을 줄이고 오류 정정 성능을 개선할 수 있습니다.",
+        "이 접근법은 양자 컴퓨팅의 확장성과 운영성 향상을 위한 하드웨어·소프트웨어 통합 가능성을 시사합니다."
+      ],
+      "whyItMatters": "양자 오류 수정은 실시간 디코딩이 필수라서, 저지연 하드웨어 기반 추론이 양자 시스템의 성능과 확장성에 직접적인 영향을 미치기 때문입니다.",
+      "topics": [
+        "Inference",
+        "Infra",
+        "Research"
+      ],
+      "status": "NEW",
+      "hash": "ffaaca4a6f99baea379341723dfbf271204eb85a5f00a092af5f05af425f0cdc",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+    },
+    {
+      "id": "ai_0004",
+      "tab": "ai",
+      "publishedAt": "2026-12-03T00:06:47+09:00",
+      "source": "Hugging Face Blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": [
+        "EVA-Bench가 영어 중심 평가를 넘어 다국어 평가로 확장되었다.",
+        "언어별 성능 편차가 커 영어 점수만으로는 모델 성능을 제대로 판단할 수 없음을 보여준다.",
+        "새로운 데이터셋과 지표로 저자원 언어, 토크나이제이션·적응 문제 등 다국어 취약성을 분석한다."
+      ],
+      "whyItMatters": "다국어 평가 결과가 모델 선택·배포와 연구 우선순위에 직접적인 영향을 미치기 때문이다.",
+      "topics": [
+        "Research",
+        "Tooling",
+        "Models",
+        "Data"
+      ],
+      "status": "NEW",
+      "hash": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    {
+      "id": "ai_0005",
+      "tab": "ai",
+      "publishedAt": "2026-12-02T04:58:05+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "summary": [
+        "NVIDIA가 Groq 3 LPX 하드웨어로 에이전트의 의사결정 모델 지연(latency)을 크게 낮추는 방법을 제시했다.",
+        "저지연 인퍼런스로 에이전트 보안 검사와 대응 시간을 단축해 실시간 보안성 향상을 목표로 한다.",
+        "해당 접근법은 인프라 최적화와 모델 배포를 결합해 대규모 에이전트 서비스에 적용 가능하다."
+      ],
+      "whyItMatters": "실시간 의사결정 지연 감소가 에이전트 기반 시스템의 보안성과 사용자 경험에 직접적인 영향을 주기 때문에 중요하다.",
+      "topics": [
+        "Inference",
+        "Infra",
+        "Safety"
+      ],
+      "status": "NEW",
+      "hash": "b71a10c214a5a104248e360e9b2e40863ac573dc08af6eb3c592b1d93c16561f",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
+    }
+  ]
+}

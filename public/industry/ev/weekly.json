@@ -1,96 +1,36 @@
 {
   "range": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
+    "from": "2026-11-27",
+    "to": "2026-12-03"
   },
   "kpis": {
-    "collected": 10,
-    "deduped": 10,
+    "collected": 12,
+    "deduped": 12,
     "uniqueTopics": 6
   },
   "topTopics": [
     {
       "name": "Investment",
+      "count": 10
+    },
+    {
+      "name": "Competition",
       "count": 9
     },
     {
       "name": "Roadmap",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Demand",
-      "count": 7
-    },
-    {
-      "name": "Competition",
-      "count": 7
+      "count": 8
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
       "topic": "Investment",
-      "count": 2
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Roadmap",
-      "count": 2
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Demand",
       "count": 2
     },
     {
@@ -100,22 +40,22 @@
       "count": 3
     },
     {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Investment",
-      "count": 2
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
       "topic": "Roadmap",
       "count": 2
     },
     {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Demand",
-      "count": 1
+      "topic": "Investment",
+      "count": 2
     },
     {
       "date": "2026-11-28",
@@ -124,21 +64,21 @@
       "count": 2
     },
     {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
       "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Demand",
       "count": 1
     },
     {
@@ -146,6 +86,18 @@
       "dayOfWeek": "Sun",
       "topic": "Competition",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Demand",
+      "count": 1
     },
     {
       "date": "2026-11-30",
@@ -156,6 +108,12 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
       "topic": "Roadmap",
       "count": 2
     },
@@ -163,12 +121,6 @@
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Demand",
-      "count": 2
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Competition",
       "count": 2
     },
     {
@@ -180,6 +132,12 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
       "topic": "Roadmap",
       "count": 1
     },
@@ -190,65 +148,102 @@
       "count": 1
     },
     {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
       "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Demand",
       "count": 0
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
-      "status": "ONGOING",
-      "title": "미국 전력 시장: 재생에너지·저장 설비가 화석연료 신규용량을 압도",
-      "summary": "EIA에 따르면 2026년 미국 전력 시장에서 재생에너지와 에너지저장 설비의 신규 설비용량이 화석연료·원전을 합친 것보다 약 20배 많았다. 1~9월 재생에너지 발전량도 전년 동기 대비 약 11% 증가해, EV 보급에 유리한 저탄소 전력 기반이 빠르게 확대되고 있다.",
+      "status": "SHIFTING",
+      "title": "EU에서 BEV가 가솔린차 연간 판매를 첫 역전: 수요 구조 전환 가속",
+      "summary": "지난 12개월 기준으로 EU에서 배터리 전기차(BEV)가 처음으로 가솔린 차량보다 많이 팔리며, 월간·분기별 추세가 연간 기준 구조적 전환으로 굳어지고 있다. 이는 환경 규제 강화, 인센티브, 차급·차종 다양화가 맞물리며 EV가 닛치에서 메인스트림으로 이동하고 있음을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
-          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/"
+          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
         }
       ]
     },
     {
       "id": "ev-2",
-      "status": "ONGOING",
-      "title": "테슬라·스페이스X 합병 가속, EV·우주·AI 시너지 기대",
-      "summary": "테슬라 주가가 스페이스X와의 전량 주식 교환 방식 합병 기대감으로 한 주 만에 약 15.7% 급등했다. 연말~내년 초 합병 타결을 목표로 협상이 진행 중이며, 이는 테슬라의 자본 조달, 배터리·로켓 물류, 자율주행·우주 통신 등에서 새로운 성장 축을 만들 수 있다는 관측을 키우고 있다.",
+      "status": "NEW",
+      "title": "글로벌 완성차 빅6가 베팅한 전고체 배터리: 차세대 EV 플랫폼 경쟁 본격화",
+      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 하는 전고체 EV 배터리 플랫폼을 앞세워 전 세계 10대 완성차 업체 중 6곳과 개발·공급 협약을 맺었다. 주요 OEM들이 특정 전고체 기술에 대규모로 줄서며, 2030년 전후 차세대 EV 플랫폼과 고성능·장거리 모델 라인업에서 기술 우위를 선점하려는 경쟁이 본격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/"
+          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
         }
       ]
     },
     {
       "id": "ev-3",
       "status": "NEW",
-      "title": "니산·토요타, PHEV·EREV로 EV 전략 다변화",
-      "summary": "니산은 중국 자료 유출을 통해 차세대 보디온프레임 4×4 PHEV 모델이 포착되면서 엑스테라 PHEV 부활과 새로운 플러그인 하이브리드 전략 강화 가능성을 드러냈다. 동시에 토요타는 2027년 초 첫 EREV인 하이랜더 9X 출시를 공식화하며 CATL·화웨이 기술을 접목, 순수 BEV 외에도 PHEV·EREV 포지셔닝을 강화하고 있다.",
-      "articleCount": 2,
+      "title": "니산, 보디온프레임 4×4 PHEV로 오프로더 시장 재진입 모색",
+      "summary": "중국 정부 자료 유출로 니산의 보디온프레임 4×4 PHEV가 포착되며, 사실상 차세대 엑스테라 PHEV로 추정되는 전략이 드러났다. 고유가와 로그 PHEV의 성과를 바탕으로 니산은 전동화 포트폴리오를 SUV·오프로더 세그먼트까지 확장해 북미와 신흥시장 수요를 동시에 겨냥하려는 것으로 해석된다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
           "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
-        },
-        {
-          "source": "Electrek",
-          "title": "Toyota confirms the Highlander 9X will launch as its first EREV with top-tier tech in early 2027",
-          "url": "https://electrek.co/2026/11/27/toyota-confirms-highlander-9x-first-erev-top-tier-tech/"
         }
       ]
     },
     {
       "id": "ev-4",
-      "status": "ONGOING",
-      "title": "민주당 다수 의회 출범 앞두고 EV 정책 우선순위 재편 논의",
-      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 EV 인센티브, 충전 인프라 투자, 상용차 전동화 지원 등 정책 변화를 둘러싼 기대와 요구가 커지고 있다. Electrek 설문(2,500명 이상 참여)에서는 소비자 구매 보조 확대와 공공 충전망 확충 같은 즉시 체감 가능한 조치를 우선하자는 의견이 두드러졌다.",
+      "status": "NEW",
+      "title": "미 민주당 ‘블루 웨이브’ 이후 EV 정책 어젠다 재편 조짐",
+      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 세액공제, 충전 인프라, 상용·저소득층 대상 EV 보급 확대 등 정책 기대감이 커지고 있다. 2,500명 이상을 대상으로 한 설문에서 독자들은 소비자 인센티브 안정화, 충전망 투자, 제조 인센티브를 핵심 우선순위로 꼽으며 향후 1~2년간 미국 EV 수요와 투자 흐름의 재편을 예고했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -261,8 +256,8 @@
     {
       "id": "ev-5",
       "status": "ONGOING",
-      "title": "테슬라 AI5·TSMC 3nm 병목: 차량용·로봇용 AI 칩 전략 전환",
-      "summary": "테슬라는 차세대 AI5 칩을 우선 Optimus 로봇에 투입하겠다고 밝혔는데, 이는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 우선 배정되면서 칩 수급이 제한된 데 따른 전략적 선택으로 해석된다. 단기적으로 차량용 FSD·로보택시 일정에 변수가 될 수 있지만, 장기 로봇·AI 사업 비중 확대 신호이기도 하다.",
+      "title": "테슬라 AI5 칩·TSMC 3nm 수급 제약: 차량용·로봇용 AI 전략에 영향",
+      "summary": "테슬라가 차세대 AI5 칩을 우선 차량이 아닌 Optimus 로봇에 투입하려는 배경에는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 우선 배정되는 공급 제약이 자리하고 있는 것으로 보인다. 이는 FSD·차량용 인퍼런스 칩 로드맵과 로봇·로보택시 전략의 우선순위 조정, 그리고 반도체 공급망 리스크 관리가 EV 기업 경쟁력의 핵심 변수로 부상했음을 시사한다.",
       "articleCount": 1,
       "relatedArticles": [
         {

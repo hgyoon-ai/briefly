@@ -1,79 +1,107 @@
 {
   "range": {
-    "from": "2026-11-02",
-    "to": "2026-12-01"
+    "from": "2026-11-04",
+    "to": "2026-12-03"
   },
   "kpis": {
     "collected": 48,
     "deduped": 48,
     "uniqueTopics": 10,
     "marketShare": {
-      "MarketInfra": 37,
+      "MarketInfra": 38,
       "Policy": 24,
-      "Security": 14,
       "Compliance": 14,
+      "Security": 14,
       "Regulation": 11,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/02-11/08)",
+      "week": "Week 1 (11/04-11/10)",
       "topicCounts": {
-        "MarketInfra": 5,
+        "MarketInfra": 6,
         "Policy": 3,
-        "Security": 3,
-        "Compliance": 4,
-        "Regulation": 2
+        "Compliance": 3,
+        "Security": 4,
+        "Regulation": 1
       }
     },
     {
-      "week": "Week 2 (11/09-11/15)",
+      "week": "Week 2 (11/11-11/17)",
       "topicCounts": {
-        "MarketInfra": 9,
-        "Policy": 5,
-        "Security": 1,
+        "MarketInfra": 11,
+        "Policy": 7,
         "Compliance": 4,
+        "Security": 1,
         "Regulation": 4
       }
     },
     {
-      "week": "Week 3 (11/16-11/22)",
+      "week": "Week 3 (11/18-11/24)",
       "topicCounts": {
-        "MarketInfra": 10,
-        "Policy": 7,
-        "Security": 7,
+        "MarketInfra": 11,
+        "Policy": 8,
+        "Compliance": 4,
+        "Security": 5,
+        "Regulation": 4
+      }
+    },
+    {
+      "week": "Week 4 (11/25-12/01)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 5,
         "Compliance": 3,
+        "Security": 3,
         "Regulation": 2
       }
     },
     {
-      "week": "Week 4 (11/23-11/29)",
-      "topicCounts": {
-        "MarketInfra": 7,
-        "Policy": 4,
-        "Security": 2,
-        "Compliance": 2,
-        "Regulation": 2
-      }
-    },
-    {
-      "week": "Week 5 (11/30-12/01)",
+      "week": "Week 5 (12/02-12/03)",
       "topicCounts": {
         "MarketInfra": 2,
-        "Policy": 2,
+        "Policy": 1,
+        "Compliance": 1,
         "Security": 0,
-        "Compliance": 0,
-        "Regulation": 0
+        "Regulation": 1
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "NEW",
+      "title": "워런 버핏 별세 이후 가치·장기투자 철학 재조명",
+      "summary": "워런 버핏의 별세로 가치투자·장기투자 원칙과 ‘아는 종목에 투자하라’는 철학이 다시 주목받고 있다. 벤저민 그레이엄 이론을 토대로 한 버핏의 투자 격언들이 불확실성 속에서 개인·기관투자자의 의사결정 기준으로 재정비되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "여러분은 ‘아는’ 종목에 투자하고 있습니까?…버핏이 남긴 투자 바이블",
+          "url": "https://www.mk.co.kr/news/world/12224434"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "M&A 미공개 정보 이용 불법거래·사모펀드 결탁 수사",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 혐의로 적발됐다. 내부정보 이용과 특정경제범죄가 결합된 사건으로, 자본시장 공정성·투명성 강화와 내부통제·컴플라이언스 규제 재점검 필요성이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "SHIFTING",
-      "title": "고금리 장기화에 대비한 국내 기업·금융권 방어적 재무전략 강화",
-      "summary": "내년에도 금리 부담이 지속될 것으로 예상되면서 대기업들이 투자 확대보다 현금 보유·차입 구조 관리 등 방어적 재무전략으로 선회하고 있다. 이는 자본시장 조달 여건, 회사채·대출 금리, 배당·자사주 정책 등 전반적인 기업 금융 전략 재조정으로 이어지며, 금융시장 변동성 확대 가능성과 맞물려 중장기 리스크 관리 이슈로 부상했다.",
+      "title": "고금리 장기화 우려 속 국내 대기업 방어적 재무전략 강화",
+      "summary": "내년에도 금리가 기업 경영의 최대 리스크로 인식되면서 국내 주요 대기업들이 재무전략을 성장보다 방어 중심으로 재편하고 있다. 차입 구조 조정, 투자 속도 조절, 유동성 관리 강화 등 보수적 재무 운영이 확산되며 기업 실적 전망과 자본시장 투자 전략에도 영향을 미치고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,63 +112,30 @@
       ]
     },
     {
-      "id": 2,
-      "status": "SHIFTING",
-      "title": "글로벌 반도체 경기 사이클과 금융시장·투자전략 재조정",
-      "summary": "글로벌 반도체 수요 회복과 공급 조정, 미·중 갈등에 따른 공급망 재편, AI·고성능 서버 중심의 기술 전환이 동시에 진행되며 반도체 업황 전망이 금융시장 핵심 변수로 부각되고 있다. 업황 방향에 따라 국내 증시, 반도체·2차전지 연계 업종, 관련 ETF·파생상품 투자전략이 재편되고 있어 기관·개인 투자자 모두에 중장기 자산배분 이슈로 이어지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "[영상] 세계를 흔드는 핫이슈! 글로벌 반도체 시장 전망",
-          "url": "https://www.mk.co.kr/news/economy/12222697"
-        }
-      ]
-    },
-    {
-      "id": 3,
+      "id": 4,
       "status": "ONGOING",
-      "title": "한국거래소·증권사 연쇄 해킹으로 드러난 금융시장 인프라 보안 취약성",
-      "summary": "한국거래소 상장공시시스템 악성코드 삽입으로 인한 개인정보 유출, 한양증권 등 금융투자업권에서의 추가 정보 유출이 연이어 발생하며 자본시장 핵심 인프라의 사이버 보안과 개인정보 보호 체계가 도마 위에 올랐다. 클라우드·그룹웨어 등 외부 서비스 취약점이 공통 경로로 지목되는 가운데, 투자자 신뢰 회복을 위한 전면적인 보안 규제 강화와 시스템 재점검이 시급한 과제로 부상했다.",
-      "articleCount": 2,
+      "title": "한국거래소 상장공시시스템 해킹과 금융인프라 보안 리스크",
+      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 약 138명의 개인정보가 유출되는 사고가 발생했다. 핵심 금융 인프라에 대한 사이버 공격 취약성이 드러나면서, 거래·공시 시스템 전반의 보안 강화와 투자자 정보보호, 레질리언스 제고를 위한 제도·기술적 보완 필요성이 커지고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
           "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
           "url": "https://www.mk.co.kr/news/stock/12221342"
-        },
-        {
-          "source": "매일경제(증권)",
-          "title": "한양증권서도 개인정보 유출…금투업권 해킹 비상",
-          "url": "https://www.mk.co.kr/news/stock/12194338"
         }
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "status": "ONGOING",
-      "title": "스테이블코인 기반 해외결제 실험과 전통 결제·환전 시장의 구조 변화",
-      "summary": "BC카드가 코인베이스·웨이브릿지와 진행한 스테이블코인 결제 실증을 통해 해외 관광객은 달러 스테이블코인으로, 국내 가맹점은 원화로 정산받는 구조가 시험되고 있다. 이는 카드 수수료·환전 비용 절감, 거래 속도 개선 가능성과 동시에 규제·자금세탁 방지 이슈를 동반하며, 전통 카드사·은행의 외환·결제 비즈니스 모델 재편 논의를 촉발하고 있다.",
+      "title": "스테이블코인 기반 결제 실험과 원화 연계 글로벌 결제 인프라 진화",
+      "summary": "BC카드가 코인베이스·웨이브릿지와 함께 해외 관광객은 달러 스테이블코인으로 결제하고 국내 가맹점은 원화로 정산받는 구조를 검증했다. 암호화폐와 전통 결제망을 결합한 크로스보더 결제 모델이 실험 단계에 진입하며, 환전 비용 절감과 금융 인프라 경쟁력 제고 가능성이 논의되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
           "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
           "url": "https://www.mk.co.kr/news/economy/12220665"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "디지털자산기본법 공개로 본 코인·거래소 규제 체계 전면 개편",
-      "summary": "디지털자산기본법 제정안이 공개되면서 가상자산 발행·상장 기준, 거래소 자본·내부통제 요건, 투자자 보호 장치 등이 법제화 단계에 들어섰다. 향후 코인 상장·폐지, 예치금·보관 구조, 리스크 공시 의무가 강화될 전망으로, 국내 가상자산 거래소 구조조정과 코인 평가 기준 변화, 관련 금융회사·핀테크 사업 전략 수정이 불가피해지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "코인법 드디어 나왔다…내 거래소·내 코인 괜찮을까?",
-          "url": "https://www.mk.co.kr/news/stock/12217777"
         }
       ]
     }

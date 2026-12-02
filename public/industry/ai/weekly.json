@@ -1,84 +1,42 @@
 {
   "range": {
-    "from": "2026-11-25",
-    "to": "2026-12-01"
+    "from": "2026-11-27",
+    "to": "2026-12-03"
   },
   "kpis": {
-    "collected": 6,
-    "deduped": 6,
+    "collected": 9,
+    "deduped": 9,
     "uniqueTopics": 9
   },
   "topTopics": [
     {
       "name": "Models",
-      "count": 5
+      "count": 6
+    },
+    {
+      "name": "Research",
+      "count": 6
     },
     {
       "name": "Tooling",
+      "count": 5
+    },
+    {
+      "name": "Safety",
       "count": 4
-    },
-    {
-      "name": "Inference",
-      "count": 3
-    },
-    {
-      "name": "Product",
-      "count": 3
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
       "topic": "Models",
       "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-25",
-      "dayOfWeek": "Wed",
-      "topic": "Product",
-      "count": 0
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Models",
-      "count": 1
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Tooling",
-      "count": 2
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Inference",
-      "count": 2
-    },
-    {
-      "date": "2026-11-26",
-      "dayOfWeek": "Thu",
-      "topic": "Product",
-      "count": 1
     },
     {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
-      "topic": "Models",
+      "topic": "Research",
       "count": 0
     },
     {
@@ -90,13 +48,7 @@
     {
       "date": "2026-11-27",
       "dayOfWeek": "Fri",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Product",
+      "topic": "Safety",
       "count": 0
     },
     {
@@ -108,19 +60,19 @@
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
       "topic": "Tooling",
       "count": 0
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Product",
+      "topic": "Safety",
       "count": 0
     },
     {
@@ -132,19 +84,19 @@
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
       "topic": "Tooling",
       "count": 0
     },
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Inference",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Product",
+      "topic": "Safety",
       "count": 0
     },
     {
@@ -156,20 +108,20 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
       "topic": "Tooling",
       "count": 1
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Inference",
+      "topic": "Safety",
       "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Product",
-      "count": 1
     },
     {
       "date": "2026-12-01",
@@ -180,90 +132,143 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
       "topic": "Tooling",
       "count": 1
     },
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Inference",
+      "topic": "Safety",
+      "count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Research",
       "count": 1
     },
     {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Product",
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Safety",
+      "count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
+      "count": 3
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Safety",
       "count": 1
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "SHIFTING",
-      "title": "Hugging Face 오픈소스 생태계 성숙과 상용 활용 가속",
-      "summary": "Hugging Face 모델 허브와 커뮤니티 중심으로 오픈소스 AI 생태계가 빠르게 확대되고 있으며, 추론·경량화·호스팅 인프라가 개선되면서 기업·개발자가 대형 모델을 실제 서비스에 도입하는 장벽이 눈에 띄게 낮아지고 있다.",
+      "status": "NEW",
+      "title": "강화학습 기반 시각 웹 에이전트 고도화",
+      "summary": "MolmoWeb 2는 강화학습을 도입해 웹 탐색·조작·추론 능력을 크게 개선한 시각적 웹 에이전트 업데이트로, 복잡한 온라인 작업을 더 안정적으로 자동 수행할 수 있는 기반을 마련했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Hugging Face Blog",
-          "title": "State of Open Source on Hugging Face: Fall 2026",
-          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2"
         }
       ]
     },
     {
       "id": 2,
       "status": "NEW",
-      "title": "AI 언러닝 평가의 한계와 잊혀진 정보의 재노출 위험",
-      "summary": "마이크로소프트 연구는 기존 언러닝 평가가 모델 내부에서 정보가 실제로 제거됐는지를 제대로 반영하지 못할 수 있음을 보여준다. 질문 양식이나 프롬프트 전략을 바꾸면 삭제된 것처럼 보였던 민감 정보가 다시 드러날 수 있어, 규제 대응·개인정보 보호 측면에서 보다 강건한 언러닝 검증 기준과 툴이 요구되고 있다.",
-      "articleCount": 1,
+      "title": "Groq 3 LPX로 양자 워크로드 및 에이전트 보안 저지연화",
+      "summary": "NVIDIA Groq 3 LPX의 LPU 아키텍처는 양자 오류 수정 디코딩과 에이전트 의사결정 모델에 저지연 추론을 제공해, 양자 제어 루프와 보안 검사·대응을 거의 실시간 수준으로 가속하는 인프라 방향을 제시한다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
-          "source": "Microsoft Research Blog",
-          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+          "source": "NVIDIA Developer Blog",
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
         }
       ]
     },
     {
       "id": 3,
       "status": "NEW",
-      "title": "실패 사례 중심의 자동화된 모델 개선 워크플로우 부상",
-      "summary": "Hugging Face의 AutoFA는 실제 실패 사례를 수집·분석해 우선순위를 정하고 반복적으로 모델을 개선하는 자동화 파이프라인을 제안한다. 벤치마크 점수 중심에서 벗어나, 제품·서비스 환경에서 발생하는 오류를 체계적으로 줄이는 방향의 ‘목표 지향형 튜닝’이 중요해지고 있음을 보여준다.",
+      "title": "다국어 벤치마크 확장으로 드러난 언어별 성능 편차",
+      "summary": "EVA-Bench의 다국어 확장은 영어 기준 점수만으로는 모델의 실제 글로벌 성능을 판단하기 어렵다는 점을 보여주며, 언어 다양성을 반영한 평가 체계의 필요성을 부각한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Hugging Face Blog",
-          "title": "AutoFA: Towards Targeted AI Improvement",
-          "url": "https://huggingface.co/blog/nvidia/autofa"
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
         }
       ]
     },
     {
       "id": 4,
       "status": "NEW",
-      "title": "AMD 플랫폼용 llama.cpp 벤치마크로 로컬 추론 최적화 가속",
-      "summary": "AMD Ryzen·Radeon 환경에 특화된 llama.cpp 벤치마크 대시보드가 공개되면서 CPU·GPU별 설정 차이에 따른 성능을 시각적으로 비교하고, 파라미터 조합별 최적 구성을 손쉽게 찾을 수 있게 됐다. 이를 통해 개인·기업의 온디바이스 및 온프레미스 LLM 배포 전략 수립이 한층 정교해질 전망이다.",
+      "title": "과학 논문을 구조화 데이터로 전환하는 AI 기반 큐레이션",
+      "summary": "Google Antigravity는 논문을 검증된 데이터셋과 원고로 자동 변환하고 인용을 점검해, 연구 재현성과 신뢰도 향상을 목표로 하는 AI 기반 과학 데이터 큐레이션 워크플로를 제안한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+          "source": "Google DeepMind Blog",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
         }
       ]
     },
     {
       "id": 5,
       "status": "NEW",
-      "title": "브라우저 작업에 특화된 컴퓨터-사용 에이전트 포스트 트레이닝",
-      "summary": "NVIDIA는 Nemotron 3.5 Super VL을 NeMo Gym·NeMo RL로 포스트 트레이닝해, 양식 입력 등 실제 브라우저 상의 상호작용을 수행할 수 있는 컴퓨터-사용 에이전트로 조정하는 방법을 제시했다. 일반 언어 모델을 구체적인 UI·워크플로우 작업에 맞춘 행동형 에이전트로 전환하는 실용적 레시피가 축적되고 있다.",
+      "title": "AI 언러닝의 한계와 ‘숨겨진 정보’ 리스크 재조명",
+      "summary": "마이크로소프트 연구는 모델이 정보를 ‘잊었다’고 보이더라도 프롬프트나 질문 방식을 바꾸면 해당 정보가 다시 노출될 수 있음을 보여주며, 언러닝 평가와 안전성 보장 방식의 재설계를 촉구한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "NVIDIA Developer Blog",
-          "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-          "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+          "source": "Microsoft Research Blog",
+          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
         }
       ]
     }

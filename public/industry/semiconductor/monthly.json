@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-02",
-    "to": "2026-12-01"
+    "from": "2026-11-04",
+    "to": "2026-12-03"
   },
   "kpis": {
     "collected": 49,
@@ -9,71 +9,85 @@
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
-      "Competition": 26,
+      "Competition": 27,
       "Manufacturing": 19,
       "Investment": 15,
-      "Demand": 12,
+      "Demand": 11,
       "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/02-11/08)",
+      "week": "Week 1 (11/04-11/10)",
       "topicCounts": {
-        "Roadmap": 7,
+        "Roadmap": 5,
         "Competition": 3,
-        "Manufacturing": 3,
-        "Investment": 5,
-        "Demand": 2
+        "Manufacturing": 2,
+        "Investment": 4,
+        "Demand": 1
       }
     },
     {
-      "week": "Week 2 (11/09-11/15)",
+      "week": "Week 2 (11/11-11/17)",
       "topicCounts": {
         "Roadmap": 12,
         "Competition": 12,
-        "Manufacturing": 6,
+        "Manufacturing": 7,
+        "Investment": 4,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/18-11/24)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 12,
+        "Manufacturing": 7,
         "Investment": 5,
         "Demand": 6
       }
     },
     {
-      "week": "Week 3 (11/16-11/22)",
+      "week": "Week 4 (11/25-12/01)",
       "topicCounts": {
-        "Roadmap": 12,
-        "Competition": 15,
-        "Manufacturing": 10,
-        "Investment": 6,
-        "Demand": 7
-      }
-    },
-    {
-      "week": "Week 4 (11/23-11/29)",
-      "topicCounts": {
-        "Roadmap": 3,
-        "Competition": 2,
+        "Roadmap": 2,
+        "Competition": 3,
         "Manufacturing": 5,
-        "Investment": 4,
+        "Investment": 2,
         "Demand": 2
       }
     },
     {
-      "week": "Week 5 (11/30-12/01)",
+      "week": "Week 5 (12/02-12/03)",
       "topicCounts": {
-        "Roadmap": 3,
-        "Competition": 3,
-        "Manufacturing": 3,
-        "Investment": 0,
+        "Roadmap": 2,
+        "Competition": 2,
+        "Manufacturing": 1,
+        "Investment": 1,
         "Demand": 0
       }
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "semis-1",
       "status": "ONGOING",
-      "title": "양자 컴퓨팅 확산을 위한 양자칩 테스트 인프라 구축",
-      "summary": "QuantaMap과 OrangeQS가 각각 큐비트 성능 측정과 물리적 결함 탐지에 특화된 솔루션을 제시하며, 양자칩 제조·시험 공정의 필수 인프라로 부상하고 있다. 이는 향후 양자 컴퓨터 상용화를 위한 반도체 테스트 장비·서비스 시장의 새로운 성장축으로 작용하고 있다.",
+      "title": "중국 아날로그 IC 업체 SG Micro의 유럽 공략 가속",
+      "summary": "SG Micro가 BMS AFE 등 핵심 아날로그 기술을 기반으로 유럽 시장 진출을 본격화하고, 인수·합병을 통해 제품 포트폴리오를 넓히며 글로벌 아날로그 반도체 경쟁 구도를 재편하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+          "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/"
+        }
+      ]
+    },
+    {
+      "id": "semis-2",
+      "status": "ONGOING",
+      "title": "양자 컴퓨터 확산을 좌우할 양자칩 테스트 생태계 부상",
+      "summary": "QuantaMap과 OrangeQS가 큐비트 성능 측정과 물리적 결함 검출에 각각 특화된 솔루션을 제시하면서, 양자칩 대량 생산을 위한 테스트·검증 장비 및 공정이 새로운 반도체 서브섹터로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +98,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": "semis-3",
       "status": "SHIFTING",
-      "title": "콘솔 게임 수요 변화가 가져오는 메모리·반도체 아키텍처 재검토",
-      "summary": "GTA 6의 기록적 판매에도 불구하고 저비용 하드웨어, 범용 메모리, 고정형 플랫폼이라는 기존 콘솔 전제가 흔들리면서, 고대역폭 메모리·커스텀 SoC 등 반도체 구조 재설계 필요성이 부각되고 있다. 이는 콘솔 및 고성능 그래픽용 칩 설계·공급전략의 변화를 예고한다.",
+      "title": "GTA6 성공이 드러낸 콘솔 하드웨어·메모리·플랫폼 전제의 붕괴",
+      "summary": "GTA6 판매 호조에도 불구하고 저비용 콘솔 하드웨어, 범용 메모리 사용, 고정된 플랫폼이라는 기존 가정이 더 이상 성립하지 않으면서, 콘솔용 프로세서·메모리·스토리지 수요 구조와 SoC 설계 전략이 재조정되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +112,10 @@
       ]
     },
     {
-      "id": 3,
+      "id": "semis-4",
       "status": "SHIFTING",
-      "title": "인텔의 유럽 딥테크 발굴과 반도체 생태계 재편",
-      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 비상용화 기술을 발굴하며, 차세대 반도체·컴퓨팅 IP를 조기 선점하려는 움직임을 강화하고 있다. 이는 유럽 R&D와 글로벌 자본을 연계해 새로운 반도체 스타트업과 공급망 거점을 만들려는 전략적 시도로 해석된다.",
+      "title": "인텔의 유럽 미상용 반도체·딥테크 발굴 드라이브",
+      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 등 연구기관의 미상용 기술을 발굴해 스타트업과 신시장 창출로 연결하려 하면서, 유럽 기반 반도체·컴퓨팅 IP 및 제조 역량에 대한 글로벌 자본 유치 경쟁이 심화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,30 +126,16 @@
       ]
     },
     {
-      "id": 4,
+      "id": "semis-5",
       "status": "SHIFTING",
-      "title": "엔비디아 AI 인프라 수요 급증과 고성능 반도체 시장 지형 변화",
-      "summary": "엔비디아가 분기 매출 1,158억 달러를 기록하며 AI 인프라 수요가 GPU·가속기 중심의 고성능 반도체 수요를 견인하고 있다. 이는 파운드리 캐파 배분, HBM 및 첨단 패키징 공급, 경쟁사의 AI 칩 투자 전략에 직접적인 압력을 가하고 있다.",
+      "title": "엔비디아의 기록적 분기 매출과 AI 인프라용 반도체 수요 폭발",
+      "summary": "엔비디아가 임시 CEO 체제에서도 1,158억 달러 규모의 분기 매출을 기록할 정도로 AI 인프라 수요가 급증하면서, GPU·DPU·네트워킹 칩 등 고부가가치 반도체에 대한 설비 투자와 경쟁사 대응이 가속화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
           "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
           "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "삼성 One UI 9.5 베타: 모바일 SoC·AI 기능 활용 강화를 위한 소프트웨어 로드맵",
-      "summary": "삼성이 One UI 9.5 베타를 통해 카메라 정밀 제어, 개인화된 건강 인사이트, 접근성 및 개인정보 보호 기능을 확장하며, 모바일 SoC의 ISP·NPU 역량을 적극 활용하는 소프트웨어 로드맵을 제시하고 있다. 이는 단말용 애플리케이션 프로세서 경쟁에서 기능 차별화를 뒷받침하는 요소로 작용한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Samsung Newsroom",
-          "title": "Samsung Begins One UI 9.5 Beta Program",
-          "url": "https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program"
         }
       ]
     }

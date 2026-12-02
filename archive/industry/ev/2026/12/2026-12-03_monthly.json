@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-04",
+    "to": "2026-12-03"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 23,
+      "Investment": 20,
+      "Demand": 17,
+      "Policy": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/04-11/10)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Competition": 7,
+        "Investment": 5,
+        "Demand": 5,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/11-11/17)",
+      "topicCounts": {
+        "Roadmap": 11,
+        "Competition": 10,
+        "Investment": 6,
+        "Demand": 7,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/18-11/24)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 8,
+        "Investment": 8,
+        "Demand": 7,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 4 (11/25-12/01)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 8,
+        "Investment": 9,
+        "Demand": 6,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/02-12/03)",
+      "topicCounts": {
+        "Roadmap": 1,
+        "Competition": 2,
+        "Investment": 1,
+        "Demand": 1,
+        "Policy": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "SHIFTING",
+      "title": "EU서 BEV가 최초로 가솔린차 연간 판매 추월",
+      "summary": "EU에서 배터리 전기차(BEV)가 12개월 누적으로 처음으로 가솔린 차량 판매를 넘어섰다. 월별 판매 추세가 계속되면 BEV의 구조적 전환이 가속화되며, 내연기관 중심 시장에서 전기차 중심 시장으로의 전환이 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "NEW",
+      "title": "글로벌 완성차 10대 업체 중 6곳, 전고체 배터리 스타트업에 베팅",
+      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 하는 전고체 EV 배터리 플랫폼을 앞세워 세계 10대 완성차 제조사 가운데 6곳과 협약을 체결했다. 이는 차세대 배터리 기술 주도권을 둘러싼 전략적 투자 경쟁이 본격화되고 있음을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "니산, 보디온프레임 4×4 PHEV로 오프로더 전동화 전략 강화",
+      "summary": "중국 당국 자료 유출로 보디온프레임 4×4 PHEV가 포착되며 차세대 엑스테라로 추정되는 모델의 디자인과 콘셉트가 드러났다. PHEV 로그의 성과와 고유가 환경을 계기로, 니산이 오프로더와 SUV 중심의 플러그인 하이브리드 전략을 확대하는 움직임으로 해석된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+          "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "NEW",
+      "title": "미 민주당 의회 다수당 전환, EV 정책 기대감 확대",
+      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 세액공제, 충전 인프라 투자, 상업용·중대형 EV 지원 확대 등 친EV 정책에 대한 기대가 커지고 있다. Electrek 설문에서 2,500명 이상의 응답자가 향후 우선 추진해야 할 EV 정책 방향에 의견을 제시했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+          "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "ONGOING",
+      "title": "TSMC 3nm 우선 배정 속 테슬라 AI5 칩, 로봇 Optimus로 선투입",
+      "summary": "대만 상업시보에 따르면 테슬라 파트너 GUC의 2027년 TSMC 3nm 생산능력이 구글·마이크로소프트 데이터센터 칩에 우선 배정될 전망이다. 이로 인해 테슬라는 차세대 AI5 칩을 차량보다 Optimus 로봇에 먼저 투입하는 전략을 택한 것으로 보이며, 차량용 AI·자율주행 로드맵이 조정될 가능성이 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+        }
+      ]
+    }
+  ]
+}

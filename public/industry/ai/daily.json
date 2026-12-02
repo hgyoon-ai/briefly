@@ -1,110 +1,130 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "highlights": {
     "bullets": [
-      "핵심: 오픈소스 생태계가 모델 허브와 도구 중심으로 빠르게 성장하고 있다.",
-      "핵심: 연구는 모델의 언러닝 평가가 실제 삭제를 제대로 반영하지 못할 수 있음을 밝혔다.",
-      "트렌드: 모델 실사용 전환을 위한 도구·포스트트레이닝·안전성 평가 개발이 활발하다."
+      "핵심: 논문을 구조화된 데이터와 검증된 원고로 변환해 인용 검증과 데이터 큐레이션을 지원하는 기능이 발표되었습니다.",
+      "핵심: 시각적 웹 에이전트에 강화학습을 도입해 웹 탐색과 조작 및 자동화 품질을 개선하는 업데이트가 공개되었습니다.",
+      "트렌드: 도구와 인프라를 중심으로 모델 성능, 신뢰성 및 자동화를 개선하려는 움직임이 공통적으로 관찰됩니다."
     ],
     "topTopics": [
-      "Models",
-      "Tooling",
       "Research",
-      "Inference"
+      "Tooling",
+      "Data",
+      "Infra"
     ],
     "stats": {
-      "collected": 7,
-      "deduped": 7
+      "collected": 10,
+      "deduped": 10
     }
   },
   "cards": [
     {
       "id": "ai_0001",
       "tab": "ai",
-      "publishedAt": "2026-12-01T07:15:02+09:00",
-      "source": "Hugging Face Blog",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "publishedAt": "2026-12-02T01:58:29+09:00",
+      "source": "Google DeepMind Blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
       "summary": [
-        "Hugging Face의 오픈소스 생태계가 모델 허브와 커뮤니티를 중심으로 빠르게 성장하고 있다.",
-        "추론·경량화·호스팅 등 도구와 인프라 개선으로 실사용 및 상업화 장벽이 낮아지고 있다.",
-        "라이선스·안전성 문제와 상업적 이익의 혼재로 거버넌스 논의가 심화되고 있다."
+        "Google Antigravity가 논문을 데이터셋과 검증된 원고로 변환하는 Scientific Literature 맞춤형 기능을 발표했습니다.",
+        "인용 검증과 정교한 데이터 큐레이션으로 연구 재현성과 신뢰도를 높이는 것을 목표로 합니다.",
+        "학계와 데이터 중심 연구 워크플로우에 즉각적인 영향과 활용 가능성을 제시합니다."
       ],
-      "whyItMatters": "모델·도구·거버넌스 영역에서 동시다발적 변화가 일어나며 오픈소스의 기회와 리스크가 재정립되고 있기 때문이다.",
+      "whyItMatters": "논문을 구조화된 데이터와 검증된 원고로 바꿔 연구 투명성과 인용 신뢰도를 크게 개선할 수 있기 때문입니다.",
       "topics": [
-        "Models",
-        "Tooling",
-        "Infra",
-        "Safety"
+        "Data",
+        "Research",
+        "Tooling"
       ],
-      "status": "SHIFTING",
-      "hash": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      "status": "NEW",
+      "hash": "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
     },
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-01T02:00:54+09:00",
-      "source": "Microsoft Research Blog",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "publishedAt": "2026-12-03T00:59:23+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "summary": [
-        "마이크로소프트 리서치는 모델이 특정 정보를 '잊었다'고 판단하는 기존 언러닝 평가 방식이 실제 정보 제거를 제대로 반영하지 않을 수 있음을 발견했다.",
-        "질문을 바꾸거나 전략적 프롬프트를 사용하면 언뜻 잊어버린 것처럼 보이던 정보가 다시 회수되는 사례가 실험에서 관찰됐다.",
-        "이는 AI 언러닝에서 겉보기 성능과 실제 정보 회복 저항성 사이의 간극을 줄일 새로운 스트레스 테스트와 평가 기준이 필요함을 시사한다."
+        "MolmoWeb 2는 시각적 웹 에이전트의 성능과 상호작용 능력을 강화하기 위한 메이저 업데이트입니다.",
+        "강화학습(RL)을 도입해 웹 상 탐색·조작·추론 품질을 개선하고 자동화된 작업 수행을 고도화했습니다.",
+        "오픈소스 및 Hugging Face 생태계와의 통합으로 연구·개발 적용과 확산이 쉬워졌습니다."
       ],
-      "whyItMatters": "AI 모델 언러닝의 안전성과 규제 준수를 위해 ‘진짜 삭제’와 ‘가려진 정보’를 구분할 수 있는 더 엄격한 평가·테스트 프레임워크가 필요하다는 중요한 문제를 제기하기 때문이다.",
+      "whyItMatters": "강화학습 기반의 공개 시각적 웹 에이전트는 웹 자동화와 멀티모달 상호작용 연구 및 실용적 응용을 크게 가속화하기 때문입니다.",
       "topics": [
-        "Safety",
-        "Research",
         "Models",
-        "Data"
+        "Training",
+        "Tooling",
+        "Research",
+        "Safety"
       ],
       "status": "NEW",
-      "hash": "b87677b6ad6745b13bf9f3a6aaa9139df68868d8edf85d11859194410d07e237",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+      "hash": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2"
     },
     {
       "id": "ai_0003",
       "tab": "ai",
-      "publishedAt": "2026-12-01T02:00:00+09:00",
+      "publishedAt": "2026-12-03T00:10:00+09:00",
       "source": "NVIDIA Developer Blog",
-      "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
       "summary": [
-        "NVIDIA가 Nemotron 3.5 Super VL을 브라우저 기반 워크플로우에 특화되도록 NeMo Gym과 NeMo RL로 포스트 트레이닝하는 방법을 소개한다.",
-        "이 과정에서 모델이 실제 컴퓨터-사용 에이전트로서 양식 입력 등 브라우저 상호작용을 이해하고 수행하도록 행동을 조정한다.",
-        "훈련 전후 행동 변화를 계측해 어디서, 어떻게 모델의 에이전트 능력이 향상되는지 분석하는 프레임워크를 제시한다."
+        "NVIDIA Groq 3 LPX의 언어 처리 유닛(LPU)은 저지연 AI 추론을 위해 설계되어 양자 오류 수정 디코딩에 적용됩니다.",
+        "LPUs를 통해 실시간에 가까운 디코딩이 가능해져 양자 제어 루프의 지연을 줄이고 오류 정정 성능을 개선할 수 있습니다.",
+        "이 접근법은 양자 컴퓨팅의 확장성과 운영성 향상을 위한 하드웨어·소프트웨어 통합 가능성을 시사합니다."
       ],
-      "whyItMatters": "범용 VLM을 실제 브라우저·업무 자동화 에이전트로 전환하는 구체적 포스트 트레이닝·평가 방법을 제시해 실전형 에이전트 개발에 직접적인 참고가 된다.",
+      "whyItMatters": "양자 오류 수정은 실시간 디코딩이 필수라서, 저지연 하드웨어 기반 추론이 양자 시스템의 성능과 확장성에 직접적인 영향을 미치기 때문입니다.",
       "topics": [
-        "Models",
-        "Training",
         "Inference",
-        "Product"
+        "Infra",
+        "Research"
       ],
       "status": "NEW",
-      "hash": "c874fa3a7bd8a0d08d34d72b2ee5203c678a4499bc5f0f96178ed3f7e311beb7",
-      "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+      "hash": "ffaaca4a6f99baea379341723dfbf271204eb85a5f00a092af5f05af425f0cdc",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
     },
     {
       "id": "ai_0004",
       "tab": "ai",
-      "publishedAt": "2026-11-30T22:56:10+09:00",
+      "publishedAt": "2026-12-03T00:06:47+09:00",
       "source": "Hugging Face Blog",
-      "title": "AutoFA: Towards Targeted AI Improvement",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "summary": [
-        "Hugging Face가 AutoFA라는 도구를 공개해 AI 성능을 목표로 한 자동화된 분석·개선 흐름을 제안합니다.",
-        "AutoFA는 특정 실패 사례를 식별하고 우선순위를 정해 반복적으로 개선할 수 있는 워크플로우를 강조합니다.",
-        "목표는 모델 개선 속도와 효율을 높여 실무 적용과 제품 품질을 향상시키는 것입니다."
+        "EVA-Bench가 영어 중심 평가를 넘어 다국어 평가로 확장되었다.",
+        "언어별 성능 편차가 커 영어 점수만으로는 모델 성능을 제대로 판단할 수 없음을 보여준다.",
+        "새로운 데이터셋과 지표로 저자원 언어, 토크나이제이션·적응 문제 등 다국어 취약성을 분석한다."
       ],
-      "whyItMatters": "자동화된 타겟 개선 워크플로우는 모델 개발·배포 주기를 단축하고 품질과 안정성에 직접적인 영향을 미치기 때문에 중요합니다.",
+      "whyItMatters": "다국어 평가 결과가 모델 선택·배포와 연구 우선순위에 직접적인 영향을 미치기 때문이다.",
       "topics": [
+        "Research",
         "Tooling",
         "Models",
-        "Research",
-        "Product"
+        "Data"
       ],
       "status": "NEW",
-      "hash": "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88",
-      "url": "https://huggingface.co/blog/nvidia/autofa"
+      "hash": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    },
+    {
+      "id": "ai_0005",
+      "tab": "ai",
+      "publishedAt": "2026-12-02T04:58:05+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "summary": [
+        "NVIDIA가 Groq 3 LPX 하드웨어로 에이전트의 의사결정 모델 지연(latency)을 크게 낮추는 방법을 제시했다.",
+        "저지연 인퍼런스로 에이전트 보안 검사와 대응 시간을 단축해 실시간 보안성 향상을 목표로 한다.",
+        "해당 접근법은 인프라 최적화와 모델 배포를 결합해 대규모 에이전트 서비스에 적용 가능하다."
+      ],
+      "whyItMatters": "실시간 의사결정 지연 감소가 에이전트 기반 시스템의 보안성과 사용자 경험에 직접적인 영향을 주기 때문에 중요하다.",
+      "topics": [
+        "Inference",
+        "Infra",
+        "Safety"
+      ],
+      "status": "NEW",
+      "hash": "b71a10c214a5a104248e360e9b2e40863ac573dc08af6eb3c592b1d93c16561f",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
     }
   ]
 }

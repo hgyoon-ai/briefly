@@ -1,0 +1,276 @@
+{
+  "range": {
+    "from": "2026-11-27",
+    "to": "2026-12-03"
+  },
+  "kpis": {
+    "collected": 9,
+    "deduped": 9,
+    "uniqueTopics": 9
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 6
+    },
+    {
+      "name": "Research",
+      "count": 6
+    },
+    {
+      "name": "Tooling",
+      "count": 5
+    },
+    {
+      "name": "Safety",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Safety",
+      "count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Safety",
+      "count": 1
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
+      "count": 3
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Safety",
+      "count": 1
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "강화학습 기반 시각 웹 에이전트 고도화",
+      "summary": "MolmoWeb 2는 강화학습을 도입해 웹 탐색·조작·추론 능력을 크게 개선한 시각적 웹 에이전트 업데이트로, 복잡한 온라인 작업을 더 안정적으로 자동 수행할 수 있는 기반을 마련했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "Groq 3 LPX로 양자 워크로드 및 에이전트 보안 저지연화",
+      "summary": "NVIDIA Groq 3 LPX의 LPU 아키텍처는 양자 오류 수정 디코딩과 에이전트 의사결정 모델에 저지연 추론을 제공해, 양자 제어 루프와 보안 검사·대응을 거의 실시간 수준으로 가속하는 인프라 방향을 제시한다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "다국어 벤치마크 확장으로 드러난 언어별 성능 편차",
+      "summary": "EVA-Bench의 다국어 확장은 영어 기준 점수만으로는 모델의 실제 글로벌 성능을 판단하기 어렵다는 점을 보여주며, 언어 다양성을 반영한 평가 체계의 필요성을 부각한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "과학 논문을 구조화 데이터로 전환하는 AI 기반 큐레이션",
+      "summary": "Google Antigravity는 논문을 검증된 데이터셋과 원고로 자동 변환하고 인용을 점검해, 연구 재현성과 신뢰도 향상을 목표로 하는 AI 기반 과학 데이터 큐레이션 워크플로를 제안한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "AI 언러닝의 한계와 ‘숨겨진 정보’ 리스크 재조명",
+      "summary": "마이크로소프트 연구는 모델이 정보를 ‘잊었다’고 보이더라도 프롬프트나 질문 방식을 바꾸면 해당 정보가 다시 노출될 수 있음을 보여주며, 언러닝 평가와 안전성 보장 방식의 재설계를 촉구한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        }
+      ]
+    }
+  ]
+}

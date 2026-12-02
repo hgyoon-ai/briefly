@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-04",
+    "to": "2026-12-03"
+  },
+  "kpis": {
+    "collected": 49,
+    "deduped": 49,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 27,
+      "Manufacturing": 19,
+      "Investment": 15,
+      "Demand": 11,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/04-11/10)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 3,
+        "Manufacturing": 2,
+        "Investment": 4,
+        "Demand": 1
+      }
+    },
+    {
+      "week": "Week 2 (11/11-11/17)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 12,
+        "Manufacturing": 7,
+        "Investment": 4,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/18-11/24)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 12,
+        "Manufacturing": 7,
+        "Investment": 5,
+        "Demand": 6
+      }
+    },
+    {
+      "week": "Week 4 (11/25-12/01)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 3,
+        "Manufacturing": 5,
+        "Investment": 2,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/02-12/03)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 2,
+        "Manufacturing": 1,
+        "Investment": 1,
+        "Demand": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "semis-1",
+      "status": "ONGOING",
+      "title": "중국 아날로그 IC 업체 SG Micro의 유럽 공략 가속",
+      "summary": "SG Micro가 BMS AFE 등 핵심 아날로그 기술을 기반으로 유럽 시장 진출을 본격화하고, 인수·합병을 통해 제품 포트폴리오를 넓히며 글로벌 아날로그 반도체 경쟁 구도를 재편하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+          "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/"
+        }
+      ]
+    },
+    {
+      "id": "semis-2",
+      "status": "ONGOING",
+      "title": "양자 컴퓨터 확산을 좌우할 양자칩 테스트 생태계 부상",
+      "summary": "QuantaMap과 OrangeQS가 큐비트 성능 측정과 물리적 결함 검출에 각각 특화된 솔루션을 제시하면서, 양자칩 대량 생산을 위한 테스트·검증 장비 및 공정이 새로운 반도체 서브섹터로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+          "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/"
+        }
+      ]
+    },
+    {
+      "id": "semis-3",
+      "status": "SHIFTING",
+      "title": "GTA6 성공이 드러낸 콘솔 하드웨어·메모리·플랫폼 전제의 붕괴",
+      "summary": "GTA6 판매 호조에도 불구하고 저비용 콘솔 하드웨어, 범용 메모리 사용, 고정된 플랫폼이라는 기존 가정이 더 이상 성립하지 않으면서, 콘솔용 프로세서·메모리·스토리지 수요 구조와 SoC 설계 전략이 재조정되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "GTA: Grand Three Assumptions",
+          "url": "https://www.eetimes.com/gta-grand-three-assumptions/"
+        }
+      ]
+    },
+    {
+      "id": "semis-4",
+      "status": "SHIFTING",
+      "title": "인텔의 유럽 미상용 반도체·딥테크 발굴 드라이브",
+      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 등 연구기관의 미상용 기술을 발굴해 스타트업과 신시장 창출로 연결하려 하면서, 유럽 기반 반도체·컴퓨팅 IP 및 제조 역량에 대한 글로벌 자본 유치 경쟁이 심화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": "semis-5",
+      "status": "SHIFTING",
+      "title": "엔비디아의 기록적 분기 매출과 AI 인프라용 반도체 수요 폭발",
+      "summary": "엔비디아가 임시 CEO 체제에서도 1,158억 달러 규모의 분기 매출을 기록할 정도로 AI 인프라 수요가 급증하면서, GPU·DPU·네트워킹 칩 등 고부가가치 반도체에 대한 설비 투자와 경쟁사 대응이 가속화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    }
+  ]
+}

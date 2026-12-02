@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-04",
+    "to": "2026-12-03"
+  },
+  "kpis": {
+    "collected": 107,
+    "deduped": 107,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 30,
+      "Supply": 24,
+      "Policy": 16,
+      "Construction": 15,
+      "Regulation": 15,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/04-11/10)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 12,
+        "Policy": 7,
+        "Construction": 6,
+        "Regulation": 7
+      }
+    },
+    {
+      "week": "Week 2 (11/11-11/17)",
+      "topicCounts": {
+        "Market": 20,
+        "Supply": 15,
+        "Policy": 12,
+        "Construction": 10,
+        "Regulation": 8
+      }
+    },
+    {
+      "week": "Week 3 (11/18-11/24)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 16,
+        "Policy": 6,
+        "Construction": 12,
+        "Regulation": 12
+      }
+    },
+    {
+      "week": "Week 4 (11/25-12/01)",
+      "topicCounts": {
+        "Market": 18,
+        "Supply": 11,
+        "Policy": 10,
+        "Construction": 9,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/02-12/03)",
+      "topicCounts": {
+        "Market": 2,
+        "Supply": 3,
+        "Policy": 4,
+        "Construction": 1,
+        "Regulation": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "세입자 낀 주택, 공공임대 전환 추진",
+      "summary": "정부가 세입자 거주로 매각이 어려운 주택을 매입해 공공임대로 전환하고, 무주택자에게 최장 20년까지 임대하는 방안을 검토 중이다. 전월세 매물 감소에 선제 대응하면서 공공임대 재고를 동시에 확대하려는 정책 기조가 강화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
+          "url": "https://www.mk.co.kr/news/realestate/12224324"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "LH, 역대급 투자로 택지 확보·공급 확대 가속",
+      "summary": "LH가 내년 64조8000억원 규모의 역대 최대 투자를 예고하며, 이 중 29조8000억원을 택지 확보에 배정했다. 공공주택·신도시 등 중장기 공급 기반을 대폭 늘리는 방향으로 공공 부문의 공급 드라이브가 강화되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "LH, 내년 64.8조 투자 … 택지 확보에 29.8조",
+          "url": "https://www.mk.co.kr/news/realestate/12224237"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "미등기 아파트 전수조사로 집값 띄우기·불법거래 점검",
+      "summary": "국토부가 미등기 아파트 거래를 전수조사해 집값 띄우기, 편법 전매 등 불법 행위를 차단하겠다고 나섰다. 거래 투명성 제고와 시장 안정 기조를 위해 분양권·입주권 단계부터 관리·규제를 강화하는 정책 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "국토부 '집값 띄우기' 잡는다…미등기 아파트 거래 전수조사",
+          "url": "https://www.hankyung.com/article/2026120252631"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "등록임대 세제특례 축소·폐지 논란과 헌법소원 추진",
+      "summary": "정부가 등록임대주택에 대한 양도세 중과배제 및 장기보유특별공제 특례를 단계적으로 축소·폐지하려 하자, 대한주택임대인협회가 이를 두고 헌법소원을 추진하고 있다. 임대사업자 세제 혜택 축소와 임대시장 안정 간의 충돌 이슈가 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "임대인협회 “등록임대 세제특례 폐지 부당…헌법소원 추진” [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10956873"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "3기 신도시 인근 일산, ‘일자리 없는 공급’ 우려",
+      "summary": "창릉·대곡 등 인근에 약 5만 가구 신규 공급이 대기 중인 가운데, 일산은 양질의 일자리와 산업 인프라 부족으로 ‘침대도시’ 심화 우려가 커지고 있다. 수도권 대규모 공급 정책이 자족기능 없는 베드타운을 반복하는 것 아니냐는 비판이 이어지는 상황이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "창릉·대곡에 5만가구 대기…'일자리 없는 공급'에 갇힌 일산",
+          "url": "https://www.hankyung.com/article/2026120126301"
+        }
+      ]
+    }
+  ]
+}
