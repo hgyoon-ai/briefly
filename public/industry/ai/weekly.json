@@ -1,60 +1,36 @@
 {
   "range": {
-    "from": "2026-11-27",
-    "to": "2026-12-03"
+    "from": "2026-11-28",
+    "to": "2026-12-04"
   },
   "kpis": {
-    "collected": 9,
-    "deduped": 9,
+    "collected": 14,
+    "deduped": 14,
     "uniqueTopics": 9
   },
   "topTopics": [
     {
-      "name": "Models",
-      "count": 6
+      "name": "Tooling",
+      "count": 10
     },
     {
       "name": "Research",
+      "count": 8
+    },
+    {
+      "name": "Models",
+      "count": 7
+    },
+    {
+      "name": "Product",
       "count": 6
-    },
-    {
-      "name": "Tooling",
-      "count": 5
-    },
-    {
-      "name": "Safety",
-      "count": 4
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Research",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Safety",
-      "count": 0
-    },
-    {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Models",
+      "topic": "Tooling",
       "count": 0
     },
     {
@@ -66,19 +42,19 @@
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Tooling",
+      "topic": "Models",
       "count": 0
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Safety",
+      "topic": "Product",
       "count": 0
     },
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Models",
+      "topic": "Tooling",
       "count": 0
     },
     {
@@ -90,19 +66,19 @@
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Tooling",
+      "topic": "Models",
       "count": 0
     },
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Safety",
+      "topic": "Product",
       "count": 0
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Models",
+      "topic": "Tooling",
       "count": 1
     },
     {
@@ -114,14 +90,26 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Tooling",
+      "topic": "Models",
       "count": 1
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Safety",
-      "count": 0
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Research",
+      "count": 1
     },
     {
       "date": "2026-12-01",
@@ -132,20 +120,20 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Research",
+      "topic": "Product",
       "count": 1
     },
     {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
       "topic": "Tooling",
       "count": 1
     },
     {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Safety",
-      "count": 2
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Research",
+      "count": 1
     },
     {
       "date": "2026-12-02",
@@ -156,20 +144,20 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Research",
-      "count": 1
+      "topic": "Product",
+      "count": 0
     },
     {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
       "topic": "Tooling",
-      "count": 1
+      "count": 4
     },
     {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Safety",
-      "count": 1
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
+      "count": 4
     },
     {
       "date": "2026-12-03",
@@ -180,95 +168,102 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Research",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
       "count": 3
     },
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Tooling",
-      "count": 2
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
+      "count": 1
     },
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Safety",
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
       "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 3
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ai-1",
       "status": "NEW",
-      "title": "강화학습 기반 시각 웹 에이전트 고도화",
-      "summary": "MolmoWeb 2는 강화학습을 도입해 웹 탐색·조작·추론 능력을 크게 개선한 시각적 웹 에이전트 업데이트로, 복잡한 온라인 작업을 더 안정적으로 자동 수행할 수 있는 기반을 마련했다.",
+      "title": "GPU 커널 프로그래밍 패러다임 전환: NVIDIA CUDA Tile의 타일·SIMT 혼합 모델",
+      "summary": "NVIDIA CUDA Tile은 스레드 대신 타일 단위로 데이터를 적재·연산·저장하는 방식을 지원하면서, 기존 SIMT 라이브러리 호출과 하나의 커널 안에서 결합할 수 있게 한다. 이를 통해 고성능 커널을 더 직관적으로 작성하고, 기존 CUDA 생태계와의 호환성을 유지하면서도 새로운 타일 기반 최적화를 적용할 수 있는 혼합형 GPU 프로그래밍 모델이 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-          "url": "https://huggingface.co/blog/allenai/molmoweb2"
+          "source": "NVIDIA Developer Blog",
+          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
         }
       ]
     },
     {
-      "id": 2,
+      "id": "ai-2",
       "status": "NEW",
-      "title": "Groq 3 LPX로 양자 워크로드 및 에이전트 보안 저지연화",
-      "summary": "NVIDIA Groq 3 LPX의 LPU 아키텍처는 양자 오류 수정 디코딩과 에이전트 의사결정 모델에 저지연 추론을 제공해, 양자 제어 루프와 보안 검사·대응을 거의 실시간 수준으로 가속하는 인프라 방향을 제시한다.",
-      "articleCount": 2,
+      "title": "3D 이해와 언어 그라운딩을 통합한 오픈 비전-언어 모델 Molmo 3",
+      "summary": "Molmo 3는 3D 장면 이해와 언어-3D 그라운딩 기능을 비전-언어 모델에 통합한 오픈소스 모델로, 장면 구조 파악, 객체 위치·관계 이해 등 공간적 추론을 LLM과 결합한다. 연구자와 개발자는 공개된 모델과 코드 기반 위에서 3D 멀티모달 작업을 확장·커스터마이징할 수 있어, 로보틱스·AR/VR·디지털 트윈 등 응용 분야 확대가 기대된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "NEW",
+      "title": "기업 워크플로우 보안을 위한 Intuit–OpenAI 공동 개발 시스템 NightFalcon",
+      "summary": "Intuit와 OpenAI가 공동 개발한 NightFalcon은 Intuit의 비즈니스 도메인 지식과 OpenAI의 사이버 보안 역량을 결합해 복잡한 기업 워크플로우를 보호하는 AI 기반 보안 계층을 제공한다. 금융·회계 등 민감 데이터가 포함된 프로세스를 맥락 인지형 위협 탐지와 정책 기반 제어로 방어하려는, 엔터프라이즈 수준 AI 보안 통합 움직임의 일환이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "status": "ONGOING",
+      "title": "AI 정렬 평가 프레임워크 고도화: 정적 평가·모니터링·적대적 감사 결합",
+      "summary": "정렬(Alignment) 측정을 위해 정적 벤치마크 평가, 학습·배포 중 실시간 모니터링, 적대적 감사가 상호 보완적으로 사용되는 프레임워크가 정착되고 있다. OpenAI는 각 방식이 포착하는 리스크 유형과 한계를 명시하며, 단일 점수 의존을 지양하고 운영 단계 전반에서 안전성과 거버넌스를 관리하는 지속적 정렬 관리 체계를 강조하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "NEW",
+      "title": "NVIDIA Groq 3 LPX로 구현하는 저지연 양자 오류 정정 디코딩",
+      "summary": "NVIDIA Groq 3 LPX의 언어 처리 유닛(LPU)을 활용해 양자 오류 수정 디코딩을 거의 실시간 수준의 지연으로 수행하는 접근이 제시되었다. 특화된 LPU 아키텍처를 통해 양자 제어 루프의 레이턴시를 줄이고 오류 정정 성능을 개선함으로써, AI 가속기가 양자 컴퓨팅 인프라의 핵심 보조 연산 장치로 자리 잡는 흐름이 가속되고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
           "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
-        },
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "status": "NEW",
-      "title": "다국어 벤치마크 확장으로 드러난 언어별 성능 편차",
-      "summary": "EVA-Bench의 다국어 확장은 영어 기준 점수만으로는 모델의 실제 글로벌 성능을 판단하기 어렵다는 점을 보여주며, 언어 다양성을 반영한 평가 체계의 필요성을 부각한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Hugging Face Blog",
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "과학 논문을 구조화 데이터로 전환하는 AI 기반 큐레이션",
-      "summary": "Google Antigravity는 논문을 검증된 데이터셋과 원고로 자동 변환하고 인용을 점검해, 연구 재현성과 신뢰도 향상을 목표로 하는 AI 기반 과학 데이터 큐레이션 워크플로를 제안한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Google DeepMind Blog",
-          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "AI 언러닝의 한계와 ‘숨겨진 정보’ 리스크 재조명",
-      "summary": "마이크로소프트 연구는 모델이 정보를 ‘잊었다’고 보이더라도 프롬프트나 질문 방식을 바꾸면 해당 정보가 다시 노출될 수 있음을 보여주며, 언러닝 평가와 안전성 보장 방식의 재설계를 촉구한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Microsoft Research Blog",
-          "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-          "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
         }
       ]
     }

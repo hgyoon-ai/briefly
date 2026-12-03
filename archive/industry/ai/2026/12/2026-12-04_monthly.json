@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-05",
+    "to": "2026-12-04"
+  },
+  "kpis": {
+    "collected": 71,
+    "deduped": 71,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Tooling": 27,
+      "Product": 19,
+      "Research": 19,
+      "Models": 18,
+      "Infra": 17,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/05-11/11)",
+      "topicCounts": {
+        "Tooling": 9,
+        "Product": 6,
+        "Research": 6,
+        "Models": 8,
+        "Infra": 9
+      }
+    },
+    {
+      "week": "Week 2 (11/12-11/18)",
+      "topicCounts": {
+        "Tooling": 16,
+        "Product": 17,
+        "Research": 12,
+        "Models": 9,
+        "Infra": 8
+      }
+    },
+    {
+      "week": "Week 3 (11/19-11/25)",
+      "topicCounts": {
+        "Tooling": 8,
+        "Product": 2,
+        "Research": 5,
+        "Models": 5,
+        "Infra": 5
+      }
+    },
+    {
+      "week": "Week 4 (11/26-12/02)",
+      "topicCounts": {
+        "Tooling": 5,
+        "Product": 3,
+        "Research": 3,
+        "Models": 5,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/03-12/04)",
+      "topicCounts": {
+        "Tooling": 5,
+        "Product": 4,
+        "Research": 2,
+        "Models": 1,
+        "Infra": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "CUDA Tile로 타일 기반·SIMT 혼합 GPU 커널 프로그래밍 부상",
+      "summary": "NVIDIA CUDA Tile이 하나의 커널 안에서 타일 기반 코드와 기존 SIMT 라이브러리 호출을 결합할 수 있게 해, 고성능 AI·HPC 워크로드에서 메모리 접근 최적화와 개발 효율을 동시에 노리는 새로운 GPU 프로그래밍 모델을 제시한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "Molmo 3로 3D 장면 이해까지 확장되는 오픈 비전-언어 모델",
+      "summary": "Hugging Face와 Allen AI의 Molmo 3가 3D 장면 이해와 언어-3D 그라운딩을 지원하는 오픈소스 비전-언어 모델을 공개해, 로보틱스·AR/VR·3D 컨텐츠 생성 등에서 연구자와 개발자가 직접 3D 멀티모달 기능을 실험·확장할 수 있는 기반을 제공한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "Intuit–OpenAI, NightFalcon으로 기업용 워크플로 보안 강화",
+      "summary": "Intuit와 OpenAI가 공동 개발한 NightFalcon은 Intuit의 비즈니스 도메인 지식과 OpenAI의 사이버 보안 역량을 결합해, 복잡한 기업 워크플로 전반에서 위협 탐지·완화와 정책 준수를 자동화하는 AI 보안 계층을 제공한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "정렬(Alignment) 측정 프레임워크 고도화",
+      "summary": "OpenAI는 정적 벤치마크 평가, 학습·배포 중 모니터링, 적대적 감사라는 3축으로 정렬을 측정하는 방식을 정리하며, 각 방법이 포착하는 위험 유형과 한계를 명시해 향후 안전·정렬 연구의 평가 지표를 고도화하는 방향을 제시한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "NVIDIA Groq 3 LPX로 저지연 양자 오류 정정 AI 워크로드 가속",
+      "summary": "NVIDIA Groq 3 LPX의 LPU(Language Processing Unit) 아키텍처가 양자 오류 수정 디코딩에 적용되어, 거의 실시간에 가까운 디코딩과 제어 루프 지연 감소를 통해 양자 컴퓨팅 시스템의 오류 정정 성능을 크게 끌어올리는 AI 기반 가속 방식을 제안한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+        }
+      ]
+    }
+  ]
+}

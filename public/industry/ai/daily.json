@@ -1,130 +1,130 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "highlights": {
     "bullets": [
-      "핵심: 논문을 구조화된 데이터와 검증된 원고로 변환해 인용 검증과 데이터 큐레이션을 지원하는 기능이 발표되었습니다.",
-      "핵심: 시각적 웹 에이전트에 강화학습을 도입해 웹 탐색과 조작 및 자동화 품질을 개선하는 업데이트가 공개되었습니다.",
-      "트렌드: 도구와 인프라를 중심으로 모델 성능, 신뢰성 및 자동화를 개선하려는 움직임이 공통적으로 관찰됩니다."
+      "핵심: 정렬 측정은 정적 평가·학습·배포 중 모니터링·적대적 감사를 통해 모델 동작을 검증합니다.",
+      "핵심: 새 CUDA Tile 기능은 타일 단위 코드와 기존 SIMT 라이브러리 호출을 하나의 커널에서 결합합니다.",
+      "트렌드: 도구와 인프라를 통한 모델·스택 검증과 통합 기능 강화가 공통으로 나타납니다."
     ],
     "topTopics": [
-      "Research",
       "Tooling",
-      "Data",
-      "Infra"
+      "Product",
+      "Safety",
+      "Research"
     ],
     "stats": {
-      "collected": 10,
-      "deduped": 10
+      "collected": 8,
+      "deduped": 8
     }
   },
   "cards": [
     {
       "id": "ai_0001",
       "tab": "ai",
-      "publishedAt": "2026-12-02T01:58:29+09:00",
-      "source": "Google DeepMind Blog",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "publishedAt": "2026-12-03T21:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "How we measure alignment",
       "summary": [
-        "Google Antigravity가 논문을 데이터셋과 검증된 원고로 변환하는 Scientific Literature 맞춤형 기능을 발표했습니다.",
-        "인용 검증과 정교한 데이터 큐레이션으로 연구 재현성과 신뢰도를 높이는 것을 목표로 합니다.",
-        "학계와 데이터 중심 연구 워크플로우에 즉각적인 영향과 활용 가능성을 제시합니다."
+        "정렬 측정은 정적 평가, 학습·배포 중 모니터링, 적대적 감사를 통해 수행됩니다.",
+        "각 접근법이 드러내는 정보와 한계를 명확히 설명합니다.",
+        "단일 방법으로는 불충분하므로 다중 기법을 조합한 체계적 측정이 필요합니다."
       ],
-      "whyItMatters": "논문을 구조화된 데이터와 검증된 원고로 바꿔 연구 투명성과 인용 신뢰도를 크게 개선할 수 있기 때문입니다.",
+      "whyItMatters": "정렬 측정은 모델의 실제 동작과 위험을 검증해 안전성과 신뢰성을 확보하는 핵심 수단이기 때문입니다.",
       "topics": [
-        "Data",
+        "Safety",
+        "Training",
         "Research",
         "Tooling"
       ],
-      "status": "NEW",
-      "hash": "8865f1872d6a4d13141ec0cb97efa7b4be95d444341065854baa92eeaacefc91",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      "status": "ONGOING",
+      "hash": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "url": "https://openai.com/index/how-we-measure-alignment"
     },
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-03T00:59:23+09:00",
-      "source": "Hugging Face Blog",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "publishedAt": "2026-12-04T03:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
       "summary": [
-        "MolmoWeb 2는 시각적 웹 에이전트의 성능과 상호작용 능력을 강화하기 위한 메이저 업데이트입니다.",
-        "강화학습(RL)을 도입해 웹 상 탐색·조작·추론 품질을 개선하고 자동화된 작업 수행을 고도화했습니다.",
-        "오픈소스 및 Hugging Face 생태계와의 통합으로 연구·개발 적용과 확산이 쉬워졌습니다."
+        "NVIDIA CUDA Tile은 스레드가 아닌 타일 단위로 GPU 커널을 작성해 데이터를 블록(타일) 단위로 적재·연산·저장할 수 있게 한다.",
+        "새 기능은 타일 코드와 기존 SIMT 라이브러리 호출을 하나의 커널 안에서 결합해 혼합형 프로그래밍 모델을 지원한다.",
+        "이를 통해 메모리 접근 효율과 코드 구조를 개선하면서도 기존 SIMT 기반 코드 자산을 재사용할 수 있다."
       ],
-      "whyItMatters": "강화학습 기반의 공개 시각적 웹 에이전트는 웹 자동화와 멀티모달 상호작용 연구 및 실용적 응용을 크게 가속화하기 때문입니다.",
+      "whyItMatters": "기존 SIMT 패러다임에 타일 중심 추상화를 결합해 성능 최적화와 코드 재사용성을 동시에 높여 GPU 커널 개발 생산성과 품질에 직접적인 영향을 주는 업데이트다.",
       "topics": [
-        "Models",
-        "Training",
         "Tooling",
-        "Research",
-        "Safety"
+        "Inference",
+        "Infra",
+        "Product"
       ],
       "status": "NEW",
-      "hash": "b63be8ae138dbd99f726b2adb8ca8c2a01966b090888b4fb02fe5f3afb6aca2d",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2"
+      "hash": "e84f351ba8565a47df8f740389b7742087a7aaf22cc6f7fbda298e3986df1d81",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
     },
     {
       "id": "ai_0003",
       "tab": "ai",
-      "publishedAt": "2026-12-03T00:10:00+09:00",
+      "publishedAt": "2026-12-04T02:56:44+09:00",
       "source": "NVIDIA Developer Blog",
-      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
       "summary": [
-        "NVIDIA Groq 3 LPX의 언어 처리 유닛(LPU)은 저지연 AI 추론을 위해 설계되어 양자 오류 수정 디코딩에 적용됩니다.",
-        "LPUs를 통해 실시간에 가까운 디코딩이 가능해져 양자 제어 루프의 지연을 줄이고 오류 정정 성능을 개선할 수 있습니다.",
-        "이 접근법은 양자 컴퓨팅의 확장성과 운영성 향상을 위한 하드웨어·소프트웨어 통합 가능성을 시사합니다."
+        "NVIDIA Mokka로 GPU 하드웨어 없이 GPU 스택을 테스트할 수 있다.",
+        "그 결과를 NVIDIA DSX Air 시뮬레이션에서 전체 스택으로 실행해 AI 팩토리 통합을 검증한다.",
+        "하드웨어 도착 전 소프트웨어 검증으로 통합 지연과 운영 리스크를 줄여 배포를 가속한다."
       ],
-      "whyItMatters": "양자 오류 수정은 실시간 디코딩이 필수라서, 저지연 하드웨어 기반 추론이 양자 시스템의 성능과 확장성에 직접적인 영향을 미치기 때문입니다.",
+      "whyItMatters": "하드웨어 이전에 소프트웨어·인프라를 미리 검증해 출시 지연을 줄이고 운영 리스크를 낮추기 때문에 중요하다.",
       "topics": [
-        "Inference",
+        "Tooling",
         "Infra",
-        "Research"
+        "Product"
       ],
-      "status": "NEW",
-      "hash": "ffaaca4a6f99baea379341723dfbf271204eb85a5f00a092af5f05af425f0cdc",
-      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+      "status": "ONGOING",
+      "hash": "349cf226a76ba486722054417fd45a46718bf2e180815854e052d7643a6b9683",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
     },
     {
       "id": "ai_0004",
       "tab": "ai",
-      "publishedAt": "2026-12-03T00:06:47+09:00",
+      "publishedAt": "2026-12-04T00:55:32+09:00",
       "source": "Hugging Face Blog",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": [
-        "EVA-Bench가 영어 중심 평가를 넘어 다국어 평가로 확장되었다.",
-        "언어별 성능 편차가 커 영어 점수만으로는 모델 성능을 제대로 판단할 수 없음을 보여준다.",
-        "새로운 데이터셋과 지표로 저자원 언어, 토크나이제이션·적응 문제 등 다국어 취약성을 분석한다."
+        "Molmo 3는 3D 장면 이해와 언어-3D 그라운딩을 비전-언어 모델에 통합했습니다.",
+        "오픈 소스로 공개되어 연구자와 개발자가 3D 멀티모달 기능을 직접 사용·확장할 수 있습니다.",
+        "로봇공학, AR/VR, 3D 검색 등 실세계 애플리케이션에 바로 적용될 가능성이 큽니다."
       ],
-      "whyItMatters": "다국어 평가 결과가 모델 선택·배포와 연구 우선순위에 직접적인 영향을 미치기 때문이다.",
+      "whyItMatters": "3D 그라운딩은 멀티모달 모델의 현실 세계 이해도를 크게 높여 실용적 응용과 연구 확장을 촉진합니다.",
       "topics": [
-        "Research",
-        "Tooling",
         "Models",
-        "Data"
+        "Research",
+        "Product",
+        "Tooling"
       ],
       "status": "NEW",
-      "hash": "8d911eb36001a8ea18e116eab202ccc80e9e16c00bb42904388bfb67c822038a",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      "hash": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
       "id": "ai_0005",
       "tab": "ai",
-      "publishedAt": "2026-12-02T04:58:05+09:00",
-      "source": "NVIDIA Developer Blog",
-      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "publishedAt": "2026-12-03T23:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "summary": [
-        "NVIDIA가 Groq 3 LPX 하드웨어로 에이전트의 의사결정 모델 지연(latency)을 크게 낮추는 방법을 제시했다.",
-        "저지연 인퍼런스로 에이전트 보안 검사와 대응 시간을 단축해 실시간 보안성 향상을 목표로 한다.",
-        "해당 접근법은 인프라 최적화와 모델 배포를 결합해 대규모 에이전트 서비스에 적용 가능하다."
+        "Intuit와 OpenAI가 NightFalcon을 공동 개발했습니다.",
+        "NightFalcon은 Intuit의 비즈니스 컨텍스트와 OpenAI의 사이버 역량을 결합합니다.",
+        "조사 자동화와 수정 안내로 복잡한 워크플로의 보안을 강화합니다."
       ],
-      "whyItMatters": "실시간 의사결정 지연 감소가 에이전트 기반 시스템의 보안성과 사용자 경험에 직접적인 영향을 주기 때문에 중요하다.",
+      "whyItMatters": "복잡한 비즈니스 워크플로에서 보안 사고 대응을 자동화해 효율성과 정확도를 높이기 때문입니다.",
       "topics": [
-        "Inference",
-        "Infra",
+        "Product",
+        "Tooling",
         "Safety"
       ],
       "status": "NEW",
-      "hash": "b71a10c214a5a104248e360e9b2e40863ac573dc08af6eb3c592b1d93c16561f",
-      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
+      "hash": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
+      "url": "https://openai.com/business/customer-stories/intuit"
     }
   ]
 }

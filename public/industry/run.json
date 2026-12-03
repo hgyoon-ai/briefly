@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-03T01:54:02.837062+09:00",
-  "ts": "2026-12-03T01:54:02.837062+09:00",
+  "id": "2026-12-04T06:02:14.501150+09:00",
+  "ts": "2026-12-04T06:02:14.501150+09:00",
   "timezone": "Asia/Seoul",
   "selectedTabs": [
     "ai",
@@ -10,21 +10,21 @@
     "realestate"
   ],
   "pipeline": {
-    "rawTotal": 203,
+    "rawTotal": 201,
     "rawClamped": 150,
     "rawByTabBeforeClamp": {
       "ai": 100,
       "finance": 30,
       "semiconductor": 45,
       "ev": 15,
-      "realestate": 13
+      "realestate": 11
     },
     "rawByTabAfterClamp": {
       "ai": 70,
       "finance": 15,
-      "semiconductor": 37,
+      "semiconductor": 39,
       "ev": 15,
-      "realestate": 13
+      "realestate": 11
     },
     "deduped": 150,
     "dedupedSelected": 150,
@@ -32,7 +32,7 @@
   },
   "sources": {
     "rss": {
-      "total": 173,
+      "total": 171,
       "bySource": {
         "OpenAI Blog": 15,
         "Google DeepMind Blog": 15,
@@ -46,9 +46,8 @@
         "Electrek": 15,
         "매일경제(증권)": 15,
         "벤처스퀘어": 15,
-        "한국경제(부동산)": 3,
-        "매일경제(부동산)": 7,
-        "헤럴드경제(부동산)": 3
+        "매일경제(부동산)": 4,
+        "헤럴드경제(부동산)": 7
       }
     },
     "hf": {
@@ -67,15 +66,15 @@
   "tabs": {
     "ai": {
       "daily": {
-        "raw": 10,
+        "raw": 8,
         "cards": 5
       },
       "weekly": {
-        "items": 9,
+        "items": 14,
         "issues": 5
       },
       "monthly": {
-        "items": 66,
+        "items": 71,
         "issues": 5
       }
     },
@@ -85,53 +84,53 @@
         "cards": 2
       },
       "weekly": {
-        "items": 12,
+        "items": 11,
         "issues": 5
       },
       "monthly": {
-        "items": 48,
+        "items": 50,
         "issues": 5
       }
     },
     "semiconductor": {
       "daily": {
-        "raw": 10,
-        "cards": 2
+        "raw": 7,
+        "cards": 4
       },
       "weekly": {
-        "items": 8,
+        "items": 10,
         "issues": 5
       },
       "monthly": {
-        "items": 49,
+        "items": 53,
         "issues": 5
       }
     },
     "ev": {
       "daily": {
-        "raw": 11,
+        "raw": 12,
         "cards": 2
       },
       "weekly": {
-        "items": 12,
+        "items": 10,
         "issues": 5
       },
       "monthly": {
-        "items": 48,
+        "items": 50,
         "issues": 5
       }
     },
     "realestate": {
       "daily": {
-        "raw": 13,
-        "cards": 5
+        "raw": 11,
+        "cards": 4
       },
       "weekly": {
-        "items": 26,
+        "items": 22,
         "issues": 5
       },
       "monthly": {
-        "items": 107,
+        "items": 111,
         "issues": 5
       }
     }

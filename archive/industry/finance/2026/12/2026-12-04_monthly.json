@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-05",
+    "to": "2026-12-04"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 38,
+      "Policy": 25,
+      "Compliance": 13,
+      "Security": 13,
+      "Regulation": 10,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/05-11/11)",
+      "topicCounts": {
+        "MarketInfra": 6,
+        "Policy": 3,
+        "Compliance": 3,
+        "Security": 4,
+        "Regulation": 1
+      }
+    },
+    {
+      "week": "Week 2 (11/12-11/18)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 7,
+        "Compliance": 2,
+        "Security": 3,
+        "Regulation": 3
+      }
+    },
+    {
+      "week": "Week 3 (11/19-11/25)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 8,
+        "Compliance": 4,
+        "Security": 3,
+        "Regulation": 4
+      }
+    },
+    {
+      "week": "Week 4 (11/26-12/02)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 6,
+        "Compliance": 2,
+        "Security": 2,
+        "Regulation": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/03-12/04)",
+      "topicCounts": {
+        "MarketInfra": 2,
+        "Policy": 2,
+        "Compliance": 0,
+        "Security": 0,
+        "Regulation": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "워런 버핏 별세와 투자철학 재조명",
+      "summary": "‘버핏100’ 시리즈와 별세 관련 보도를 통해 워런 버핏의 초기 저가주 중심 투자에서 장기 가치투자로 확장된 철학, 그리고 장기·가치·복리·집중·원칙 중심 의사결정 등 5대 원칙이 다시 정리·공유되며 글로벌·국내 투자문화 전반에 재조명 흐름이 진행되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "버핏도 처음엔 ‘싼 주식’만 찾았다 … 우리가 몰랐던 ‘투자의 전설’ [버핏100]",
+          "url": "https://www.mk.co.kr/news/stock/12225343"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "투자의 전설 역사 속으로…버핏이 남긴 5가지 투자철학 [이슈 플러스]",
+          "url": "https://www.mk.co.kr/news/stock/12225659"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "고금리 지속 전망 속 기업 재무·투자 전략 방어적 전환",
+      "summary": "내년에도 고금리가 최대 리스크로 지목되면서 국내 대기업들이 설비·투자 확대보다는 유동성 확보, 차입 구조 개선, 비용 절감 등 방어적 재무전략으로 선회하고 있어 주주환원·M&A·CAPEX 계획 전반에 보수적 기조가 강해지는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "M&A 미공개정보·내부자거래 등 자본시장 불공정거래 단속 강화",
+      "summary": "코스닥 상장사와 PEF 임원이 결탁해 M&A 미공개 정보를 활용, 200억 원대 부당이득을 취한 사건이 적발되면서 자본시장 내 내부정보 이용·특정경제범죄에 대한 수사와 제재가 강화되고 있고, 기관·전문가 집단의 이해상충·컴플라이언스 리스크가 재부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "디지털자산기본법 공개로 가상자산 규율 체계화 본격화",
+      "summary": "디지털자산기본법 제정안이 공개되며 거래소 인가·영업행위 규제, 상장 및 공시 의무, 투자자 보호와 소비자 피해구제 체계 등 가상자산 시장 전반의 법적 틀이 구체화 단계에 들어가 국내 코인·거래소의 생존과 사업모델 재편이 불가피해지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "코인법 드디어 나왔다…내 거래소·내 코인 괜찮을까?",
+          "url": "https://www.mk.co.kr/news/stock/12217777"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "한국거래소 상장공시시스템 해킹으로 인프라 보안 취약성 부각",
+      "summary": "한국거래소 상장공시시스템에 악성코드가 심어져 138명 규모 개인정보 유출 사고가 발생하면서 핵심 금융 인프라의 사이버 보안·개인정보 보호 체계와 백업·모니터링 시스템 강화 필요성이 부각되고, 규제당국의 보안 점검·제도 개선 압박도 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+          "url": "https://www.mk.co.kr/news/stock/12221342"
+        }
+      ]
+    }
+  ]
+}

@@ -1,79 +1,55 @@
 {
   "range": {
-    "from": "2026-11-27",
-    "to": "2026-12-03"
+    "from": "2026-11-28",
+    "to": "2026-12-04"
   },
   "kpis": {
-    "collected": 12,
-    "deduped": 12,
-    "uniqueTopics": 6
+    "collected": 10,
+    "deduped": 10,
+    "uniqueTopics": 5
   },
   "topTopics": [
     {
       "name": "Investment",
-      "count": 10
+      "count": 8
     },
     {
       "name": "Competition",
-      "count": 9
+      "count": 7
     },
     {
       "name": "Roadmap",
-      "count": 9
+      "count": 7
     },
     {
-      "name": "Demand",
-      "count": 8
+      "name": "Policy",
+      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Investment",
-      "count": 2
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Competition",
-      "count": 3
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Roadmap",
-      "count": 2
-    },
-    {
-      "date": "2026-11-27",
-      "dayOfWeek": "Fri",
-      "topic": "Demand",
-      "count": 2
-    },
-    {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "Investment",
-      "count": 2
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Competition",
-      "count": 2
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Roadmap",
-      "count": 2
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Demand",
       "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 0
     },
     {
       "date": "2026-11-29",
@@ -96,7 +72,7 @@
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Demand",
+      "topic": "Policy",
       "count": 1
     },
     {
@@ -120,7 +96,7 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Demand",
+      "topic": "Policy",
       "count": 2
     },
     {
@@ -144,7 +120,7 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Demand",
+      "topic": "Policy",
       "count": 1
     },
     {
@@ -168,7 +144,7 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Demand",
+      "topic": "Policy",
       "count": 1
     },
     {
@@ -192,16 +168,40 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Demand",
+      "topic": "Policy",
       "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Policy",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
       "status": "SHIFTING",
-      "title": "EU에서 BEV가 가솔린차 연간 판매를 첫 역전: 수요 구조 전환 가속",
-      "summary": "지난 12개월 기준으로 EU에서 배터리 전기차(BEV)가 처음으로 가솔린 차량보다 많이 팔리며, 월간·분기별 추세가 연간 기준 구조적 전환으로 굳어지고 있다. 이는 환경 규제 강화, 인센티브, 차급·차종 다양화가 맞물리며 EV가 닛치에서 메인스트림으로 이동하고 있음을 보여준다.",
+      "title": "EU, 12개월 기준으로 사상 처음 전기차가 가솔린차 판매 추월",
+      "summary": "EU에서 배터리 전기차(BEV)가 12개월 누적 판매량 기준으로 처음 가솔린 차량을 앞서며 EV 전환이 구조적 국면에 진입했다. 월별 BEV 점유율이 꾸준히 상승해왔다는 점에서 일시적 스파이크가 아닌 추세로 평가되며, 향후 충전 인프라 투자·보조금 구조·내연기관 규제 일정 등에 대한 정책 재조정 압력이 커질 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -214,8 +214,8 @@
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "글로벌 완성차 빅6가 베팅한 전고체 배터리: 차세대 EV 플랫폼 경쟁 본격화",
-      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 하는 전고체 EV 배터리 플랫폼을 앞세워 전 세계 10대 완성차 업체 중 6곳과 개발·공급 협약을 맺었다. 주요 OEM들이 특정 전고체 기술에 대규모로 줄서며, 2030년 전후 차세대 EV 플랫폼과 고성능·장거리 모델 라인업에서 기술 우위를 선점하려는 경쟁이 본격화되고 있다.",
+      "title": "글로벌 완성차, 전고체 배터리 상용화 경쟁에 본격 베팅",
+      "summary": "미국 전고체 배터리 스타트업 Factorial Energy가 세계 상위 10대 완성차 업체 중 6곳과 제휴를 맺으며 차세대 EV 배터리 경쟁의 핵심 축으로 부상했다. 이 회사는 최대 450 Wh/kg 에너지 밀도를 목표로 하며, 양산 시 주행거리·안전성·팩 사이즈에서 큰 도약이 예상된다. 주요 OEM들이 동시에 베팅했다는 점에서 2030년 전후 전고체 양산 로드맵이 현실화될 가능성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -227,23 +227,23 @@
     },
     {
       "id": "ev-3",
-      "status": "NEW",
-      "title": "니산, 보디온프레임 4×4 PHEV로 오프로더 시장 재진입 모색",
-      "summary": "중국 정부 자료 유출로 니산의 보디온프레임 4×4 PHEV가 포착되며, 사실상 차세대 엑스테라 PHEV로 추정되는 전략이 드러났다. 고유가와 로그 PHEV의 성과를 바탕으로 니산은 전동화 포트폴리오를 SUV·오프로더 세그먼트까지 확장해 북미와 신흥시장 수요를 동시에 겨냥하려는 것으로 해석된다.",
+      "status": "ONGOING",
+      "title": "미국, 재생에너지·저장 설비 확대로 EV 전력 기반 급속 강화",
+      "summary": "미 EIA에 따르면 2026년 신규 설비용량에서 재생에너지와 에너지 저장이 화석연료·원전의 약 20배를 차지했다. 1~9월 재생에너지 발전량도 전년 동기 대비 11% 증가해, 향후 EV 보급 확대에 따른 전력 수요를 저탄소 전원으로 흡수할 기반이 빠르게 강화되고 있다. 전기요금 구조·수요반응·V2G 등 EV-그리드 연계 정책 논의가 더 중요해지는 국면이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
-          "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+          "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/"
         }
       ]
     },
     {
       "id": "ev-4",
       "status": "NEW",
-      "title": "미 민주당 ‘블루 웨이브’ 이후 EV 정책 어젠다 재편 조짐",
-      "summary": "미 연방 의회에서 민주당이 다수당이 되면서 세액공제, 충전 인프라, 상용·저소득층 대상 EV 보급 확대 등 정책 기대감이 커지고 있다. 2,500명 이상을 대상으로 한 설문에서 독자들은 소비자 인센티브 안정화, 충전망 투자, 제조 인센티브를 핵심 우선순위로 꼽으며 향후 1~2년간 미국 EV 수요와 투자 흐름의 재편을 예고했다.",
+      "title": "민주당 ‘블루 웨이브’ 이후, 미국 EV 정책 우선순위 재편 기대",
+      "summary": "미 연방 의회 다수당이 된 민주당을 바라보는 EV 커뮤니티에서 보조금·충전 인프라·국산 배터리 지원 등 정책 강화를 요구하는 목소리가 커지고 있다. Electrek 설문(응답자 2,500명+)에서는 세액공제 구조 개선, 중고 EV 지원, 상업용·플릿 전환 가속 등 다양한 우선과제가 제기되었다. 향후 1~2년간 미국 EV 수요와 제조 투자 흐름을 좌우할 중요한 정책 분기점이 될 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -255,15 +255,15 @@
     },
     {
       "id": "ev-5",
-      "status": "ONGOING",
-      "title": "테슬라 AI5 칩·TSMC 3nm 수급 제약: 차량용·로봇용 AI 전략에 영향",
-      "summary": "테슬라가 차세대 AI5 칩을 우선 차량이 아닌 Optimus 로봇에 투입하려는 배경에는 TSMC 3nm 생산능력이 구글·마이크로소프트 등 데이터센터 고객에 우선 배정되는 공급 제약이 자리하고 있는 것으로 보인다. 이는 FSD·차량용 인퍼런스 칩 로드맵과 로봇·로보택시 전략의 우선순위 조정, 그리고 반도체 공급망 리스크 관리가 EV 기업 경쟁력의 핵심 변수로 부상했음을 시사한다.",
+      "status": "NEW",
+      "title": "니산, 보디온프레임 4×4 PHEV로 전동화 오프로더 시장 공략",
+      "summary": "중국 정부 자료 유출로 니산의 보디온프레임 4×4 PHEV 개발이 포착되며, 차세대 엑스테라 PHEV로 이어질 가능성이 부각됐다. 고유가 환경과 로그 PHEV 성공을 바탕으로 니산은 하이브리드·플러그인 중심의 전동화 전략을 확장하는 모습이다. 이는 순수 EV뿐 아니라 장거리·오프로드 세그먼트에서 PHEV가 과도기 솔루션으로 자리 잡는 흐름을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
-          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+          "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+          "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
         }
       ]
     }

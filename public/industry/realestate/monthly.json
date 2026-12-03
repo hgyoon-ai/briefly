@@ -1,11 +1,11 @@
 {
   "range": {
-    "from": "2026-11-04",
-    "to": "2026-12-03"
+    "from": "2026-11-05",
+    "to": "2026-12-04"
   },
   "kpis": {
-    "collected": 107,
-    "deduped": 107,
+    "collected": 111,
+    "deduped": 111,
     "uniqueTopics": 10,
     "marketShare": {
       "Market": 30,
@@ -18,7 +18,7 @@
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/04-11/10)",
+      "week": "Week 1 (11/05-11/11)",
       "topicCounts": {
         "Market": 16,
         "Supply": 12,
@@ -28,94 +28,94 @@
       }
     },
     {
-      "week": "Week 2 (11/11-11/17)",
+      "week": "Week 2 (11/12-11/18)",
+      "topicCounts": {
+        "Market": 17,
+        "Supply": 13,
+        "Policy": 11,
+        "Construction": 9,
+        "Regulation": 10
+      }
+    },
+    {
+      "week": "Week 3 (11/19-11/25)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 15,
+        "Policy": 6,
+        "Construction": 10,
+        "Regulation": 10
+      }
+    },
+    {
+      "week": "Week 4 (11/26-12/02)",
       "topicCounts": {
         "Market": 20,
-        "Supply": 15,
-        "Policy": 12,
-        "Construction": 10,
-        "Regulation": 8
-      }
-    },
-    {
-      "week": "Week 3 (11/18-11/24)",
-      "topicCounts": {
-        "Market": 16,
-        "Supply": 16,
-        "Policy": 6,
-        "Construction": 12,
-        "Regulation": 12
-      }
-    },
-    {
-      "week": "Week 4 (11/25-12/01)",
-      "topicCounts": {
-        "Market": 18,
-        "Supply": 11,
+        "Supply": 12,
         "Policy": 10,
-        "Construction": 9,
-        "Regulation": 5
+        "Construction": 8,
+        "Regulation": 7
       }
     },
     {
-      "week": "Week 5 (12/02-12/03)",
+      "week": "Week 5 (12/03-12/04)",
       "topicCounts": {
-        "Market": 2,
-        "Supply": 3,
-        "Policy": 4,
+        "Market": 3,
+        "Supply": 4,
+        "Policy": 2,
         "Construction": 1,
-        "Regulation": 2
+        "Regulation": 0
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "세입자 낀 주택, 공공임대 전환 추진",
-      "summary": "정부가 세입자 거주로 매각이 어려운 주택을 매입해 공공임대로 전환하고, 무주택자에게 최장 20년까지 임대하는 방안을 검토 중이다. 전월세 매물 감소에 선제 대응하면서 공공임대 재고를 동시에 확대하려는 정책 기조가 강화되고 있다.",
+      "status": "ONGOING",
+      "title": "도심공공주택복합사업(도공복) 급부상과 투자 리스크 점검",
+      "summary": "용산·약수·이수 등 핵심 도심지에서 공공 주도 도심공공주택복합사업이 본격화되며 토지주·투자자 관심이 급증하고 있다. 그러나 사업 구조, 보상 방식, 사업 속도, 규제 변경 가능성 등 네 가지 핵심 리스크를 사전에 검토하지 않으면 수익성 저하와 장기 사업 지연에 따른 피해가 발생할 수 있다는 경고가 이어진다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
-          "url": "https://www.mk.co.kr/news/realestate/12224324"
+          "title": "용산·약수·이수 핵심지에도 ‘도공복’ … 들어가기 전에 반드시 확인해야 할 네가지",
+          "url": "https://www.mk.co.kr/news/realestate/12225345"
         }
       ]
     },
     {
       "id": 2,
-      "status": "SHIFTING",
-      "title": "LH, 역대급 투자로 택지 확보·공급 확대 가속",
-      "summary": "LH가 내년 64조8000억원 규모의 역대 최대 투자를 예고하며, 이 중 29조8000억원을 택지 확보에 배정했다. 공공주택·신도시 등 중장기 공급 기반을 대폭 늘리는 방향으로 공공 부문의 공급 드라이브가 강화되는 흐름이다.",
+      "status": "ONGOING",
+      "title": "서울 전세가 최고치 경신과 전세시장 불안 심화",
+      "summary": "서울 아파트 평균 전셋값이 통계 집계 이래 최고치를 경신하며 광진·성동 8억원, 강동 7억원 돌파 등 주요 지역 전세금이 빠르게 치솟고 있다. 전세가 급등은 실수요자의 주거 부담을 키우고 매매·전세 선택을 둘러싼 수요 이동과 갭투자 재확산 가능성 등 시장 전반의 불안을 심화시키고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "LH, 내년 64.8조 투자 … 택지 확보에 29.8조",
-          "url": "https://www.mk.co.kr/news/realestate/12224237"
+          "source": "헤럴드경제(부동산)",
+          "title": "브레이크 없는 서울 전세…광진 8억·강동 7억 돌파",
+          "url": "https://biz.heraldcorp.com/article/10957984"
         }
       ]
     },
     {
       "id": 3,
-      "status": "NEW",
-      "title": "미등기 아파트 전수조사로 집값 띄우기·불법거래 점검",
-      "summary": "국토부가 미등기 아파트 거래를 전수조사해 집값 띄우기, 편법 전매 등 불법 행위를 차단하겠다고 나섰다. 거래 투명성 제고와 시장 안정 기조를 위해 분양권·입주권 단계부터 관리·규제를 강화하는 정책 흐름이다.",
+      "status": "SHIFTING",
+      "title": "상생임대주택 특례 종료를 앞둔 매도·임대차 구조 재편",
+      "summary": "상생임대주택 세제 특례 종료가 가까워지면서 비거주 1주택자를 중심으로 양도세 비과세 요건을 맞추기 위한 매도와 세입자 퇴거, 공실 유지가 늘고 있다. 제도 종료를 계기로 임대차 계약 재조정과 매물 출회가 동시에 진행되며 단기적으로 매물 구조 변화와 임대시장 불안이 뒤섞인 과도기가 전개되는 양상이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "국토부 '집값 띄우기' 잡는다…미등기 아파트 거래 전수조사",
-          "url": "https://www.hankyung.com/article/2026120252631"
+          "source": "헤럴드경제(부동산)",
+          "title": "“내년까지 안 팔면 세금만 5000만원” 서둘러 세입자 내보내는 집주인들 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10958436"
         }
       ]
     },
     {
       "id": 4,
       "status": "ONGOING",
-      "title": "등록임대 세제특례 축소·폐지 논란과 헌법소원 추진",
-      "summary": "정부가 등록임대주택에 대한 양도세 중과배제 및 장기보유특별공제 특례를 단계적으로 축소·폐지하려 하자, 대한주택임대인협회가 이를 두고 헌법소원을 추진하고 있다. 임대사업자 세제 혜택 축소와 임대시장 안정 간의 충돌 이슈가 이어지고 있다.",
+      "title": "등록임대 세제특례 축소·폐지 논란과 임대인 헌법소원 추진",
+      "summary": "정부가 조정대상지역 매입임대아파트에 대한 양도세 중과배제, 장기보유특별공제 등 등록임대 세제특례를 단계적으로 축소·폐지하는 법 개정을 추진하자 임대사업자 단체가 헌법소원을 예고했다. 임대 공급 유인 약화와 기존 사업자 권리 침해 논란이 맞물리며 임대주택 공급 구조와 세제 정책을 둘러싼 법적·정책적 공방이 이어지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -127,15 +127,15 @@
     },
     {
       "id": 5,
-      "status": "ONGOING",
-      "title": "3기 신도시 인근 일산, ‘일자리 없는 공급’ 우려",
-      "summary": "창릉·대곡 등 인근에 약 5만 가구 신규 공급이 대기 중인 가운데, 일산은 양질의 일자리와 산업 인프라 부족으로 ‘침대도시’ 심화 우려가 커지고 있다. 수도권 대규모 공급 정책이 자족기능 없는 베드타운을 반복하는 것 아니냐는 비판이 이어지는 상황이다.",
+      "status": "SHIFTING",
+      "title": "미등기 아파트 전수조사로 불법 거래·집값 띄우기 단속 강화",
+      "summary": "국토교통부가 미등기 아파트 거래를 전수조사해 불법 전매와 집값 띄우기 의심 거래를 집중 점검하기로 하면서 시장 규제 강도가 한층 높아지고 있다. 실거래 질서 확립과 투기 차단을 목표로 한 조사 결과에 따라 관련 제재와 추가 제도 개선이 예고되며 단기 거래 심리와 분양·입주 시장에도 영향을 줄 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
-          "title": "창릉·대곡에 5만가구 대기…'일자리 없는 공급'에 갇힌 일산",
-          "url": "https://www.hankyung.com/article/2026120126301"
+          "title": "국토부 '집값 띄우기' 잡는다…미등기 아파트 거래 전수조사",
+          "url": "https://www.hankyung.com/article/2026120252631"
         }
       ]
     }

@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-05",
+    "to": "2026-12-04"
+  },
+  "kpis": {
+    "collected": 53,
+    "deduped": 53,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Competition": 28,
+      "Roadmap": 28,
+      "Manufacturing": 19,
+      "Investment": 14,
+      "Demand": 11,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/05-11/11)",
+      "topicCounts": {
+        "Competition": 6,
+        "Roadmap": 7,
+        "Manufacturing": 2,
+        "Investment": 6,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 2 (11/12-11/18)",
+      "topicCounts": {
+        "Competition": 12,
+        "Roadmap": 13,
+        "Manufacturing": 9,
+        "Investment": 4,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/19-11/25)",
+      "topicCounts": {
+        "Competition": 7,
+        "Roadmap": 8,
+        "Manufacturing": 5,
+        "Investment": 7,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 4 (11/26-12/02)",
+      "topicCounts": {
+        "Competition": 5,
+        "Roadmap": 4,
+        "Manufacturing": 7,
+        "Investment": 2,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/03-12/04)",
+      "topicCounts": {
+        "Competition": 4,
+        "Roadmap": 3,
+        "Manufacturing": 1,
+        "Investment": 0,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "전자부품 공급망 리스크 완화를 위한 통합 공급망·공유 재고 모델 부상",
+      "summary": "징베이 통위의 유통-제조 통합 공급망과 Waldom의 유통사 간(shared inventory) 모델이 동시에 부각되며, 반도체·전자부품 재고 리스크를 줄이고 다중 소싱·공유 재고를 통해 공급 연속성을 높이려는 시도가 확산되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Jingbei Tongyu: Integrated Supply Chain for the Global Electronics Industry",
+          "url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/"
+        },
+        {
+          "source": "EE Times",
+          "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
+          "url": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "삼성전자, 2027년 DX 전략 담은 신제품 로드맵 공개 예고",
+      "summary": "삼성전자가 CES 2027에 앞서 ‘The First Look’ 행사에서 DX(Device eXperience) 사업부 중심의 2027년 광범위 신제품을 선공개하며, 디스플레이·가전·콘텐츠 경험을 포괄하는 중장기 제품 로드맵과 경쟁 전략을 제시하려 한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Samsung Newsroom",
+          "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+          "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "콘솔 게임기 하드웨어·메모리·플랫폼 구조 재검토, 반도체 수요 구조 변화 시사",
+      "summary": "GTA 6의 기록적 흥행에도 불구하고 저비용 하드웨어, 범용 메모리, 장기간 고정 플랫폼이라는 기존 콘솔 전제가 흔들리며, 향후 콘솔 설계와 메모리·칩 구성 변화, 그리고 이에 따른 반도체 수요 재편 가능성이 제기되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "GTA: Grand Three Assumptions",
+          "url": "https://www.eetimes.com/gta-grand-three-assumptions/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "인텔, 유럽 미상용 반도체·딥테크 발굴 통한 기술·자본 허브 전략 강화",
+      "summary": "패트 겔싱어가 Playground Global과 함께 유럽 CEA 연구소의 미상용 기술을 발굴하며, 반도체·컴퓨팅 관련 원천기술을 조기 확보하고 글로벌 자본을 연계해 유럽을 차세대 딥테크 허브로 육성하려는 움직임이 가속화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "엔비디아, AI 인프라 수요 폭증으로 사상 최대급 분기 실적 달성",
+      "summary": "임시 CEO 체제에도 불구하고 엔비디아는 분기 매출 1158억 달러를 기록했으며, 데이터센터·AI 가속기 인프라에 대한 글로벌 수요가 실적을 견인하면서 고성능 GPU와 관련 반도체 생태계 전반의 투자와 공급 확대 압력을 키우고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    }
+  ]
+}
