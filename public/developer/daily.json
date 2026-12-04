@@ -3,7 +3,7 @@
   "kpis": {
     "clusters": 20,
     "sources": 2,
-    "new": 18
+    "new": 19
   },
   "clusters": [
     {
@@ -11,14 +11,14 @@
       "name": "I wish we’d stop talking about how we’re going to cure cancer",
       "section": "discussions",
       "status": "NEW",
-      "score": 1569.6,
-      "oneLiner": "암을 어떻게 치료할지 논의를 멈추자고 주장하는 글",
+      "score": 1733.4,
+      "oneLiner": "암 완치 논의를 멈추자는 주장을 담은 비판적 글.",
       "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "1198p · 709c"
+          "value": "1271p · 809c"
         }
       ],
       "links": [
@@ -34,18 +34,45 @@
       "tags": []
     },
     {
+      "id": "70bf2dd5eb50dfab1c2e6227f780025673541946",
+      "name": "How far behind are open-weight models?",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1063.8,
+      "oneLiner": "오픈 웨이트 모델들의 현황과 격차를 논의하는 글.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "683p · 545c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50748168"
+        },
+        {
+          "label": "Source",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "3205fd7f8839405429038344404a6c4bd305785a",
       "name": "Cloudflare will be fully post-quantum in 2027",
       "section": "discussions",
       "status": "NEW",
-      "score": 855.0,
-      "oneLiner": "Cloudflare가 2027년까지 완전한 포스트 양자 전환을 목표로 한다는 발표",
+      "score": 1034.4,
+      "oneLiner": "Cloudflare가 2027년 완전 양자내성 전환을 예고하는 발표.",
       "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 운영/비용 관점 해석이 갈리며 논의가 이어지고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "673p · 376c"
+          "value": "866p · 429c"
         }
       ],
       "links": [
@@ -63,180 +90,18 @@
       ]
     },
     {
-      "id": "3881ddcfa3a674b900151c15b487f8fddef756c4",
-      "name": "A fictional, and simplified, account of an AI-enabled attack",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 789.6,
-      "oneLiner": "AI로 촉발된 공격을 허구적이고 단순화해 설명한 사례 소개",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "526p · 395c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50742477"
-        },
-        {
-          "label": "Source",
-          "url": "https://ai-killchain.airwars.org"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "dddab9abfe59fcbb49549837eca23497afb04f51",
-      "name": "Joint statement on transition to post-quantum cryptography",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 779.4,
-      "oneLiner": "포스트 양자 암호로의 전환에 관한 공동 성명",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "455p · 422c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50740554"
-        },
-        {
-          "label": "Source",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "792a1389350f36a25685a68313c6723bbe86ff94",
-      "name": "After a year of tinkering, my factory is finally running smoothly",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 693.6,
-      "oneLiner": "1년간 손본 끝에 공장이 드디어 원활히 가동된 경험담",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "328p · 414c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50736864"
-        },
-        {
-          "label": "Source",
-          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "4a5d8ee557836fc992015c10b21e10444f611446",
-      "name": "Workers' share of economic pie has slid to less than 50%",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 640.8,
-      "oneLiner": "근로자의 몫이 전체 경제에서 50% 미만으로 하락했다는 보도",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "358p · 355c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50745275"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "5cc22b4189267da67a94f01ba466806910afd122",
-      "name": "How Far Behind Are Open-Weight Models?",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 600.0,
-      "oneLiner": "오픈 가중치 모델들이 얼마나 뒤처져 있는지 평가하는 글",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "376p · 312c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50748168"
-        },
-        {
-          "label": "Source",
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "788541b0726313c08bef7067d9c92787978c0032",
-      "name": "Prelude 9B open European model",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 475.8,
-      "oneLiner": "Prelude 9B 유럽 오픈 모델 발표",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "539p · 127c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50749376"
-        },
-        {
-          "label": "Source",
-          "url": "https://openeurollm.eu/blog/prelude-announcement"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "b4354ebe950ca062c21dddc72aaf731fee6f199a",
       "name": "Rex is now available to everyone",
       "section": "discussions",
       "status": "NEW",
-      "score": 466.8,
-      "oneLiner": "Rex가 모든 사용자에게 제공되기 시작했다는 안내",
+      "score": 901.8,
+      "oneLiner": "Rex가 모두에게 공개되었음을 알리는 제품 안내.",
       "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "432p · 173c"
+          "value": "897p · 303c"
         }
       ],
       "links": [
@@ -252,55 +117,109 @@
       "tags": []
     },
     {
-      "id": "45ef02ac473a5a576daf9c36af5451b4d35edd79",
-      "name": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "id": "788541b0726313c08bef7067d9c92787978c0032",
+      "name": "Prelude 9B open European model",
       "section": "discussions",
       "status": "NEW",
-      "score": 447.0,
-      "oneLiner": "Bayer의 Feed a Bee 캠페인이 벌 보호 반대 활동에 이용되었다는 보도",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 824.4,
+      "oneLiner": "Prelude 9B 오픈 유럽 모델 발표를 알리는 공지.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "457p · 144c"
+          "value": "908p · 233c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50746447"
+          "url": "https://news.ycombinator.com/item?id=50749376"
         },
         {
           "label": "Source",
-          "url": "https://www.grilled.media/feed-a-bee/"
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
         }
       ],
       "tags": []
     },
     {
-      "id": "aa00faae2ed46dfa0de3b074646c1032bb0a0f2f",
-      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "id": "287d56d9f3a63dc55ee06662516932e9b98694f4",
+      "name": "I quit big tech to build with AI",
       "section": "discussions",
       "status": "NEW",
-      "score": 351.6,
-      "oneLiner": "Adobe Acrobat Pro 2020 영구 라이선스가 더 이상 지원되지 않는다는 공지",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 735.0,
+      "oneLiner": "빅테크를 그만두고 AI로 제품을 만들기 시작한 경험담.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "244p · 171c"
+          "value": "625p · 300c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50747415"
+          "url": "https://news.ycombinator.com/item?id=50754860"
         },
         {
           "label": "Source",
-          "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"
+          "url": "https://drawsolve.com/blog/building-with-ai"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "4a5d8ee557836fc992015c10b21e10444f611446",
+      "name": "Workers' share of economic pie has slid to less than 50%",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 690.6,
+      "oneLiner": "근로자 소득 몫이 50% 미만으로 떨어졌음을 전하는 기사.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "379p · 386c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50745275"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8610e00e551f3723a6f59d85ddf879010fc176ca",
+      "name": "Qwen4-35B-A3B",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 649.8,
+      "oneLiner": "Qwen4-35B-A3B 모델 관련 정보를 소개하는 페이지.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "749p · 167c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50755448"
+        },
+        {
+          "label": "Source",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
         }
       ],
       "tags": []
@@ -308,31 +227,31 @@
     {
       "id": "d5e052966b4ed73ec05ba950784e4ece22299954",
       "name": "MiniMax-AI/MiniMax-M4",
-      "section": "trending",
+      "section": "discussions",
       "status": "NEW",
-      "score": 350.56,
+      "score": 545.44,
       "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
       "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "284"
+          "value": "767"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "10"
+          "value": "28"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         },
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "339p · 113c"
+          "value": "513p · 172c"
         }
       ],
       "links": [
@@ -348,18 +267,72 @@
       "tags": []
     },
     {
+      "id": "45ef02ac473a5a576daf9c36af5451b4d35edd79",
+      "name": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 537.6,
+      "oneLiner": "바이엘의 Feed a Bee 캠페인이 벌 보호 반대에 사용되었다는 보도.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "526p · 185c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50746447"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.grilled.media/feed-a-bee/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "22fcdfeaa821edc75ef5788692c11808271c149f",
+      "name": "NixOS 26.11",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 534.0,
+      "oneLiner": "NixOS 26.11 관련 새 릴리스 소식을 전하는 공지.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "470p · 210c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50751083"
+        },
+        {
+          "label": "Source",
+          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "09a87ac6b46e82161a32f50a73f62c3b12e57055",
       "name": "pihedy/laravel-cobol",
       "section": "releases",
       "status": "NEW",
-      "score": 340.24,
+      "score": 478.92,
       "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
       "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "113"
+          "value": "175"
         },
         {
           "source": "GitHub",
@@ -369,7 +342,7 @@
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         },
         {
           "source": "GitHub",
@@ -379,7 +352,7 @@
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "314p · 106c"
+          "value": "445p · 154c"
         }
       ],
       "links": [
@@ -399,28 +372,82 @@
       "tags": []
     },
     {
-      "id": "04917adfb5f6e56e74d28114423098a61148796d",
-      "name": "QuixiAI/nvdriver",
+      "id": "aa00faae2ed46dfa0de3b074646c1032bb0a0f2f",
+      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 464.4,
+      "oneLiner": "Adobe Acrobat Pro 2020 영구 라이선스 지원 중단을 알리는 글.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "320p · 227c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50747415"
+        },
+        {
+          "label": "Source",
+          "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6856b5f3911dd3798cd064a02c1da989b415b2d8",
+      "name": "Post-quantum key exchange in Tailscale v1.106",
+      "section": "trending",
+      "status": "NEW",
+      "score": 361.2,
+      "oneLiner": "Tailscale v1.106에 양자내성 키 교환을 도입했다는 발표.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "446p · 78c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50750276"
+        },
+        {
+          "label": "Source",
+          "url": "https://tailscale.com/blog/pqc-key-exchange"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d08b6bdb9d8ba200665ec84a4415edca8d86c213",
+      "name": "nvdriver/nvdriver",
       "section": "releases",
-      "status": "ONGOING",
-      "score": 286.74,
+      "status": "NEW",
+      "score": 296.12,
       "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "6,261"
+          "value": "6,483"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "815"
+          "value": "840"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         },
         {
           "source": "GitHub",
@@ -431,125 +458,70 @@
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/QuixiAI/nvdriver"
+          "url": "https://github.com/nvdriver/nvdriver"
         },
         {
           "label": "Release",
-          "url": "https://github.com/QuixiAI/nvdriver/releases/tag/v0.2.0"
+          "url": "https://github.com/nvdriver/nvdriver/releases/tag/v0.2.0"
         }
       ],
       "tags": []
     },
     {
-      "id": "1480851eb5411aaa9fe4e3e6a7e500114b703fdc",
-      "name": "welcome-to-the-sunny-side/misa77",
-      "section": "releases",
-      "status": "NEW",
-      "score": 265.7,
-      "oneLiner": "디코드 처리량을 최우선으로 해 빠른 압축 해제를 제공하는 라이브러리",
-      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "376"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "13"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-03"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.9.0"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "238p · 73c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/welcome-to-the-sunny-side/misa77"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/welcome-to-the-sunny-side/misa77/releases/tag/v0.9.0"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50742379"
-        }
-      ],
-      "tags": [
-        "editor"
-      ]
-    },
-    {
-      "id": "bb20283336ca24ca58ad31dbb81bc2b895892673",
-      "name": "Agent harnesses need their eBPF",
+      "id": "5e97faeeac0b6f4c37c41ec118821b3dbc7c72d4",
+      "name": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "section": "trending",
       "status": "NEW",
-      "score": 259.2,
-      "oneLiner": "에이전트 하니스가 eBPF를 필요로 한다고 주장하는 기술 글",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "score": 293.4,
+      "oneLiner": "748B DeepSeek-v4.1-Flash를 RTX 4090 한 장에서 실행한 사례 보고.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "274p · 79c"
+          "value": "345p · 72c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50740535"
+          "url": "https://news.ycombinator.com/item?id=50751970"
         },
         {
           "label": "Source",
-          "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
         }
       ],
-      "tags": [
-        "agent tooling"
-      ]
+      "tags": []
     },
     {
       "id": "35346c2aeef621450e0c834ba777c4f0f7951184",
       "name": "wrong-nebula/forma",
       "section": "releases",
       "status": "NEW",
-      "score": 214.06,
-      "oneLiner": "AI 에이전트용 1.2MB 순수 러스트 기반 헤드리스 Blender 재구현",
+      "score": 291.6,
+      "oneLiner": "AI 에이전트용 헤드리스 블렌더를 순수 러스트로 구현한 3D 엔진.",
       "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "4,663"
+          "value": "6,526"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "377"
+          "value": "528"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v0.4.4"
+          "value": "v0.4.5"
         }
       ],
       "links": [
@@ -559,7 +531,7 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/wrong-nebula/forma/releases/tag/v0.4.4"
+          "url": "https://github.com/wrong-nebula/forma/releases/tag/v0.4.5"
         }
       ],
       "tags": [
@@ -571,29 +543,29 @@
       "name": "mxhm11cr/WSM",
       "section": "releases",
       "status": "NEW",
-      "score": 106.66,
-      "oneLiner": "Windows 데스크톱에서 macOS 애플리케이션을 배경 런타임과 통합 창으로 실행하는 프로젝트",
+      "score": 131.8,
+      "oneLiner": "Windows 데스크톱에서 macOS 앱을 실행하도록 만든 도구.",
       "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "2,098"
+          "value": "2,710"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "137"
+          "value": "170"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v0.2.2"
+          "value": "v0.2.3"
         }
       ],
       "links": [
@@ -603,7 +575,7 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.2"
+          "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.3"
         }
       ],
       "tags": [
@@ -615,24 +587,24 @@
       "name": "Nwflower/Reims-Go",
       "section": "releases",
       "status": "ONGOING",
-      "score": 103.98,
-      "oneLiner": "Windows에서 그래픽 가속을 지원하는 휴대용 macOS 가상머신 런처",
+      "score": 111.18,
+      "oneLiner": "Windows에서 GPU 가속 macOS 가상머신을 실행하는 휴대용 실행기.",
       "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "2,009"
+          "value": "2,184"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "181"
+          "value": "191"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         },
         {
           "source": "GitHub",
@@ -659,24 +631,24 @@
       "name": "lobomfz/VIctory-xmem",
       "section": "trending",
       "status": "NEW",
-      "score": 81.36,
+      "score": 87.18,
       "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
       "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "1,826"
+          "value": "1,960"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "416"
+          "value": "439"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-03"
+          "value": "2026-12-04"
         }
       ],
       "links": [
