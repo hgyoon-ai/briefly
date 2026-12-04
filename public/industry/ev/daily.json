@@ -2,61 +2,64 @@
   "date": "2026-12-04",
   "highlights": {
     "bullets": [
-      "핵심: 캘리포니아 판사가 테슬라 프리몬트 공장의 흑인 직원 차별을 표준 운영 절차로 인정하는 잠정 판결을 내렸습니다.",
-      "핵심: 테슬라는 차량용 차세대 칩 AI4.5를 메모리 대역폭 문제로 생산 전 단계에서 취소했고 다음 칩은 로봇용이라고 밝혔습니다."
+      "핵심: 현대차가 울산에 연간 20만대 생산 능력을 갖춘 신규 전기차 전용 공장을 가동했습니다.",
+      "핵심: 머스크는 HW3 소유자에게 2026년 신차 구입 시 할인·이전 옵션을 제공하겠다고 밝혔습니다."
     ],
     "topTopics": [
-      "Roadmap",
       "Competition",
       "Investment",
-      "Demand"
+      "Demand",
+      "Roadmap"
     ],
     "stats": {
-      "collected": 12,
-      "deduped": 12
+      "collected": 15,
+      "deduped": 15
     }
   },
   "cards": [
     {
       "id": "ev_0001",
       "tab": "ev",
-      "publishedAt": "2026-12-04T05:38:53+09:00",
+      "publishedAt": "2026-12-04T00:44:00+09:00",
       "source": "Electrek",
-      "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+      "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
       "summary": [
-        "캘리포니아 판사가 테슬라 프리몬트 공장 및 캘리포니아 전반 운영에서 흑인 직원에 대한 차별이 '표준 운영 절차'였다는 주장을 인정하는 잠정 판결을 내렸습니다.",
-        "판결이 최종 확정되면 재판은 손해배상 단계로 넘어가며, 캘리포니아 법상 테슬라가 부담할 손해배상액에는 상한이 없습니다.",
-        "이번 인종차별 소송은 테슬라의 평판과 인력 확보, 비용 구조에 중대한 부담을 줄 가능성이 있습니다."
+        "현대차가 30년 만에 한국 울산에 신규 전기차 전용 공장을 가동했으며, 연간 20만대 생산 능력을 갖췄습니다.",
+        "해당 공장은 제네시스 플래그십 전기 SUV인 GV90을 시작으로 본격적인 전기차 생산에 돌입합니다.",
+        "이번 공장 가동은 현대차의 글로벌 전동화 전략에서 핵심 생산 거점이 될 가능성이 큽니다."
       ],
-      "whyItMatters": "무제한 손해배상 가능성과 구조적 차별 인정이라는 법적 리스크가 결합되어 테슬라의 재무 부담, 인사 전략, 브랜드 가치에 장기적인 악영향을 줄 수 있기 때문입니다.",
+      "whyItMatters": "국내 첫 대규모 EV 전용 공장으로 연 20만대 생산 능력을 확보해 현대차의 전동화 전환 속도와 글로벌 EV 경쟁력이 크게 강화될 수 있기 때문입니다.",
       "topics": [
-        "Policy",
+        "Manufacturing",
+        "Roadmap",
+        "Investment",
         "Competition"
       ],
-      "status": "ONGOING",
-      "hash": "8a6f602277ccb8ac43a027a46335d19ed23bd025e17202292749a43c0fd3c7bc",
-      "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/"
+      "status": "NEW",
+      "hash": "f4f8dd74f5de7332595cdf93d8b519899bfe0ae52657d8c868ca6cf99d050c45",
+      "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
     },
     {
       "id": "ev_0002",
       "tab": "ev",
-      "publishedAt": "2026-12-04T01:10:26+09:00",
+      "publishedAt": "2026-12-04T06:59:06+09:00",
       "source": "Electrek",
-      "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+      "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
       "summary": [
-        "테슬라는 차량용 차세대 칩으로 계획했던 AI4.5를 메모리 대역폭 문제로 생산 전 단계에서 취소했다.",
-        "일론 머스크는 10일 전 AI4.5의 RAM을 32GB에서 24GB로 줄인 데 이어, 다음 칩인 AI5는 로봇 ‘옵티머스’용이라고 밝힌 상태다.",
-        "이로 인해 테슬라 차량용 차세대 컴퓨터 로드맵이 현재 공백 상태가 되었다."
+        "머스크는 2026년 주주총회에서 HW3 차량 FSD 구매자에게 신차 구입 시 할인·이전 옵션을 제공하겠다고 밝혔다.",
+        "이는 약 400만 명에 이르는 HW3 소유자 차량이 완전 자율주행을 달성하지 못한다는 테슬라의 기존 인정 이후 나온 첫 보상성 계획이다.",
+        "다만 소비자들이 원래 약속받은 ‘완전 자율주행 기능 제공’이 아닌, 단순 할인 형태로 보상이 제한돼 불만과 논란이 이어질 가능성이 크다."
       ],
-      "whyItMatters": "자율주행 및 차량 내 연산 성능 강화를 위한 차세대 칩 로드맵이 공백 상태가 되면서 테슬라의 기술 경쟁력과 제품 로드맵 불확실성이 커졌기 때문이다.",
+      "whyItMatters": "완전 자율주행을 약속받고도 기능을 제공받지 못한 대규모 기존 고객군에 대해 테슬라가 할인·이전이라는 제한적 보상안을 내놓으면서, 브랜드 신뢰·규제 리스크·향후 수요에 중대한 영향을 미칠 수 있기 때문이다.",
       "topics": [
-        "Roadmap",
+        "Demand",
+        "Policy",
         "Competition",
         "Investment"
       ],
-      "status": "NEW",
-      "hash": "4a5715d10b6e91500ff9487d697cca67699a00603858fd0be346e3e18170caaa",
-      "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
+      "status": "ONGOING",
+      "hash": "0aac4fb269ec6b457b555983e68c38527a2f1daf20a400b48447434e27e6d4cd",
+      "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
     }
   ]
 }

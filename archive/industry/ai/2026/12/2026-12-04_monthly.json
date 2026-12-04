@@ -4,26 +4,26 @@
     "to": "2026-12-04"
   },
   "kpis": {
-    "collected": 71,
-    "deduped": 71,
+    "collected": 70,
+    "deduped": 70,
     "uniqueTopics": 10,
     "marketShare": {
       "Tooling": 27,
-      "Product": 19,
+      "Models": 19,
       "Research": 19,
-      "Models": 18,
-      "Infra": 17,
-      "Other": 0
+      "Product": 18,
+      "Infra": 16,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
       "week": "Week 1 (11/05-11/11)",
       "topicCounts": {
-        "Tooling": 9,
-        "Product": 6,
-        "Research": 6,
+        "Tooling": 10,
         "Models": 8,
+        "Research": 5,
+        "Product": 7,
         "Infra": 9
       }
     },
@@ -31,40 +31,40 @@
       "week": "Week 2 (11/12-11/18)",
       "topicCounts": {
         "Tooling": 16,
-        "Product": 17,
-        "Research": 12,
-        "Models": 9,
-        "Infra": 8
+        "Models": 10,
+        "Research": 13,
+        "Product": 16,
+        "Infra": 9
       }
     },
     {
       "week": "Week 3 (11/19-11/25)",
       "topicCounts": {
-        "Tooling": 8,
-        "Product": 2,
+        "Tooling": 7,
+        "Models": 4,
         "Research": 5,
-        "Models": 5,
-        "Infra": 5
+        "Product": 1,
+        "Infra": 4
       }
     },
     {
       "week": "Week 4 (11/26-12/02)",
       "topicCounts": {
-        "Tooling": 5,
-        "Product": 3,
+        "Tooling": 4,
+        "Models": 4,
         "Research": 3,
-        "Models": 5,
+        "Product": 3,
         "Infra": 3
       }
     },
     {
       "week": "Week 5 (12/03-12/04)",
       "topicCounts": {
-        "Tooling": 5,
-        "Product": 4,
-        "Research": 2,
-        "Models": 1,
-        "Infra": 2
+        "Tooling": 4,
+        "Models": 3,
+        "Research": 3,
+        "Product": 3,
+        "Infra": 1
       }
     }
   ],
@@ -72,50 +72,36 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "CUDA Tile로 타일 기반·SIMT 혼합 GPU 커널 프로그래밍 부상",
-      "summary": "NVIDIA CUDA Tile이 하나의 커널 안에서 타일 기반 코드와 기존 SIMT 라이브러리 호출을 결합할 수 있게 해, 고성능 AI·HPC 워크로드에서 메모리 접근 최적화와 개발 효율을 동시에 노리는 새로운 GPU 프로그래밍 모델을 제시한다.",
+      "title": "온디바이스 고성능 AI: Qwen 4로 모바일·엣지 추론 가속",
+      "summary": "Hugging Face가 Qwen 4를 통해 모바일·엣지 환경에 최적화된 온디바이스 LLM을 선보였다. 성능 대비 파라미터 효율과 저지연 추론을 강조하며, 클라우드 의존도를 줄이면서도 고품질 AI 경험을 제공하는 방향으로 모델·툴링 스택을 정비하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "NVIDIA Developer Blog",
-          "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
-          "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+          "source": "Hugging Face Blog",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4"
         }
       ]
     },
     {
       "id": 2,
-      "status": "NEW",
-      "title": "Molmo 3로 3D 장면 이해까지 확장되는 오픈 비전-언어 모델",
-      "summary": "Hugging Face와 Allen AI의 Molmo 3가 3D 장면 이해와 언어-3D 그라운딩을 지원하는 오픈소스 비전-언어 모델을 공개해, 로보틱스·AR/VR·3D 컨텐츠 생성 등에서 연구자와 개발자가 직접 3D 멀티모달 기능을 실험·확장할 수 있는 기반을 제공한다.",
+      "status": "ONGOING",
+      "title": "AI 팩토리 구축: 실제 GPU 없이 소프트웨어 스택 선검증",
+      "summary": "NVIDIA는 Mokka와 DSX Air를 통해 GPU 하드웨어가 도착하기 전 AI 팩토리용 소프트웨어 스택을 시뮬레이션하고 검증하는 워크플로우를 제시했다. 이를 통해 대규모 AI 인프라 구축 시 통합 리스크와 셋업 시간을 줄이는 방향의 툴링 투자가 계속되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "url": "https://huggingface.co/blog/allenai/molmo3"
+          "source": "NVIDIA Developer Blog",
+          "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+          "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
         }
       ]
     },
     {
       "id": 3,
-      "status": "NEW",
-      "title": "Intuit–OpenAI, NightFalcon으로 기업용 워크플로 보안 강화",
-      "summary": "Intuit와 OpenAI가 공동 개발한 NightFalcon은 Intuit의 비즈니스 도메인 지식과 OpenAI의 사이버 보안 역량을 결합해, 복잡한 기업 워크플로 전반에서 위협 탐지·완화와 정책 준수를 자동화하는 AI 보안 계층을 제공한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "OpenAI Blog",
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "url": "https://openai.com/business/customer-stories/intuit"
-        }
-      ]
-    },
-    {
-      "id": 4,
       "status": "ONGOING",
-      "title": "정렬(Alignment) 측정 프레임워크 고도화",
-      "summary": "OpenAI는 정적 벤치마크 평가, 학습·배포 중 모니터링, 적대적 감사라는 3축으로 정렬을 측정하는 방식을 정리하며, 각 방법이 포착하는 위험 유형과 한계를 명시해 향후 안전·정렬 연구의 평가 지표를 고도화하는 방향을 제시한다.",
+      "title": "AI 정렬 측정 프레임워크 고도화",
+      "summary": "OpenAI는 정렬을 정적 평가, 학습·배포 중 모니터링, 적대적 감사로 나누어 계층적으로 측정하는 방법을 정리했다. 단일 벤치마크 중심이 아닌, 운영 단계 전반에서 위험을 포착하는 다층 평가 체계를 확립하려는 움직임이 이어지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,16 +112,30 @@
       ]
     },
     {
-      "id": 5,
+      "id": 4,
       "status": "NEW",
-      "title": "NVIDIA Groq 3 LPX로 저지연 양자 오류 정정 AI 워크로드 가속",
-      "summary": "NVIDIA Groq 3 LPX의 LPU(Language Processing Unit) 아키텍처가 양자 오류 수정 디코딩에 적용되어, 거의 실시간에 가까운 디코딩과 제어 루프 지연 감소를 통해 양자 컴퓨팅 시스템의 오류 정정 성능을 크게 끌어올리는 AI 기반 가속 방식을 제안한다.",
+      "title": "저지연 LPU와 양자 워크로드 결합으로 실시간 AI 제어 고도화",
+      "summary": "NVIDIA Groq 3 LPX의 언어 처리 유닛(LPU)을 활용해 양자 오류 수정 디코딩을 거의 실시간으로 수행하는 방법이 소개됐다. 특수 하드웨어 기반 초저지연 AI 추론을 물리 실험·양자 제어 루프에 직접 연결하는 연구 흐름이 강화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
           "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "다국어 벤치마크 확장으로 LLM 언어 편향 재조명",
+      "summary": "EVA-Bench가 영어 중심 평가에서 다국어 평가로 확장되며, 언어별로 성능 편차가 커 영어 점수만으로 모델 품질을 일반화하기 어렵다는 점이 드러났다. 글로벌 서비스용 LLM에서는 언어별 세분화된 벤치마크와 데이터 전략이 필수라는 메시지를 강화한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
         }
       ]
     }

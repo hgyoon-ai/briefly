@@ -10,7 +10,7 @@
     "marketShare": {
       "Roadmap": 26,
       "Competition": 24,
-      "Investment": 20,
+      "Investment": 21,
       "Demand": 17,
       "Policy": 13,
       "Other": 0
@@ -20,41 +20,41 @@
     {
       "week": "Week 1 (11/05-11/11)",
       "topicCounts": {
-        "Roadmap": 7,
+        "Roadmap": 8,
         "Competition": 8,
         "Investment": 6,
-        "Demand": 5,
+        "Demand": 6,
         "Policy": 2
       }
     },
     {
       "week": "Week 2 (11/12-11/18)",
       "topicCounts": {
-        "Roadmap": 10,
+        "Roadmap": 12,
         "Competition": 9,
-        "Investment": 5,
-        "Demand": 6,
-        "Policy": 6
+        "Investment": 6,
+        "Demand": 5,
+        "Policy": 8
       }
     },
     {
       "week": "Week 3 (11/19-11/25)",
       "topicCounts": {
-        "Roadmap": 12,
-        "Competition": 9,
-        "Investment": 8,
-        "Demand": 7,
-        "Policy": 5
+        "Roadmap": 9,
+        "Competition": 8,
+        "Investment": 5,
+        "Demand": 5,
+        "Policy": 3
       }
     },
     {
       "week": "Week 4 (11/26-12/02)",
       "topicCounts": {
         "Roadmap": 9,
-        "Competition": 8,
+        "Competition": 9,
         "Investment": 10,
-        "Demand": 7,
-        "Policy": 4
+        "Demand": 8,
+        "Policy": 5
       }
     },
     {
@@ -62,8 +62,8 @@
       "topicCounts": {
         "Roadmap": 1,
         "Competition": 2,
-        "Investment": 1,
-        "Demand": 0,
+        "Investment": 2,
+        "Demand": 1,
         "Policy": 1
       }
     }
@@ -72,50 +72,36 @@
     {
       "id": "ev-1",
       "status": "ONGOING",
-      "title": "테슬라 프리몬트 인종차별 소송, 손해배상 상한 없는 국면으로",
-      "summary": "캘리포니아 법원이 테슬라 프리몬트 공장의 흑인 직원 차별이 ‘표준 운영 절차’ 수준이었다는 주장에 동의하는 잠정 판결을 내리면서, 사건은 손해배상 산정 단계로 진입할 가능성이 커졌다. 캘리포니아법상 손해배상 상한이 없어, 테슬라의 재무·평판 리스크가 중장기적으로 EV 업계 인력 확보 및 규제 강도에도 영향을 줄 수 있는 이슈로 부각되고 있다.",
+      "title": "테슬라 HW3 FSD 미완성과 보상 방안",
+      "summary": "테슬라가 HW3 차량의 완전 자율주행(FSD) 미달성을 사실상 인정한 뒤, 기존 FSD 구매자 약 400만 명에게 신차 구입 시 할인 및 FSD 이전 옵션을 제공하겠다고 밝혔다. 이는 기능 제공 대신 재구매 유인으로 보상 구조를 전환하는 움직임으로, 향후 소프트웨어 약속 이행·환불 요구 등 소비자 보호 이슈로 확산될 가능성이 크다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
-          "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/"
+          "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+          "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
         }
       ]
     },
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "테슬라 AI4.5 차량용 칩 전면 취소, 차세대 차내 컴퓨터 공백",
-      "summary": "테슬라가 메모리 대역폭 문제로 차량용 차세대 칩 AI4.5를 양산 전 단계에서 취소하면서, 현세대 이후 차량용 컴퓨팅 로드맵에 공백이 생겼다. AI4.5의 RAM 축소 결정에 이어 AI5를 우선 로봇 ‘옵티머스’용으로 돌리겠다고 밝힌 상황이라, 자율주행·차내 AI 기능 고도화 일정과 경쟁사 대비 기술 우위 유지에 대한 시장 불확실성이 커지고 있다.",
+      "title": "현대차 울산 신규 EV 전용 공장 가동과 제네시스 GV90 생산",
+      "summary": "현대차가 30년 만에 울산에 신규 전기차 전용 공장을 가동하며 연간 20만 대 규모의 생산 능력을 확보했다. 첫 생산 차종은 제네시스 플래그십 전기 SUV GV90으로, 고급 전동화 라인업 확대와 국내 생산기지의 글로벌 EV 허브화 전략이 동시에 진행되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-          "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
+          "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+          "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
         }
       ]
     },
     {
       "id": "ev-3",
-      "status": "SHIFTING",
-      "title": "EU, 12개월 누적 기준으로 전기차가 가솔린차 판매 추월",
-      "summary": "EU에서 배터리 전기차(BEV)가 12개월 누적 판매량 기준으로 처음 가솔린차를 넘어섰다. 월별 판매 추세도 BEV 비중 확대 방향으로 유지되고 있어, 내연기관차에서 전기차로의 수요 전환이 구조적 단계에 진입했다는 신호로 해석된다. 이는 OEM들의 내연기관 투자 축소와 충전 인프라·배터리 공급망 확대를 가속할 수 있는 요인이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
       "status": "NEW",
-      "title": "글로벌 메이저 6곳이 베팅한 전고체 EV 배터리 스타트업 Factorial",
-      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도의 전고체 배터리 플랫폼을 앞세워 전 세계 상위 10대 완성차 업체 중 6곳과 협약을 체결했다. 주요 OEM들이 동시에 참여하면서, 전고체 배터리가 차세대 EV 경쟁의 핵심 기술 축으로 굳어지고 있으며, 향후 주행거리·원가·안전성 지형 변화를 통해 중고가 EV 시장 판도에 큰 영향을 줄 가능성이 커졌다.",
+      "title": "글로벌 완성차 6개사가 베팅한 전고체 배터리 Factorial Energy",
+      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 하는 전고체 EV 배터리 플랫폼을 내세워, 세계 10대 완성차 업체 중 6곳과 협력 관계를 맺었다. 이는 차세대 전고체 배터리를 둘러싼 기술·공급망 선점 경쟁이 본격화되는 신호로, 향후 장거리 주행·안전성·원가 구조에 큰 변화를 가져올 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,16 +112,30 @@
       ]
     },
     {
-      "id": "ev-5",
-      "status": "ONGOING",
-      "title": "테슬라 AI5 칩 ‘옵티머스 우선’ 배치 뒤엔 3nm 공급 병목",
-      "summary": "AI5 칩을 우선 차량이 아닌 로봇 ‘옵티머스’에 투입하겠다는 테슬라의 전략은, 실질적으로는 TSMC 3nm 생산능력 부족과 우선순위 경쟁에 따른 제약으로 풀이된다. 파트너 GUC의 2027년 3nm 캐파가 구글·마이크로소프트 데이터센터용 칩에 우선 배정될 것으로 알려지며, 테슬라의 차량용 고성능 칩 확보 시점과 자율주행 로드맵 전개에 구조적 리스크가 부각되고 있다.",
+      "id": "ev-4",
+      "status": "NEW",
+      "title": "르노 2만 달러 미만 EV로 BYD 견제, 유럽 저가 전기차 경쟁 심화",
+      "summary": "르노가 약 2만 달러 미만의 Twingo E-Tech를 출시해 BYD 등 중국발 저가 전기차와 정면 경쟁에 나섰다. 유럽 시장에서 보급형 EV 가격 인하 압력이 커지면서, 전기차 보급 가속화와 함께 기존 업체들의 수익성·라인업 재편이 동시에 요구되는 국면이 전개되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
-          "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/"
+          "title": "Renault undercuts BYD with a new EV that costs less than $20,000",
+          "url": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "SHIFTING",
+      "title": "EU, 12개월 누적으로 BEV가 가솔린차 판매 추월",
+      "summary": "EU에서 배터리 전기차(BEV)가 12개월 누적 기준으로 처음 가솔린차 판매를 앞질렀다. 월별 BEV 점유율 상승세가 이어지며, 내연기관 규제·보조금 정책·충전 인프라 투자가 결합된 수요 전환이 본격화되고 있고, 향후 정책·세제 변화가 EV 시장 구조를 추가로 재편할 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
         }
       ]
     }

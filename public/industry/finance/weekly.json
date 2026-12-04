@@ -4,26 +4,26 @@
     "to": "2026-12-04"
   },
   "kpis": {
-    "collected": 11,
-    "deduped": 11,
-    "uniqueTopics": 10
+    "collected": 9,
+    "deduped": 9,
+    "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "MarketInfra",
-      "count": 11
+      "count": 9
     },
     {
       "name": "Policy",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Compliance",
       "count": 3
     },
     {
-      "name": "Regulation",
-      "count": 2
+      "name": "Enforcement",
+      "count": 1
     }
   ],
   "topicTrend": [
@@ -31,25 +31,25 @@
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
       "topic": "MarketInfra",
-      "count": 3
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
       "count": 1
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
       "topic": "Compliance",
       "count": 1
     },
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
-      "topic": "Regulation",
-      "count": 1
+      "topic": "Enforcement",
+      "count": 0
     },
     {
       "date": "2026-11-29",
@@ -72,7 +72,7 @@
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Regulation",
+      "topic": "Enforcement",
       "count": 0
     },
     {
@@ -96,7 +96,7 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Regulation",
+      "topic": "Enforcement",
       "count": 0
     },
     {
@@ -120,7 +120,7 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Regulation",
+      "topic": "Enforcement",
       "count": 0
     },
     {
@@ -144,20 +144,20 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Regulation",
+      "topic": "Enforcement",
       "count": 1
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
       "topic": "MarketInfra",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
       "topic": "Policy",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-03",
@@ -168,20 +168,20 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Regulation",
+      "topic": "Enforcement",
       "count": 0
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
       "topic": "MarketInfra",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
       "topic": "Policy",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-12-04",
@@ -192,54 +192,35 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Regulation",
+      "topic": "Enforcement",
       "count": 0
     }
   ],
   "topIssues": [
     {
-      "id": "F1",
-      "status": "NEW",
-      "title": "워런 버핏 별세와 가치투자 철학 재조명",
-      "summary": "워런 버핏의 별세를 계기로 그의 투자 원칙과 생애 전반이 집중 조명되고 있다. 초기에는 ‘싼 주식’ 위주의 투자에서 출발해 장기·가치투자, 복리, 집중투자, 원칙 기반 의사결정으로 진화한 철학이 정리되며, 국내 투자자들에게 중장기 가치투자 재학습 계기로 작용하고 있다.",
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "버핏도 처음엔 ‘싼 주식’만 찾았다 … 우리가 몰랐던 ‘투자의 전설’ [버핏100]",
-          "url": "https://www.mk.co.kr/news/stock/12225343"
-        },
-        {
-          "source": "매일경제(증권)",
-          "title": "투자의 전설 역사 속으로…버핏이 남긴 5가지 투자철학 [이슈 플러스]",
-          "url": "https://www.mk.co.kr/news/stock/12225659"
-        },
-        {
-          "source": "매일경제(증권)",
-          "title": "여러분은 ‘아는’ 종목에 투자하고 있습니까?…버핏이 남긴 투자 바이블",
-          "url": "https://www.mk.co.kr/news/world/12224434"
-        }
-      ]
-    },
-    {
-      "id": "F2",
+      "id": 1,
       "status": "SHIFTING",
-      "title": "고금리 장기화 우려 속 국내 대기업 재무전략 방어 모드 전환",
-      "summary": "내년에도 금리가 기업 활동의 최대 리스크로 지목되면서, 국내 주요 기업들이 성장보다는 현금 보전·차입 구조 관리 등 방어적 재무전략으로 무게 중심을 옮기고 있다. 전반적 실적 개선 기대에도 불구하고, 투자·M&A·차입 의사결정에서 보수적 기조가 이어질 가능성이 크다.",
-      "articleCount": 1,
+      "title": "AI·반도체 모멘텀 변동에 따른 국내 증시 투자심리 급반전",
+      "summary": "반도체 호재로 코스피가 오전에 3% 급등했으나, 오픈AI 매출 부진 등으로 AI 산업 수익성 우려가 부각되며 오후에 매도 사이드카가 발동될 정도로 투자심리가 급랭했다. AI·반도체 기대와 실적·수익성 현실 간 괴리가 커지며 단기 변동성이 증폭되는 국면이다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "내년 최대위협 금리…기업 허리띠 조인다",
-          "url": "https://www.mk.co.kr/news/stock/12223091"
+          "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
+          "url": "https://www.mk.co.kr/news/stock/12226408"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "[영상] 세계를 흔드는 핫이슈! 글로벌 반도체 시장 전망",
+          "url": "https://www.mk.co.kr/news/economy/12222697"
         }
       ]
     },
     {
-      "id": "F3",
+      "id": 2,
       "status": "ONGOING",
-      "title": "M&A 미공개 정보 악용한 대형 내부자 거래 적발",
-      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 관련 미공개 정보를 사전에 공유해 200억 원대 부당이득을 챙긴 사건이 수사 중이다. 자본시장법상 내부정보 이용 및 특정경제범죄가 결부된 사안으로, 향후 제재 수위와 재발 방지 차원의 공시·내부통제 강화 논의가 이어질 전망이다.",
+      "title": "M&A 미공개 정보 악용한 내부자 거래·특정경제범죄 수사 확대",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 사건이 적발되면서, 자본시장 내 내부정보 이용과 사모·PEF 관련 불공정거래에 대한 사법·감독당국의 조사와 제재 강화가 이어지는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -250,10 +231,24 @@
       ]
     },
     {
-      "id": "F4",
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "고금리 장기화 우려 속 대기업 재무전략 방어 중심 전환",
+      "summary": "내년에도 금리가 기업 경영의 최대 리스크로 지목되면서, 국내 주요 대기업들이 공격적 투자보다는 유동성 확보·부채 관리 등 방어적 재무전략으로 기조를 전환하고 있다. 실적 개선 기대가 있음에도 불확실한 금리·자금시장 환경을 반영해 보수적 자본 운용 기조가 강화되는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 4,
       "status": "ONGOING",
-      "title": "한국거래소 상장공시시스템 해킹과 금융 인프라 보안 리스크",
-      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 해킹이 발생하며 약 138명의 개인 정보가 유출됐다. 자본시장 핵심 인프라에서 보안 사고가 발생한 만큼, 상장·공시 시스템 전반에 대한 보안 점검과 규제·컴플라이언스 기준 강화를 둘러싼 논의가 확대되고 있다.",
+      "title": "한국거래소 상장공시시스템 해킹과 금융 인프라 보안 리스크 부각",
+      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 약 138명의 개인정보가 유출되는 사고가 발생했다. 자본시장 핵심 인프라인 공시시스템에서 보안 사고가 발생하며, 거래·공시 인프라 전반의 사이버 보안 강화와 규제·점검 체계 정비 필요성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -264,16 +259,21 @@
       ]
     },
     {
-      "id": "F5",
+      "id": 5,
       "status": "ONGOING",
-      "title": "스테이블코인 기반 글로벌 결제 실험과 전통 결제망의 변화",
-      "summary": "BC카드가 코인베이스·웨이브릿지와 함께 스테이블코인 기반 해외 결제 방식을 실증 테스트했다. 해외 관광객은 달러 스테이블코인으로 결제하고 국내 가맹점은 원화로 정산받는 구조로, 카드사·가상자산·핀테크가 결합된 새로운 크로스보더 결제 인프라 가능성이 부각되고 있다.",
-      "articleCount": 1,
+      "title": "코스피·코스닥 거래량 급감과 증안펀드 가동에 따른 시장 안정 시도",
+      "summary": "코스피와 코스닥 거래대금이 연중 최저 수준으로 급감하고 코스닥은 연고점 대비 ‘반의 반토막’ 수준으로 위축되는 가운데, 증권시장안정펀드 출자기관들이 10조 원대 자금 납입을 신속히 개시하며 수급 안정과 변동성 완화를 도모하고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
-          "url": "https://www.mk.co.kr/news/economy/12220665"
+          "title": "바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'",
+          "url": "https://www.mk.co.kr/news/stock/12226402"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
+          "url": "https://www.mk.co.kr/news/economy/12221471"
         }
       ]
     }

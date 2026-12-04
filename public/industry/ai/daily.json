@@ -2,19 +2,19 @@
   "date": "2026-12-04",
   "highlights": {
     "bullets": [
-      "핵심: 정렬 측정은 정적 평가·학습·배포 중 모니터링·적대적 감사를 통해 모델 동작을 검증합니다.",
-      "핵심: 새 CUDA Tile 기능은 타일 단위 코드와 기존 SIMT 라이브러리 호출을 하나의 커널에서 결합합니다.",
-      "트렌드: 도구와 인프라를 통한 모델·스택 검증과 통합 기능 강화가 공통으로 나타납니다."
+      "핵심: 정렬을 정적 평가와 학습·배포 중 모니터링, 적대적 감사로 측정한다.",
+      "핵심: Qwen 4는 모바일과 엣지 환경에서 온디바이스 고성능 인텔리전스를 지원한다.",
+      "트렌드: 모델 성능과 실무 배포를 위한 도구·검증·온디바이스 역량 강화가 공통적으로 나타난다."
     ],
     "topTopics": [
       "Tooling",
       "Product",
-      "Safety",
-      "Research"
+      "Research",
+      "Models"
     ],
     "stats": {
-      "collected": 8,
-      "deduped": 8
+      "collected": 7,
+      "deduped": 7
     }
   },
   "cards": [
@@ -25,16 +25,15 @@
       "source": "OpenAI Blog",
       "title": "How we measure alignment",
       "summary": [
-        "정렬 측정은 정적 평가, 학습·배포 중 모니터링, 적대적 감사를 통해 수행됩니다.",
-        "각 접근법이 드러내는 정보와 한계를 명확히 설명합니다.",
-        "단일 방법으로는 불충분하므로 다중 기법을 조합한 체계적 측정이 필요합니다."
+        "정렬을 정적 평가, 학습·배포 중 모니터링, 적대적 감사로 측정한다.",
+        "각 접근법이 제공하는 정보와 한계를 구체적으로 설명한다.",
+        "이를 통해 잠재적 위험을 조기 탐지하고 개선 우선순위를 정하려 한다."
       ],
-      "whyItMatters": "정렬 측정은 모델의 실제 동작과 위험을 검증해 안전성과 신뢰성을 확보하는 핵심 수단이기 때문입니다.",
+      "whyItMatters": "정렬 측정은 모델의 위험을 식별하고 안전성을 확보하기 위해 다층적·지속적 검사가 필요하기 때문이다.",
       "topics": [
         "Safety",
-        "Training",
         "Research",
-        "Tooling"
+        "Training"
       ],
       "status": "ONGOING",
       "hash": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
@@ -43,24 +42,24 @@
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-04T03:00:00+09:00",
-      "source": "NVIDIA Developer Blog",
-      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "publishedAt": "2026-12-04T09:00:00+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "summary": [
-        "NVIDIA CUDA Tile은 스레드가 아닌 타일 단위로 GPU 커널을 작성해 데이터를 블록(타일) 단위로 적재·연산·저장할 수 있게 한다.",
-        "새 기능은 타일 코드와 기존 SIMT 라이브러리 호출을 하나의 커널 안에서 결합해 혼합형 프로그래밍 모델을 지원한다.",
-        "이를 통해 메모리 접근 효율과 코드 구조를 개선하면서도 기존 SIMT 기반 코드 자산을 재사용할 수 있다."
+        "Hugging Face 블로그에서 Qwen 4를 통해 온디바이스 고성능 인텔리전스를 소개했다.",
+        "모바일·엣지 환경을 겨냥한 성능·효율 개선과 저지연 추론 지원을 강조했다.",
+        "개발자 친화적 통합과 에코시스템 지원으로 배포·실행 편의성을 높였다."
       ],
-      "whyItMatters": "기존 SIMT 패러다임에 타일 중심 추상화를 결합해 성능 최적화와 코드 재사용성을 동시에 높여 GPU 커널 개발 생산성과 품질에 직접적인 영향을 주는 업데이트다.",
+      "whyItMatters": "온디바이스 배포는 개인정보 보호와 응답 속도 개선, 엣지 응용 확장으로 모델 활용 범위를 크게 넓히기 때문이다.",
       "topics": [
-        "Tooling",
+        "Models",
         "Inference",
-        "Infra",
+        "Tooling",
         "Product"
       ],
       "status": "NEW",
-      "hash": "e84f351ba8565a47df8f740389b7742087a7aaf22cc6f7fbda298e3986df1d81",
-      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
+      "hash": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
+      "url": "https://huggingface.co/blog/qwen4"
     },
     {
       "id": "ai_0003",
@@ -69,11 +68,11 @@
       "source": "NVIDIA Developer Blog",
       "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
       "summary": [
-        "NVIDIA Mokka로 GPU 하드웨어 없이 GPU 스택을 테스트할 수 있다.",
-        "그 결과를 NVIDIA DSX Air 시뮬레이션에서 전체 스택으로 실행해 AI 팩토리 통합을 검증한다.",
-        "하드웨어 도착 전 소프트웨어 검증으로 통합 지연과 운영 리스크를 줄여 배포를 가속한다."
+        "하드웨어 도착 전 NVIDIA Mokka로 GPU 소프트웨어 스택을 하드웨어 없이 테스트할 수 있습니다.",
+        "테스트 후 NVIDIA DSX Air 시뮬레이션에서 동일한 스택을 실행해 통합 검증을 수행합니다.",
+        "이 접근으로 AI 팩토리의 배포 리스크와 납기 지연을 줄일 수 있습니다."
       ],
-      "whyItMatters": "하드웨어 이전에 소프트웨어·인프라를 미리 검증해 출시 지연을 줄이고 운영 리스크를 낮추기 때문에 중요하다.",
+      "whyItMatters": "하드웨어 딜레이가 전체 배포를 지연시키는 위험을 줄여 출시 시간과 비용을 절감할 수 있기 때문입니다.",
       "topics": [
         "Tooling",
         "Infra",
@@ -90,15 +89,15 @@
       "source": "Hugging Face Blog",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": [
-        "Molmo 3는 3D 장면 이해와 언어-3D 그라운딩을 비전-언어 모델에 통합했습니다.",
-        "오픈 소스로 공개되어 연구자와 개발자가 3D 멀티모달 기능을 직접 사용·확장할 수 있습니다.",
-        "로봇공학, AR/VR, 3D 검색 등 실세계 애플리케이션에 바로 적용될 가능성이 큽니다."
+        "Molmo 3는 3D 이해와 그라운딩 기능을 통합한 오픈 비전-언어 모델입니다.",
+        "모델은 3차원 장면과 객체의 위치·깊이 정보를 활용해 질문응답, 설명, 조작 지시 등에서 3D 인지능력을 강화합니다.",
+        "Hugging Face에서 공개되어 연구자·개발자들이 로보틱스, AR/VR, 시각화 등 실제 응용에 활용할 수 있습니다."
       ],
-      "whyItMatters": "3D 그라운딩은 멀티모달 모델의 현실 세계 이해도를 크게 높여 실용적 응용과 연구 확장을 촉진합니다.",
+      "whyItMatters": "3D 정보를 직접 처리하고 그라운딩함으로써 실제 환경에서의 시각적 이해와 상호작용 성능을 크게 향상시킬 수 있기 때문입니다.",
       "topics": [
         "Models",
         "Research",
-        "Product",
+        "Data",
         "Tooling"
       ],
       "status": "NEW",
@@ -108,23 +107,24 @@
     {
       "id": "ai_0005",
       "tab": "ai",
-      "publishedAt": "2026-12-03T23:00:00+09:00",
-      "source": "OpenAI Blog",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
       "summary": [
-        "Intuit와 OpenAI가 NightFalcon을 공동 개발했습니다.",
-        "NightFalcon은 Intuit의 비즈니스 컨텍스트와 OpenAI의 사이버 역량을 결합합니다.",
-        "조사 자동화와 수정 안내로 복잡한 워크플로의 보안을 강화합니다."
+        "NVIDIA의 Alpamayo로 추론 기반 로봇 내비게이션 기능이 소개되었다.",
+        "작업 의도(task intent)와 환경 인식을 결합해 복잡한 환경에서 이동성과 의사결정을 향상시킨다.",
+        "개발자용 통합 툴과 모델로 실제 로봇 적용 가능성을 제시한다."
       ],
-      "whyItMatters": "복잡한 비즈니스 워크플로에서 보안 사고 대응을 자동화해 효율성과 정확도를 높이기 때문입니다.",
+      "whyItMatters": "로봇이 고차원적 추론을 통해 자율적으로 경로를 계획하고 임무를 수행할 수 있어 자율성 및 운영 효율을 크게 개선하기 때문이다.",
       "topics": [
+        "Models",
         "Product",
         "Tooling",
-        "Safety"
+        "Research"
       ],
       "status": "NEW",
-      "hash": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
-      "url": "https://openai.com/business/customer-stories/intuit"
+      "hash": "b1ace0541b87b519a14808660e827229e1c7444b1c2d4d87283eb7e94780705e",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
     }
   ]
 }

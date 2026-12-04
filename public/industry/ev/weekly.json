@@ -6,12 +6,16 @@
   "kpis": {
     "collected": 10,
     "deduped": 10,
-    "uniqueTopics": 5
+    "uniqueTopics": 6
   },
   "topTopics": [
     {
       "name": "Investment",
-      "count": 8
+      "count": 9
+    },
+    {
+      "name": "Demand",
+      "count": 7
     },
     {
       "name": "Competition",
@@ -20,10 +24,6 @@
     {
       "name": "Roadmap",
       "count": 7
-    },
-    {
-      "name": "Policy",
-      "count": 6
     }
   ],
   "topicTrend": [
@@ -36,6 +36,12 @@
     {
       "date": "2026-11-28",
       "dayOfWeek": "Sat",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
       "topic": "Competition",
       "count": 1
     },
@@ -44,12 +50,6 @@
       "dayOfWeek": "Sat",
       "topic": "Roadmap",
       "count": 1
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 0
     },
     {
       "date": "2026-11-29",
@@ -60,6 +60,12 @@
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
       "topic": "Competition",
       "count": 0
     },
@@ -67,12 +73,6 @@
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
       "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Policy",
       "count": 1
     },
     {
@@ -84,6 +84,12 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
       "topic": "Competition",
       "count": 2
     },
@@ -94,63 +100,63 @@
       "count": 2
     },
     {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Policy",
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "topic": "Competition",
       "count": 2
     },
     {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 1
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Competition",
-      "count": 2
-    },
-    {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
       "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Policy",
       "count": 1
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
       "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Demand",
       "count": 0
     },
     {
@@ -163,59 +169,67 @@
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
       "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Policy",
       "count": 0
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
       "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
-      "topic": "Competition",
       "count": 2
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Roadmap",
+      "topic": "Demand",
       "count": 1
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
       "count": 1
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
-      "status": "SHIFTING",
-      "title": "EU, 12개월 기준으로 사상 처음 전기차가 가솔린차 판매 추월",
-      "summary": "EU에서 배터리 전기차(BEV)가 12개월 누적 판매량 기준으로 처음 가솔린 차량을 앞서며 EV 전환이 구조적 국면에 진입했다. 월별 BEV 점유율이 꾸준히 상승해왔다는 점에서 일시적 스파이크가 아닌 추세로 평가되며, 향후 충전 인프라 투자·보조금 구조·내연기관 규제 일정 등에 대한 정책 재조정 압력이 커질 전망이다.",
+      "status": "ONGOING",
+      "title": "테슬라 HW3 FSD 미이행 보상: 할인·이전 옵션 제시",
+      "summary": "테슬라가 완전 자율주행(FSD)을 약속받았던 HW3 차량 약 400만 대가 기술적 한계로 약속한 성능을 달성하지 못한다고 공식적으로 인정한 뒤, 2026년 주주총회에서 해당 고객에게 신차 구입 시 할인 및 FSD 이전 옵션을 제공하겠다는 첫 보상 계획을 내놨다. 이는 기존 고객 불만 완화와 동시에 향후 신규 하드웨어 기반 업그레이드 수요를 유도하는 전략으로, 규제·소송 리스크 관리와 브랜드 신뢰 회복 시도가 맞물려 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
+          "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+          "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
         }
       ]
     },
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "글로벌 완성차, 전고체 배터리 상용화 경쟁에 본격 베팅",
-      "summary": "미국 전고체 배터리 스타트업 Factorial Energy가 세계 상위 10대 완성차 업체 중 6곳과 제휴를 맺으며 차세대 EV 배터리 경쟁의 핵심 축으로 부상했다. 이 회사는 최대 450 Wh/kg 에너지 밀도를 목표로 하며, 양산 시 주행거리·안전성·팩 사이즈에서 큰 도약이 예상된다. 주요 OEM들이 동시에 베팅했다는 점에서 2030년 전후 전고체 양산 로드맵이 현실화될 가능성이 커지고 있다.",
+      "title": "현대차 울산 신규 EV 전용 공장 가동, 연 20만 대 생산 체제 구축",
+      "summary": "현대차가 30년 만에 한국 울산에 전기차 전용 ‘모(母) 공장’을 본격 가동하며 연간 20만 대 규모의 EV 생산 능력을 새로 확보했다. 첫 차종은 제네시스 플래그십 전기 SUV GV90으로, 고급 전기 SUV 시장 공략과 함께 글로벌 EV 생산 거점을 국내로 재정비하는 신호탄이다. 이는 그룹 전동화 로드맵 가속, 수출 경쟁력 강화, 국내 EV 부품·인프라 투자 확대와 맞물려 향후 생산 포트폴리오 전환의 핵심 축으로 작용할 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+          "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "글로벌 완성차 6곳이 베팅한 전고체 배터리 플랫폼",
+      "summary": "전고체 배터리 스타트업 Factorial Energy가 세계 상위 10대 완성차 업체 중 6곳과 전략적 제휴를 맺으면서 차세대 EV 배터리 경쟁 구도가 재편되고 있다. 최대 450 Wh/kg 에너지 밀도를 목표로 하는 이 전고체 플랫폼은 동일 무게·공간 대비 주행거리 확대와 안전성 향상을 동시에 노리며, 파트너 OEM들은 중장기 전동화 라인업에 해당 기술을 반영해 고급형 EV와 장거리 모델 중심으로 차별화를 꾀하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,44 +240,30 @@
       ]
     },
     {
-      "id": "ev-3",
-      "status": "ONGOING",
-      "title": "미국, 재생에너지·저장 설비 확대로 EV 전력 기반 급속 강화",
-      "summary": "미 EIA에 따르면 2026년 신규 설비용량에서 재생에너지와 에너지 저장이 화석연료·원전의 약 20배를 차지했다. 1~9월 재생에너지 발전량도 전년 동기 대비 11% 증가해, 향후 EV 보급 확대에 따른 전력 수요를 저탄소 전원으로 흡수할 기반이 빠르게 강화되고 있다. 전기요금 구조·수요반응·V2G 등 EV-그리드 연계 정책 논의가 더 중요해지는 국면이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
-          "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/"
-        }
-      ]
-    },
-    {
       "id": "ev-4",
       "status": "NEW",
-      "title": "민주당 ‘블루 웨이브’ 이후, 미국 EV 정책 우선순위 재편 기대",
-      "summary": "미 연방 의회 다수당이 된 민주당을 바라보는 EV 커뮤니티에서 보조금·충전 인프라·국산 배터리 지원 등 정책 강화를 요구하는 목소리가 커지고 있다. Electrek 설문(응답자 2,500명+)에서는 세액공제 구조 개선, 중고 EV 지원, 상업용·플릿 전환 가속 등 다양한 우선과제가 제기되었다. 향후 1~2년간 미국 EV 수요와 제조 투자 흐름을 좌우할 중요한 정책 분기점이 될 수 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
-          "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
-      "status": "NEW",
-      "title": "니산, 보디온프레임 4×4 PHEV로 전동화 오프로더 시장 공략",
-      "summary": "중국 정부 자료 유출로 니산의 보디온프레임 4×4 PHEV 개발이 포착되며, 차세대 엑스테라 PHEV로 이어질 가능성이 부각됐다. 고유가 환경과 로그 PHEV 성공을 바탕으로 니산은 하이브리드·플러그인 중심의 전동화 전략을 확장하는 모습이다. 이는 순수 EV뿐 아니라 장거리·오프로드 세그먼트에서 PHEV가 과도기 솔루션으로 자리 잡는 흐름을 보여준다.",
+      "title": "니산, 보디온프레임 4×4 PHEV로 오프로더 전동화 재도전",
+      "summary": "중국 정부 인증 자료 유출을 통해 니산의 보디온프레임 4×4 PHEV 모델이 포착되며, 엑스테라(Xterra) 계보를 잇는 플러그인 하이브리드 오프로더 출시 가능성이 커졌다. 고유가 환경과 PHEV 로그의 판매 성과를 바탕으로 니산은 오프로드 SUV 세그먼트까지 전동화 전략을 확장하려 하고 있으며, 이는 북미·중국 시장에서 내연기관 기반 오프로더 수요를 점진적으로 플러그인으로 전환하는 교두보 역할을 할 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
           "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "미 민주당 다수 의회 출범과 EV 정책 우선순위 재편 논의",
+      "summary": "미 연방 의회에서 민주당이 다수당 지위를 회복하면서 EV 보조금, 충전 인프라 투자, 제조 인센티브 등 전기차·청정에너지 중심의 정책 전환 기대가 커지고 있다. Electrek 설문(응답자 2,500명 이상)에서는 구매 보조금의 소득·가격 제한 조정, 중고 EV 지원, 공공·고속 충전망 확충, 상용차·버스 전동화 지원 등이 우선 과제로 꼽혔으며, 향후 예산·세제 패키지가 EV 보급 속도와 미국 내 생산 유치에 직접적인 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+          "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/"
         }
       ]
     }
