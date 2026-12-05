@@ -1,495 +1,387 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "kpis": {
     "clusters": 20,
     "sources": 2,
-    "new": 19
+    "new": 16
   },
   "clusters": [
     {
-      "id": "c499c0d4443b78b47247e19a8883485b53f4ba0b",
-      "name": "I wish we’d stop talking about how we’re going to cure cancer",
+      "id": "2f760d5d720d58fde68e857557c1f38c03246445",
+      "name": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "section": "discussions",
       "status": "NEW",
-      "score": 1733.4,
-      "oneLiner": "암 완치 논의를 멈추자는 주장을 담은 비판적 글.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "1271p · 809c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50744748"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "70bf2dd5eb50dfab1c2e6227f780025673541946",
-      "name": "How far behind are open-weight models?",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 1063.8,
-      "oneLiner": "오픈 웨이트 모델들의 현황과 격차를 논의하는 글.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "683p · 545c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50748168"
-        },
-        {
-          "label": "Source",
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "3205fd7f8839405429038344404a6c4bd305785a",
-      "name": "Cloudflare will be fully post-quantum in 2027",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 1034.4,
-      "oneLiner": "Cloudflare가 2027년 완전 양자내성 전환을 예고하는 발표.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 운영/비용 관점 해석이 갈리며 논의가 이어지고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "866p · 429c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50744609"
-        },
-        {
-          "label": "Source",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/"
-        }
-      ],
-      "tags": [
-        "infra"
-      ]
-    },
-    {
-      "id": "b4354ebe950ca062c21dddc72aaf731fee6f199a",
-      "name": "Rex is now available to everyone",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 901.8,
-      "oneLiner": "Rex가 모두에게 공개되었음을 알리는 제품 안내.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "897p · 303c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50749139"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "788541b0726313c08bef7067d9c92787978c0032",
-      "name": "Prelude 9B open European model",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 824.4,
-      "oneLiner": "Prelude 9B 오픈 유럽 모델 발표를 알리는 공지.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "908p · 233c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50749376"
-        },
-        {
-          "label": "Source",
-          "url": "https://openeurollm.eu/blog/prelude-announcement"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "287d56d9f3a63dc55ee06662516932e9b98694f4",
-      "name": "I quit big tech to build with AI",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 735.0,
-      "oneLiner": "빅테크를 그만두고 AI로 제품을 만들기 시작한 경험담.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "625p · 300c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50754860"
-        },
-        {
-          "label": "Source",
-          "url": "https://drawsolve.com/blog/building-with-ai"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "4a5d8ee557836fc992015c10b21e10444f611446",
-      "name": "Workers' share of economic pie has slid to less than 50%",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 690.6,
-      "oneLiner": "근로자 소득 몫이 50% 미만으로 떨어졌음을 전하는 기사.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "379p · 386c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50745275"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "8610e00e551f3723a6f59d85ddf879010fc176ca",
-      "name": "Qwen4-35B-A3B",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 649.8,
-      "oneLiner": "Qwen4-35B-A3B 모델 관련 정보를 소개하는 페이지.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "749p · 167c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50755448"
-        },
-        {
-          "label": "Source",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "d5e052966b4ed73ec05ba950784e4ece22299954",
-      "name": "MiniMax-AI/MiniMax-M4",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 545.44,
-      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "767"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "28"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-04"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "513p · 172c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50747624"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "45ef02ac473a5a576daf9c36af5451b4d35edd79",
-      "name": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 537.6,
-      "oneLiner": "바이엘의 Feed a Bee 캠페인이 벌 보호 반대에 사용되었다는 보도.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "526p · 185c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50746447"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.grilled.media/feed-a-bee/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "22fcdfeaa821edc75ef5788692c11808271c149f",
-      "name": "NixOS 26.11",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 534.0,
-      "oneLiner": "NixOS 26.11 관련 새 릴리스 소식을 전하는 공지.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "470p · 210c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50751083"
-        },
-        {
-          "label": "Source",
-          "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "09a87ac6b46e82161a32f50a73f62c3b12e57055",
-      "name": "pihedy/laravel-cobol",
-      "section": "releases",
-      "status": "NEW",
-      "score": 478.92,
-      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "175"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "6"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-04"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.x"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "445p · 154c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/pihedy/laravel-cobol"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/pihedy/laravel-cobol/releases/tag/v0.x"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50748433"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "aa00faae2ed46dfa0de3b074646c1032bb0a0f2f",
-      "name": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 464.4,
-      "oneLiner": "Adobe Acrobat Pro 2020 영구 라이선스 지원 중단을 알리는 글.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "320p · 227c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50747415"
-        },
-        {
-          "label": "Source",
-          "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "6856b5f3911dd3798cd064a02c1da989b415b2d8",
-      "name": "Post-quantum key exchange in Tailscale v1.106",
-      "section": "trending",
-      "status": "NEW",
-      "score": 361.2,
-      "oneLiner": "Tailscale v1.106에 양자내성 키 교환을 도입했다는 발표.",
+      "score": 1162.8,
+      "oneLiner": "AI가 NSA가 2015년부터 알고 있던 암호 공격을 다시 발견했는지 논의한다.",
       "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "446p · 78c"
+          "value": "804p · 567c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50750276"
+          "url": "https://news.ycombinator.com/item?id=50762585"
         },
         {
           "label": "Source",
-          "url": "https://tailscale.com/blog/pqc-key-exchange"
+          "url": "https://an.dywa.ng/ecc.html"
         }
       ],
       "tags": []
     },
     {
-      "id": "d08b6bdb9d8ba200665ec84a4415edca8d86c213",
-      "name": "nvdriver/nvdriver",
-      "section": "releases",
+      "id": "b02b92cd0f436bfd92ec9e45fdfd2a077a7584e8",
+      "name": "Richest 0.01% of Americans now hold more than in 1929",
+      "section": "discussions",
       "status": "NEW",
-      "score": 296.12,
-      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
+      "score": 844.2,
+      "oneLiner": "미국 상위 0.01%의 자산 보유가 1929년과 비교되어 논의된다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "6,483"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "840"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-04"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.2.0"
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "561p · 423c"
         }
       ],
       "links": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/nvdriver/nvdriver"
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50761388"
         },
         {
-          "label": "Release",
-          "url": "https://github.com/nvdriver/nvdriver/releases/tag/v0.2.0"
+          "label": "Source",
+          "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j"
         }
       ],
       "tags": []
     },
     {
-      "id": "5e97faeeac0b6f4c37c41ec118821b3dbc7c72d4",
-      "name": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "section": "trending",
+      "id": "90ce6fea09342696d3b4b2916db7cceb319dc22a",
+      "name": "Why aren't we working less?",
+      "section": "discussions",
       "status": "NEW",
-      "score": 293.4,
-      "oneLiner": "748B DeepSeek-v4.1-Flash를 RTX 4090 한 장에서 실행한 사례 보고.",
+      "score": 784.2,
+      "oneLiner": "우리는 왜 일하는 시간을 줄이지 않는지 원인과 배경을 탐구한다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "343p · 482c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50760374"
+        },
+        {
+          "label": "Source",
+          "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6ee013493d1deffc20ab1ed50435a1e500abd1d3",
+      "name": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 733.8,
+      "oneLiner": "GCP의 20분 AI 경고가 10시간 늦게 발동해 76,000달러 청구가 발생한 경험담이다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "581p · 321c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50760520"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "defe6790123e2e718d1fbb7071b6e901fe4657ac",
+      "name": "Intellectual Debt After Generative AI",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 729.6,
+      "oneLiner": "생성형 AI 이후에 생긴 지적 부채 문제와 그 영향을 논의한다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "508p · 354c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50757517"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "950dbaabc65340c6a062f697b7783525607cfcec",
+      "name": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 721.8,
+      "oneLiner": "미국 은행의 온라인 양식이 해시된 데이터와 SSN을 X나 Reddit으로 전송하는 문제를 제기한다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "673p · 265c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50759957"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+        }
+      ],
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "14e207cc560a391b4e38eda440d4460aecbc07f1",
+      "name": "Keeping HTTPS Connections Safe in Chrome",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 639.0,
+      "oneLiner": "Chrome에서 HTTPS 연결 보안을 유지하는 방법과 정책을 설명한다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "509p · 278c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50756729"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "746656104f7eb3fb54928a94a1e7896af338900a",
+      "name": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 604.8,
+      "oneLiner": "OpenAI의 자금 조달 난항과 시장의 냉각 현상을 다룬 기사이다.",
       "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "345p · 72c"
+          "value": "360p · 324c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50751970"
+          "url": "https://news.ycombinator.com/item?id=50756365"
         },
         {
           "label": "Source",
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f5abae2eba849f40f19315ea79f15303ef87ce87",
+      "name": "Into which trinitarian heresy hath ye fallen?",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 597.0,
+      "oneLiner": "삼위일체 관련 이단 문제를 다루는 글 또는 사이트를 가리킨다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "395p · 300c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50764235"
+        },
+        {
+          "label": "Source",
+          "url": "https://blesswrong.com"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8eeb484bd69862b498d14e2479350475147dc01b",
+      "name": "Avoiding embarrassment is getting expensive",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 584.4,
+      "oneLiner": "당황을 피하는 데 드는 비용이 점점 높아지고 있다는 주장을 전한다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "458p · 258c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50757548"
+        },
+        {
+          "label": "Source",
+          "url": "https://tornikeo.com/avoiding-embarrassment/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ec1e606f0a851c7785e74e193a5a35a14c94b502",
+      "name": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 454.8,
+      "oneLiner": "Android TV와 Google TV에서 광고와 불필요한 요소를 제거하는 도구를 소개한다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "438p · 160c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50762368"
+        },
+        {
+          "label": "Source",
+          "url": "https://cleanyour.tv"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "af96b4d9aaefbfb7746d1036f5a26743e1af6bb2",
+      "name": "Claude still falls for old jailbreak exploits",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 414.0,
+      "oneLiner": "Anthropic의 Claude가 기존 탈옥 기법에 여전히 취약함을 지적한다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "324p · 183c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50764475"
+        },
+        {
+          "label": "Source",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d249b5b1a2ef7c4b4fb47581e3dfa069a2f27c56",
+      "name": "HN Jobs Trends",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 397.2,
+      "oneLiner": "Hacker News의 채용 동향을 시각화하고 분석한 도구를 제공한다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "316p · 173c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50762554"
+        },
+        {
+          "label": "Source",
+          "url": "https://hnjobs.mathieularose.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "96f1ff2e30313b41454364b734cc904867b52220",
+      "name": "I just heard from a reliable source that ECC P-256 was broken",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 371.4,
+      "oneLiner": "신뢰할 만한 출처로부터 ECC P-256이 깨졌다는 이야기를 들었다는 글이다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "323p · 148c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50767100"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
         }
       ],
       "tags": []
@@ -498,25 +390,25 @@
       "id": "35346c2aeef621450e0c834ba777c4f0f7951184",
       "name": "wrong-nebula/forma",
       "section": "releases",
-      "status": "NEW",
-      "score": 291.6,
-      "oneLiner": "AI 에이전트용 헤드리스 블렌더를 순수 러스트로 구현한 3D 엔진.",
-      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "status": "ONGOING",
+      "score": 350.3,
+      "oneLiner": "AI 에이전트를 위한 헤드리스 블렌더의 순수 러스트 1.2MB 재작성 프로젝트이다.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "6,526"
+          "value": "7,934"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "528"
+          "value": "647"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-04"
+          "value": "2026-12-05"
         },
         {
           "source": "GitHub",
@@ -539,33 +431,60 @@
       ]
     },
     {
+      "id": "0361cca6219cdbc60ad7837be2ef62bcf98e8e13",
+      "name": "How I almost found the eMudhra d=4 Private Key",
+      "section": "trending",
+      "status": "NEW",
+      "score": 301.8,
+      "oneLiner": "eMudhra의 d=4 개인키를 거의 찾아낸 경험을 기록한 사례이다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "353p · 75c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50758376"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+        }
+      ],
+      "tags": []
+    },
+    {
       "id": "2d6918e2076ffa1acbd077411aceef45fef735bc",
       "name": "mxhm11cr/WSM",
       "section": "releases",
-      "status": "NEW",
-      "score": 131.8,
-      "oneLiner": "Windows 데스크톱에서 macOS 앱을 실행하도록 만든 도구.",
-      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
+      "status": "ONGOING",
+      "score": 154.9,
+      "oneLiner": "Windows 데스크탑에서 macOS 애플리케이션을 실행하는 런타임 및 통합 창을 제공한다.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "2,710"
+          "value": "3,274"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "170"
+          "value": "197"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-04"
+          "value": "2026-12-05"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v0.2.3"
+          "value": "v0.2.4"
         }
       ],
       "links": [
@@ -575,7 +494,7 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.3"
+          "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.4"
         }
       ],
       "tags": [
@@ -587,29 +506,29 @@
       "name": "Nwflower/Reims-Go",
       "section": "releases",
       "status": "ONGOING",
-      "score": 111.18,
-      "oneLiner": "Windows에서 GPU 가속 macOS 가상머신을 실행하는 휴대용 실행기.",
-      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
+      "score": 117.62,
+      "oneLiner": "Windows에서 그래픽 가속된 macOS 가상머신을 실행하는 휴대용 런처 프로젝트이다.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "2,184"
+          "value": "2,339"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "191"
+          "value": "203"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-04"
+          "value": "2026-12-05"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v0.2.12"
+          "value": "v0.2.13"
         }
       ],
       "links": [
@@ -619,7 +538,7 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.12"
+          "url": "https://github.com/Nwflower/Reims-Go/releases/tag/v0.2.13"
         }
       ],
       "tags": [
@@ -630,31 +549,73 @@
       "id": "a6605322f65aef654eca89527c031e4a6f98e602",
       "name": "lobomfz/VIctory-xmem",
       "section": "trending",
-      "status": "NEW",
-      "score": 87.18,
+      "status": "ONGOING",
+      "score": 94.18,
       "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
       "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "1,960"
+          "value": "2,106"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "439"
+          "value": "497"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-04"
+          "value": "2026-12-05"
         }
       ],
       "links": [
         {
           "label": "GitHub",
           "url": "https://github.com/lobomfz/VIctory-xmem"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "3bfca21f5ea550801665b7a8cddf76f579196e88",
+      "name": "Wangdev0/ebti",
+      "section": "releases",
+      "status": "NEW",
+      "score": 69.08,
+      "oneLiner": "Solana, Robinhood Chain 및 파일 임포트를 통합해 시장 이벤트를 단일 기록으로 생성하는 오픈소스 엔진이다.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,161"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "132"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-04"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.0.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Wangdev0/ebti"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Wangdev0/ebti/releases/tag/v1.0.0"
         }
       ],
       "tags": []
