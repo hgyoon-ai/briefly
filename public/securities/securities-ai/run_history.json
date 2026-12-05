@@ -1,5 +1,65 @@
 [
   {
+    "id": "2026-12-05T12:29:49.664162+09:00",
+    "ts": "2026-12-05T12:29:49.664162+09:00",
+    "timezone": "Asia/Seoul",
+    "dataset": "securities-ai",
+    "range": {
+      "mode": "lookback",
+      "lookbackDays": 3,
+      "month": null,
+      "start": "2026-12-02T12:29:49.664162+09:00",
+      "end": "2026-12-05T12:29:49.664162+09:00"
+    },
+    "sources": {
+      "app_store": {
+        "appsTotal": 10,
+        "fetchedOk": 10,
+        "failed": 0
+      },
+      "dart": {
+        "companiesTotal": 10,
+        "matched": 8,
+        "unmatched": 2,
+        "filters": {
+          "pblntf_ty": [
+            "B",
+            "E",
+            "I"
+          ],
+          "last_reprt_at": "Y"
+        },
+        "disclosuresFetched": 1
+      },
+      "news": {
+        "rssLimit": 50,
+        "entriesFetched": 84,
+        "bySource": {
+          "매일경제(증권)": 50,
+          "파이낸셜뉴스(증권)": 23,
+          "파이낸셜뉴스(IT)": 11
+        }
+      }
+    },
+    "filters": {
+      "rawItems": 16,
+      "deduped": 16,
+      "keywordPassed": 3,
+      "candidates": 3
+    },
+    "llm": {
+      "cacheHit": 3,
+      "sent": 0
+    },
+    "output": {
+      "kept": 3,
+      "monthsUpdated": [
+        "2026-12"
+      ]
+    },
+    "errors": []
+  },
+  {
     "id": "2026-12-04T20:14:48.829615+09:00",
     "ts": "2026-12-04T20:14:48.829615+09:00",
     "timezone": "Asia/Seoul",
@@ -349,65 +409,6 @@
     "filters": {
       "rawItems": 8,
       "deduped": 8,
-      "keywordPassed": 0,
-      "candidates": 0
-    },
-    "llm": {
-      "cacheHit": 0,
-      "sent": 0
-    },
-    "output": {
-      "kept": 0,
-      "monthsUpdated": []
-    },
-    "errors": []
-  },
-  {
-    "id": "2026-11-28T12:46:45.096506+09:00",
-    "ts": "2026-11-28T12:46:45.096506+09:00",
-    "timezone": "Asia/Seoul",
-    "dataset": "securities-ai",
-    "range": {
-      "mode": "lookback",
-      "lookbackDays": 3,
-      "month": null,
-      "start": "2026-11-25T12:46:45.096506+09:00",
-      "end": "2026-11-28T12:46:45.096506+09:00"
-    },
-    "sources": {
-      "app_store": {
-        "appsTotal": 10,
-        "fetchedOk": 10,
-        "failed": 0
-      },
-      "dart": {
-        "companiesTotal": 10,
-        "matched": 8,
-        "unmatched": 2,
-        "filters": {
-          "pblntf_ty": [
-            "B",
-            "E",
-            "I"
-          ],
-          "last_reprt_at": "Y"
-        },
-        "disclosuresFetched": 2
-      },
-      "news": {
-        "rssLimit": 50,
-        "entriesFetched": 146,
-        "bySource": {
-          "한국경제(증권)": 50,
-          "매일경제(증권)": 50,
-          "파이낸셜뉴스(증권)": 38,
-          "파이낸셜뉴스(IT)": 8
-        }
-      }
-    },
-    "filters": {
-      "rawItems": 18,
-      "deduped": 18,
       "keywordPassed": 0,
       "candidates": 0
     },
