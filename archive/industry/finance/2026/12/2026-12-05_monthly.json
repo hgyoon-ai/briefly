@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-06",
+    "to": "2026-12-05"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 38,
+      "Policy": 25,
+      "Compliance": 13,
+      "Security": 13,
+      "Regulation": 10,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/06-11/12)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 4,
+        "Compliance": 6,
+        "Security": 5,
+        "Regulation": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/13-11/19)",
+      "topicCounts": {
+        "MarketInfra": 11,
+        "Policy": 6,
+        "Compliance": 1,
+        "Security": 5,
+        "Regulation": 1
+      }
+    },
+    {
+      "week": "Week 3 (11/20-11/26)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 7,
+        "Compliance": 3,
+        "Security": 2,
+        "Regulation": 4
+      }
+    },
+    {
+      "week": "Week 4 (11/27-12/03)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 6,
+        "Compliance": 3,
+        "Security": 1,
+        "Regulation": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/04-12/05)",
+      "topicCounts": {
+        "MarketInfra": 4,
+        "Policy": 3,
+        "Compliance": 0,
+        "Security": 0,
+        "Regulation": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "finance-1",
+      "status": "ONGOING",
+      "title": "비트코인 급락과 유동성 악화: 암호화폐 시장 신뢰 시험대",
+      "summary": "비트코인이 약 50% 급락하면서 시가총액이 크게 증발하고, 거래소 유동성·마진 콜·레버리지 청산 등이 겹쳐 시장 전반의 신뢰와 자금 흐름에 충격을 주고 있다. 변동성 확대 속에서 개인 투자자의 손실과 기관의 리스크 관리 이슈가 동시에 부각되며, 디지털 자산을 둘러싼 규제·거래 인프라 재점검 필요성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": "finance-2",
+      "status": "NEW",
+      "title": "워런 버핏의 타계와 ‘가치투자’ 유산: 글로벌 자본시장 파급",
+      "summary": "96세로 별세한 워런 버핏은 공포 국면에서도 원칙을 지키는 장기·가치투자의 상징으로, 200조원대 자산을 구축한 투자 철학이 재조명되고 있다. 그의 부재는 버크셔 해서웨이 지배구조와 후계 구도, 장기투자 전략의 지속 가능성에 대한 논의를 촉발하며, 글로벌 자본시장에서 주주환원 정책과 기업가치 평가 방식에도 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "3달러 맥모닝 즐긴 200조 자산가 … ‘공포’ 속에서 ‘원칙’ 지켰다 [버핏100]",
+          "url": "https://www.mk.co.kr/news/stock/12226336"
+        }
+      ]
+    },
+    {
+      "id": "finance-3",
+      "status": "ONGOING",
+      "title": "M&A 미공개 정보 악용 사건: 내부정보·사모펀드 결탁 리스크",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공유해 200억원대 부당이득을 챙긴 사건이 적발되며, 국내 자본시장의 내부정보 관리와 사모펀드 업계의 윤리·컴플라이언스 리스크가 재부각됐다. 금감원·검찰 수사와 처벌 수위에 따라 향후 M&A 공시제도, 임직원 거래 제한, 사모운용사 규제 강화 논의가 이어질 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": "finance-4",
+      "status": "SHIFTING",
+      "title": "고금리 장기화 우려 속 기업 재무전략 방어 전환",
+      "summary": "내년에도 금리가 주요 리스크로 지목되면서 국내 대기업들이 투자 확대보다 현금 확보·차입 구조 개선·비용 절감을 중심으로 재무전략을 재편하고 있다. 실적 회복 기대에도 불구하고 차환 부담과 이자비용 증가가 지속될 것으로 보이며, 이에 따라 설비투자·M&A·고용 등 실물경제 전반에 보수적 기조가 강화되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": "finance-5",
+      "status": "ONGOING",
+      "title": "거래소 상장공시시스템 해킹: 금융 인프라 보안 취약성 경고",
+      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 최소 138명의 개인정보가 유출되는 해킹 사고가 발생하면서, 자본시장 핵심 인프라의 사이버 보안 수준과 개인정보 보호 체계에 대한 우려가 커지고 있다. 이번 사건은 공시 신뢰도와 시장 투명성에 직결되는 문제로, 향후 보안 투자 확대와 규제기관의 점검 강화, 침해사고 공시 의무 논의에 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+          "url": "https://www.mk.co.kr/news/stock/12221342"
+        }
+      ]
+    }
+  ]
+}

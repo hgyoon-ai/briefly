@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-05",
-    "to": "2026-12-04"
+    "from": "2026-11-06",
+    "to": "2026-12-05"
   },
   "kpis": {
     "collected": 50,
@@ -9,7 +9,7 @@
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 26,
-      "Competition": 24,
+      "Competition": 23,
       "Investment": 21,
       "Demand": 17,
       "Policy": 13,
@@ -18,53 +18,53 @@
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/05-11/11)",
+      "week": "Week 1 (11/06-11/12)",
       "topicCounts": {
         "Roadmap": 8,
         "Competition": 8,
-        "Investment": 6,
+        "Investment": 7,
         "Demand": 6,
-        "Policy": 2
+        "Policy": 1
       }
     },
     {
-      "week": "Week 2 (11/12-11/18)",
+      "week": "Week 2 (11/13-11/19)",
       "topicCounts": {
         "Roadmap": 12,
         "Competition": 9,
         "Investment": 6,
         "Demand": 5,
-        "Policy": 8
+        "Policy": 7
       }
     },
     {
-      "week": "Week 3 (11/19-11/25)",
+      "week": "Week 3 (11/20-11/26)",
       "topicCounts": {
-        "Roadmap": 9,
-        "Competition": 8,
+        "Roadmap": 8,
+        "Competition": 7,
         "Investment": 5,
-        "Demand": 5,
+        "Demand": 4,
         "Policy": 3
       }
     },
     {
-      "week": "Week 4 (11/26-12/02)",
+      "week": "Week 4 (11/27-12/03)",
       "topicCounts": {
-        "Roadmap": 9,
-        "Competition": 9,
-        "Investment": 10,
-        "Demand": 8,
+        "Roadmap": 8,
+        "Competition": 7,
+        "Investment": 8,
+        "Demand": 6,
         "Policy": 5
       }
     },
     {
-      "week": "Week 5 (12/03-12/04)",
+      "week": "Week 5 (12/04-12/05)",
       "topicCounts": {
         "Roadmap": 1,
-        "Competition": 2,
-        "Investment": 2,
+        "Competition": 1,
+        "Investment": 1,
         "Demand": 1,
-        "Policy": 1
+        "Policy": 2
       }
     }
   ],
@@ -72,10 +72,15 @@
     {
       "id": "ev-1",
       "status": "ONGOING",
-      "title": "테슬라 HW3 FSD 미완성과 보상 방안",
-      "summary": "테슬라가 HW3 차량의 완전 자율주행(FSD) 미달성을 사실상 인정한 뒤, 기존 FSD 구매자 약 400만 명에게 신차 구입 시 할인 및 FSD 이전 옵션을 제공하겠다고 밝혔다. 이는 기능 제공 대신 재구매 유인으로 보상 구조를 전환하는 움직임으로, 향후 소프트웨어 약속 이행·환불 요구 등 소비자 보호 이슈로 확산될 가능성이 크다.",
-      "articleCount": 1,
+      "title": "테슬라 HW3 칩 결함 공식 인정과 FSD 미달 보상 방안",
+      "summary": "일론 머스크가 약 400만대에 이르는 테슬라 HW3 차량의 자율주행 칩 하드웨어 결함을 인정하면서, FSD 성능 한계가 단순 소프트웨어 문제가 아닌 메모리 대역폭 부족 등의 물리적 제약 때문임이 드러났다. 이에 대해 테슬라는 기존 HW3 차량 소유자에게 완전 자율주행을 제공하기보다, 신차 구매 시 할인·옵션 이전 등 제한적 보상 방안을 제시해 향후 대규모 리콜·집단 소송 가능성과 브랜드 신뢰도에 중대한 변수를 만들고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+          "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+        },
         {
           "source": "Electrek",
           "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
@@ -86,8 +91,8 @@
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "현대차 울산 신규 EV 전용 공장 가동과 제네시스 GV90 생산",
-      "summary": "현대차가 30년 만에 울산에 신규 전기차 전용 공장을 가동하며 연간 20만 대 규모의 생산 능력을 확보했다. 첫 생산 차종은 제네시스 플래그십 전기 SUV GV90으로, 고급 전동화 라인업 확대와 국내 생산기지의 글로벌 EV 허브화 전략이 동시에 진행되고 있다.",
+      "title": "현대차 울산 신규 전용 공장 가동으로 연 20만대 EV 생산 체제 구축",
+      "summary": "현대차가 울산에 30년 만에 신규 전용 EV 공장을 가동하며 연간 20만대 규모의 순수 전기차 생산 능력을 확보했다. 첫 생산 모델은 제네시스 플래그십 전기 SUV GV90으로, 그룹 내 럭셔리 EV 포트폴리오 확대와 국내 생산 거점 고급화, 글로벌 고급 전기 SUV 수요 대응을 동시에 노린 투자로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -100,8 +105,8 @@
     {
       "id": "ev-3",
       "status": "NEW",
-      "title": "글로벌 완성차 6개사가 베팅한 전고체 배터리 Factorial Energy",
-      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 하는 전고체 EV 배터리 플랫폼을 내세워, 세계 10대 완성차 업체 중 6곳과 협력 관계를 맺었다. 이는 차세대 전고체 배터리를 둘러싼 기술·공급망 선점 경쟁이 본격화되는 신호로, 향후 장거리 주행·안전성·원가 구조에 큰 변화를 가져올 수 있다.",
+      "title": "글로벌 완성차 6곳이 베팅한 전고체 배터리 스타트업 Factorial",
+      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 한 전고체 EV 배터리 플랫폼으로 전 세계 상위 10대 완성차 업체 중 6곳과 협력 관계를 맺었다. 대형 OEM들의 동시 참여는 전고체 기술이 차세대 주력 파워트레인으로 부상하고 있음을 보여주며, 2030년 전후 EV 성능·주행거리·원가 구조에 큰 변곡점을 만들 잠재력이 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -113,29 +118,29 @@
     },
     {
       "id": "ev-4",
-      "status": "NEW",
-      "title": "르노 2만 달러 미만 EV로 BYD 견제, 유럽 저가 전기차 경쟁 심화",
-      "summary": "르노가 약 2만 달러 미만의 Twingo E-Tech를 출시해 BYD 등 중국발 저가 전기차와 정면 경쟁에 나섰다. 유럽 시장에서 보급형 EV 가격 인하 압력이 커지면서, 전기차 보급 가속화와 함께 기존 업체들의 수익성·라인업 재편이 동시에 요구되는 국면이 전개되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Renault undercuts BYD with a new EV that costs less than $20,000",
-          "url": "https://electrek.co/2026/11/20/renault-undercuts-byd-new-ev-costs-less-than-20000/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
       "status": "SHIFTING",
-      "title": "EU, 12개월 누적으로 BEV가 가솔린차 판매 추월",
-      "summary": "EU에서 배터리 전기차(BEV)가 12개월 누적 기준으로 처음 가솔린차 판매를 앞질렀다. 월별 BEV 점유율 상승세가 이어지며, 내연기관 규제·보조금 정책·충전 인프라 투자가 결합된 수요 전환이 본격화되고 있고, 향후 정책·세제 변화가 EV 시장 구조를 추가로 재편할 가능성이 크다.",
+      "title": "EU, 12개월 누적 기준 사상 처음으로 EV 판매가 가솔린차 추월",
+      "summary": "EU 시장에서 배터리 전기차(BEV)가 12개월 누적 판매 기준으로 처음 가솔린 차량을 넘어섰다. 월별 BEV 비중 확대 추세가 누적으로도 반영되면서 EV가 구조적 주류로 진입하는 신호로, 향후 내연기관 규제 강화·충전 인프라 투자·배터리 공급망 재편 등 정책·산업 전반의 방향성을 뒷받침하는 지표가 된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Fully electric cars just outsold gas cars over a year in an EU first",
           "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "SHIFTING",
+      "title": "미국 관세·수요 둔화로 특정 럭셔리 브랜드의 미 시장 철수 가능성",
+      "summary": "아우디 등으로 추정되는 럭셔리 완성차 브랜드가 미국 시장에서의 판매 둔화와 관세 부담을 이유로 전격 철수를 검토하는 움직임이 전해졌다. EV 전환에 필요한 대규모 투자와 미국 내 가격 경쟁 압력이 겹치면서, 일부 프리미엄 브랜드는 북미 EV 전략을 재조정하거나 현지 생산·수입 구조를 근본적으로 재검토하는 국면에 접어들고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "This luxury brand could be making a sudden US exit",
+          "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/"
         }
       ]
     }

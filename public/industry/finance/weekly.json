@@ -1,57 +1,33 @@
 {
   "range": {
-    "from": "2026-11-28",
-    "to": "2026-12-04"
+    "from": "2026-11-29",
+    "to": "2026-12-05"
   },
   "kpis": {
-    "collected": 9,
-    "deduped": 9,
-    "uniqueTopics": 7
+    "collected": 10,
+    "deduped": 10,
+    "uniqueTopics": 8
   },
   "topTopics": [
     {
       "name": "MarketInfra",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Policy",
-      "count": 6
+      "count": 7
+    },
+    {
+      "name": "Regulation",
+      "count": 2
     },
     {
       "name": "Compliance",
-      "count": 3
-    },
-    {
-      "name": "Enforcement",
-      "count": 1
+      "count": 2
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "MarketInfra",
-      "count": 1
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Compliance",
-      "count": 1
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Enforcement",
-      "count": 0
-    },
-    {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
       "topic": "MarketInfra",
@@ -66,13 +42,13 @@
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Compliance",
+      "topic": "Regulation",
       "count": 0
     },
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
-      "topic": "Enforcement",
+      "topic": "Compliance",
       "count": 0
     },
     {
@@ -90,14 +66,14 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Compliance",
-      "count": 1
+      "topic": "Regulation",
+      "count": 0
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Enforcement",
-      "count": 0
+      "topic": "Compliance",
+      "count": 1
     },
     {
       "date": "2026-12-01",
@@ -114,13 +90,13 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Compliance",
+      "topic": "Regulation",
       "count": 0
     },
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Enforcement",
+      "topic": "Compliance",
       "count": 0
     },
     {
@@ -138,13 +114,13 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Compliance",
+      "topic": "Regulation",
       "count": 1
     },
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Enforcement",
+      "topic": "Compliance",
       "count": 1
     },
     {
@@ -162,13 +138,13 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Compliance",
+      "topic": "Regulation",
       "count": 0
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Enforcement",
+      "topic": "Compliance",
       "count": 0
     },
     {
@@ -186,55 +162,74 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Compliance",
+      "topic": "Regulation",
       "count": 0
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Enforcement",
+      "topic": "Compliance",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "MarketInfra",
+      "count": 2
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Regulation",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Compliance",
       "count": 0
     }
   ],
   "topIssues": [
     {
-      "id": 1,
-      "status": "SHIFTING",
-      "title": "AI·반도체 모멘텀 변동에 따른 국내 증시 투자심리 급반전",
-      "summary": "반도체 호재로 코스피가 오전에 3% 급등했으나, 오픈AI 매출 부진 등으로 AI 산업 수익성 우려가 부각되며 오후에 매도 사이드카가 발동될 정도로 투자심리가 급랭했다. AI·반도체 기대와 실적·수익성 현실 간 괴리가 커지며 단기 변동성이 증폭되는 국면이다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
-          "url": "https://www.mk.co.kr/news/stock/12226408"
-        },
-        {
-          "source": "매일경제(증권)",
-          "title": "[영상] 세계를 흔드는 핫이슈! 글로벌 반도체 시장 전망",
-          "url": "https://www.mk.co.kr/news/economy/12222697"
-        }
-      ]
-    },
-    {
-      "id": 2,
+      "id": "finance-1",
       "status": "ONGOING",
-      "title": "M&A 미공개 정보 악용한 내부자 거래·특정경제범죄 수사 확대",
-      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 사건이 적발되면서, 자본시장 내 내부정보 이용과 사모·PEF 관련 불공정거래에 대한 사법·감독당국의 조사와 제재 강화가 이어지는 흐름이다.",
+      "title": "비트코인 50% 급락 이후 유동성·신뢰 리스크 확대",
+      "summary": "비트코인이 약 50% 급락하며 시가총액이 급감하고 거래소 유동성, 레버리지 포지션 청산, 스테이블코인 환매 등 연쇄 리스크가 부각되고 있다. 개인·기관의 손실 확대로 크립토와 전통 금융시장 간 자금 흐름 위축 가능성이 커지며, 규제 강화 논의도 다시 고개를 들고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
-          "url": "https://www.mk.co.kr/news/stock/12224233"
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
         }
       ]
     },
     {
-      "id": 3,
+      "id": "finance-2",
+      "status": "ONGOING",
+      "title": "국내 주식시장 거래 급감과 코스닥 유동성 경색",
+      "summary": "코스피·코스닥 거래대금이 연중 최저 수준으로 줄고 코스닥은 지수와 거래 모두 ‘반의 반토막’ 수준으로 위축됐다. 금리 부담과 실적 불확실성 속에서 개인·기관 모두 관망세를 보이며, 중소형주·벤처 자금조달 여건 악화 등 실물경제로의 파급 우려가 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'",
+          "url": "https://www.mk.co.kr/news/stock/12226402"
+        }
+      ]
+    },
+    {
+      "id": "finance-3",
       "status": "SHIFTING",
-      "title": "고금리 장기화 우려 속 대기업 재무전략 방어 중심 전환",
-      "summary": "내년에도 금리가 기업 경영의 최대 리스크로 지목되면서, 국내 주요 대기업들이 공격적 투자보다는 유동성 확보·부채 관리 등 방어적 재무전략으로 기조를 전환하고 있다. 실적 개선 기대가 있음에도 불확실한 금리·자금시장 환경을 반영해 보수적 자본 운용 기조가 강화되는 추세다.",
+      "title": "고금리 장기화 우려 속 기업 재무전략 ‘방어 모드’ 전환",
+      "summary": "내년에도 금리 부담이 가장 큰 리스크로 지목되면서 국내 대기업들이 투자 확대보다 차입관리와 현금 보유를 우선하는 방어적 재무전략으로 이동하고 있다. 영업실적은 개선될 수 있다는 기대에도 불구하고, 차입비용과 환율 변동성으로 인해 배당·설비투자·M&A 계획이 조정되는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -245,35 +240,30 @@
       ]
     },
     {
-      "id": 4,
-      "status": "ONGOING",
-      "title": "한국거래소 상장공시시스템 해킹과 금융 인프라 보안 리스크 부각",
-      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 약 138명의 개인정보가 유출되는 사고가 발생했다. 자본시장 핵심 인프라인 공시시스템에서 보안 사고가 발생하며, 거래·공시 인프라 전반의 사이버 보안 강화와 규제·점검 체계 정비 필요성이 커지고 있다.",
+      "id": "finance-4",
+      "status": "SHIFTING",
+      "title": "반도체·AI 모멘텀과 글로벌 기술주 실적 우려 간 극단적 변동성",
+      "summary": "국내 증시는 장 초반 반도체 호재로 강세를 보이다가, 오픈AI 매출 부진 등 AI 수익성 우려가 부각되며 오후에 급락으로 전환되는 등 변동성이 극단적으로 확대되고 있다. 성장 스토리 중심의 밸류에이션이 실적 검증 국면에 접어들면서, IT·AI 관련 자산 전반에 대한 재평가 압력이 커지는 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
-          "url": "https://www.mk.co.kr/news/stock/12221342"
+          "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
+          "url": "https://www.mk.co.kr/news/stock/12226408"
         }
       ]
     },
     {
-      "id": 5,
+      "id": "finance-5",
       "status": "ONGOING",
-      "title": "코스피·코스닥 거래량 급감과 증안펀드 가동에 따른 시장 안정 시도",
-      "summary": "코스피와 코스닥 거래대금이 연중 최저 수준으로 급감하고 코스닥은 연고점 대비 ‘반의 반토막’ 수준으로 위축되는 가운데, 증권시장안정펀드 출자기관들이 10조 원대 자금 납입을 신속히 개시하며 수급 안정과 변동성 완화를 도모하고 있다.",
-      "articleCount": 2,
+      "title": "M&A 미공개정보 악용과 자본시장 불공정거래 단속 강화",
+      "summary": "코스닥 상장사와 PEF 운용사 임원들이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 사건이 적발되면서, 자본시장 내부자 거래와 이해상충 관리에 대한 우려가 커지고 있다. 감독당국은 특정경제범죄, 자본시장법 위반 등 혐의로 수사를 확대하며, 향후 공시·내부자 통제 규제가 더욱 강화될 전망이다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'",
-          "url": "https://www.mk.co.kr/news/stock/12226402"
-        },
-        {
-          "source": "매일경제(증권)",
-          "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
-          "url": "https://www.mk.co.kr/news/economy/12221471"
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
         }
       ]
     }

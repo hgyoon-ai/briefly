@@ -1,0 +1,115 @@
+{
+  "range": {
+    "from": "2026-11-06",
+    "to": "2026-12-05"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 26,
+      "Manufacturing": 20,
+      "Investment": 15,
+      "Demand": 12,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/06-11/12)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Manufacturing": 2,
+        "Investment": 6,
+        "Demand": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/13-11/19)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 12,
+        "Manufacturing": 8,
+        "Investment": 2,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 3 (11/20-11/26)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Competition": 5,
+        "Manufacturing": 4,
+        "Investment": 5,
+        "Demand": 1
+      }
+    },
+    {
+      "week": "Week 4 (11/27-12/03)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 7,
+        "Manufacturing": 6,
+        "Investment": 1,
+        "Demand": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/04-12/05)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 1,
+        "Manufacturing": 2,
+        "Investment": 1,
+        "Demand": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "AI 칩 호황 속 첨단 패키징·반도체 소재 혁신 가속",
+      "summary": "AI 인프라 확대로 고대역폭·저전력 패키징 수요가 급증하면서 머크 등 소재 기업이 반도체용 케미컬·재료 로드맵을 대폭 조정하고 있다. 고성능 AI 칩 구현을 위한 범프, 인터커넥트, 고급 포토·웨이퍼 처리 소재 개발 속도가 경쟁력의 핵심으로 부상했다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+          "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "엔비디아, AI 인프라 수요로 분기 1,158억 달러 매출…반도체 AI 수요 재확인",
+      "summary": "임시 CEO 체제에서도 엔비디아가 기록적인 분기 매출을 달성하며 AI 가속기·데이터센터 GPU에 대한 초강력 수요를 입증했다. 이는 첨단 공정 및 HBM, CoWoS 등 패키징 캐퍼 투자 정당성과 후방 반도체 공급망 전반의 증설 압력을 키우고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "인텔·VC, 유럽 연구소 발 반도체·딥테크 상용화 모색",
+      "summary": "인텔의 패트 겔싱어와 플레이그라운드 글로벌이 유럽 CEA 등에서 상용화되지 않은 반도체·컴퓨팅 기술을 발굴해 스타트업과 신규 팹리스로 연결하려는 움직임이 활발하다. 기술 이전과 글로벌 자본 유입이 EU 반도체 생태계 경쟁력의 핵심 과제로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    }
+  ]
+}

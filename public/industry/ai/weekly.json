@@ -1,21 +1,21 @@
 {
   "range": {
-    "from": "2026-11-28",
-    "to": "2026-12-04"
+    "from": "2026-11-29",
+    "to": "2026-12-05"
   },
   "kpis": {
-    "collected": 14,
-    "deduped": 14,
-    "uniqueTopics": 9
+    "collected": 18,
+    "deduped": 18,
+    "uniqueTopics": 10
   },
   "topTopics": [
     {
-      "name": "Models",
-      "count": 9
+      "name": "Tooling",
+      "count": 11
     },
     {
-      "name": "Tooling",
-      "count": 9
+      "name": "Models",
+      "count": 11
     },
     {
       "name": "Research",
@@ -23,44 +23,20 @@
     },
     {
       "name": "Product",
-      "count": 5
+      "count": 8
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
       "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Research",
-      "count": 0
-    },
-    {
-      "date": "2026-11-28",
-      "dayOfWeek": "Sat",
-      "topic": "Product",
       "count": 0
     },
     {
       "date": "2026-11-29",
       "dayOfWeek": "Sun",
       "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Tooling",
       "count": 0
     },
     {
@@ -78,13 +54,13 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Models",
+      "topic": "Tooling",
       "count": 1
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Tooling",
+      "topic": "Models",
       "count": 1
     },
     {
@@ -97,6 +73,12 @@
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
       "count": 1
     },
     {
@@ -108,12 +90,6 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Tooling",
-      "count": 1
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
       "topic": "Research",
       "count": 1
     },
@@ -126,14 +102,14 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Models",
-      "count": 0
+      "topic": "Tooling",
+      "count": 1
     },
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Tooling",
-      "count": 1
+      "topic": "Models",
+      "count": 0
     },
     {
       "date": "2026-12-02",
@@ -150,13 +126,13 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Models",
+      "topic": "Tooling",
       "count": 2
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Tooling",
+      "topic": "Models",
       "count": 2
     },
     {
@@ -174,14 +150,14 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 3
+      "topic": "Tooling",
+      "count": 4
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Tooling",
-      "count": 4
+      "topic": "Models",
+      "count": 3
     },
     {
       "date": "2026-12-04",
@@ -192,78 +168,102 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 3
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
       "topic": "Product",
       "count": 3
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ai-1",
       "status": "NEW",
-      "title": "온디바이스·엣지용 고성능 AI 모델 Qwen 4 출시",
-      "summary": "Qwen 4가 모바일·엣지 환경에 최적화된 고성능 온디바이스 모델로 공개되었다. 추론 지연과 전력 소모를 줄이면서도 대형 모델급 지능을 제공하는 것을 목표로 하며, 개인 단말 및 로컬 AI 애플리케이션 확산을 가속할 기반으로 주목된다.",
+      "title": "오픈 모델 추론 최적화: NVIDIA NIM 튜닝으로 2배 처리량",
+      "summary": "NVIDIA NIM 마이크로서비스를 활용해 오픈 모델의 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화함으로써 프로덕션 추론 워크로드 처리량을 최대 2배까지 높이는 인프라·서빙 튜닝 업데이트다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "url": "https://huggingface.co/blog/qwen4"
+          "source": "NVIDIA Developer Blog",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
         }
       ]
     },
     {
-      "id": 2,
+      "id": "ai-2",
       "status": "ONGOING",
-      "title": "AI 팩토리 시대의 GPU 소프트웨어 스택 사전 검증",
-      "summary": "NVIDIA가 Mokka와 DSX Air 시뮬레이션을 활용해 실제 GPU 하드웨어 도착 전 AI 팩토리 소프트웨어 스택을 검증하는 방법을 제시했다. 이를 통해 대규모 AI 인프라 구축 시 초기 통합 리스크와 다운타임을 줄이고 배포 속도를 높이는 전략이 부각되고 있다.",
+      "title": "대규모 GPU 학습 효율 모니터링: Tensor Flop Utilization",
+      "summary": "NVIDIA가 MFU·HFU 지표와 텐서 연산 계측, GPU 프로파일링, 클러스터 수준 집계를 결합한 Tensor Flop Utilization 방식을 제안해, 대규모 LLM 학습 환경에서 실제 연산 활용 효율을 정량적으로 측정·최적화할 수 있도록 한 지속적 인프라 개선 이슈다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "ONGOING",
+      "title": "공공 부문 생성형 AI 도입 확대: 캘리포니아 ChatGPT Enterprise 지원",
+      "summary": "캘리포니아 주·지방 공공 기관이 사용자당 월 구독료 없이 ChatGPT Enterprise를 이용하고 사용량 비용도 50% 할인받을 수 있게 되면서, 공공 부문에서 안전한 고성능 생성형 AI 도입을 가속하려는 정책·비즈니스 업데이트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "status": "NEW",
+      "title": "엣지 로보틱스를 위한 경량 물리 AI 모델: Hugging Face ‘Ash’",
+      "summary": "Hugging Face가 실시간 제어와 낮은 지연을 목표로 한 온디바이스 추론 특화 물리 AI 모델 ‘Ash’를 공개해, 로봇·엣지 기기에서 실행 가능한 컴팩트 모델 아키텍처와 엣지 AI 생태계를 확장하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "ONGOING",
+      "title": "하드웨어 도착 전 AI 팩토리 소프트웨어 스택 검증",
+      "summary": "NVIDIA Mokka와 DSX Air 시뮬레이션을 활용해 실제 GPU가 납품되기 전 전체 소프트웨어 스택을 테스트·통합 검증함으로써 AI 팩토리 구축 리스크와 지연을 줄이는 소프트웨어·인프라 검증 워크플로가 정착되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
           "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "status": "ONGOING",
-      "title": "정렬 평가 프레임워크 고도화: 정적 평가·모니터링·적대적 감사",
-      "summary": "OpenAI가 모델 정렬을 위해 정적 평가, 학습·배포 중 모니터링, 적대적 감사를 병행하는 다층적 측정 프레임워크를 구체화했다. AI 안전성과 책임 있는 배포에 대한 산업 전반의 기준을 세우려는 흐름이 이어지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "OpenAI Blog",
-          "title": "How we measure alignment",
-          "url": "https://openai.com/index/how-we-measure-alignment"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "양자 오류 수정용 초저지연 AI 추론 하드웨어 NVIDIA Groq 3 LPX",
-      "summary": "NVIDIA Groq 3 LPX의 LPU(Language Processing Unit) 아키텍처가 양자 오류 수정 디코딩에 적용되며, 양자 제어 루프 지연을 줄이는 초저지연 AI 추론 인프라로 제안되고 있다. AI 가속기와 양자 컴퓨팅 제어 스택의 결합이 본격화되는 흐름이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "다국어 LLM 평가 확산: EVA-Bench의 멀티링구얼 전환",
-      "summary": "EVA-Bench가 영어 중심을 넘어 다국어로 확장되면서, 언어별 성능 편차가 크고 영어 점수만으로는 실제 글로벌 성능을 대표하기 어렵다는 점이 드러났다. LLM 평가에서 언어 다양성과 공정성을 반영하는 벤치마크 전환이 가속되는 추세다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Hugging Face Blog",
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
         }
       ]
     }

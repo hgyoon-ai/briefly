@@ -1,130 +1,108 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "highlights": {
     "bullets": [
-      "핵심: 정렬을 정적 평가와 학습·배포 중 모니터링, 적대적 감사로 측정한다.",
-      "핵심: Qwen 4는 모바일과 엣지 환경에서 온디바이스 고성능 인텔리전스를 지원한다.",
-      "트렌드: 모델 성능과 실무 배포를 위한 도구·검증·온디바이스 역량 강화가 공통적으로 나타난다."
+      "핵심: 텐서 플롭 활용도로 대규모 GPU 학습의 FLOPs 활용도를 계측하는 방법이 제시됨",
+      "핵심: NIM 튜닝으로 오픈 모델 추론 처리량이 최대 2배 향상된다고 소개됨",
+      "트렌드: 인프라와 모델의 성능 최적화 및 배포·접근성 개선에 공통된 초점이 나타남"
     ],
     "topTopics": [
-      "Tooling",
+      "Infra",
       "Product",
-      "Research",
-      "Models"
+      "Models",
+      "Tooling"
     ],
     "stats": {
-      "collected": 7,
-      "deduped": 7
+      "collected": 4,
+      "deduped": 4
     }
   },
   "cards": [
     {
       "id": "ai_0001",
       "tab": "ai",
-      "publishedAt": "2026-12-03T21:00:00+09:00",
-      "source": "OpenAI Blog",
-      "title": "How we measure alignment",
+      "publishedAt": "2026-12-05T01:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
       "summary": [
-        "정렬을 정적 평가, 학습·배포 중 모니터링, 적대적 감사로 측정한다.",
-        "각 접근법이 제공하는 정보와 한계를 구체적으로 설명한다.",
-        "이를 통해 잠재적 위험을 조기 탐지하고 개선 우선순위를 정하려 한다."
+        "NVIDIA는 Tensor Flop Utilization을 통해 LLM 학습에서 MFU(모델 FLOPs 활용도)와 HFU(하드웨어 FLOPs 활용도)를 측정하는 방법을 제시합니다.",
+        "대규모 환경에서는 텐서 연산 계측, GPU 프로파일링 및 클러스터 수준 집계로 정확한 활용도 측정이 가능하도록 설계되어 있습니다.",
+        "해당 지표는 학습 효율성 최적화, 비용 절감 및 연산 병목 분석에 직접 활용됩니다."
       ],
-      "whyItMatters": "정렬 측정은 모델의 위험을 식별하고 안전성을 확보하기 위해 다층적·지속적 검사가 필요하기 때문이다.",
+      "whyItMatters": "대규모 GPU 학습의 비용·성능 최적화와 병목 식별을 위해 플롭 활용도를 정량화하는 것이 중요하기 때문입니다.",
       "topics": [
-        "Safety",
-        "Research",
-        "Training"
+        "Training",
+        "Tooling",
+        "Infra",
+        "Models"
       ],
       "status": "ONGOING",
-      "hash": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
-      "url": "https://openai.com/index/how-we-measure-alignment"
+      "hash": "f8c79ba1395ec20e062e6d056abc8403f2600d057b02824c9a3d8adf9188d2a2",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
     },
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-04T09:00:00+09:00",
-      "source": "Hugging Face Blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "publishedAt": "2026-12-05T02:49:23+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
       "summary": [
-        "Hugging Face 블로그에서 Qwen 4를 통해 온디바이스 고성능 인텔리전스를 소개했다.",
-        "모바일·엣지 환경을 겨냥한 성능·효율 개선과 저지연 추론 지원을 강조했다.",
-        "개발자 친화적 통합과 에코시스템 지원으로 배포·실행 편의성을 높였다."
+        "NVIDIA NIM 튜닝이 오픈 모델 추론 워크로드에서 최대 2배 수준의 처리량 향상을 제공하는 방법을 소개한다.",
+        "새 오픈 모델을 프로덕션에 배포하기 위해 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화하는 NIM 마이크로서비스 접근법을 다룬다.",
+        "튜닝·서빙 파이프라인을 통합해 인프라 효율을 높이고 추론 비용을 절감하는 엔지니어링 기법이 핵심 내용으로 보인다."
       ],
-      "whyItMatters": "온디바이스 배포는 개인정보 보호와 응답 속도 개선, 엣지 응용 확장으로 모델 활용 범위를 크게 넓히기 때문이다.",
+      "whyItMatters": "오픈 모델 도입이 늘어나는 상황에서 동일한 GPU 자원으로 2배 처리량을 내는 튜닝·서빙 기법은 LLM 인프라 비용 구조와 아키텍처 설계에 직접적인 영향을 주기 때문이다.",
       "topics": [
-        "Models",
         "Inference",
-        "Tooling",
+        "Infra",
         "Product"
       ],
       "status": "NEW",
-      "hash": "5eca8860eaebf67e99754b5d692f9fa0676a1d4a8b5e0b43ac51ad3c20890ed3",
-      "url": "https://huggingface.co/blog/qwen4"
+      "hash": "eb1ca91dabc016f803afa0a71b25eebefc497990b4d754b8eae50b6af715223a",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
     },
     {
       "id": "ai_0003",
       "tab": "ai",
-      "publishedAt": "2026-12-04T02:56:44+09:00",
-      "source": "NVIDIA Developer Blog",
-      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "publishedAt": "2026-12-05T00:30:06+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Ash: a leading Physical AI model built for the edge",
       "summary": [
-        "하드웨어 도착 전 NVIDIA Mokka로 GPU 소프트웨어 스택을 하드웨어 없이 테스트할 수 있습니다.",
-        "테스트 후 NVIDIA DSX Air 시뮬레이션에서 동일한 스택을 실행해 통합 검증을 수행합니다.",
-        "이 접근으로 AI 팩토리의 배포 리스크와 납기 지연을 줄일 수 있습니다."
+        "Hugging Face는 엣지 환경을 위해 설계된 물리적 AI 모델 'Ash'를 소개했다.",
+        "Ash는 경량화된 아키텍처와 온디바이스 추론을 통해 실시간 제어와 낮은 지연을 목표로 한다.",
+        "엣지 로봇·임베디드 시스템 적용과 개인정보 보호·운영 비용 절감에 기여할 가능성이 있다."
       ],
-      "whyItMatters": "하드웨어 딜레이가 전체 배포를 지연시키는 위험을 줄여 출시 시간과 비용을 절감할 수 있기 때문입니다.",
+      "whyItMatters": "엣지에 최적화된 물리적 AI는 실시간 반응성, 프라이버시 보호, 운영 효율 개선으로 실제 환경에서 AI 도입을 가속화하기 때문이다.",
       "topics": [
-        "Tooling",
-        "Infra",
-        "Product"
+        "Models",
+        "Inference",
+        "Product",
+        "Infra"
       ],
-      "status": "ONGOING",
-      "hash": "349cf226a76ba486722054417fd45a46718bf2e180815854e052d7643a6b9683",
-      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
+      "status": "NEW",
+      "hash": "4d233fcb8e8623e42c81533aa36e71a1b20aa163cce71afc55645dbe31423765",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     {
       "id": "ai_0004",
       "tab": "ai",
-      "publishedAt": "2026-12-04T00:55:32+09:00",
-      "source": "Hugging Face Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "publishedAt": "2026-12-05T01:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "Expanding AI access for California’s public servants",
       "summary": [
-        "Molmo 3는 3D 이해와 그라운딩 기능을 통합한 오픈 비전-언어 모델입니다.",
-        "모델은 3차원 장면과 객체의 위치·깊이 정보를 활용해 질문응답, 설명, 조작 지시 등에서 3D 인지능력을 강화합니다.",
-        "Hugging Face에서 공개되어 연구자·개발자들이 로보틱스, AR/VR, 시각화 등 실제 응용에 활용할 수 있습니다."
+        "캘리포니아의 자격 있는 주·지방 기관은 사용자당 월별 플랫폼 수수료 없이 ChatGPT Enterprise를 이용할 수 있습니다.",
+        "사용량에 대해서는 50% 할인 혜택이 적용됩니다.",
+        "견적 요청 방법과 신청 절차는 OpenAI 블로그 안내를 통해 확인할 수 있습니다."
       ],
-      "whyItMatters": "3D 정보를 직접 처리하고 그라운딩함으로써 실제 환경에서의 시각적 이해와 상호작용 성능을 크게 향상시킬 수 있기 때문입니다.",
+      "whyItMatters": "공공 부문의 비용 장벽을 낮춰 엔터프라이즈급 AI 도구 도입을 촉진하고 행정 효율성 및 디지털 전환을 가속화할 수 있습니다.",
       "topics": [
-        "Models",
-        "Research",
-        "Data",
+        "Product",
+        "Business",
         "Tooling"
       ],
-      "status": "NEW",
-      "hash": "c86dc9c84cf7f4909bc18a7951e0d08b15972600adc0faf2b0a3d22ca875869e",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
-    },
-    {
-      "id": "ai_0005",
-      "tab": "ai",
-      "publishedAt": "2026-12-04T00:00:00+09:00",
-      "source": "NVIDIA Developer Blog",
-      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
-      "summary": [
-        "NVIDIA의 Alpamayo로 추론 기반 로봇 내비게이션 기능이 소개되었다.",
-        "작업 의도(task intent)와 환경 인식을 결합해 복잡한 환경에서 이동성과 의사결정을 향상시킨다.",
-        "개발자용 통합 툴과 모델로 실제 로봇 적용 가능성을 제시한다."
-      ],
-      "whyItMatters": "로봇이 고차원적 추론을 통해 자율적으로 경로를 계획하고 임무를 수행할 수 있어 자율성 및 운영 효율을 크게 개선하기 때문이다.",
-      "topics": [
-        "Models",
-        "Product",
-        "Tooling",
-        "Research"
-      ],
-      "status": "NEW",
-      "hash": "b1ace0541b87b519a14808660e827229e1c7444b1c2d4d87283eb7e94780705e",
-      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+      "status": "ONGOING",
+      "hash": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     }
   ]
 }

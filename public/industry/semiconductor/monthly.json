@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-05",
-    "to": "2026-12-04"
+    "from": "2026-11-06",
+    "to": "2026-12-05"
   },
   "kpis": {
     "collected": 50,
@@ -18,53 +18,53 @@
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/05-11/11)",
+      "week": "Week 1 (11/06-11/12)",
       "topicCounts": {
-        "Roadmap": 6,
-        "Competition": 6,
-        "Manufacturing": 3,
-        "Investment": 5,
-        "Demand": 4
-      }
-    },
-    {
-      "week": "Week 2 (11/12-11/18)",
-      "topicCounts": {
-        "Roadmap": 10,
-        "Competition": 11,
-        "Manufacturing": 9,
-        "Investment": 3,
-        "Demand": 4
-      }
-    },
-    {
-      "week": "Week 3 (11/19-11/25)",
-      "topicCounts": {
-        "Roadmap": 8,
-        "Competition": 6,
-        "Manufacturing": 5,
+        "Roadmap": 7,
+        "Competition": 7,
+        "Manufacturing": 2,
         "Investment": 6,
         "Demand": 3
       }
     },
     {
-      "week": "Week 4 (11/26-12/02)",
+      "week": "Week 2 (11/13-11/19)",
       "topicCounts": {
-        "Roadmap": 4,
-        "Competition": 5,
-        "Manufacturing": 6,
-        "Investment": 1,
-        "Demand": 2
+        "Roadmap": 10,
+        "Competition": 12,
+        "Manufacturing": 8,
+        "Investment": 2,
+        "Demand": 4
       }
     },
     {
-      "week": "Week 5 (12/03-12/04)",
+      "week": "Week 3 (11/20-11/26)",
       "topicCounts": {
-        "Roadmap": 2,
-        "Competition": 0,
-        "Manufacturing": 2,
+        "Roadmap": 6,
+        "Competition": 5,
+        "Manufacturing": 4,
+        "Investment": 5,
+        "Demand": 1
+      }
+    },
+    {
+      "week": "Week 4 (11/27-12/03)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 7,
+        "Manufacturing": 6,
         "Investment": 1,
         "Demand": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/04-12/05)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 1,
+        "Manufacturing": 2,
+        "Investment": 1,
+        "Demand": 2
       }
     }
   ],
@@ -72,9 +72,9 @@
     {
       "id": 1,
       "status": "SHIFTING",
-      "title": "AI 칩·첨단 패키징이 이끄는 반도체 소재 혁신",
-      "summary": "AI 칩 수요 급증과 HBM·2.5D/3D 등 첨단 패키징 확산으로 머크 등 소재 업체의 R&D 우선순위와 제품 로드맵이 재편되고 있다. 공정 미세화보다 패키징·열관리·신규 소재 성능 향상이 전략의 중심으로 이동하는 흐름이 강화되는 중이다.",
-      "articleCount": 1,
+      "title": "AI 칩 호황 속 첨단 패키징·반도체 소재 혁신 가속",
+      "summary": "AI 인프라 확대로 고대역폭·저전력 패키징 수요가 급증하면서 머크 등 소재 기업이 반도체용 케미컬·재료 로드맵을 대폭 조정하고 있다. 고성능 AI 칩 구현을 위한 범프, 인터커넥트, 고급 포토·웨이퍼 처리 소재 개발 속도가 경쟁력의 핵심으로 부상했다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "EE Times",
@@ -85,37 +85,9 @@
     },
     {
       "id": 2,
-      "status": "ONGOING",
-      "title": "휴머노이드·공장 자동화를 견인하는 엣지 AI 및 반도체 수요",
-      "summary": "공장 자동화와 자율 휴머노이드 로봇 확산으로 엣지 AI 칩, 고성능 센서, 자동차급 제어 IC에 대한 수요가 커지고 있다. 실시간 자율성과 정밀 제어 요구가 높아지며 MCU, SoC, 전력·센서 반도체의 중장기 수요 동력이 되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Let’s Get Physical (AI) with Humanoid Robotics",
-          "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "status": "ONGOING",
-      "title": "아날로그·전력 관리 IC 업체의 글로벌 확장 전략",
-      "summary": "SG Micro가 BMS AFE 등 핵심 아날로그 IP와 인수 전략을 앞세워 유럽 중심으로 해외 시장 공략을 강화하고 있다. 전력·배터리 관리 반도체의 수요 성장에 맞춰 제품 포트폴리오를 확장하며 글로벌 경쟁 구도가 심화되는 양상이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
-          "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/"
-        }
-      ]
-    },
-    {
-      "id": 4,
       "status": "SHIFTING",
-      "title": "AI 인프라 호황 속 엔비디아 실적이 보여주는 가속기 시장 구조",
-      "summary": "엔비디아가 임시 CEO 체제에서도 분기 매출 1,158억 달러를 기록하며 AI 데이터센터용 가속기 수요가 반도체 시장 성장의 핵심 축임을 재확인시켰다. GPU·네트워킹·AI 시스템에 대한 투자 집중이 지속되며 공급망과 경쟁사 전략에 영향을 주고 있다.",
+      "title": "엔비디아, AI 인프라 수요로 분기 1,158억 달러 매출…반도체 AI 수요 재확인",
+      "summary": "임시 CEO 체제에서도 엔비디아가 기록적인 분기 매출을 달성하며 AI 가속기·데이터센터 GPU에 대한 초강력 수요를 입증했다. 이는 첨단 공정 및 HBM, CoWoS 등 패키징 캐퍼 투자 정당성과 후방 반도체 공급망 전반의 증설 압력을 키우고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,10 +98,10 @@
       ]
     },
     {
-      "id": 5,
+      "id": 3,
       "status": "SHIFTING",
-      "title": "유럽 미상용 반도체·딥테크 기술 발굴을 통한 새로운 투자 축 형성",
-      "summary": "인텔의 패트 겔싱어와 Playground Global이 CEA 등 유럽 연구소에 쌓인 미상용 반도체·딥테크 기술을 발굴해 상용화와 글로벌 자본 연결을 추진하고 있다. 이는 칩 설계·제조·IP 스타트업의 새로운 파이프라인을 형성해 지역별 기술 경쟁 구도에 변화를 줄 수 있다.",
+      "title": "인텔·VC, 유럽 연구소 발 반도체·딥테크 상용화 모색",
+      "summary": "인텔의 패트 겔싱어와 플레이그라운드 글로벌이 유럽 CEA 등에서 상용화되지 않은 반도체·컴퓨팅 기술을 발굴해 스타트업과 신규 팹리스로 연결하려는 움직임이 활발하다. 기술 이전과 글로벌 자본 유입이 EU 반도체 생태계 경쟁력의 핵심 과제로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {

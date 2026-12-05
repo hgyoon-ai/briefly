@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-06",
+    "to": "2026-12-05"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 26,
+      "Competition": 23,
+      "Investment": 21,
+      "Demand": 17,
+      "Policy": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/06-11/12)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 8,
+        "Investment": 7,
+        "Demand": 6,
+        "Policy": 1
+      }
+    },
+    {
+      "week": "Week 2 (11/13-11/19)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 9,
+        "Investment": 6,
+        "Demand": 5,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 3 (11/20-11/26)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 7,
+        "Investment": 5,
+        "Demand": 4,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 4 (11/27-12/03)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 7,
+        "Investment": 8,
+        "Demand": 6,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/04-12/05)",
+      "topicCounts": {
+        "Roadmap": 1,
+        "Competition": 1,
+        "Investment": 1,
+        "Demand": 1,
+        "Policy": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "ONGOING",
+      "title": "테슬라 HW3 칩 결함 공식 인정과 FSD 미달 보상 방안",
+      "summary": "일론 머스크가 약 400만대에 이르는 테슬라 HW3 차량의 자율주행 칩 하드웨어 결함을 인정하면서, FSD 성능 한계가 단순 소프트웨어 문제가 아닌 메모리 대역폭 부족 등의 물리적 제약 때문임이 드러났다. 이에 대해 테슬라는 기존 HW3 차량 소유자에게 완전 자율주행을 제공하기보다, 신차 구매 시 할인·옵션 이전 등 제한적 보상 방안을 제시해 향후 대규모 리콜·집단 소송 가능성과 브랜드 신뢰도에 중대한 변수를 만들고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+          "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+          "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "NEW",
+      "title": "현대차 울산 신규 전용 공장 가동으로 연 20만대 EV 생산 체제 구축",
+      "summary": "현대차가 울산에 30년 만에 신규 전용 EV 공장을 가동하며 연간 20만대 규모의 순수 전기차 생산 능력을 확보했다. 첫 생산 모델은 제네시스 플래그십 전기 SUV GV90으로, 그룹 내 럭셔리 EV 포트폴리오 확대와 국내 생산 거점 고급화, 글로벌 고급 전기 SUV 수요 대응을 동시에 노린 투자로 해석된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+          "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "글로벌 완성차 6곳이 베팅한 전고체 배터리 스타트업 Factorial",
+      "summary": "Factorial Energy가 최대 450 Wh/kg 에너지 밀도를 목표로 한 전고체 EV 배터리 플랫폼으로 전 세계 상위 10대 완성차 업체 중 6곳과 협력 관계를 맺었다. 대형 OEM들의 동시 참여는 전고체 기술이 차세대 주력 파워트레인으로 부상하고 있음을 보여주며, 2030년 전후 EV 성능·주행거리·원가 구조에 큰 변곡점을 만들 잠재력이 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "SHIFTING",
+      "title": "EU, 12개월 누적 기준 사상 처음으로 EV 판매가 가솔린차 추월",
+      "summary": "EU 시장에서 배터리 전기차(BEV)가 12개월 누적 판매 기준으로 처음 가솔린 차량을 넘어섰다. 월별 BEV 비중 확대 추세가 누적으로도 반영되면서 EV가 구조적 주류로 진입하는 신호로, 향후 내연기관 규제 강화·충전 인프라 투자·배터리 공급망 재편 등 정책·산업 전반의 방향성을 뒷받침하는 지표가 된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "SHIFTING",
+      "title": "미국 관세·수요 둔화로 특정 럭셔리 브랜드의 미 시장 철수 가능성",
+      "summary": "아우디 등으로 추정되는 럭셔리 완성차 브랜드가 미국 시장에서의 판매 둔화와 관세 부담을 이유로 전격 철수를 검토하는 움직임이 전해졌다. EV 전환에 필요한 대규모 투자와 미국 내 가격 경쟁 압력이 겹치면서, 일부 프리미엄 브랜드는 북미 EV 전략을 재조정하거나 현지 생산·수입 구조를 근본적으로 재검토하는 국면에 접어들고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "This luxury brand could be making a sudden US exit",
+          "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/"
+        }
+      ]
+    }
+  ]
+}
