@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-07",
+    "to": "2026-12-06"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 26,
+      "Competition": 23,
+      "Investment": 21,
+      "Demand": 16,
+      "Policy": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/07-11/13)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 8,
+        "Investment": 9,
+        "Demand": 5,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/14-11/20)",
+      "topicCounts": {
+        "Roadmap": 11,
+        "Competition": 7,
+        "Investment": 7,
+        "Demand": 5,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 3 (11/21-11/27)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Investment": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 4 (11/28-12/04)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Investment": 9,
+        "Demand": 7,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 5 (12/05-12/06)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 1,
+        "Investment": 1,
+        "Demand": 1,
+        "Policy": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "샤오펑, 소비자용 휴머노이드 로봇을 차세대 성장 축으로 선언",
+      "summary": "중국 전기차 업체 샤오펑이 소비자용 휴머노이드 로봇 사업을 핵심 신성장 동력으로 제시하며, 향후 5년 내 로봇 판매 이익이 자동차 사업 이익을 넘어설 것이라고 전망했다. 이는 EV 업체들이 자율주행·로봇 기술을 결합해 새로운 수익원을 모색하는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+          "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "뉴욕시, 도로 주행 합법 전기자전거 전면 금지 추진",
+      "summary": "뉴욕시가 현재 도로 주행이 허용된 특정 전기자전거(스트리트 합법 e-bike)를 전면 금지하는 방안을 추진 중이다. 도심 교통 안전과 규제 공백 문제가 대두되면서, 마이크로 모빌리티에 대한 규제 강화와 도시 내 EV·경전동 이동수단 정책 재조정 논의가 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Why NYC is trying to ban street-legal e-bikes",
+          "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "테슬라 HW3 칩 결함 및 FSD 미이행 보상 이슈 확대",
+      "summary": "일론 머스크가 약 400만 대 테슬라 차량에 탑재된 HW3 자율주행 칩의 하드웨어 결함을 인정한 데 이어, FSD를 구매했으나 약속된 완전 자율주행을 제공받지 못한 HW3 차량 소유주에게 신차 구매 할인·옵션 이전을 제공하겠다고 밝혔다. 이는 테슬라의 자율주행 기술 신뢰도, 고객 보상 기준, 경쟁 구도에 중장기 영향을 줄 수 있는 이슈로 전개되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+          "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+          "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "현대차, 울산 신규 전기차 전용 공장 가동으로 대량 생산 체제 강화",
+      "summary": "현대차가 30년 만에 한국 울산에 신규 전기차 전용 공장을 가동하며 연간 20만 대 생산 능력을 확보했다. 첫 생산 모델은 제네시스 플래그십 전기 SUV GV90으로, 프리미엄 전동화 라인업 확대와 글로벌 EV 생산 거점 경쟁력 강화를 동시에 노리는 전략적 투자다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
+          "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "글로벌 완성차 6곳이 베팅한 전고체 배터리 스타트업 Factorial",
+      "summary": "전고체 EV 배터리 기업 Factorial Energy가 전 세계 상위 10대 완성차 업체 중 6곳과 전략적 협력을 체결했다. 이 회사는 최대 450 Wh/kg 에너지 밀도를 목표로 하는 전고체 플랫폼을 개발 중으로, 향후 EV 주행거리·배터리 안전성·원가 구조를 좌우할 차세대 배터리 경쟁의 핵심 플레이어로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-07",
+    "to": "2026-12-06"
+  },
+  "kpis": {
+    "collected": 111,
+    "deduped": 111,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 31,
+      "Supply": 22,
+      "Construction": 16,
+      "Policy": 16,
+      "Regulation": 15,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/07-11/13)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 12,
+        "Construction": 7,
+        "Policy": 9,
+        "Regulation": 7
+      }
+    },
+    {
+      "week": "Week 2 (11/14-11/20)",
+      "topicCounts": {
+        "Market": 15,
+        "Supply": 16,
+        "Construction": 11,
+        "Policy": 8,
+        "Regulation": 13
+      }
+    },
+    {
+      "week": "Week 3 (11/21-11/27)",
+      "topicCounts": {
+        "Market": 11,
+        "Supply": 8,
+        "Construction": 6,
+        "Policy": 6,
+        "Regulation": 4
+      }
+    },
+    {
+      "week": "Week 4 (11/28-12/04)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 11,
+        "Construction": 6,
+        "Policy": 11,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/05-12/06)",
+      "topicCounts": {
+        "Market": 4,
+        "Supply": 2,
+        "Construction": 0,
+        "Policy": 1,
+        "Regulation": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "realestate-1",
+      "status": "ONGOING",
+      "title": "서울 재건축 단지 고가 아파트 가격 급락",
+      "summary": "여의도 삼익아파트 등 서울 주요 재건축 단지에서 고가 대형 평형을 중심으로 1년여 사이 수억 원대 가격 하락이 이어지고 있다. 대출 규제·금리·사업 불확실성 등이 겹치며 매수 심리가 위축되고, 급매 위주로만 거래가 성사되는 등 재건축 시장의 조정 국면이 심화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“15%씩 깎아도 팔릴까 말까” 콧대높던 여의도 재건축도 1년 새 6억 빠졌다 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10960204"
+        }
+      ]
+    },
+    {
+      "id": "realestate-2",
+      "status": "ONGOING",
+      "title": "계약갱신 만료 후 전세 재계약 부담 급증",
+      "summary": "계약갱신청구권을 모두 사용한 세입자들이 신규 전세계약 또는 동일 주택 재계약 시 수억 원대 추가 보증금을 요구받고 있다. 서울 성북구 사례처럼 최대 3억 원 가까운 보증금 격차가 발생하면서, 갱신권 소진 세입자의 주거비 부담과 이사 수요가 동시에 커지는 양상이 나타난다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“같은 집 살려면 3억 더”…갱신권 다 쓴 성북구 세입자들 ‘악!’ [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10959899"
+        }
+      ]
+    },
+    {
+      "id": "realestate-3",
+      "status": "SHIFTING",
+      "title": "재건축 기대감 후퇴와 사업 전망 변화",
+      "summary": "규제·정책 방향과 사업성 불확실성이 겹치면서, 그간 재건축 호재를 기대하던 단지들에서 기대 수준이 눈에 띄게 낮아지고 있다. 추진 속도와 수익성에 대한 회의가 커지며, 집주인·투자자의 태도와 지역 분위기가 관망·신중론으로 바뀌는 흐름이 확산되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+          "url": "https://www.hankyung.com/article/2026120377776"
+        }
+      ]
+    },
+    {
+      "id": "realestate-4",
+      "status": "ONGOING",
+      "title": "압구정3구역 대형 재건축, 본격 시동",
+      "summary": "현대건설이 공사비 5조원대, 5000가구가 넘는 압구정3구역 재건축 도급계약을 체결하며 초대형 정비사업이 본궤도에 올랐다. 한강변 핵심 입지와 고급화 전략이 맞물리며 강남권 랜드마크 단지 재편이 가속화될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“100년 대표 랜드마크 완성”…현대건설, ‘5.5조원’ 압구정3구역 재건축 본격화",
+          "url": "https://biz.heraldcorp.com/article/10959551"
+        }
+      ]
+    },
+    {
+      "id": "realestate-5",
+      "status": "SHIFTING",
+      "title": "전월세 10건 중 7건이 월세…임차인 현금부담 확대",
+      "summary": "전국 전월세 거래에서 월세·반전세 비중이 70%에 육박하며, 임차인의 매달 현금 유출 부담이 커지고 있다. 이런 가운데 보증금 비중이 높은 전세형 상품이 눈에 띄며, 금리·세제·임대차 시장 구조 변화에 따라 전세·월세 수요 재편이 진행 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "전월세 거래 10건 중 7건이 월세… 대방건설 ‘부경경마공원역 디에트르 더 리버’ 전세형 주목",
+          "url": "https://biz.heraldcorp.com/article/10959481"
+        }
+      ]
+    }
+  ]
+}

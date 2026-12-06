@@ -1,12 +1,12 @@
 {
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-05"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
   "kpis": {
     "collected": 10,
     "deduped": 10,
-    "uniqueTopics": 8
+    "uniqueTopics": 7
   },
   "topTopics": [
     {
@@ -15,53 +15,29 @@
     },
     {
       "name": "Policy",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Regulation",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "Compliance",
-      "count": 2
+      "name": "Fintech",
+      "count": 1
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
       "topic": "MarketInfra",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Regulation",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Compliance",
       "count": 0
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "MarketInfra",
-      "count": 2
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
       "topic": "Policy",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-11-30",
@@ -72,8 +48,8 @@
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
-      "topic": "Compliance",
-      "count": 1
+      "topic": "Fintech",
+      "count": 0
     },
     {
       "date": "2026-12-01",
@@ -96,7 +72,7 @@
     {
       "date": "2026-12-01",
       "dayOfWeek": "Tue",
-      "topic": "Compliance",
+      "topic": "Fintech",
       "count": 0
     },
     {
@@ -120,8 +96,8 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Compliance",
-      "count": 1
+      "topic": "Fintech",
+      "count": 0
     },
     {
       "date": "2026-12-03",
@@ -144,7 +120,7 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Compliance",
+      "topic": "Fintech",
       "count": 0
     },
     {
@@ -168,7 +144,7 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Compliance",
+      "topic": "Fintech",
       "count": 0
     },
     {
@@ -192,16 +168,54 @@
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Compliance",
+      "topic": "Fintech",
       "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "MarketInfra",
+      "count": 2
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Regulation",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Fintech",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": "finance-1",
+      "status": "SHIFTING",
+      "title": "나스닥 하루 23시간 거래…야간거래 확대로 글로벌 거래 인프라 재편",
+      "summary": "나스닥 등 주요 해외 증권거래소 5곳이 야간거래를 도입하면서 사실상 하루 23시간 거래가 가능해졌다. 해외 투자자 유치를 위한 거래 시간 연장 경쟁이 심화되는 가운데, 한국 투자자도 한국시간 기준 오전 11시 이후부터 미장 야간거래 참여가 가능해지는 등 글로벌 시장 연계성이 강화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“다른 데 말고 미장으로 오세요”...나스닥, 이제 하루 23시간 거래된다",
+          "url": "https://www.mk.co.kr/news/world/12227030"
+        }
+      ]
+    },
+    {
+      "id": "finance-2",
       "status": "ONGOING",
-      "title": "비트코인 50% 급락 이후 유동성·신뢰 리스크 확대",
-      "summary": "비트코인이 약 50% 급락하며 시가총액이 급감하고 거래소 유동성, 레버리지 포지션 청산, 스테이블코인 환매 등 연쇄 리스크가 부각되고 있다. 개인·기관의 손실 확대로 크립토와 전통 금융시장 간 자금 흐름 위축 가능성이 커지며, 규제 강화 논의도 다시 고개를 들고 있다.",
+      "title": "비트코인 50% 급락…유동성·거래소 리스크 부각되는 가상자산 시장",
+      "summary": "비트코인 가격이 약 50% 급락하면서 가상자산 시장 전반에 혼란이 확대되고 있다. 시가총액 축소뿐 아니라 자금 이탈, 거래소 유동성 악화, 레버리지 청산 우려가 동시에 불거지며 규제·시장 인프라 취약성이 재조명되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,24 +226,24 @@
       ]
     },
     {
-      "id": "finance-2",
+      "id": "finance-3",
       "status": "ONGOING",
-      "title": "국내 주식시장 거래 급감과 코스닥 유동성 경색",
-      "summary": "코스피·코스닥 거래대금이 연중 최저 수준으로 줄고 코스닥은 지수와 거래 모두 ‘반의 반토막’ 수준으로 위축됐다. 금리 부담과 실적 불확실성 속에서 개인·기관 모두 관망세를 보이며, 중소형주·벤처 자금조달 여건 악화 등 실물경제로의 파급 우려가 커지고 있다.",
+      "title": "M&A 미공개 정보 악용한 200억대 부당이득…자본시장 내부자거래 수사 확대",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등 자본시장 관계자들이 M&A 관련 미공개 정보를 공모해 200억 원대 시세차익을 챙긴 혐의로 적발됐다. 내부정보 이용과 특정경제범죄 위반이 적용되며, 상장사·PEF를 포함한 국내 M&A·딜 시장 전반의 컴플라이언스와 규제 집행 강도가 한층 강화될 것으로 관측된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "바닥으로 떨어진 거래 … 코스닥은 '반의 반토막'",
-          "url": "https://www.mk.co.kr/news/stock/12226402"
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
         }
       ]
     },
     {
-      "id": "finance-3",
+      "id": "finance-4",
       "status": "SHIFTING",
-      "title": "고금리 장기화 우려 속 기업 재무전략 ‘방어 모드’ 전환",
-      "summary": "내년에도 금리 부담이 가장 큰 리스크로 지목되면서 국내 대기업들이 투자 확대보다 차입관리와 현금 보유를 우선하는 방어적 재무전략으로 이동하고 있다. 영업실적은 개선될 수 있다는 기대에도 불구하고, 차입비용과 환율 변동성으로 인해 배당·설비투자·M&A 계획이 조정되는 흐름이다.",
+      "title": "고금리 장기화 우려 속 국내 대기업, 내년 재무전략 ‘방어모드’ 전환",
+      "summary": "내년 경기 개선 기대에도 불구하고 금리가 가장 큰 잠재 리스크로 지목되면서 국내 주요 대기업들이 재무전략을 공격적 투자보다 유동성·차입 관리 중심으로 재편하고 있다. 차입 구조 조정, CAPEX 선별 집행, 현금 보유 확대 등 ‘허리띠 조이기’ 기조가 강화되는 양상이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -240,30 +254,16 @@
       ]
     },
     {
-      "id": "finance-4",
-      "status": "SHIFTING",
-      "title": "반도체·AI 모멘텀과 글로벌 기술주 실적 우려 간 극단적 변동성",
-      "summary": "국내 증시는 장 초반 반도체 호재로 강세를 보이다가, 오픈AI 매출 부진 등 AI 수익성 우려가 부각되며 오후에 급락으로 전환되는 등 변동성이 극단적으로 확대되고 있다. 성장 스토리 중심의 밸류에이션이 실적 검증 국면에 접어들면서, IT·AI 관련 자산 전반에 대한 재평가 압력이 커지는 중이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "반도체 투심 급반전 … 오전에 3% 오르던 코스피, 오후엔 매도 사이드카",
-          "url": "https://www.mk.co.kr/news/stock/12226408"
-        }
-      ]
-    },
-    {
       "id": "finance-5",
       "status": "ONGOING",
-      "title": "M&A 미공개정보 악용과 자본시장 불공정거래 단속 강화",
-      "summary": "코스닥 상장사와 PEF 운용사 임원들이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 사건이 적발되면서, 자본시장 내부자 거래와 이해상충 관리에 대한 우려가 커지고 있다. 감독당국은 특정경제범죄, 자본시장법 위반 등 혐의로 수사를 확대하며, 향후 공시·내부자 통제 규제가 더욱 강화될 전망이다.",
+      "title": "지수 편입 이후에도 급락한 스페이스X…패시브 자금·유동성 구조 재평가",
+      "summary": "7월 지수펀드의 의무 매수 수요에도 불구하고 스페이스X가 지수 편입일에 6.8% 급락했다. 지수 편입 기대감이 선반영된 뒤 차익 실현 매물이 몰리고, 실제 유통 물량과 유동성이 부족해지며 패시브 자금 유입 효과가 희석되는 등 지수 편입·편출 메커니즘과 시장 구조에 대한 재검토 필요성이 제기되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
-          "url": "https://www.mk.co.kr/news/stock/12224233"
+          "title": "스페이스X는 왜 지수 편입 날 빠졌나ㅣ월가는 이렇게 읽는다(5화) [매플 인뎁스]",
+          "url": "https://www.mk.co.kr/news/stock/12227026"
         }
       ]
     }

@@ -1,65 +1,63 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "highlights": {
     "bullets": [
-      "핵심: 일론 머스크가 약 400만대 테슬라 차량의 HW3 칩 하드웨어 결함을 인정했다.",
-      "핵심: 해당 럭셔리 브랜드가 관세 부담과 판매 둔화로 미국 시장 철수를 검토하고 있다."
+      "핵심: 뉴욕시가 특정 스트리트 합법 전기자전거 전부를 금지하려 하고 있다.",
+      "핵심: 샤오펑은 향후 5년 내 로봇 판매 이익이 자동차 사업 이익을 넘어설 것으로 전망했다."
     ],
     "topTopics": [
       "Roadmap",
       "Demand",
-      "Competition",
+      "Investment",
       "Policy"
     ],
     "stats": {
-      "collected": 12,
-      "deduped": 12
+      "collected": 5,
+      "deduped": 5
     }
   },
   "cards": [
     {
       "id": "ev_0001",
       "tab": "ev",
-      "publishedAt": "2026-12-05T02:01:33+09:00",
+      "publishedAt": "2026-12-06T03:18:16+09:00",
       "source": "Electrek",
-      "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+      "title": "Why NYC is trying to ban street-legal e-bikes",
       "summary": [
-        "일론 머스크가 주주총회에서 약 400만대 테슬라 차량에 탑재된 HW3 자율주행 컴퓨터 칩에 하드웨어 결함이 있음을 인정했습니다.",
-        "해당 결함으로 실제 메모리 대역폭이 설계 대비 크게 낮아져, 기존에는 단순한 연산 부족으로 설명되던 FSD 성능 한계가 실질적 하드웨어 불량 문제로 드러났습니다.",
-        "이 인정으로 FSD 관련 환불·집단소송·합의 등으로 이어져 테슬라에 수십억 달러 규모의 재무·평판 리스크가 발생할 수 있습니다."
+        "뉴욕시가 특정 종류의 스트리트 합법 전기자전거 전부를 금지하려 하고 있다.",
+        "해당 전기자전거는 지금까지 도로 주행이 허용되어 왔다.",
+        "금지 추진은 이용자와 배달업계, 관련 업계에 즉각적인 영향을 줄 것으로 보인다."
       ],
-      "whyItMatters": "수백만 대 차량과 FSD 수익에 직결되는 대규모 하드웨어 결함 인정으로, 향후 대규모 보상·리콜·규제 관여 가능성이 높아져 테슬라의 실적, 투자심리, 자율주행 로드맵 전반에 중대한 영향을 줄 수 있습니다.",
+      "whyItMatters": "안전 우려와 규제 공백을 해소하려는 정책적 판단 때문으로 보인다.",
       "topics": [
-        "Competition",
-        "Roadmap",
-        "Earnings",
-        "Policy"
+        "Policy",
+        "Roadmap"
       ],
-      "status": "NEW",
-      "hash": "f63c48fd54267dc280b3294ba9b5f6ccc3aa2d5a49f8ad193311be9593ee31ad",
-      "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+      "status": "ONGOING",
+      "hash": "36419cee76de07b80cc7ee46efb29c73201a89d8145de25374cc4ac994d192ea",
+      "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/"
     },
     {
       "id": "ev_0002",
       "tab": "ev",
-      "publishedAt": "2026-12-05T00:31:25+09:00",
+      "publishedAt": "2026-12-06T07:16:15+09:00",
       "source": "Electrek",
-      "title": "This luxury brand could be making a sudden US exit",
+      "title": "Xpeng puts a bullish price on its consumer humanoid robots",
       "summary": [
-        "해당 럭셔리 브랜드(아우디 가능성)가 미국 시장 철수를 검토하고 있다.",
-        "미국의 관세 부담과 판매 둔화가 철수 가능성을 키우고 있다.",
-        "브랜드의 미국 존속 여부는 조지아의 40억 달러 신규 공장 건설 결정에 달려 있다."
+        "샤오펑 회장은 소비자용 휴머노이드 로봇 사업의 성장성을 매우 낙관적으로 보고 있다.",
+        "향후 5년 내 로봇 판매 이익이 자동차 사업 이익을 넘어설 것으로 전망했다.",
+        "이는 회사의 핵심 수익원이 자동차에서 로봇으로 이동할 수 있음을 시사한다."
       ],
-      "whyItMatters": "관세와 수요 약화가 수익성을 압박하는 가운데 대규모 투자 결정이 향후 시장 잔류를 결정할 핵심 변수이기 때문입니다.",
+      "whyItMatters": "자동차 중심이던 비즈니스 모델이 로봇으로 다각화되며 중장기 수익 구조와 밸류에이션 프레임이 크게 달라질 수 있기 때문이다.",
       "topics": [
-        "Policy",
-        "Demand",
+        "Roadmap",
         "Investment",
-        "Manufacturing"
+        "Demand",
+        "Competition"
       ],
-      "status": "SHIFTING",
-      "hash": "bdc96e8a0d51c180f58ccd89c1ad97230c3d69c373da32c18757d0e45b333d6f",
-      "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/"
+      "status": "NEW",
+      "hash": "6adb803b4763fc1b0b5131d8c5b78348db5c862add0c48152f44431f525541bc",
+      "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
     }
   ]
 }

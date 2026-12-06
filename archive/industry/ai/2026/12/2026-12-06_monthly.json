@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-07",
+    "to": "2026-12-06"
+  },
+  "kpis": {
+    "collected": 67,
+    "deduped": 67,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Tooling": 26,
+      "Models": 20,
+      "Research": 19,
+      "Product": 19,
+      "Infra": 17,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/07-11/13)",
+      "topicCounts": {
+        "Tooling": 10,
+        "Models": 10,
+        "Research": 5,
+        "Product": 10,
+        "Infra": 6
+      }
+    },
+    {
+      "week": "Week 2 (11/14-11/20)",
+      "topicCounts": {
+        "Tooling": 13,
+        "Models": 7,
+        "Research": 13,
+        "Product": 10,
+        "Infra": 9
+      }
+    },
+    {
+      "week": "Week 3 (11/21-11/27)",
+      "topicCounts": {
+        "Tooling": 6,
+        "Models": 4,
+        "Research": 3,
+        "Product": 2,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 4 (11/28-12/04)",
+      "topicCounts": {
+        "Tooling": 9,
+        "Models": 9,
+        "Research": 9,
+        "Product": 5,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/05-12/06)",
+      "topicCounts": {
+        "Tooling": 0,
+        "Models": 0,
+        "Research": 1,
+        "Product": 0,
+        "Infra": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "ONGOING",
+      "title": "양자내성 암호 전환 가속을 촉구하는 OpenAI·Anthropic 공동 성명",
+      "summary": "OpenAI와 Anthropic는 최근 암호연구 성과를 바탕으로 기존 온라인 암호체계의 잠재적 약점을 지적하며, NIST가 제정 중인 양자내성 암호 표준의 신속한 도입을 촉구했다. 생성형 AI 기업이 직접 인프라 보안과 암호 전환 이슈를 전면에 올렸다는 점에서, AI 안전·보안 거버넌스 논의가 모델 내부 안전을 넘어 인터넷 전반의 암호 생태계로 확장되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
+      "status": "NEW",
+      "title": "NVIDIA NIM 튜닝으로 오픈 모델 추론 처리량 최대 2배 향상",
+      "summary": "NVIDIA는 NIM 마이크로서비스를 통해 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화해 오픈 모델 추론 워크로드의 처리량을 최대 2배까지 끌어올리는 방법을 소개했다. 이는 기업이 다양한 오픈 모델을 프로덕션 환경에 빠르게 배포하고, GPU 자원을 보다 효율적으로 사용하는 인프라 최적화 트렌드를 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "ONGOING",
+      "title": "대규모 LLM 학습에서 GPU 활용도 정량화: Tensor Flop Utilization",
+      "summary": "NVIDIA는 LLM 학습 시 MFU와 HFU를 중심으로 GPU 연산 활용도를 정량화하는 Tensor Flop Utilization 방법론을 제안했다. 텐서 연산 계측과 GPU 프로파일링, 클러스터 수준 집계를 결합해 대규모 환경에서 실제 연산 효율을 측정하고 병목을 찾을 수 있도록 해, 초대형 AI 인프라의 비용·성능 최적화에 직접적인 기준을 제공한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "status": "ONGOING",
+      "title": "캘리포니아 공공부문 대상 ChatGPT Enterprise 접근성 확대",
+      "summary": "OpenAI는 캘리포니아의 자격 있는 주·지방 공공기관이 사용자당 월별 플랫폼 수수료 없이 ChatGPT Enterprise를 도입할 수 있고, 사용량 요금도 50% 할인받을 수 있는 프로그램을 발표했다. 이는 공공부문에 엔터프라이즈급 AI 도구를 보급해 행정 효율과 서비스 혁신을 촉진하는 동시에, 정부·행정 영역에서의 생성형 AI 도입 속도를 높이는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "NEW",
+      "title": "엣지·로봇 환경을 겨냥한 경량 물리 AI 모델 Ash 공개",
+      "summary": "Hugging Face는 온디바이스 추론과 실시간 제어를 목표로 하는 물리적 AI 모델 ‘Ash’를 공개했다. 경량 아키텍처로 엣지 디바이스에서 낮은 지연으로 동작하도록 설계되어, 로봇·임베디드 시스템 등에서 클라우드 의존도를 줄이고 현장 제어 성능을 높이려는 ‘Physical AI’와 엣지 AI 트렌드를 반영한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        }
+      ]
+    }
+  ]
+}

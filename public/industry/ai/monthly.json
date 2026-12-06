@@ -1,86 +1,109 @@
 {
   "range": {
-    "from": "2026-11-06",
-    "to": "2026-12-05"
+    "from": "2026-11-07",
+    "to": "2026-12-06"
   },
   "kpis": {
-    "collected": 70,
-    "deduped": 70,
+    "collected": 67,
+    "deduped": 67,
     "uniqueTopics": 10,
     "marketShare": {
-      "Tooling": 27,
-      "Models": 19,
+      "Tooling": 26,
+      "Models": 20,
+      "Research": 19,
       "Product": 19,
-      "Research": 18,
       "Infra": 17,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/06-11/12)",
+      "week": "Week 1 (11/07-11/13)",
       "topicCounts": {
-        "Tooling": 9,
-        "Models": 7,
-        "Product": 7,
-        "Research": 4,
-        "Infra": 8
+        "Tooling": 10,
+        "Models": 10,
+        "Research": 5,
+        "Product": 10,
+        "Infra": 6
       }
     },
     {
-      "week": "Week 2 (11/13-11/19)",
+      "week": "Week 2 (11/14-11/20)",
       "topicCounts": {
-        "Tooling": 14,
-        "Models": 8,
-        "Product": 13,
+        "Tooling": 13,
+        "Models": 7,
         "Research": 13,
+        "Product": 10,
         "Infra": 9
       }
     },
     {
-      "week": "Week 3 (11/20-11/26)",
+      "week": "Week 3 (11/21-11/27)",
       "topicCounts": {
-        "Tooling": 5,
+        "Tooling": 6,
         "Models": 4,
-        "Product": 1,
         "Research": 3,
-        "Infra": 2
-      }
-    },
-    {
-      "week": "Week 4 (11/27-12/03)",
-      "topicCounts": {
-        "Tooling": 5,
-        "Models": 6,
         "Product": 2,
-        "Research": 6,
         "Infra": 3
       }
     },
     {
-      "week": "Week 5 (12/04-12/05)",
+      "week": "Week 4 (11/28-12/04)",
       "topicCounts": {
-        "Tooling": 2,
-        "Models": 2,
-        "Product": 3,
-        "Research": 0,
-        "Infra": 3
+        "Tooling": 9,
+        "Models": 9,
+        "Research": 9,
+        "Product": 5,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/05-12/06)",
+      "topicCounts": {
+        "Tooling": 0,
+        "Models": 0,
+        "Research": 1,
+        "Product": 0,
+        "Infra": 1
       }
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ai-1",
+      "status": "ONGOING",
+      "title": "양자내성 암호 전환 가속을 촉구하는 OpenAI·Anthropic 공동 성명",
+      "summary": "OpenAI와 Anthropic는 최근 암호연구 성과를 바탕으로 기존 온라인 암호체계의 잠재적 약점을 지적하며, NIST가 제정 중인 양자내성 암호 표준의 신속한 도입을 촉구했다. 생성형 AI 기업이 직접 인프라 보안과 암호 전환 이슈를 전면에 올렸다는 점에서, AI 안전·보안 거버넌스 논의가 모델 내부 안전을 넘어 인터넷 전반의 암호 생태계로 확장되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
       "status": "NEW",
-      "title": "오픈 모델 추론 최적화와 GPU 효율화 가속",
-      "summary": "NVIDIA가 NIM 튜닝을 통해 오픈 모델 추론 처리량을 최대 2배까지 끌어올리고, Tensor Flop Utilization으로 LLM 학습 시 MFU/HFU를 정량 측정하는 등 추론·학습 전주기에 걸친 GPU 활용 효율화 방안을 제시했다.",
-      "articleCount": 2,
+      "title": "NVIDIA NIM 튜닝으로 오픈 모델 추론 처리량 최대 2배 향상",
+      "summary": "NVIDIA는 NIM 마이크로서비스를 통해 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화해 오픈 모델 추론 워크로드의 처리량을 최대 2배까지 끌어올리는 방법을 소개했다. 이는 기업이 다양한 오픈 모델을 프로덕션 환경에 빠르게 배포하고, GPU 자원을 보다 효율적으로 사용하는 인프라 최적화 트렌드를 보여준다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
           "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
-        },
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "ONGOING",
+      "title": "대규모 LLM 학습에서 GPU 활용도 정량화: Tensor Flop Utilization",
+      "summary": "NVIDIA는 LLM 학습 시 MFU와 HFU를 중심으로 GPU 연산 활용도를 정량화하는 Tensor Flop Utilization 방법론을 제안했다. 텐서 연산 계측과 GPU 프로파일링, 클러스터 수준 집계를 결합해 대규모 환경에서 실제 연산 효율을 측정하고 병목을 찾을 수 있도록 해, 초대형 AI 인프라의 비용·성능 최적화에 직접적인 기준을 제공한다.",
+      "articleCount": 1,
+      "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
@@ -89,63 +112,30 @@
       ]
     },
     {
-      "id": 2,
+      "id": "ai-4",
       "status": "ONGOING",
-      "title": "AI 팩토리 소프트웨어 스택 사전 검증을 통한 인프라 리스크 감소",
-      "summary": "NVIDIA Mokka와 DSX Air를 활용해 실제 GPU 하드웨어가 도착하기 전에 소프트웨어 스택을 시뮬레이션 환경에서 검증함으로써, 대규모 AI 인프라 구축 시 통합 리스크와 초기 다운타임을 줄이려는 움직임이 이어지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
-          "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "status": "NEW",
-      "title": "엣지와 물리적 환경을 겨냥한 경량 물리 AI 모델 부상",
-      "summary": "Hugging Face의 Ash 모델은 로봇 등 물리적 시스템 제어를 위해 설계된 경량 물리 AI로, 온디바이스·저지연 추론을 통해 엣지 환경에서의 실시간 제어와 자원 제약 대응을 강화하는 방향성을 보여준다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Hugging Face Blog",
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "다국어 벤치마크와 과학 데이터 큐레이션을 통한 AI 평가·연구 신뢰도 제고",
-      "summary": "EVA-Bench의 다국어 확장은 영어 중심 평가의 한계를 드러내며 언어별 성능 편차를 정량화하고, Google Antigravity는 논문을 구조화된 데이터와 검증된 인용으로 변환해 과학 연구의 재현성과 데이터 신뢰도를 높이는 도구로 부상하고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "Hugging Face Blog",
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-        },
-        {
-          "source": "Google DeepMind Blog",
-          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "공공부문과의 제휴를 통한 생성형 AI 도입 확산",
-      "summary": "캘리포니아 주·지방 공무원이 사용자당 월 구독료 없이 ChatGPT Enterprise를 이용하고 사용량에 대해 50% 할인을 받게 되면서, 공공부문에서의 생성형 AI 도입과 활용 사례 확대가 가속화되고 있다.",
+      "title": "캘리포니아 공공부문 대상 ChatGPT Enterprise 접근성 확대",
+      "summary": "OpenAI는 캘리포니아의 자격 있는 주·지방 공공기관이 사용자당 월별 플랫폼 수수료 없이 ChatGPT Enterprise를 도입할 수 있고, 사용량 요금도 50% 할인받을 수 있는 프로그램을 발표했다. 이는 공공부문에 엔터프라이즈급 AI 도구를 보급해 행정 효율과 서비스 혁신을 촉진하는 동시에, 정부·행정 영역에서의 생성형 AI 도입 속도를 높이는 움직임이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "OpenAI Blog",
           "title": "Expanding AI access for California’s public servants",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "NEW",
+      "title": "엣지·로봇 환경을 겨냥한 경량 물리 AI 모델 Ash 공개",
+      "summary": "Hugging Face는 온디바이스 추론과 실시간 제어를 목표로 하는 물리적 AI 모델 ‘Ash’를 공개했다. 경량 아키텍처로 엣지 디바이스에서 낮은 지연으로 동작하도록 설계되어, 로봇·임베디드 시스템 등에서 클라우드 의존도를 줄이고 현장 제어 성능을 높이려는 ‘Physical AI’와 엣지 AI 트렌드를 반영한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ]
     }

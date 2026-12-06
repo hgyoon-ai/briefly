@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-05"
+    "from": "2026-11-30",
+    "to": "2026-12-06"
   },
   "kpis": {
     "collected": 10,
@@ -10,8 +10,12 @@
   },
   "topTopics": [
     {
+      "name": "Roadmap",
+      "count": 7
+    },
+    {
       "name": "Investment",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Competition",
@@ -20,60 +24,38 @@
     {
       "name": "Policy",
       "count": 7
-    },
-    {
-      "name": "Roadmap",
-      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-11-29",
-      "dayOfWeek": "Sun",
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
       "topic": "Roadmap",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Investment",
-      "count": 3
+      "count": 1
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Competition",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-11-30",
       "dayOfWeek": "Mon",
       "topic": "Policy",
-      "count": 2
+      "count": 1
     },
     {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
       "topic": "Roadmap",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-12-01",
@@ -94,8 +76,8 @@
       "count": 1
     },
     {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
       "topic": "Roadmap",
       "count": 1
     },
@@ -118,10 +100,10 @@
       "count": 1
     },
     {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
       "topic": "Roadmap",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-03",
@@ -142,10 +124,10 @@
       "count": 0
     },
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
       "topic": "Roadmap",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-04",
@@ -166,8 +148,8 @@
       "count": 1
     },
     {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
       "topic": "Roadmap",
       "count": 1
     },
@@ -190,18 +172,64 @@
       "count": 2
     },
     {
-      "date": "2026-12-05",
-      "dayOfWeek": "Sat",
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
       "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Policy",
       "count": 1
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ev-1",
+      "status": "NEW",
+      "title": "소비자용 휴머노이드 로봇, 전기차를 넘어서는 신성장 축으로 부상",
+      "summary": "샤오펑이 향후 5년 내 소비자용 휴머노이드 로봇의 이익이 자동차 사업을 넘어설 것이라 전망하며, 로봇을 차세대 핵심 수익원으로 못박았다. 이는 전통 EV 제조사가 로봇·자율주행 기술을 결합한 신규 모빌리티·서비스 모델로 확장하려는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+          "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
       "status": "ONGOING",
-      "title": "테슬라 HW3 칩 결함과 FSD 미이행, 보상 논의 본격화",
-      "summary": "일론 머스크가 약 400만대 규모의 테슬라 HW3 자율주행 칩 하드웨어 결함을 인정하면서, FSD 성능 한계가 단순 소프트웨어 문제가 아닌 구조적 하드웨어 결함 이슈로 재확인됐다. 이에 따라 HW3 차량이 약속한 완전 자율주행 수준에 도달하지 못할 가능성이 커졌고, 머스크는 신차 구매 시 할인 및 FSD 이전 옵션을 제시하는 등 보상 방안을 내놓기 시작했다.",
+      "title": "뉴욕시, 스트리트 합법 전기자전거 전면 금지 추진",
+      "summary": "뉴욕시가 지금까지 도로 주행이 허용되던 특정 전기자전거를 전부 금지하는 방안을 추진하면서 도심 내 마이크로모빌리티 규제 강화가 본격화되고 있다. 안전·불법 개조·단속 비용 문제가 핵심 쟁점이며, 다른 대도시 규제에 선례가 될 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Why NYC is trying to ban street-legal e-bikes",
+          "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "ONGOING",
+      "title": "테슬라 HW3 칩 결함 공개와 제한적 보상 약속, FSD 신뢰도에 타격",
+      "summary": "머스크가 약 400만대 테슬라 차량에 탑재된 HW3 자율주행 칩의 설계 대비 낮은 메모리 대역폭 결함을 인정했고, 완전 자율주행 미달을 사실상 시인했다. 이어 HW3 차량의 FSD 구매자에게 신차 할인·옵션 이전을 제시했지만, 현 차량의 성능 개선이 아닌 제한적 보상 방안으로 받아들여지며 테슬라 FSD 가치와 브랜드 신뢰에 논란이 커지는 중이다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -217,10 +245,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": "ev-4",
       "status": "NEW",
-      "title": "현대차 울산 신규 전기차 전용 공장 가동, 연 20만대 체제 돌입",
-      "summary": "현대차가 울산에 30년 만의 신규 완성차 공장이자 전기차 전용 ‘모(母) 공장’을 가동하며 연간 20만대 전기차 생산 체제를 구축했다. 첫 차종은 제네시스 GV90 전기 SUV로, 현대차·제네시스의 대형 전동화 전략과 프리미엄 EV 포지셔닝을 뒷받침하는 생산 거점이 될 전망이다.",
+      "title": "현대차 울산 신규 EV 전용 공장 가동, 연 20만대 글로벌 허브화",
+      "summary": "현대차가 30년 만에 한국 울산에 전기차 전용 공장을 가동하며 연 20만대 생산 능력을 확보했다. 플래그십 전기 SUV 제네시스 GV90을 시작으로 고부가가치 EV 중심의 생산 포트폴리오를 강화해 글로벌 프리미엄 전기차 경쟁에서 주도권 확대를 노린다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -231,44 +259,16 @@
       ]
     },
     {
-      "id": 3,
+      "id": "ev-5",
       "status": "NEW",
-      "title": "전고체 배터리 스타트업 Factorial에 글로벌 완성차 6곳 베팅",
-      "summary": "전고체 배터리 기업 Factorial Energy가 세계 10대 완성차 업체 중 6곳과 파트너십을 맺으며 차세대 EV 배터리 플랫폼으로 부상하고 있다. 이 회사의 전고체 배터리는 최대 450 Wh/kg 고에너지 밀도를 목표로 해, 주행거리 확대와 팩 경량화, 고급 EV 및 장거리 모델 경쟁력 강화의 핵심 기술로 주목받는다.",
+      "title": "글로벌 완성차 6곳이 베팅한 전고체 배터리, 차세대 EV 플랫폼의 핵심 축 부상",
+      "summary": "Factorial Energy가 최대 에너지 밀도 450 Wh/kg을 목표로 하는 전고체 배터리 플랫폼으로 세계 10대 완성차 업체 중 6곳과 협력 관계를 구축했다. 이는 고에너지·고안전성 전고체 기술이 차세대 EV의 주력 파워트레인 후보로 부상했고, 대형 완성차들이 장기 공급망을 선점하려는 단계에 들어섰음을 의미한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
           "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "SHIFTING",
-      "title": "럭셔리 브랜드의 미국 시장 철수 검토, EV·관세 환경 재조정 신호",
-      "summary": "아우디로 추정되는 한 럭셔리 브랜드가 미국 시장 철수를 검토하면서, 높은 관세 부담과 판매 둔화 속에서 프리미엄 전동화 전략과 지역별 포트폴리오 재편이 가속화되는 조짐이 나타났다. 이는 북미 EV·PHEV 라인업 및 수입 브랜드 전략 수정 가능성을 시사한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "This luxury brand could be making a sudden US exit",
-          "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "SHIFTING",
-      "title": "EU에서 1년 누적 기준 BEV가 가솔린차 판매 추월",
-      "summary": "EU 시장에서 배터리 전기차(BEV)가 12개월 누적 기준으로 처음 가솔린 차량 판매량을 넘어섰다. 월별 BEV 비중이 꾸준히 상승하며 구조적 수요 전환이 가속화되고 있고, 각국의 규제·인센티브 정책과 OEM 전동화 로드맵 방향성에 중대한 기준점이 되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/"
         }
       ]
     }
