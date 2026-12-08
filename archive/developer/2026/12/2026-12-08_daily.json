@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-08",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 20
+  },
+  "clusters": [
+    {
+      "id": "5ff5f0d206558bcf9078e7b110a8a0d85cdffec3",
+      "name": "Tesla and SpaceX end talks over merger",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 892.2,
+      "oneLiner": "테슬라와 스페이스X의 합병 논의가 종료되었다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "343p · 572c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50794287"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "9eb13f4b64d486b4ce23d9f39c9fe5c43b19e573",
+      "name": "So all software is free as in money now?",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 852.0,
+      "oneLiner": "모든 소프트웨어가 금전적으로 무료인지 묻는 토론.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "546p · 437c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50792816"
+        },
+        {
+          "label": "Source",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "de4da15ffd25b83f8933e553238e7d76954b952c",
+      "name": "They are vibecoding in the field",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 671.4,
+      "oneLiner": "현장에서 vibecoding을 하고 있다는 글.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "531p · 294c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50797510"
+        },
+        {
+          "label": "Source",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "b0e41b752ebda4a02557d8dda21b48f0e3a874b1",
+      "name": "Materia-UI: A Final Fantasy VII UI component library",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 613.8,
+      "oneLiner": "파이널 판타지 VII 스타일의 UI 컴포넌트 라이브러리 Materia-UI.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "729p · 147c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50795676"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.materia-ui.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6ca42da47b2e0a7cc19932dc911b0bf9cd1d1a86",
+      "name": "wrong-nebula/sculta",
+      "section": "releases",
+      "status": "NEW",
+      "score": 568.02,
+      "oneLiner": "AI 에이전트를 위한 헤드리스 블렌더의 1.2MB 순수 Rust 재구현.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "13,167"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,067"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.4.6"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wrong-nebula/sculta"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.4.6"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "64b5b7e57beb395466883a2cefa50a2adc56cd5c",
+      "name": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 535.2,
+      "oneLiner": "인터넷 없는 오프그리드 알파인 산장에 적용한 LoRa 사례.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "540p · 176c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50793627"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "2cfb85e3302329bcafa189663cc62f60d0965de8",
+      "name": "Critical Vulnerability Chain in TeamViewer Clients",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 505.8,
+      "oneLiner": "TeamViewer 클라이언트의 심각한 취약점 연쇄에 관한 보고.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "547p · 148c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50793983"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+        }
+      ],
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "a9d2763d6e5bbd8ef221579ba39330fbe5b0d3af",
+      "name": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 497.4,
+      "oneLiner": "리눅스 커널 4.11 이후 권한 없는 사용자가 TCP 포트를 탈취할 수 있다는 보고.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "563p · 133c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50800677"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8d41f8935ba48b0b541fa403e34f46e271400781",
+      "name": "Small acts of kindness matter more than you think (2023)",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 457.8,
+      "oneLiner": "작은 친절한 행동이 생각보다 더 중요하다는 내용을 다룬 글.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "347p · 208c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50797321"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "071fcae04503a5b80365bca02b67e4e3ef6dd500",
+      "name": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 457.2,
+      "oneLiner": "주력 타원곡선 P-256의 쇠퇴를 다룬 글.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "440p · 161c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50794739"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.int08h.com/post/p-256-obituary/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "bf35ed11fd26f959fbee3a0ca400b953e9ffe075",
+      "name": "larpcity/larp",
+      "section": "releases",
+      "status": "NEW",
+      "score": 456.66,
+      "oneLiner": "Xbox Series용을 Windows D3D12와 호환하도록 구현한 larp 소스.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "10,045"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,743"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.2.4"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/larpcity/larp"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/larpcity/larp/releases/tag/v1.2.4"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "cf8f6cd9f702ad6f35ad78e862ee9dbde718e925",
+      "name": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "section": "trending",
+      "status": "NEW",
+      "score": 329.4,
+      "oneLiner": "오픈 웨이트 기반 음성 인식 모델 Cohere Transcribe 2 소개.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "343p · 103c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50799662"
+        },
+        {
+          "label": "Source",
+          "url": "https://cohere.com/blog/transcribe-2"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f82fe1af370225befa40de365214005b8368ffe1",
+      "name": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "section": "trending",
+      "status": "NEW",
+      "score": 270.6,
+      "oneLiner": "WebAssembly로 컴파일해 브라우저에서 실행되는 Android 17 프로젝트.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "315p · 68c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50792971"
+        },
+        {
+          "label": "Source",
+          "url": "https://wasmdroid.dev/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "b5dfbcce86838935e064a57f1368d650d4cecb1e",
+      "name": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "section": "trending",
+      "status": "NEW",
+      "score": 268.2,
+      "oneLiner": "3달러 티셔츠에서 발견한 오래된 마이크로소프트 URL을 등록한 이야기.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "309p · 69c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50799160"
+        },
+        {
+          "label": "Source",
+          "url": "https://defyallchallenges.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "2d6918e2076ffa1acbd077411aceef45fef735bc",
+      "name": "mxhm11cr/WSM",
+      "section": "releases",
+      "status": "NEW",
+      "score": 237.42,
+      "oneLiner": "Windows 데스크탑에서 macOS 애플리케이션을 실행하는 WSM 프로젝트.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "5,267"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "337"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.2.6"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mxhm11cr/WSM"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.6"
+        }
+      ],
+      "tags": [
+        "runtime"
+      ]
+    },
+    {
+      "id": "f9122aeb9f1cfbfeba39151b2e8f98820ccbb1b2",
+      "name": "openai/mcpfs",
+      "section": "trending",
+      "status": "NEW",
+      "score": 126.1,
+      "oneLiner": "MCP 파일시스템 도구 모음인 openai/mcpfs 저장소.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,068"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "169"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/mcpfs"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8b2d777b4f74ce5a0e94c9b110e304ed34da0fa5",
+      "name": "HKUDS/Game-Anything",
+      "section": "trending",
+      "status": "NEW",
+      "score": 123.5,
+      "oneLiner": "게임을 통해 무엇이든 배울 수 있도록 한 Game-Anything 프로젝트.",
+      "whyNow": "스타 증가와 업데이트 흐름이 동시에 관측되는 상승 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,938"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "299"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HKUDS/Game-Anything"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "b5222a8899f6b6c1c967a1d263310d515bdc2788",
+      "name": "xikhar/pixelcore",
+      "section": "releases",
+      "status": "NEW",
+      "score": 88.72,
+      "oneLiner": "픽셀 아트 게임과 애니메이션 제작을 위한 에이전트 스킬.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,644"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "148"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.2.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xikhar/pixelcore"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/xikhar/pixelcore/releases/tag/v0.2.0"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "640486f5065e0c198654c05f7ea846701f3a5b8f",
+      "name": "MiniMax-AI/MFlashKV",
+      "section": "trending",
+      "status": "NEW",
+      "score": 81.68,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,963"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "158"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MiniMax-AI/MFlashKV"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0a8f1f798d5c6f95bc7f81246ee2bd20e8e0183b",
+      "name": "luka0x12/Lyra",
+      "section": "trending",
+      "status": "NEW",
+      "score": 78.08,
+      "oneLiner": "단일 RTX 3060 Ti로 학습한 326M 파라미터 디코더형 Transformer Lyra 저장소.",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,843"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "218"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-08"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/luka0x12/Lyra"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    }
+  ]
+}
