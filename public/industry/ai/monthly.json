@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-11-07",
-    "to": "2026-12-06"
+    "from": "2026-11-09",
+    "to": "2026-12-08"
   },
   "kpis": {
     "collected": 67,
@@ -18,27 +18,27 @@
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/07-11/13)",
+      "week": "Week 1 (11/09-11/15)",
       "topicCounts": {
-        "Tooling": 10,
-        "Models": 10,
-        "Research": 5,
-        "Product": 10,
-        "Infra": 6
-      }
-    },
-    {
-      "week": "Week 2 (11/14-11/20)",
-      "topicCounts": {
-        "Tooling": 13,
-        "Models": 7,
-        "Research": 13,
-        "Product": 10,
+        "Tooling": 14,
+        "Models": 11,
+        "Research": 7,
+        "Product": 13,
         "Infra": 9
       }
     },
     {
-      "week": "Week 3 (11/21-11/27)",
+      "week": "Week 2 (11/16-11/22)",
+      "topicCounts": {
+        "Tooling": 12,
+        "Models": 7,
+        "Research": 11,
+        "Product": 9,
+        "Infra": 9
+      }
+    },
+    {
+      "week": "Week 3 (11/23-11/29)",
       "topicCounts": {
         "Tooling": 6,
         "Models": 4,
@@ -48,32 +48,32 @@
       }
     },
     {
-      "week": "Week 4 (11/28-12/04)",
+      "week": "Week 4 (11/30-12/06)",
       "topicCounts": {
-        "Tooling": 9,
-        "Models": 9,
-        "Research": 9,
-        "Product": 5,
-        "Infra": 4
+        "Tooling": 11,
+        "Models": 11,
+        "Research": 10,
+        "Product": 8,
+        "Infra": 8
       }
     },
     {
-      "week": "Week 5 (12/05-12/06)",
+      "week": "Week 5 (12/07-12/08)",
       "topicCounts": {
         "Tooling": 0,
         "Models": 0,
-        "Research": 1,
+        "Research": 0,
         "Product": 0,
-        "Infra": 1
+        "Infra": 0
       }
     }
   ],
   "topIssues": [
     {
-      "id": "ai-1",
+      "id": 1,
       "status": "ONGOING",
-      "title": "양자내성 암호 전환 가속을 촉구하는 OpenAI·Anthropic 공동 성명",
-      "summary": "OpenAI와 Anthropic는 최근 암호연구 성과를 바탕으로 기존 온라인 암호체계의 잠재적 약점을 지적하며, NIST가 제정 중인 양자내성 암호 표준의 신속한 도입을 촉구했다. 생성형 AI 기업이 직접 인프라 보안과 암호 전환 이슈를 전면에 올렸다는 점에서, AI 안전·보안 거버넌스 논의가 모델 내부 안전을 넘어 인터넷 전반의 암호 생태계로 확장되고 있다.",
+      "title": "양자내성 암호 전환을 촉구하는 주요 AI 기업의 공동 대응",
+      "summary": "OpenAI와 Anthropic가 최근 일부 온라인 암호체계의 취약점을 공개하고, NIST의 양자내성(Post-Quantum) 표준을 조기 도입하자는 공동 성명을 발표했다. 이는 향후 고성능·양자 컴퓨팅 시대를 대비해 AI 인프라와 인터넷 전반의 보안 기준을 재정비해야 한다는 신호로, AI 서비스 제공사의 암호 정책과 규제 논의에 장기적인 영향을 줄 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +84,10 @@
       ]
     },
     {
-      "id": "ai-2",
+      "id": 2,
       "status": "NEW",
-      "title": "NVIDIA NIM 튜닝으로 오픈 모델 추론 처리량 최대 2배 향상",
-      "summary": "NVIDIA는 NIM 마이크로서비스를 통해 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화해 오픈 모델 추론 워크로드의 처리량을 최대 2배까지 끌어올리는 방법을 소개했다. 이는 기업이 다양한 오픈 모델을 프로덕션 환경에 빠르게 배포하고, GPU 자원을 보다 효율적으로 사용하는 인프라 최적화 트렌드를 보여준다.",
+      "title": "NVIDIA NIM 기반 오픈 모델 추론 인프라 최적화 경쟁 심화",
+      "summary": "NVIDIA가 NIM 튜닝을 통해 오픈 모델 추론 워크로드에서 최대 2배 처리량 향상을 제시하며, 체크포인트 선택·최적화·서빙 구성을 표준화하는 마이크로서비스형 배포 방식을 제안했다. 이는 기업들이 자체·오픈 모델을 더 낮은 비용으로 프로덕션에 올릴 수 있게 하면서, 클라우드·온프렘 환경에서 LLM 추론 인프라 성능 경쟁을 가속화하는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +98,10 @@
       ]
     },
     {
-      "id": "ai-3",
+      "id": 3,
       "status": "ONGOING",
-      "title": "대규모 LLM 학습에서 GPU 활용도 정량화: Tensor Flop Utilization",
-      "summary": "NVIDIA는 LLM 학습 시 MFU와 HFU를 중심으로 GPU 연산 활용도를 정량화하는 Tensor Flop Utilization 방법론을 제안했다. 텐서 연산 계측과 GPU 프로파일링, 클러스터 수준 집계를 결합해 대규모 환경에서 실제 연산 효율을 측정하고 병목을 찾을 수 있도록 해, 초대형 AI 인프라의 비용·성능 최적화에 직접적인 기준을 제공한다.",
+      "title": "GPU 활용도 정량화를 통한 초대규모 LLM 학습 효율화",
+      "summary": "NVIDIA가 Tensor Flop Utilization을 소개하며 MFU/HFU 지표로 LLM 학습 효율을 체계적으로 측정하는 방법을 공개했다. 텐서 연산 계측과 GPU 프로파일링, 클러스터 수준 집계를 결합해 대규모 환경에서도 실제 FLOPs 활용률을 파악하게 함으로써, 학습 비용 최적화와 모델·인프라 공동 튜닝이 AI 팩토리 운영의 핵심 과제로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "id": "ai-4",
+      "id": 4,
       "status": "ONGOING",
-      "title": "캘리포니아 공공부문 대상 ChatGPT Enterprise 접근성 확대",
-      "summary": "OpenAI는 캘리포니아의 자격 있는 주·지방 공공기관이 사용자당 월별 플랫폼 수수료 없이 ChatGPT Enterprise를 도입할 수 있고, 사용량 요금도 50% 할인받을 수 있는 프로그램을 발표했다. 이는 공공부문에 엔터프라이즈급 AI 도구를 보급해 행정 효율과 서비스 혁신을 촉진하는 동시에, 정부·행정 영역에서의 생성형 AI 도입 속도를 높이는 움직임이다.",
+      "title": "공공부문 대상 생성형 AI 도입 가속: 캘리포니아 정부의 ChatGPT Enterprise 확산",
+      "summary": "캘리포니아 주와 지방 정부 기관이 사용자당 월 구독료 없이 ChatGPT Enterprise를 도입하고, 사용량 요금은 50% 할인받을 수 있게 되면서 공공부문에서의 생성형 AI 활용이 본격 확산 국면에 들어섰다. 이는 예산 제약이 큰 행정 조직에서도 엔터프라이즈급 AI 도구를 실험·배포하기 쉽게 만들어, 정책 설계·민원 처리·내부 업무 자동화 등 다양한 분야의 AI 활용 사례를 촉진할 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,10 +126,10 @@
       ]
     },
     {
-      "id": "ai-5",
+      "id": 5,
       "status": "NEW",
-      "title": "엣지·로봇 환경을 겨냥한 경량 물리 AI 모델 Ash 공개",
-      "summary": "Hugging Face는 온디바이스 추론과 실시간 제어를 목표로 하는 물리적 AI 모델 ‘Ash’를 공개했다. 경량 아키텍처로 엣지 디바이스에서 낮은 지연으로 동작하도록 설계되어, 로봇·임베디드 시스템 등에서 클라우드 의존도를 줄이고 현장 제어 성능을 높이려는 ‘Physical AI’와 엣지 AI 트렌드를 반영한다.",
+      "title": "엣지·로보틱스를 겨냥한 경량 물리 AI 모델 ‘Ash’ 등장",
+      "summary": "Hugging Face가 온디바이스 추론과 실시간 제어를 위해 설계된 물리적 AI 모델 ‘Ash’를 공개하며, 엣지 환경에서 동작하는 로봇·임베디드 AI에 특화된 경량 모델 시장에 진입했다. 낮은 지연과 소형 아키텍처에 초점을 맞춘 이 접근은, 대형 LLM 중심의 AI 흐름과 별도로 엣지·로보틱스용 특화 모델 생태계가 빠르게 성장하고 있음을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {

@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-09",
+    "to": "2026-12-08"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 39,
+      "Policy": 27,
+      "Compliance": 12,
+      "Regulation": 12,
+      "Security": 10,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/09-11/15)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 5,
+        "Compliance": 4,
+        "Regulation": 4,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 2 (11/16-11/22)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 7,
+        "Compliance": 3,
+        "Regulation": 2,
+        "Security": 7
+      }
+    },
+    {
+      "week": "Week 3 (11/23-11/29)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 4,
+        "Compliance": 2,
+        "Regulation": 2,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 4 (11/30-12/06)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Compliance": 1,
+        "Regulation": 3,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/07-12/08)",
+      "topicCounts": {
+        "MarketInfra": 2,
+        "Policy": 1,
+        "Compliance": 2,
+        "Regulation": 1,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 재연기",
+      "summary": "카카오의 인적분할 일정이 내년 3월 1일로 한 달 미뤄지고, 카카오AI 재상장·변경상장 심사도 3월 23일로 재연기되면서 지배구조·밸류에이션 재평가와 기존 주주 권익, 향후 공모·상장 일정에 대한 불확실성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "글로벌 M&A 시장, 2021년 이후 최대 규모 회복",
+      "summary": "JP모건 분석에 따르면 올해 글로벌 M&A 시장이 2021년 이후 가장 큰 규모로 회복했고 100억달러 이상 메가딜이 71건에 이르는 등 대형 딜은 활발했으나, 사모펀드 참여 비중은 10년 평균을 하회해 자금조달·규제 환경의 부담이 여전함을 시사한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다”",
+          "url": "https://www.mk.co.kr/news/stock/12228860"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "비트코인 50% 급락과 유동성·신뢰 리스크 확대",
+      "summary": "비트코인이 약 50% 급락하면서 시가총액이 크게 증발하고 거래소 유동성, 레버리지 청산, 디파이·알트코인 연쇄 충격에 대한 우려가 커지는 등 가상자산 시장의 구조적 취약성과 투자자 보호 이슈가 재부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "M&A 미공개정보 악용한 대규모 내부자거래 적발",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 사건이 적발되며, 자본시장 내부정보 관리와 사모·상장사 간 이해상충, 감독·제재 강화 필요성이 대두되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "금리 고착화 우려 속 기업 재무전략 ‘방어 모드’ 전환",
+      "summary": "내년에도 고금리 기조가 이어질 수 있다는 전망 속에 국내 대기업들이 차입 축소, 투자·M&A 보수화, 현금·유동성 관리 강화 등 방어적 재무전략으로 전환하면서 성장 투자보다 재무안정성과 이자비용 관리에 초점을 맞추고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    }
+  ]
+}

@@ -1,63 +1,65 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "highlights": {
     "bullets": [
-      "핵심: 뉴욕시가 특정 스트리트 합법 전기자전거 전부를 금지하려 하고 있다.",
-      "핵심: 샤오펑은 향후 5년 내 로봇 판매 이익이 자동차 사업 이익을 넘어설 것으로 전망했다."
+      "핵심: 미국 태양광 설치용량이 2026년 3분기 기준 300GW를 돌파했다.",
+      "핵심: 미 하원이 2027년 1월 1일부터 중국산 자동차의 판매·수입·현지 생산을 15년간 금지하는 법안을 이번 주 표결할 예정이다."
     ],
     "topTopics": [
+      "Competition",
       "Roadmap",
-      "Demand",
       "Investment",
-      "Policy"
+      "Demand"
     ],
     "stats": {
-      "collected": 5,
-      "deduped": 5
+      "collected": 14,
+      "deduped": 14
     }
   },
   "cards": [
     {
       "id": "ev_0001",
       "tab": "ev",
-      "publishedAt": "2026-12-06T03:18:16+09:00",
+      "publishedAt": "2026-12-08T14:01:00+09:00",
       "source": "Electrek",
-      "title": "Why NYC is trying to ban street-legal e-bikes",
+      "title": "US solar just hit 300 GW. It could double in five years.",
       "summary": [
-        "뉴욕시가 특정 종류의 스트리트 합법 전기자전거 전부를 금지하려 하고 있다.",
-        "해당 전기자전거는 지금까지 도로 주행이 허용되어 왔다.",
-        "금지 추진은 이용자와 배달업계, 관련 업계에 즉각적인 영향을 줄 것으로 보인다."
+        "미국 태양광 설치용량이 2026년 3분기 기준 300GW를 돌파했다.",
+        "텍사스가 캘리포니아를 제치고 총 용량 기준 최대 태양광 주가 됐다.",
+        "보고서는 향후 5년 내 용량이 두 배로 늘어날 수 있다고 전망한다."
       ],
-      "whyItMatters": "안전 우려와 규제 공백을 해소하려는 정책적 판단 때문으로 보인다.",
+      "whyItMatters": "이는 발전 수요와 투자 확대를 촉발하고 제조·인프라 대응을 요구해 산업 전반에 중대한 영향을 미치기 때문이다.",
       "topics": [
-        "Policy",
-        "Roadmap"
+        "Demand",
+        "Investment",
+        "Manufacturing",
+        "Competition"
       ],
       "status": "ONGOING",
-      "hash": "36419cee76de07b80cc7ee46efb29c73201a89d8145de25374cc4ac994d192ea",
-      "url": "https://electrek.co/2026/12/05/why-nyc-is-trying-to-ban-street-legal-e-bikes/"
+      "hash": "47f17393794b1d5fbac90cd9c6b26d583a5c3f6c2469a9f0cbee88d1135cd508",
+      "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
     },
     {
       "id": "ev_0002",
       "tab": "ev",
-      "publishedAt": "2026-12-06T07:16:15+09:00",
+      "publishedAt": "2026-12-08T05:34:45+09:00",
       "source": "Electrek",
-      "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+      "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
       "summary": [
-        "샤오펑 회장은 소비자용 휴머노이드 로봇 사업의 성장성을 매우 낙관적으로 보고 있다.",
-        "향후 5년 내 로봇 판매 이익이 자동차 사업 이익을 넘어설 것으로 전망했다.",
-        "이는 회사의 핵심 수익원이 자동차에서 로봇으로 이동할 수 있음을 시사한다."
+        "미 하원이 중국 자동차를 15년간 미국에서 금지하는 법안을 이번 주 표결에 부칠 예정이다.",
+        "법안은 2027년 1월 1일부터 중국 업체의 미국 내 판매·수입·현지 생산까지 전면 금지하는 내용을 담고 있다.",
+        "해당 법안은 수정 없이 3분의 2 찬성이 필요한 신속 절차로 진행되며, 이후 상원 표결과 대통령 서명이 필요하다."
       ],
-      "whyItMatters": "자동차 중심이던 비즈니스 모델이 로봇으로 다각화되며 중장기 수익 구조와 밸류에이션 프레임이 크게 달라질 수 있기 때문이다.",
+      "whyItMatters": "미국 자동차 시장 구조와 중국 완성차·부품사의 미국 내 전략, 글로벌 공급망 및 가격 경쟁 구도에 중장기적으로 큰 제도적 충격을 줄 수 있는 정책 변화 가능성이기 때문이다.",
       "topics": [
-        "Roadmap",
-        "Investment",
-        "Demand",
-        "Competition"
+        "Policy",
+        "Competition",
+        "Manufacturing",
+        "Investment"
       ],
       "status": "NEW",
-      "hash": "6adb803b4763fc1b0b5131d8c5b78348db5c862add0c48152f44431f525541bc",
-      "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
+      "hash": "cc34fddd468e323b5134094b315a4f9268bc85dcc4ddc337b9b0dcad2f82b802",
+      "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "range": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
   "kpis": {
-    "collected": 25,
-    "deduped": 25,
+    "collected": 23,
+    "deduped": 23,
     "uniqueTopics": 10
   },
   "topTopics": [
     {
       "name": "Market",
-      "count": 21
+      "count": 20
     },
     {
       "name": "Supply",
@@ -19,7 +19,7 @@
     },
     {
       "name": "Policy",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Construction",
@@ -27,54 +27,6 @@
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Market",
-      "count": 1
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Policy",
-      "count": 1
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Construction",
-      "count": 0
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Market",
-      "count": 4
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Supply",
-      "count": 4
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Construction",
-      "count": 2
-    },
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
@@ -91,7 +43,7 @@
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
       "topic": "Policy",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-12-02",
@@ -194,15 +146,119 @@
       "dayOfWeek": "Sun",
       "topic": "Construction",
       "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Market",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Supply",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Construction",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Market",
+      "count": 3
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Supply",
+      "count": 3
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Policy",
+      "count": 3
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Construction",
+      "count": 2
     }
   ],
   "topIssues": [
     {
-      "id": "realestate-1",
+      "id": 1,
       "status": "ONGOING",
-      "title": "서울 재건축 단지 가격 급락, 사업성·수요 동반 위축",
-      "summary": "서울 여의도 등 주요 재건축 단지에서 1년 남짓 사이 수억 원대 하락 사례가 나타나며, 대출 규제 변화 이후 급매 위주 거래·매수자 관망세가 심화되고 있다. 재건축 기대가 높았던 지역에서도 정책·규제 및 사업성 불확실성이 커지며 ‘될까 말까’ 분위기로 전환되고, 일부 대형 랜드마크 사업(압구정3구역 등)은 본격화되는 등 단지별 양극화가 심화되는 흐름이다.",
-      "articleCount": 3,
+      "title": "재초환 폐지 청원 5만 명 돌파와 재건축 부담금 논쟁",
+      "summary": "재건축 초과이익환수제 폐지를 요구하는 국민동의청원이 5만 명을 넘기며 국회 상임위로 넘어갔다. 분당 8개 구역과 강남·서초 등 주요 재건축 단지를 중심으로 막대한 부담금 부과에 대한 반발이 커지고 있어, 향후 제도 개편 여부가 재건축 사업성과 정비사업 시장에 중대한 변수가 될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "강남서 분당까지 들썩…재초환 폐지 청원 5만명 넘겨 국회 상임위로 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10962819"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "건물신축단가표 개편과 모듈러·전기차 인프라 비용 반영",
+      "summary": "한국부동산원이 2024년 건물신축단가표를 발간하며 모듈러 공동주택 단가를 처음 포함하고, 전기차 스마트 충전설비 단가를 새로 반영했다. 이는 공공·민간 발주공사 설계 및 공사비 산정 시 친환경·스마트 건축 수요 확대를 제도적으로 뒷받침하는 신호로, 향후 모듈러 주택 보급과 전기차 인프라 확충 흐름을 가속할 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록",
+          "url": "https://www.mk.co.kr/news/realestate/12228799"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "위반건축물 한시적 양성화와 서울 전세시장 완화 기대",
+      "summary": "서울시가 근생주택, ‘방 쪼개기’ 등 소규모 주거용 위반건축물에 대해 12년 만에 한시적 양성화를 추진한다. 일정 안전 기준을 충족하면 사용승인이 가능해지면서 비공식 임대 물량이 제도권으로 편입되고, 단기적으로 전세 물량 확충과 전세난 완화에 일부 기여할 것으로 기대된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "극심한 전세난 속 ‘생애최초 매수’ 급증",
+      "summary": "서울 전세난과 전셋값 급등으로 임차인들이 매수로 전환하면서, 최근 서울 주택 매매의 약 절반이 생애최초 구매자로 집계됐다. 전세 수급 불균형이 실수요자의 매매시장 진입을 앞당기며, 전세·매매 시장 간 구조적 이동과 수요 재편이 진행 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "극심한 전세난에…서울 매매 절반이 '생애최초'",
+          "url": "https://www.hankyung.com/article/2026120747931"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "여의도 재건축 아파트 가격 급락과 재건축 심리 냉각",
+      "summary": "여의도 재건축 단지 삼익아파트 전용 122m²가 1년 4개월 만에 약 6억 원 하락하는 등, 대출 규제 완화 이후 올랐던 재건축 단지 가격이 급매 중심으로 빠르게 조정되고 있다. 재건축 기대감이 높았던 지역에서 매수세가 위축되며, 정비사업 기대 심리가 전반적으로 식고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
@@ -213,67 +269,6 @@
           "source": "한국경제(부동산)",
           "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
           "url": "https://www.hankyung.com/article/2026120377776"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“100년 대표 랜드마크 완성”…현대건설, ‘5.5조원’ 압구정3구역 재건축 본격화",
-          "url": "https://biz.heraldcorp.com/article/10959551"
-        }
-      ]
-    },
-    {
-      "id": "realestate-2",
-      "status": "ONGOING",
-      "title": "계약갱신 만료 후 전세 보증금 급등으로 세입자 부담 폭증",
-      "summary": "서울 성북구 등에서 계약갱신청구권을 소진한 세입자들이 동일 주택 재계약 시 수억 원대 추가 보증금을 요구받는 사례가 늘고 있다. 평균 1억5000만 원 이상, 많게는 3억 원 수준의 보증금 격차가 관측되며, 전세 재계약이 어려워진 세입자들이 이사·대출 확대 등 고강도 대응에 내몰리고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“같은 집 살려면 3억 더”…갱신권 다 쓴 성북구 세입자들 ‘악!’ [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10959899"
-        }
-      ]
-    },
-    {
-      "id": "realestate-3",
-      "status": "SHIFTING",
-      "title": "전월세 거래 10건 중 7건 월세…전세형 상품 희소성 부각",
-      "summary": "2026년 들어 전국 전월세 거래에서 월세 비중이 약 69%까지 치솟으며 임차인의 월별 현금 유출이 커지고 있다. 월세 전환 추세 속에서 전세 위주 공급을 내세운 신규 단지가 상대적 대안으로 주목받고 있고, 임대 방식 선택에 따른 가계 부담 구조 변화가 시장의 새로운 변수로 떠오르고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "전월세 거래 10건 중 7건이 월세… 대방건설 ‘부경경마공원역 디에트르 더 리버’ 전세형 주목",
-          "url": "https://biz.heraldcorp.com/article/10959481"
-        }
-      ]
-    },
-    {
-      "id": "realestate-4",
-      "status": "NEW",
-      "title": "‘세 낀 집’ 공공임대 전환…무주택자 최장 20년 거주 지원",
-      "summary": "정부가 세입자가 거주 중이어서 매각이 어려운 주택을 매입해 공공임대로 전환하는 방안을 추진하고 있다. 전월세 매물 감소에 대비해 무주택자에게 최장 20년까지 장기 임대를 제공하는 제도를 검토 중으로, 미분양·미매각 물량 해소와 서민 주거안정, 임대 공급 확대를 동시에 노리는 정책 기조가 드러난다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
-          "url": "https://www.mk.co.kr/news/realestate/12224324"
-        }
-      ]
-    },
-    {
-      "id": "realestate-5",
-      "status": "ONGOING",
-      "title": "종부세 고지액 10배 급등 사례 확산…세 부담·시장 불안 고조",
-      "summary": "일부 납세자에게 종합부동산세 고지액이 1년 만에 10배 가까이 급등한 사례가 나오며 조세 형평성·예측 가능성 논란이 커지고 있다. 급격한 세부담 증가는 다주택자·고가주택 보유자의 매도 압박과 보유 전략 재조정을 유발해 매물 출회, 전가된 임대료 인상 등 시장 파급효과에 대한 우려를 키우고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
-          "url": "https://www.hankyung.com/article/202612049067H"
         }
       ]
     }

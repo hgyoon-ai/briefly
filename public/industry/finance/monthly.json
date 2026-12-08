@@ -1,93 +1,107 @@
 {
   "range": {
-    "from": "2026-11-07",
-    "to": "2026-12-06"
+    "from": "2026-11-09",
+    "to": "2026-12-08"
   },
   "kpis": {
-    "collected": 50,
-    "deduped": 50,
+    "collected": 48,
+    "deduped": 48,
     "uniqueTopics": 10,
     "marketShare": {
-      "MarketInfra": 40,
+      "MarketInfra": 39,
       "Policy": 27,
-      "Regulation": 11,
-      "Compliance": 11,
-      "Security": 11,
+      "Compliance": 12,
+      "Regulation": 12,
+      "Security": 10,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/07-11/13)",
+      "week": "Week 1 (11/09-11/15)",
       "topicCounts": {
         "MarketInfra": 9,
         "Policy": 5,
-        "Regulation": 3,
-        "Compliance": 5,
-        "Security": 3
-      }
-    },
-    {
-      "week": "Week 2 (11/14-11/20)",
-      "topicCounts": {
-        "MarketInfra": 10,
-        "Policy": 6,
-        "Regulation": 1,
-        "Compliance": 2,
-        "Security": 6
-      }
-    },
-    {
-      "week": "Week 3 (11/21-11/27)",
-      "topicCounts": {
-        "MarketInfra": 7,
-        "Policy": 6,
+        "Compliance": 4,
         "Regulation": 4,
-        "Compliance": 3,
-        "Security": 2
-      }
-    },
-    {
-      "week": "Week 4 (11/28-12/04)",
-      "topicCounts": {
-        "MarketInfra": 8,
-        "Policy": 5,
-        "Regulation": 2,
-        "Compliance": 3,
         "Security": 1
       }
     },
     {
-      "week": "Week 5 (12/05-12/06)",
+      "week": "Week 2 (11/16-11/22)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 7,
+        "Compliance": 3,
+        "Regulation": 2,
+        "Security": 7
+      }
+    },
+    {
+      "week": "Week 3 (11/23-11/29)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 4,
+        "Compliance": 2,
+        "Regulation": 2,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 4 (11/30-12/06)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Compliance": 1,
+        "Regulation": 3,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/07-12/08)",
       "topicCounts": {
         "MarketInfra": 2,
-        "Policy": 2,
+        "Policy": 1,
+        "Compliance": 2,
         "Regulation": 1,
-        "Compliance": 0,
         "Security": 0
       }
     }
   ],
   "topIssues": [
     {
-      "id": "finance-1",
+      "id": 1,
       "status": "SHIFTING",
-      "title": "나스닥 등 글로벌 증시 야간거래 확대…24시간에 가까운 미주·해외주식 매매 시대",
-      "summary": "나스닥 등 주요 해외 거래소들이 야간거래를 도입해 하루 최대 23시간 거래가 가능해지면서, 글로벌 주식시장의 연중무휴·상시거래 추세가 강화되고 있다. 한국 투자자도 한국 시간 기준 오전 11시부터 미증시 매매가 가능해지는 등 해외투자 환경이 크게 바뀌어, 주간·월간 관점에서 브로커리지 경쟁, 파생·알고리즘 거래 확대, 변동성 관리 수요가 동시에 커지고 있다.",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 재연기",
+      "summary": "카카오의 인적분할 일정이 내년 3월 1일로 한 달 미뤄지고, 카카오AI 재상장·변경상장 심사도 3월 23일로 재연기되면서 지배구조·밸류에이션 재평가와 기존 주주 권익, 향후 공모·상장 일정에 대한 불확실성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“다른 데 말고 미장으로 오세요”...나스닥, 이제 하루 23시간 거래된다",
-          "url": "https://www.mk.co.kr/news/world/12227030"
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
         }
       ]
     },
     {
-      "id": "finance-2",
+      "id": 2,
       "status": "ONGOING",
-      "title": "비트코인 가격 반토막과 유동성 위기 우려…가상자산 리스크 재부각",
-      "summary": "비트코인 가격이 약 절반 수준으로 급락하면서 가상자산 시장 전반에 투자손실과 거래소 유동성·신용 리스크 우려가 커지고 있다. 단기간 가격 붕괴가 반복되자, 주간·월간 기준으로 레버리지 청산, 스테이블코인·담보자산 건전성, 기관투자자의 익스포저 축소 여부 등이 핵심 이슈로 부각되고 있다.",
+      "title": "글로벌 M&A 시장, 2021년 이후 최대 규모 회복",
+      "summary": "JP모건 분석에 따르면 올해 글로벌 M&A 시장이 2021년 이후 가장 큰 규모로 회복했고 100억달러 이상 메가딜이 71건에 이르는 등 대형 딜은 활발했으나, 사모펀드 참여 비중은 10년 평균을 하회해 자금조달·규제 환경의 부담이 여전함을 시사한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다”",
+          "url": "https://www.mk.co.kr/news/stock/12228860"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "비트코인 50% 급락과 유동성·신뢰 리스크 확대",
+      "summary": "비트코인이 약 50% 급락하면서 시가총액이 크게 증발하고 거래소 유동성, 레버리지 청산, 디파이·알트코인 연쇄 충격에 대한 우려가 커지는 등 가상자산 시장의 구조적 취약성과 투자자 보호 이슈가 재부각되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +112,30 @@
       ]
     },
     {
-      "id": "finance-3",
-      "status": "NEW",
-      "title": "디지털자산기본법 공개…국내 코인·거래소 규제체계 전면 재편",
-      "summary": "디지털자산기본법 제정안이 약 2년 가까운 논의 끝에 공개되면서, 국내 가상자산 시장의 법적 지위와 거래소·토큰 상장·수탁 기준, 투자자 보호장치가 대폭 정비될 전망이다. 향후 수개월간 세부 시행령과 인가·등록 요건이 구체화되면 거래소 구조조정, 부실코인 정리, 금융투자상품과의 경계 설정이 월간 단위 주요 이슈가 될 것으로 보인다.",
+      "id": 4,
+      "status": "ONGOING",
+      "title": "M&A 미공개정보 악용한 대규모 내부자거래 적발",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공유해 200억 원대 부당이득을 챙긴 사건이 적발되며, 자본시장 내부정보 관리와 사모·상장사 간 이해상충, 감독·제재 강화 필요성이 대두되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "코인법 드디어 나왔다…내 거래소·내 코인 괜찮을까?",
-          "url": "https://www.mk.co.kr/news/stock/12217777"
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
         }
       ]
     },
     {
-      "id": "finance-4",
-      "status": "ONGOING",
-      "title": "고금리 장기화 우려에 대기업들 방어적 재무전략 전환",
-      "summary": "내년에도 금리가 가장 큰 거시 리스크로 지목되면서, 국내 주요 기업들이 투자 확대보다 차입 구조 개선·현금유동성 확보·비필수 비용 축소 등 방어적 재무전략으로 선회하고 있다. 분기·연간 실적은 개선을 기대하면서도, 채권·대출 시장 변동성에 대비해 회사채 발행 타이밍 조정, 조기 상환, 보수적 재무레버리지 관리가 주간·월간 단위 재무 의사결정의 핵심이 되고 있다.",
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "금리 고착화 우려 속 기업 재무전략 ‘방어 모드’ 전환",
+      "summary": "내년에도 고금리 기조가 이어질 수 있다는 전망 속에 국내 대기업들이 차입 축소, 투자·M&A 보수화, 현금·유동성 관리 강화 등 방어적 재무전략으로 전환하면서 성장 투자보다 재무안정성과 이자비용 관리에 초점을 맞추고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
           "title": "내년 최대위협 금리…기업 허리띠 조인다",
           "url": "https://www.mk.co.kr/news/stock/12223091"
-        }
-      ]
-    },
-    {
-      "id": "finance-5",
-      "status": "ONGOING",
-      "title": "한국거래소 공시시스템 해킹…자본시장 인프라 보안 취약성 드러나",
-      "summary": "한국거래소 상장공시시스템에 악성코드가 삽입돼 약 138명의 개인정보가 유출되는 사건이 발생하며, 국내 자본시장 핵심 인프라의 사이버 보안 수준에 대한 우려가 커졌다. 공시 데이터의 신뢰성과 시스템 가용성 문제가 드러나면서, 향후 보안 투자 확대, 실시간 이상징후 탐지, 규제당국의 보안 가이드라인 강화 등이 월간 단위로 점검해야 할 이슈로 부상했다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
-          "url": "https://www.mk.co.kr/news/stock/12221342"
         }
       ]
     }

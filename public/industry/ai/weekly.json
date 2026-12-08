@@ -1,85 +1,43 @@
 {
   "range": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
   "kpis": {
-    "collected": 19,
-    "deduped": 19,
+    "collected": 13,
+    "deduped": 13,
     "uniqueTopics": 10
   },
   "topTopics": [
     {
       "name": "Tooling",
-      "count": 11
-    },
-    {
-      "name": "Models",
-      "count": 11
+      "count": 8
     },
     {
       "name": "Research",
-      "count": 10
+      "count": 7
+    },
+    {
+      "name": "Models",
+      "count": 7
     },
     {
       "name": "Infra",
-      "count": 8
+      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
       "topic": "Tooling",
-      "count": 1
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Models",
-      "count": 1
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Research",
-      "count": 1
-    },
-    {
-      "date": "2026-11-30",
-      "dayOfWeek": "Mon",
-      "topic": "Infra",
       "count": 0
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Tooling",
-      "count": 1
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Models",
-      "count": 3
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Research",
-      "count": 1
-    },
-    {
-      "date": "2026-12-01",
-      "dayOfWeek": "Tue",
-      "topic": "Infra",
-      "count": 1
     },
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Tooling",
-      "count": 1
+      "topic": "Research",
+      "count": 0
     },
     {
       "date": "2026-12-02",
@@ -90,25 +48,13 @@
     {
       "date": "2026-12-02",
       "dayOfWeek": "Wed",
-      "topic": "Research",
-      "count": 1
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
       "topic": "Infra",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
       "topic": "Tooling",
-      "count": 2
-    },
-    {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Models",
       "count": 2
     },
     {
@@ -116,6 +62,12 @@
       "dayOfWeek": "Thu",
       "topic": "Research",
       "count": 4
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
     },
     {
       "date": "2026-12-03",
@@ -128,6 +80,12 @@
       "dayOfWeek": "Fri",
       "topic": "Tooling",
       "count": 4
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
+      "count": 2
     },
     {
       "date": "2026-12-04",
@@ -138,12 +96,6 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Research",
-      "count": 2
-    },
-    {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
       "topic": "Infra",
       "count": 1
     },
@@ -156,14 +108,14 @@
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Models",
-      "count": 2
+      "topic": "Research",
+      "count": 1
     },
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Research",
-      "count": 1
+      "topic": "Models",
+      "count": 2
     },
     {
       "date": "2026-12-05",
@@ -180,18 +132,66 @@
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-06",
-      "dayOfWeek": "Sun",
       "topic": "Research",
       "count": 0
     },
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
       "topic": "Infra",
       "count": 0
     }
@@ -200,8 +200,8 @@
     {
       "id": 1,
       "status": "ONGOING",
-      "title": "양자내성 암호 전환 가속을 촉구하는 Big Tech 공동 안전 이슈",
-      "summary": "OpenAI와 Anthropic가 일부 온라인 암호체계의 약점을 공개하고, NIST 양자내성 암호 표준의 빠른 도입을 촉구했다. AI 역량과 암호 연구가 맞물리며 기존 보안 인프라 재점검이 산업 전반의 지속 이슈로 부상하고 있다.",
+      "title": "양자내성 암호 전환 가속: OpenAI·Anthropic의 공동 경고",
+      "summary": "OpenAI와 Anthropic가 기존 온라인 암호체계의 잠재적 약점을 공개하며, NIST 양자내성 표준의 조기·신속 도입을 업계 전반에 촉구했다. 향후 AI 서비스와 인프라 전반에서 암호 알고리즘 교체와 보안 아키텍처 재점검이 중장기 과제로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -214,8 +214,8 @@
     {
       "id": 2,
       "status": "NEW",
-      "title": "NVIDIA NIM으로 오픈 모델 추론 처리량 2배 향상",
-      "summary": "NVIDIA가 NIM 튜닝을 통해 오픈 모델 추론 워크로드의 처리량을 최대 2배까지 높이는 방식을 제시했다. 체크포인트 선택부터 최적화, 서빙 구성을 표준화·자동화하는 마이크로서비스 접근법으로 AI 서비스 운영 효율을 크게 끌어올리는 인프라 이슈다.",
+      "title": "NVIDIA NIM 기반 오픈 모델 서빙 최적화와 2배 처리량",
+      "summary": "NVIDIA는 NIM 마이크로서비스와 튜닝 기법으로 오픈 모델 추론 워크로드 처리량을 최대 2배까지 끌어올리는 방법을 제시했다. 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화해 새로운 오픈 모델의 프로덕션 배포를 단순화하는 데 초점을 둔다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,8 +228,8 @@
     {
       "id": 3,
       "status": "ONGOING",
-      "title": "GPU MFU/HFU 계측을 통한 대규모 LLM 학습 효율 최적화",
-      "summary": "NVIDIA가 Tensor Flop Utilization 지표를 제안하며 LLM 학습 시 모델 FLOPs 활용도(MFU)와 하드웨어 FLOPs 활용도(HFU)를 측정·최적화하는 방법을 공개했다. 텐서 연산 계측과 클러스터 수준 집계를 활용해 대규모 GPU 팜의 학습 효율을 정량 관리하는 흐름이 확산되고 있다.",
+      "title": "GPU 연산 활용도 계측을 통한 대규모 LLM 학습 효율화",
+      "summary": "NVIDIA는 Tensor Flop Utilization을 통해 LLM 학습의 MFU·HFU를 정량 측정하는 방법을 소개했다. 텐서 연산 계측과 GPU 프로파일링, 클러스터 수준 집계를 결합해 대규모 환경에서 학습 효율을 진단·튜닝하는 공통 지표 체계가 자리잡고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -242,8 +242,8 @@
     {
       "id": 4,
       "status": "ONGOING",
-      "title": "캘리포니아 공공부문에 대한 대규모 생성형 AI 접근성 확대",
-      "summary": "캘리포니아의 주·지방 공공기관이 사용자당 월별 플랫폼 수수료 없이 ChatGPT Enterprise를 사용하고, 사용량에 50% 할인을 적용받게 되었다. 정부·공공 부문에서 생성형 AI 도입을 촉진하는 대표적 정책·비즈니스 모델 변화로, 행정 업무의 AI 전환 속도에 영향을 줄 핵심 이슈다.",
+      "title": "캘리포니아 공공 부문에 대한 ChatGPT Enterprise 확대로 AI 도입 가속",
+      "summary": "캘리포니아 주·지방 공공기관은 사용자당 월 구독료 없이 ChatGPT Enterprise를 이용하고, 사용량 기반 요금도 50% 할인을 받게 된다. 이를 통해 예산 제약이 큰 공공 부문에서 안전한 생성형 AI 도입과 활용 사례 확산이 빠르게 진행될 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -256,14 +256,19 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "엣지·로봇용 물리적 AI 모델 ‘Ash’ 등장으로 온디바이스 제어 가속",
-      "summary": "Hugging Face가 로봇 등 엣지 환경을 겨냥한 경량 물리적 AI 모델 ‘Ash’를 공개했다. 온디바이스 추론을 통해 실시간 제어와 낮은 지연을 구현하는 데 초점을 맞추며, 데이터센터 중심에서 엣지 중심으로 확장되는 AI 배치 전략의 대표 사례로 주목된다.",
-      "articleCount": 1,
+      "title": "엣지·온디바이스 AI를 겨냥한 경량 물리·범용 모델 확산",
+      "summary": "Hugging Face는 엣지 환경에서 물리 제어를 위한 경량 모델 Ash와, 모바일·엣지 기기를 위한 고성능 온디바이스 모델 Qwen 4를 소개했다. 두 모델 모두 저지연·온디바이스 추론에 초점을 맞추며, 로봇·모바일 등 엣지 AI 생태계 확장을 가속하는 흐름을 보여준다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "Hugging Face Blog",
           "title": "Ash: a leading Physical AI model built for the edge",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+        },
+        {
+          "source": "Hugging Face Blog",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4"
         }
       ]
     }

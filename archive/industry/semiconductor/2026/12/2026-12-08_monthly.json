@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-09",
+    "to": "2026-12-08"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 26,
+      "Manufacturing": 21,
+      "Investment": 14,
+      "Demand": 12,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/09-11/15)",
+      "topicCounts": {
+        "Roadmap": 11,
+        "Competition": 11,
+        "Manufacturing": 6,
+        "Investment": 5,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 2 (11/16-11/22)",
+      "topicCounts": {
+        "Roadmap": 13,
+        "Competition": 16,
+        "Manufacturing": 10,
+        "Investment": 7,
+        "Demand": 7
+      }
+    },
+    {
+      "week": "Week 3 (11/23-11/29)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 2,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (11/30-12/06)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Competition": 6,
+        "Manufacturing": 7,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/07-12/08)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 1,
+        "Manufacturing": 2,
+        "Investment": 1,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "AI 데이터센터용 고효율 전력 반도체 수요 확대",
+      "summary": "AI 데이터센터 전력 한계를 해결하기 위해 ADI가 Silent Switcher 및 µModule 기반 고효율·고밀도·저잡음 전력 솔루션을 선보이면서, 전력 관리용 아날로그·전력 반도체의 설계 복잡도와 수요가 동시에 증가하는 추세입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+          "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "2027년 반도체 로드맵: 칩렛·데이터 이동 최적화로 복잡성 심화",
+      "summary": "2027년 반도체 산업은 AI 경제성을 중심으로 재편되며, 칩렛 아키텍처와 데이터 이동 최적화 기술 확산으로 설계·제조 복잡성이 크게 증가하고 있습니다. 이는 패키징, 인터커넥트, 공정 미세화 등 전 밸류체인에 새로운 기술 요구사항을 부과합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+          "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "휴머노이드·물리적 AI 확산으로 엣지 반도체 수요 고도화",
+      "summary": "공장 자동화에서 자율 휴머노이드 로봇으로 물리적 AI가 확산되면서, 엣지 AI 프로세서, 고성능 센서, 자동차급 제어 칩 등 고집적·저전력 반도체에 대한 수요가 구조적으로 늘어나고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+          "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "유럽 미상용 반도체·딥테크 기술 발굴 경쟁",
+      "summary": "인텔의 패트 겔싱어와 Playground Global이 유럽 CEA 등에서 상용화되지 않은 기술을 발굴하며, 유럽 연구소 기반 반도체·딥테크 IP에 글로벌 자본과 파운드리·설계 역량을 결합하려는 움직임이 강화되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "엔비디아 AI 인프라 호황으로 GPU·AI 가속기 시장 지배력 강화",
+      "summary": "엔비디아가 임시 CEO 체제에서도 분기 매출 1,158억 달러를 기록할 만큼 AI 인프라 수요가 폭발적으로 증가하며, 데이터센터용 GPU·AI 가속기와 관련 메모리·인터커넥트 반도체 생태계 전반의 투자와 경쟁이 더욱 가속화되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    }
+  ]
+}

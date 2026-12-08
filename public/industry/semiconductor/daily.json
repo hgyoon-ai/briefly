@@ -1,12 +1,64 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "highlights": {
-    "bullets": [],
-    "topTopics": [],
+    "bullets": [
+      "핵심: ADI가 AI 데이터센터용 고효율·고밀도·저잡음 전력 설계를 선보였습니다.",
+      "핵심: 2027 전망은 AI 경제성의 부상과 칩렛·데이터 이동 최적화로 복잡도가 증가한다고 예측합니다."
+    ],
+    "topTopics": [
+      "Manufacturing",
+      "Roadmap",
+      "Investment",
+      "Competition"
+    ],
     "stats": {
-      "collected": 0,
-      "deduped": 0
+      "collected": 7,
+      "deduped": 7
     }
   },
-  "cards": []
+  "cards": [
+    {
+      "id": "semiconductor_0001",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-08T05:30:22+09:00",
+      "source": "EE Times",
+      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+      "summary": [
+        "ADI가 AI 데이터센터 전력 한계를 겨냥한 고효율·고밀도·저잡음 전력 설계(Silent Switcher 및 µModule)를 선보였습니다.",
+        "해당 설계는 전력 밀도 향상과 EMI 저감을 통해 데이터센터 신호 품질을 유지하면서 효율을 개선합니다.",
+        "electronica 2026에서 기술 데모와 적용 사례를 공개해 실제 채택 가능성을 제시했습니다."
+      ],
+      "whyItMatters": "AI 워크로드의 높은 전력 밀도와 EMI 제약을 해결해 데이터센터 성능 향상과 운영비 절감에 기여할 수 있기 때문입니다.",
+      "topics": [
+        "Demand",
+        "Manufacturing",
+        "Roadmap"
+      ],
+      "status": "NEW",
+      "hash": "ac7e6af382249e88d790b57e34da9e478f01d539ba5a67a0d24a9414ed1eeda7",
+      "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/"
+    },
+    {
+      "id": "semiconductor_0002",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-07T23:00:00+09:00",
+      "source": "EE Times",
+      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+      "summary": [
+        "2027년 반도체 전망은 AI 경제성의 부상으로 재편될 것이라고 예측한다.",
+        "칩렛과 데이터 이동 최적화가 설계·제조의 복잡도를 증가시킨다.",
+        "보안 강화와 인간의 창의성이 기술적 한계 극복의 핵심으로 강조된다."
+      ],
+      "whyItMatters": "이 전망은 기업의 제품 로드맵, 제조 전략 및 투자 우선순위에 직접적인 영향을 미치기 때문에 중요하다.",
+      "topics": [
+        "Roadmap",
+        "Manufacturing",
+        "Investment",
+        "Competition"
+      ],
+      "status": "SHIFTING",
+      "hash": "feaf70774658b9216d311df10572ccebca6b374b0a3f1f4fe5e74a34b7877a29",
+      "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/"
+    }
+  ]
 }
