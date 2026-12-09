@@ -1,70 +1,70 @@
 {
   "range": {
-    "from": "2026-11-09",
-    "to": "2026-12-08"
+    "from": "2026-11-10",
+    "to": "2026-12-09"
   },
   "kpis": {
-    "collected": 108,
-    "deduped": 108,
+    "collected": 113,
+    "deduped": 113,
     "uniqueTopics": 10,
     "marketShare": {
-      "Market": 31,
+      "Market": 30,
       "Supply": 23,
-      "Construction": 17,
       "Policy": 16,
+      "Construction": 16,
       "Regulation": 14,
-      "Other": 0
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/09-11/15)",
+      "week": "Week 1 (11/10-11/16)",
       "topicCounts": {
-        "Market": 16,
-        "Supply": 11,
-        "Construction": 8,
-        "Policy": 9,
+        "Market": 19,
+        "Supply": 14,
+        "Policy": 11,
+        "Construction": 10,
         "Regulation": 8
       }
     },
     {
-      "week": "Week 2 (11/16-11/22)",
+      "week": "Week 2 (11/17-11/23)",
       "topicCounts": {
         "Market": 16,
-        "Supply": 17,
-        "Construction": 10,
+        "Supply": 16,
         "Policy": 6,
-        "Regulation": 14
+        "Construction": 12,
+        "Regulation": 12
       }
     },
     {
-      "week": "Week 3 (11/23-11/29)",
+      "week": "Week 3 (11/24-11/30)",
       "topicCounts": {
-        "Market": 14,
-        "Supply": 9,
-        "Construction": 6,
-        "Policy": 7,
-        "Regulation": 5
-      }
-    },
-    {
-      "week": "Week 4 (11/30-12/06)",
-      "topicCounts": {
-        "Market": 20,
+        "Market": 19,
         "Supply": 12,
-        "Construction": 10,
         "Policy": 10,
-        "Regulation": 7
+        "Construction": 9,
+        "Regulation": 6
       }
     },
     {
-      "week": "Week 5 (12/07-12/08)",
+      "week": "Week 4 (12/01-12/07)",
       "topicCounts": {
-        "Market": 4,
+        "Market": 19,
+        "Supply": 11,
+        "Policy": 9,
+        "Construction": 9,
+        "Regulation": 6
+      }
+    },
+    {
+      "week": "Week 5 (12/08-12/09)",
+      "topicCounts": {
+        "Market": 2,
         "Supply": 4,
-        "Construction": 2,
-        "Policy": 3,
-        "Regulation": 2
+        "Policy": 4,
+        "Construction": 1,
+        "Regulation": 1
       }
     }
   ],
@@ -72,22 +72,50 @@
     {
       "id": 1,
       "status": "ONGOING",
-      "title": "재초환 폐지 논의 확산과 강남·분당 재건축 부담금 갈등",
-      "summary": "재건축초과이익환수제(재초환) 폐지를 요구하는 국민동의청원이 5만명을 넘기며 국회 상임위로 이관됐다. 강남·서초, 분당 등 주요 재건축 단지에서 부담금 부과를 둘러싼 갈등이 커지며 재건축 사업성·공급 일정에 대한 불확실성이 확대되고 있다.",
+      "title": "전세사기 피해 급증과 LH 피해주택 매입 확대",
+      "summary": "전세사기 누적 피해가 약 4.3만건까지 쌓인 가운데, LH가 피해주택 1.2만채를 매입해 공공임대 전환 등 방식으로 피해자 주거 안정을 지원하는 대규모 구제·매입 정책이 진행 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "강남서 분당까지 들썩…재초환 폐지 청원 5만명 넘겨 국회 상임위로 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10962819"
+          "source": "한국경제(부동산)",
+          "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+          "url": "https://www.hankyung.com/article/202612098522i"
         }
       ]
     },
     {
       "id": 2,
+      "status": "ONGOING",
+      "title": "서울시 상가 규제 완화 통한 역세권 주택 공급 확대",
+      "summary": "서울시가 상가 규제를 완화해 온수·시흥사거리역 일대 등 역세권에 주택 2247가구를 공급하기로 하면서, 상업지역 활용도 제고와 함께 공원·문화시설 확충을 연계하는 복합 개발이 추진되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
+          "url": "https://www.mk.co.kr/news/realestate/12229815"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "강남역 금성상가 14차례 유찰로 드러난 상가 자산가치 하락 우려",
+      "summary": "강남역 인근 금성상가가 감정가보다 350억원가량 낮춘 가격에도 14차례 공매에 실패하면서, 상업용 부동산의 수익성·노후도·도심 재편 이슈가 맞물린 도심 상가 자산가치 재평가 흐름이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“350억원 깎아도 안 팔려” 강남역 금성상가, 14번 유찰",
+          "url": "https://biz.heraldcorp.com/article/10963856"
+        }
+      ]
+    },
+    {
+      "id": 4,
       "status": "NEW",
-      "title": "건물신축단가표 개편과 모듈러·친환경 설비 비용 반영",
-      "summary": "한국부동산원이 2024년 건물신축단가표를 발간하며 모듈러 공동주택 단가를 처음 포함하고 전기차 스마트 충전설비 단가를 새로 반영했다. 향후 민간·공공 건축비 산정, 공사비 계약, 수익성 분석 등에서 모듈러·친환경 설비 도입이 보다 체계적으로 가격에 반영될 전망이다.",
+      "title": "건물신축단가표 개편과 모듈러주택·EV 충전설비 단가 첫 반영",
+      "summary": "한국부동산원이 올해 건물신축단가표를 발간하며 모듈러 공동주택과 전기차 스마트 충전설비 단가를 처음 반영해, 친환경·스마트 건축 수요 증가와 공사비 산정 기준 변화가 본격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +126,16 @@
       ]
     },
     {
-      "id": 3,
+      "id": 5,
       "status": "NEW",
-      "title": "서울 위반건축물 한시적 양성화와 전세 물량 확대 기대",
-      "summary": "서울시가 근생주택, ‘방 쪼개기’ 등 소규모 주거용 위반건축물을 12년 만에 한시적으로 양성화해 일정 안전기준 충족 시 사용승인을 허용한다. 불법 임대가 제도권으로 편입되면 전세 공급 확대와 임대차 시장 안정에 일부 기여할 수 있지만 안전·주거 품질 논란도 병존하고 있다.",
+      "title": "소규모 위반건축물 ‘근생주택·방쪼개기’ 한시 양성화와 전세시장 영향",
+      "summary": "서울시가 근생주택과 방 쪼개기 등 소규모 주거용 위반건축물을 한시적으로 양성화해 사용승인을 허용하는 방안을 추진하면서, 안전기준을 전제로 임대주택 공급 확충과 전세난 완화 효과가 주목되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
           "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
           "url": "https://biz.heraldcorp.com/article/10962412"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "SHIFTING",
-      "title": "전세난 심화로 서울 주택 수요가 매매로 전환",
-      "summary": "서울 전세난과 전셋값 급등으로 임차인의 매수 전환이 가속화되며 최근 서울 매매의 절반가량이 생애최초 구매로 집계됐다. 임대차 시장 불안이 실수요자의 매입을 자극해 전세·매매 시장 구조가 동시 변동하는 추세다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "극심한 전세난에…서울 매매 절반이 '생애최초'",
-          "url": "https://www.hankyung.com/article/2026120747931"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "재건축 단지 가격 조정 가속…여의도 사례로 본 투자심리 위축",
-      "summary": "여의도 주요 재건축 단지에서 1년여 사이 수억 원대 하락 거래가 이어지며 ‘대출 규제 완화=고점’ 인식과 함께 투자심리가 위축되고 있다. 급매 위주 거래가 늘고 호가 조정이 확산되면서 재건축 기대가 높았던 지역의 가격 재조정 국면이 본격화되는 모습이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“15%씩 깎아도 팔릴까 말까” 콧대높던 여의도 재건축도 1년 새 6억 빠졌다 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10960204"
         }
       ]
     }

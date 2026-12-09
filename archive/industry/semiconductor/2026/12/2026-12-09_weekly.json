@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-03",
+    "to": "2026-12-09"
+  },
+  "kpis": {
+    "collected": 8,
+    "deduped": 8,
+    "uniqueTopics": 5
+  },
+  "topTopics": [
+    {
+      "name": "Roadmap",
+      "count": 7
+    },
+    {
+      "name": "Investment",
+      "count": 5
+    },
+    {
+      "name": "Manufacturing",
+      "count": 5
+    },
+    {
+      "name": "Demand",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 3
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Manufacturing",
+      "count": 3
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "데이터센터 가속기 수명 연장으로 신규 칩 수요 구조 재편",
+      "summary": "데이터센터 가속기 하드웨어 수명이 길어지면서 교체 주기가 늘어나 신규 반도체 수요가 둔화되고 있다. 동시에 아키텍처 효율 개선으로 동일 성능을 더 적은 칩과 전력으로 달성하게 되며, AI·HPC용 가속기 설계는 절대 성능보다 자원 효율과 TCO 최적화 중심으로 재정렬되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Demographics of Data Center Accelerators",
+          "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "AI 데이터센터 전력·전원 반도체의 고밀도·저잡음 설계 경쟁",
+      "summary": "AI 데이터센터의 전력 한계를 넘기 위해 고효율·고전력밀도·저EMI 전력 솔루션이 핵심 차별화 요소로 부상하고 있다. ADI의 Silent Switcher 및 µModule 기반 레퍼런스는 전력 변환 효율을 높이면서도 신호 무결성을 유지하는 방향으로 전력 IC와 파워 모듈 시장의 설계 기준을 끌어올리고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+          "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "첨단 패키징·AI 칩 수요가 이끄는 반도체 소재 로드맵 재편",
+      "summary": "AI 칩과 고대역폭 메모리, 2.5D/3D 패키징 확산으로 저유전·고신뢰성 소재, 고선폭 미세 배선용 케미컬 등 신규 소재 수요가 급증하고 있다. 이에 따라 머크 등 소재 업체는 공정 장비보다 소재 성능 개선과 개발 속도에 투자를 집중하며, 패키징·소재가 공정 미세화만큼 중요한 경쟁 축으로 부상하고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Advanced Packaging and AI Chips Drive Materials Innovation",
+          "url": "https://www.eetimes.com/advanced-packaging-and-ai-chips-drive-materials-innovation/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "2027년 반도체: AI 경제성과 칩렛이 주도하는 설계 복잡도 증가",
+      "summary": "2027년까지 반도체 산업은 AI 워크로드의 경제성이 투자와 제품 전략을 좌우하는 구조로 이동하고 있다. 성능·비용 최적화를 위해 칩렛 기반 이기종 통합과 데이터 이동 최소화 설계가 확산되며, 설계·검증·패키징 복잡도와 EDA·IP·후공정 생태계의 중요성이 크게 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+          "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "양자컴퓨팅의 산업용 반도체 응용 전환 과제",
+      "summary": "양자컴퓨터가 이론적으로 뛰어난 성능을 보이는 문제들을 실제 산업 애플리케이션으로 연결하기 위해, 양자 알고리즘을 기존 반도체 기반 시스템과 결합하는 하이브리드 구조, 오류 정정·노이즈 관리, 소프트웨어 스택 통합 등 실무 과제가 정리되고 있다. 이는 장기적으로 양자 가속기와 반도체 인프라 수요 방향에 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+          "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/"
+        }
+      ]
+    }
+  ]
+}

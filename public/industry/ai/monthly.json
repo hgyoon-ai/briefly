@@ -1,11 +1,11 @@
 {
   "range": {
-    "from": "2026-11-09",
-    "to": "2026-12-08"
+    "from": "2026-11-10",
+    "to": "2026-12-09"
   },
   "kpis": {
-    "collected": 67,
-    "deduped": 67,
+    "collected": 72,
+    "deduped": 72,
     "uniqueTopics": 10,
     "marketShare": {
       "Tooling": 26,
@@ -18,27 +18,27 @@
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/09-11/15)",
+      "week": "Week 1 (11/10-11/16)",
       "topicCounts": {
-        "Tooling": 14,
-        "Models": 11,
-        "Research": 7,
-        "Product": 13,
+        "Tooling": 16,
+        "Models": 12,
+        "Research": 9,
+        "Product": 14,
         "Infra": 9
       }
     },
     {
-      "week": "Week 2 (11/16-11/22)",
+      "week": "Week 2 (11/17-11/23)",
       "topicCounts": {
-        "Tooling": 12,
-        "Models": 7,
-        "Research": 11,
-        "Product": 9,
-        "Infra": 9
+        "Tooling": 9,
+        "Models": 6,
+        "Research": 8,
+        "Product": 4,
+        "Infra": 7
       }
     },
     {
-      "week": "Week 3 (11/23-11/29)",
+      "week": "Week 3 (11/24-11/30)",
       "topicCounts": {
         "Tooling": 6,
         "Models": 4,
@@ -48,32 +48,60 @@
       }
     },
     {
-      "week": "Week 4 (11/30-12/06)",
+      "week": "Week 4 (12/01-12/07)",
       "topicCounts": {
-        "Tooling": 11,
-        "Models": 11,
-        "Research": 10,
-        "Product": 8,
-        "Infra": 8
+        "Tooling": 9,
+        "Models": 7,
+        "Research": 8,
+        "Product": 6,
+        "Infra": 7
       }
     },
     {
-      "week": "Week 5 (12/07-12/08)",
+      "week": "Week 5 (12/08-12/09)",
       "topicCounts": {
-        "Tooling": 0,
-        "Models": 0,
-        "Research": 0,
-        "Product": 0,
-        "Infra": 0
+        "Tooling": 3,
+        "Models": 4,
+        "Research": 2,
+        "Product": 2,
+        "Infra": 2
       }
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "SPECTER3로 학술·특허 검색 품질 향상",
+      "summary": "학술 논문과 특허 검색에 특화된 임베딩 모델 SPECTER3가 공개되었다. 대규모 학술·특허 코퍼스에 맞춘 학습을 통해 과학 문헌 검색 정확도와 재현성을 높여 연구·특허 조사 워크플로우의 효율을 개선하는 데 초점이 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
       "status": "ONGOING",
-      "title": "양자내성 암호 전환을 촉구하는 주요 AI 기업의 공동 대응",
-      "summary": "OpenAI와 Anthropic가 최근 일부 온라인 암호체계의 취약점을 공개하고, NIST의 양자내성(Post-Quantum) 표준을 조기 도입하자는 공동 성명을 발표했다. 이는 향후 고성능·양자 컴퓨팅 시대를 대비해 AI 인프라와 인터넷 전반의 보안 기준을 재정비해야 한다는 신호로, AI 서비스 제공사의 암호 정책과 규제 논의에 장기적인 영향을 줄 전망이다.",
+      "title": "NVIDIA Health Validation으로 AI 팩토리 GPU 노드 건강 진단",
+      "summary": "대규모 AI 팩토리에서 단일 불량 GPU 노드가 전체 워크로드를 저하시킬 수 있다는 점을 짚으며, NVIDIA Health Validation으로 작업 배포 전·수리 후 GPU 노드 상태를 체계적으로 검사하는 방식을 제시한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "ONGOING",
+      "title": "양자 내성 암호 전환 가속을 촉구하는 OpenAI·Anthropic 공동 성명",
+      "summary": "OpenAI와 Anthropic는 일부 온라인 암호체계에서 구조적 약점을 확인했다며, 잠재적 양자 컴퓨팅 위협에 대응하기 위해 NIST 양자내성 암호 표준을 조속히 도입할 것을 각국·업계에 촉구했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +112,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": "ai-4",
       "status": "NEW",
-      "title": "NVIDIA NIM 기반 오픈 모델 추론 인프라 최적화 경쟁 심화",
-      "summary": "NVIDIA가 NIM 튜닝을 통해 오픈 모델 추론 워크로드에서 최대 2배 처리량 향상을 제시하며, 체크포인트 선택·최적화·서빙 구성을 표준화하는 마이크로서비스형 배포 방식을 제안했다. 이는 기업들이 자체·오픈 모델을 더 낮은 비용으로 프로덕션에 올릴 수 있게 하면서, 클라우드·온프렘 환경에서 LLM 추론 인프라 성능 경쟁을 가속화하는 흐름이다.",
+      "title": "NVIDIA NIM 튜닝으로 오픈 모델 추론 처리량 2배 향상",
+      "summary": "NVIDIA NIM 마이크로서비스를 활용해 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화함으로써 오픈 모델 추론 워크로드에서 최대 2배 수준의 처리량 향상을 가능하게 하는 방법을 소개한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +126,16 @@
       ]
     },
     {
-      "id": 3,
+      "id": "ai-5",
       "status": "ONGOING",
-      "title": "GPU 활용도 정량화를 통한 초대규모 LLM 학습 효율화",
-      "summary": "NVIDIA가 Tensor Flop Utilization을 소개하며 MFU/HFU 지표로 LLM 학습 효율을 체계적으로 측정하는 방법을 공개했다. 텐서 연산 계측과 GPU 프로파일링, 클러스터 수준 집계를 결합해 대규모 환경에서도 실제 FLOPs 활용률을 파악하게 함으로써, 학습 비용 최적화와 모델·인프라 공동 튜닝이 AI 팩토리 운영의 핵심 과제로 부상하고 있다.",
+      "title": "Tensor Flop Utilization으로 LLM 학습 MFU·HFU 계량화",
+      "summary": "NVIDIA는 Tensor Flop Utilization 지표를 통해 대규모 LLM 학습에서 모델 FLOPs 활용도(MFU)와 하드웨어 FLOPs 활용도(HFU)를 정량적으로 측정하는 방법을 제안하며, 텐서 연산 계측·GPU 프로파일링·클러스터 집계 기반의 효율 분석 방식을 설명한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
           "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "ONGOING",
-      "title": "공공부문 대상 생성형 AI 도입 가속: 캘리포니아 정부의 ChatGPT Enterprise 확산",
-      "summary": "캘리포니아 주와 지방 정부 기관이 사용자당 월 구독료 없이 ChatGPT Enterprise를 도입하고, 사용량 요금은 50% 할인받을 수 있게 되면서 공공부문에서의 생성형 AI 활용이 본격 확산 국면에 들어섰다. 이는 예산 제약이 큰 행정 조직에서도 엔터프라이즈급 AI 도구를 실험·배포하기 쉽게 만들어, 정책 설계·민원 처리·내부 업무 자동화 등 다양한 분야의 AI 활용 사례를 촉진할 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "OpenAI Blog",
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "엣지·로보틱스를 겨냥한 경량 물리 AI 모델 ‘Ash’ 등장",
-      "summary": "Hugging Face가 온디바이스 추론과 실시간 제어를 위해 설계된 물리적 AI 모델 ‘Ash’를 공개하며, 엣지 환경에서 동작하는 로봇·임베디드 AI에 특화된 경량 모델 시장에 진입했다. 낮은 지연과 소형 아키텍처에 초점을 맞춘 이 접근은, 대형 LLM 중심의 AI 흐름과 별도로 엣지·로보틱스용 특화 모델 생태계가 빠르게 성장하고 있음을 보여준다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Hugging Face Blog",
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ]
     }

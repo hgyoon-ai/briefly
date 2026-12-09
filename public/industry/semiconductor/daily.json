@@ -1,64 +1,62 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "highlights": {
     "bullets": [
-      "핵심: ADI가 AI 데이터센터용 고효율·고밀도·저잡음 전력 설계를 선보였습니다.",
-      "핵심: 2027 전망은 AI 경제성의 부상과 칩렛·데이터 이동 최적화로 복잡도가 증가한다고 예측합니다."
+      "핵심: 네덜란드 연구진이 양자 알고리즘의 산업 적용을 위한 실무적 조건을 연구하고 있다.",
+      "핵심: 데이터센터 가속기의 수명 연장과 아키텍처 효율 개선으로 신규 반도체 수요가 둔화되고 있다."
     ],
     "topTopics": [
-      "Manufacturing",
-      "Roadmap",
       "Investment",
-      "Competition"
+      "Competition",
+      "Roadmap",
+      "Demand"
     ],
     "stats": {
-      "collected": 7,
-      "deduped": 7
+      "collected": 3,
+      "deduped": 3
     }
   },
   "cards": [
     {
       "id": "semiconductor_0001",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-08T05:30:22+09:00",
+      "publishedAt": "2026-12-08T23:00:00+09:00",
       "source": "EE Times",
-      "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+      "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
       "summary": [
-        "ADI가 AI 데이터센터 전력 한계를 겨냥한 고효율·고밀도·저잡음 전력 설계(Silent Switcher 및 µModule)를 선보였습니다.",
-        "해당 설계는 전력 밀도 향상과 EMI 저감을 통해 데이터센터 신호 품질을 유지하면서 효율을 개선합니다.",
-        "electronica 2026에서 기술 데모와 적용 사례를 공개해 실제 채택 가능성을 제시했습니다."
+        "네덜란드 남홀란드의 연구자들이 양자 알고리즘을 산업용 애플리케이션으로 전환하는 조건을 연구하고 있다.",
+        "양자컴퓨터가 푸는 '특이한 문제'들이 산업적 가치로 이어지려면 알고리즘 적응, 오류 관리, 기존 시스템과의 통합 등 실무적 과제가 해결돼야 한다.",
+        "연구진은 실무 적용성 평가와 산업 파트너십을 통한 시범 개발로 상용화 로드맵을 모색하고 있다."
       ],
-      "whyItMatters": "AI 워크로드의 높은 전력 밀도와 EMI 제약을 해결해 데이터센터 성능 향상과 운영비 절감에 기여할 수 있기 때문입니다.",
+      "whyItMatters": "이 연구는 양자 알고리즘 연구와 산업 수요 간 간극을 메워 상용화 가능성과 산업적 영향력을 결정하므로 중요하다.",
       "topics": [
-        "Demand",
-        "Manufacturing",
-        "Roadmap"
+        "Roadmap",
+        "Investment"
       ],
-      "status": "NEW",
-      "hash": "ac7e6af382249e88d790b57e34da9e478f01d539ba5a67a0d24a9414ed1eeda7",
-      "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/"
+      "status": "ONGOING",
+      "hash": "f59b6d618090475ee339b87cf866029ec7c96152e6f4f44c6d1ad8eca7fcc774",
+      "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/"
     },
     {
       "id": "semiconductor_0002",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-07T23:00:00+09:00",
+      "publishedAt": "2026-12-08T18:00:00+09:00",
       "source": "EE Times",
-      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity",
+      "title": "The Demographics of Data Center Accelerators",
       "summary": [
-        "2027년 반도체 전망은 AI 경제성의 부상으로 재편될 것이라고 예측한다.",
-        "칩렛과 데이터 이동 최적화가 설계·제조의 복잡도를 증가시킨다.",
-        "보안 강화와 인간의 창의성이 기술적 한계 극복의 핵심으로 강조된다."
+        "하드웨어 수명 연장으로 데이터센터 가속기의 교체 주기가 길어져 신규 반도체 수요가 둔화되고 있다.",
+        "아키텍처 생산성 향상으로 동일 성능을 더 적은 자원으로 달성해 수요 구조와 제품 설계 우선순위가 변화하고 있다.",
+        "중고·재사용(secondary) 시장 확대가 신제품 판매를 잠식하며 공급사 간 경쟁과 투자 결정을 재조정하고 있다."
       ],
-      "whyItMatters": "이 전망은 기업의 제품 로드맵, 제조 전략 및 투자 우선순위에 직접적인 영향을 미치기 때문에 중요하다.",
+      "whyItMatters": "이들 요인이 결합해 반도체 신규 수요와 투자 우선순위를 근본적으로 재편하고 있기 때문이다.",
       "topics": [
-        "Roadmap",
-        "Manufacturing",
+        "Demand",
         "Investment",
         "Competition"
       ],
       "status": "SHIFTING",
-      "hash": "feaf70774658b9216d311df10572ccebca6b374b0a3f1f4fe5e74a34b7877a29",
-      "url": "https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/"
+      "hash": "0cb92daea87f42709005f02e3d59696368b8374511c0db7179928dafe45bfba4",
+      "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/"
     }
   ]
 }

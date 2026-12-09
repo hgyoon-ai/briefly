@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-10",
+    "to": "2026-12-09"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 26,
+      "Competition": 23,
+      "Investment": 21,
+      "Demand": 16,
+      "Policy": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/10-11/16)",
+      "topicCounts": {
+        "Roadmap": 11,
+        "Competition": 10,
+        "Investment": 6,
+        "Demand": 7,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 2 (11/17-11/23)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 8,
+        "Investment": 8,
+        "Demand": 7,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/24-11/30)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 8,
+        "Investment": 9,
+        "Demand": 6,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/01-12/07)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 6,
+        "Investment": 5,
+        "Demand": 4,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/08-12/09)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 2,
+        "Investment": 1,
+        "Demand": 0,
+        "Policy": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "ONGOING",
+      "title": "테슬라 4680 배터리 수율·생산 차질과 핵심 임원 이탈",
+      "summary": "테슬라의 4680 배터리 담당 부사장 퇴사로, 이미 생산·수율 이슈로 지연 중이던 4680 셀 전략 리스크가 다시 부각되고 있다. 4680은 향후 저가형 및 고성능 EV 라인업 확대의 전제 조건이라, 생산성 개선과 신규 리더십 확보가 단기 핵심 과제로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "NEW",
+      "title": "테슬라 FSD v15 출시와 구형 모델용 Grok 지원 확대",
+      "summary": "테슬라는 2026 홀리데이 OTA 업데이트에서 FSD v15를 공개하고, 인텔 칩 기반 구형 모델 3/Y까지 Grok 기능 지원을 확대한다. 자율주행 성능 고도화와 AI 기능 개방을 통해 기존 오너 베이스 락인과 소프트웨어 매출 확대를 노리는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "테슬라 HW3 결함 인정으로 드러난 자율주행 하드웨어 리스크",
+      "summary": "일론 머스크가 약 400만대 테슬라 차량에 탑재된 HW3 칩의 메모리 대역폭 결함을 인정하면서, 그간 소프트웨어 한계로 설명되던 FSD 성능 문제가 하드웨어 불량 문제로 전환됐다. 대규모 리콜·보상, 업그레이드 비용, 브랜드 신뢰도 저하가 EV 업계 전반의 안전·규제 이슈로 확산될 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+          "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "NEW",
+      "title": "미국의 중국산·중국계 EV 15년 전면 금지 법안 추진",
+      "summary": "미 하원이 중국 자동차를 2027년부터 15년간 미국 내 판매·수입·생산까지 금지하는 법안을 표결에 부친다. 중국 OEM뿐 아니라 미국 내 합작·현지 공장까지 영향을 받을 수 있어, EV 공급망 재편과 가격 경쟁 구도가 대폭 흔들릴 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "글로벌 완성차의 전고체 EV 배터리 베팅 가속",
+      "summary": "Factorial Energy가 세계 상위 10대 완성차 중 6곳과 전고체 배터리 협업을 체결하며, 차세대 배터리 주도권 경쟁이 본격화됐다. 목표 에너지 밀도 450 Wh/kg 수준의 플랫폼을 기반으로 주행거리·충전 시간·팩 설계가 크게 바뀔 수 있어, 2030년대 EV 경쟁 구도를 재편할 잠재력이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+        }
+      ]
+    }
+  ]
+}

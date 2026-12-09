@@ -1,121 +1,107 @@
 {
   "range": {
-    "from": "2026-11-09",
-    "to": "2026-12-08"
+    "from": "2026-11-10",
+    "to": "2026-12-09"
   },
   "kpis": {
-    "collected": 48,
-    "deduped": 48,
+    "collected": 50,
+    "deduped": 50,
     "uniqueTopics": 7,
     "marketShare": {
-      "Roadmap": 25,
+      "Roadmap": 26,
       "Competition": 23,
       "Investment": 21,
       "Demand": 16,
-      "Policy": 15,
+      "Policy": 14,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/09-11/15)",
+      "week": "Week 1 (11/10-11/16)",
       "topicCounts": {
-        "Roadmap": 9,
-        "Competition": 8,
-        "Investment": 5,
-        "Demand": 6,
+        "Roadmap": 11,
+        "Competition": 10,
+        "Investment": 6,
+        "Demand": 7,
         "Policy": 4
       }
     },
     {
-      "week": "Week 2 (11/16-11/22)",
+      "week": "Week 2 (11/17-11/23)",
       "topicCounts": {
         "Roadmap": 12,
         "Competition": 8,
-        "Investment": 7,
+        "Investment": 8,
+        "Demand": 7,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/24-11/30)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 8,
+        "Investment": 9,
         "Demand": 6,
-        "Policy": 7
+        "Policy": 3
       }
     },
     {
-      "week": "Week 3 (11/23-11/29)",
+      "week": "Week 4 (12/01-12/07)",
       "topicCounts": {
-        "Roadmap": 7,
-        "Competition": 7,
-        "Investment": 7,
+        "Roadmap": 5,
+        "Competition": 6,
+        "Investment": 5,
         "Demand": 4,
-        "Policy": 2
+        "Policy": 5
       }
     },
     {
-      "week": "Week 4 (11/30-12/06)",
+      "week": "Week 5 (12/08-12/09)",
       "topicCounts": {
-        "Roadmap": 7,
-        "Competition": 7,
-        "Investment": 7,
-        "Demand": 5,
-        "Policy": 7
-      }
-    },
-    {
-      "week": "Week 5 (12/07-12/08)",
-      "topicCounts": {
-        "Roadmap": 0,
+        "Roadmap": 2,
         "Competition": 2,
-        "Investment": 2,
-        "Demand": 1,
-        "Policy": 1
+        "Investment": 1,
+        "Demand": 0,
+        "Policy": 0
       }
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
-      "status": "NEW",
-      "title": "미 하원, 중국산 자동차 15년 전면 금지 법안 표결 추진",
-      "summary": "미국 하원이 2027년부터 15년간 중국 완성차의 미국 내 판매·수입·현지 생산을 전면 금지하는 법안을 표결에 부치면서, 전기차 시장 경쟁 구도와 글로벌 공급망 재편에 중대한 변수가 되고 있습니다.",
+      "status": "ONGOING",
+      "title": "테슬라 4680 배터리 수율·생산 차질과 핵심 임원 이탈",
+      "summary": "테슬라의 4680 배터리 담당 부사장 퇴사로, 이미 생산·수율 이슈로 지연 중이던 4680 셀 전략 리스크가 다시 부각되고 있다. 4680은 향후 저가형 및 고성능 EV 라인업 확대의 전제 조건이라, 생산성 개선과 신규 리더십 확보가 단기 핵심 과제로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
-          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
         }
       ]
     },
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "현대차 울산 신규 전기차 전용 공장 가동, 연 20만대 생산 체제 구축",
-      "summary": "현대차가 울산에 30년 만에 신규 ‘어머니’ 전기차 전용 공장을 가동해 연간 20만대 생산 능력을 확보했으며, 제네시스 플래그십 전기 SUV GV90을 시작으로 프리미엄 전기차 생산과 글로벌 물량 확대에 본격 나서고 있습니다.",
+      "title": "테슬라 FSD v15 출시와 구형 모델용 Grok 지원 확대",
+      "summary": "테슬라는 2026 홀리데이 OTA 업데이트에서 FSD v15를 공개하고, 인텔 칩 기반 구형 모델 3/Y까지 Grok 기능 지원을 확대한다. 자율주행 성능 고도화와 AI 기능 개방을 통해 기존 오너 베이스 락인과 소프트웨어 매출 확대를 노리는 움직임이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Hyundai’s new ‘mother’ EV plant can build 200,000 EVs a year, starting with the Genesis GV90",
-          "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
+          "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
         }
       ]
     },
     {
       "id": "ev-3",
       "status": "NEW",
-      "title": "글로벌 완성차 10대 중 6곳, 전고체 배터리 스타트업 Factorial에 베팅",
-      "summary": "세계 10대 완성차 업체 중 6곳이 Factorial Energy와 전고체 EV 배터리 협력을 맺으면서, 최대 450 Wh/kg 고에너지 밀도 전고체 기술이 차세대 전기차 경쟁력의 핵심 축으로 부상하고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
-      "status": "NEW",
-      "title": "테슬라 HW3 칩 하드웨어 결함 인정, FSD 성능 논란에서 품질 이슈로 확산",
-      "summary": "일론 머스크가 약 400만대 테슬라 차량에 탑재된 HW3 자율주행 칩의 설계 대비 낮은 메모리 대역폭 결함을 인정하면서, 그동안 소프트웨어·연산 성능 문제로 여겨지던 FSD 한계가 하드웨어 품질·리콜 리스크로 전환되고 있습니다.",
+      "title": "테슬라 HW3 결함 인정으로 드러난 자율주행 하드웨어 리스크",
+      "summary": "일론 머스크가 약 400만대 테슬라 차량에 탑재된 HW3 칩의 메모리 대역폭 결함을 인정하면서, 그간 소프트웨어 한계로 설명되던 FSD 성능 문제가 하드웨어 불량 문제로 전환됐다. 대규모 리콜·보상, 업그레이드 비용, 브랜드 신뢰도 저하가 EV 업계 전반의 안전·규제 이슈로 확산될 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,16 +112,30 @@
       ]
     },
     {
-      "id": "ev-5",
+      "id": "ev-4",
       "status": "NEW",
-      "title": "샤오펑, 휴머노이드 로봇을 전기차 이후 차세대 성장 축으로 제시",
-      "summary": "샤오펑 회장이 향후 5년 내 소비자용 휴머노이드 로봇 사업의 이익이 자동차 부문을 넘어설 것이라고 전망하며, 전기차 기술과 소프트웨어 역량을 로봇 사업으로 확장해 수익 구조를 다변화하겠다는 청사진을 내놓았습니다.",
+      "title": "미국의 중국산·중국계 EV 15년 전면 금지 법안 추진",
+      "summary": "미 하원이 중국 자동차를 2027년부터 15년간 미국 내 판매·수입·생산까지 금지하는 법안을 표결에 부친다. 중국 OEM뿐 아니라 미국 내 합작·현지 공장까지 영향을 받을 수 있어, EV 공급망 재편과 가격 경쟁 구도가 대폭 흔들릴 가능성이 크다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Xpeng puts a bullish price on its consumer humanoid robots",
-          "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
+          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "글로벌 완성차의 전고체 EV 배터리 베팅 가속",
+      "summary": "Factorial Energy가 세계 상위 10대 완성차 중 6곳과 전고체 배터리 협업을 체결하며, 차세대 배터리 주도권 경쟁이 본격화됐다. 목표 에너지 밀도 450 Wh/kg 수준의 플랫폼을 기반으로 주행거리·충전 시간·팩 설계가 크게 바뀔 수 있어, 2030년대 EV 경쟁 구도를 재편할 잠재력이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
         }
       ]
     }

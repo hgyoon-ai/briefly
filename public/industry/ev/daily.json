@@ -1,65 +1,63 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "highlights": {
     "bullets": [
-      "핵심: 미국 태양광 설치용량이 2026년 3분기 기준 300GW를 돌파했다.",
-      "핵심: 미 하원이 2027년 1월 1일부터 중국산 자동차의 판매·수입·현지 생산을 15년간 금지하는 법안을 이번 주 표결할 예정이다."
+      "핵심: 테슬라의 4680 배터리 담당 부사장 본 에글스턴이 약 한 달 전 퇴사했습니다.",
+      "핵심: 테슬라의 2026 홀리데이 업데이트에서 FSD v15와 인텔 칩 탑재 구형 모델 3·Y의 Grok 지원이 공개되었습니다."
     ],
     "topTopics": [
-      "Competition",
       "Roadmap",
-      "Investment",
-      "Demand"
+      "Competition",
+      "Demand",
+      "Investment"
     ],
     "stats": {
-      "collected": 14,
-      "deduped": 14
+      "collected": 11,
+      "deduped": 11
     }
   },
   "cards": [
     {
       "id": "ev_0001",
       "tab": "ev",
-      "publishedAt": "2026-12-08T14:01:00+09:00",
+      "publishedAt": "2026-12-09T09:34:13+09:00",
       "source": "Electrek",
-      "title": "US solar just hit 300 GW. It could double in five years.",
+      "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
       "summary": [
-        "미국 태양광 설치용량이 2026년 3분기 기준 300GW를 돌파했다.",
-        "텍사스가 캘리포니아를 제치고 총 용량 기준 최대 태양광 주가 됐다.",
-        "보고서는 향후 5년 내 용량이 두 배로 늘어날 수 있다고 전망한다."
+        "테슬라의 4680 배터리 담당 부사장 본 에글스턴이 약 한 달 전 조용히 퇴사한 것으로 알려졌습니다.",
+        "해당 4680 배터리 셀은 테슬라가 차량 생산 확대를 위해 핵심적으로 필요하다고 밝힌 핵심 부품입니다.",
+        "경영진 이탈과 4680 셀 공급 차질이 겹치며 향후 차량 생산 및 성장 전략에 불확실성이 커질 수 있습니다."
       ],
-      "whyItMatters": "이는 발전 수요와 투자 확대를 촉발하고 제조·인프라 대응을 요구해 산업 전반에 중대한 영향을 미치기 때문이다.",
+      "whyItMatters": "핵심 배터리 기술 책임자의 이탈은 이미 생산 병목으로 지적된 4680 셀과 연계되어 테슬라의 중기 생산계획 및 경쟁력에 직접적인 리스크를 줄 수 있기 때문입니다.",
       "topics": [
-        "Demand",
-        "Investment",
         "Manufacturing",
-        "Competition"
+        "Roadmap",
+        "Competition",
+        "Investment"
       ],
       "status": "ONGOING",
-      "hash": "47f17393794b1d5fbac90cd9c6b26d583a5c3f6c2469a9f0cbee88d1135cd508",
-      "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+      "hash": "56ab5dc3912cb3267388d7e0cc041fd14dd16ecc5c56a5d3977085c2475539b5",
+      "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
     },
     {
       "id": "ev_0002",
       "tab": "ev",
-      "publishedAt": "2026-12-08T05:34:45+09:00",
+      "publishedAt": "2026-12-09T06:07:06+09:00",
       "source": "Electrek",
-      "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+      "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
       "summary": [
-        "미 하원이 중국 자동차를 15년간 미국에서 금지하는 법안을 이번 주 표결에 부칠 예정이다.",
-        "법안은 2027년 1월 1일부터 중국 업체의 미국 내 판매·수입·현지 생산까지 전면 금지하는 내용을 담고 있다.",
-        "해당 법안은 수정 없이 3분의 2 찬성이 필요한 신속 절차로 진행되며, 이후 상원 표결과 대통령 서명이 필요하다."
+        "테슬라는 2026 홀리데이 업데이트에서 FSD v15를 핵심 기능으로 공개했다.",
+        "인텔 칩을 사용하는 구형 모델 3와 모델 Y도 마침내 Grok 기능을 지원받는다.",
+        "이번 업데이트는 XL 폰트, 터치스크린 좌석·거울 조정, 후석 디스플레이 완전 끄기 등 UI·편의 기능을 대폭 확장했다."
       ],
-      "whyItMatters": "미국 자동차 시장 구조와 중국 완성차·부품사의 미국 내 전략, 글로벌 공급망 및 가격 경쟁 구도에 중장기적으로 큰 제도적 충격을 줄 수 있는 정책 변화 가능성이기 때문이다.",
+      "whyItMatters": "자율주행 소프트웨어와 인포테인먼트 기능의 동시 고도화로 기존 차량까지 기능 경쟁력이 크게 강화되어 테슬라의 기술·제품 경쟁 구도가 변할 수 있다.",
       "topics": [
-        "Policy",
-        "Competition",
-        "Manufacturing",
-        "Investment"
+        "Roadmap",
+        "Competition"
       ],
       "status": "NEW",
-      "hash": "cc34fddd468e323b5134094b315a4f9268bc85dcc4ddc337b9b0dcad2f82b802",
-      "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+      "hash": "8fd1c704b796a2ef64de01aa91bacbf231ea0d42599be52111027682e7e758e2",
+      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
     }
   ]
 }

@@ -1,0 +1,276 @@
+{
+  "range": {
+    "from": "2026-12-03",
+    "to": "2026-12-09"
+  },
+  "kpis": {
+    "collected": 10,
+    "deduped": 10,
+    "uniqueTopics": 7
+  },
+  "topTopics": [
+    {
+      "name": "Competition",
+      "count": 8
+    },
+    {
+      "name": "Investment",
+      "count": 7
+    },
+    {
+      "name": "Roadmap",
+      "count": 6
+    },
+    {
+      "name": "Manufacturing",
+      "count": 5
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Investment",
+      "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Manufacturing",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Manufacturing",
+      "count": 1
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "ONGOING",
+      "title": "테슬라 핵심 기술 리스크: 4680 배터리와 HW3 결함",
+      "summary": "테슬라가 생산 확대의 열쇠로 삼아온 4680 배터리 책임 임원이 조용히 퇴사한 데 이어, 약 400만 대에 장착된 HW3 자율주행 칩의 하드웨어 결함까지 인정되면서 전동화·자율주행 로드맵 전반의 실행 리스크가 부각되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+          "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "NEW",
+      "title": "테슬라 2026 홀리데이 업데이트: FSD v15와 구형 모델용 Grok 탑재",
+      "summary": "테슬라는 2026 홀리데이 업데이트에서 FSD v15를 공개하고, 인텔 칩 기반 구형 모델 3·Y에도 Grok 기능 지원을 확대하며 자율주행·AI 기능을 전 차종으로 넓히는 전략을 본격화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "미국의 대중국 자동차 15년 전면 금지 추진",
+      "summary": "미 하원이 중국 자동차에 대해 수입뿐 아니라 미국 내 판매와 현지 생산까지 15년간 전면 금지하는 법안을 표결에 부치면서, 미국 전기차·커넥티드카 시장의 공급망과 가격 경쟁 구도가 크게 재편될 가능성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "ONGOING",
+      "title": "미국 태양광 300GW 돌파와 향후 5년간의 급성장 전망",
+      "summary": "미국 태양광 설비 용량이 300GW를 돌파하고 텍사스가 최대 태양광 주로 부상했으며, 향후 5년 내 설치 용량이 두 배로 늘어날 것으로 예상돼 전기차 충전 인프라와 재생에너지 연계 수요 확대가 가속될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "US solar just hit 300 GW. It could double in five years.",
+          "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "소비자용 휴머노이드 로봇을 차기 성장축으로 노리는 샤오펑",
+      "summary": "샤오펑은 향후 5년 안에 소비자용 휴머노이드 로봇 사업 이익이 자동차 사업을 넘어설 것이라 전망하며, 전기차 기술과 소프트웨어 역량을 로봇 비즈니스로 확장해 수익 구조 다각화를 추진하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+          "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
+        }
+      ]
+    }
+  ]
+}

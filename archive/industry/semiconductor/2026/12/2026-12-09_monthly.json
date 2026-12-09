@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-10",
+    "to": "2026-12-09"
+  },
+  "kpis": {
+    "collected": 52,
+    "deduped": 52,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 26,
+      "Manufacturing": 20,
+      "Investment": 15,
+      "Demand": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/10-11/16)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Competition": 12,
+        "Manufacturing": 6,
+        "Investment": 5,
+        "Demand": 6
+      }
+    },
+    {
+      "week": "Week 2 (11/17-11/23)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 12,
+        "Manufacturing": 7,
+        "Investment": 5,
+        "Demand": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/24-11/30)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 2,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/01-12/07)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 5,
+        "Manufacturing": 6,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/08-12/09)",
+      "topicCounts": {
+        "Roadmap": 1,
+        "Competition": 1,
+        "Manufacturing": 0,
+        "Investment": 2,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "양자컴퓨팅 산업 적용을 위한 알고리즘·오류·시스템 통합 과제",
+      "summary": "산업 현장에서 양자컴퓨터를 활용하려면 기존 공정·설계 워크플로와 연동 가능한 양자 알고리즘 재설계, 오류 보정·오류 내성 구조, 그리고 기존 반도체·클라우드 인프라와의 하이브리드 통합 전략이 핵심 과제로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+          "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "데이터센터 가속기 수명 연장으로 반도체 교체 수요 구조 변화",
+      "summary": "데이터센터 가속기의 사용 기간이 길어지면서 신규 칩 교체 수요가 둔화되고, 대신 단위 와트·단위 면적당 성능을 극대화하는 아키텍처 효율과 전력·열 설계가 반도체 로드맵의 핵심 경쟁축으로 이동하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Demographics of Data Center Accelerators",
+          "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "휴머노이드 로봇 확산이 촉발하는 엣지 AI·센서·전력반도체 수요",
+      "summary": "공장 자동화에서 자율 휴머노이드 로봇으로의 전환이 진행되며, 실시간 제어를 위한 엣지 AI SoC, 고성능 센서, 서보·구동용 전력반도체와 자동차급 신뢰성 패키징 수요가 구조적으로 확대되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+          "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "엔비디아 AI 인프라 호황이 촉발한 GPU·AI 반도체 수요 재평가",
+      "summary": "엔비디아의 기록적 분기 매출은 AI 데이터센터 인프라에 대한 초강력 수요를 보여주며, 고대역폭 메모리·첨단 패키징·전력 솔루션을 포함한 AI 지향형 반도체 공급망 전반에 대한 투자와 경쟁 구도를 재편하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "AI 데이터센터용 고효율·고밀도 전력반도체 솔루션 부상",
+      "summary": "AI 서버 랙 전력 한계를 넘기 위해 ADI가 Silent Switcher·µModule 기반 고효율·고전력밀도·저EMI 전원 솔루션을 제시하면서, 전력 관리 IC·패키징·보드 레벨 통합 설계가 AI 데이터센터 반도체의 핵심 차별화 요소로 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
+          "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-10",
+    "to": "2026-12-09"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 38,
+      "Policy": 27,
+      "Regulation": 12,
+      "Compliance": 12,
+      "Security": 10,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/10-11/16)",
+      "topicCounts": {
+        "MarketInfra": 11,
+        "Policy": 7,
+        "Regulation": 4,
+        "Compliance": 4,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 2 (11/17-11/23)",
+      "topicCounts": {
+        "MarketInfra": 11,
+        "Policy": 8,
+        "Regulation": 4,
+        "Compliance": 4,
+        "Security": 5
+      }
+    },
+    {
+      "week": "Week 3 (11/24-11/30)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 5,
+        "Regulation": 2,
+        "Compliance": 3,
+        "Security": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/01-12/07)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Regulation": 3,
+        "Compliance": 1,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/08-12/09)",
+      "topicCounts": {
+        "MarketInfra": 3,
+        "Policy": 2,
+        "Regulation": 2,
+        "Compliance": 2,
+        "Security": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "미국 퇴직연금의 대체투자 허용 확대",
+      "summary": "미 노동부가 약 2경원 규모 퇴직연금(ERISA 대상)에 대해 사모·헤지펀드 등 대체투자 편입을 명확히 허용하는 최종 규정을 확정했다. 운용사는 수익률, 보수, 유동성, 가치평가 등 6가지 요건을 준수하면 법적 소송 리스크로부터 보호받을 수 있어, 글로벌 연기금·연금시장의 자산배분 변화와 국내 기관투자가의 벤치마크 조정에 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "2경원 규모 美퇴직연금, 대체투자 자유로워진다",
+          "url": "https://www.mk.co.kr/news/stock/12229917"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "AI·양자 컴퓨팅 시대 암호 전환과 암호화폐 시장 불안",
+      "summary": "미국 정부 기관이 AI·양자 컴퓨팅 발전에 따른 기존 암호 기술의 취약성을 경고하며 양자내성암호로의 전환을 권고했다. 이더리움은 2029년까지 서명 알고리즘 교체 시한을 제시한 반면, 비트코인은 일정이 미정이라 기술·보안 불확실성이 남은 상황에서, 최근 비트코인 가격이 약 50% 급락해 거래소 유동성과 자금 이탈 우려까지 겹치며 디지털자산 시장 변동성이 확대되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]",
+          "url": "https://www.mk.co.kr/news/it/12229836"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "글로벌 M&A 회복과 국내 미공개정보 거래 적발",
+      "summary": "JP모건에 따르면 올해 글로벌 M&A 시장 규모가 2021년 이후 최대치를 기록하며 100억달러 이상 메가딜이 늘어나는 등 딜 활동이 회복되고 있다. 동시에 국내에서는 코스닥 상장사와 PEF 임원들이 M&A 미공개 정보를 이용해 200억대 부당이득을 취한 사건이 적발돼, 거래 활성화 국면에서 내부정보 이용, 공정공시, 사모펀드 규제 등 컴플라이언스·집행 리스크 관리 필요성이 부각되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "JP모건 “올해 세계 M&A 시장 2021년 이후 가장 컸다”",
+          "url": "https://www.mk.co.kr/news/stock/12228860"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 지연과 자본시장 인프라 영향",
+      "summary": "카카오의 인적분할 기준일이 내년 3월 1일로 한 달 연기되고, 카카오AI 재상장·변경상장 심사도 3월 23일로 재차 미뤄지면서, 대형 기술기업 분할·상장 구조에 대한 거래소 심사 강도와 일정 리스크가 재부각됐다. 이는 플랫폼·AI 자회사 상장 전략, 기업가치 재평가, 지수 편입 및 수급에 영향을 줄 수 있어 국내 주식시장 자본조달 인프라 측면의 변동 요인으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "고금리 장기화 우려 속 기업 재무전략 방어적 전환",
+      "summary": "내년 최대 경영 리스크로 금리가 지목되면서 국내 주요 대기업들이 설비투자·차입 확대보다는 유동성 관리, 비용 절감, 차입 구조 개선 등 방어적 재무전략으로 선회하고 있다. 실적은 올해보다 개선될 것이란 전망이 우세하지만, 차입 비용과 자본시장 변동성을 감안한 보수적 자금 운용 기조가 강화되는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "range": {
-    "from": "2026-12-02",
-    "to": "2026-12-08"
+    "from": "2026-12-03",
+    "to": "2026-12-09"
   },
   "kpis": {
-    "collected": 23,
-    "deduped": 23,
+    "collected": 24,
+    "deduped": 24,
     "uniqueTopics": 10
   },
   "topTopics": [
@@ -18,40 +18,16 @@
       "count": 12
     },
     {
-      "name": "Policy",
-      "count": 10
+      "name": "UrbanRenewal",
+      "count": 11
     },
     {
-      "name": "Construction",
+      "name": "Policy",
       "count": 10
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Market",
-      "count": 2
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Supply",
-      "count": 3
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-02",
-      "dayOfWeek": "Wed",
-      "topic": "Construction",
-      "count": 1
-    },
-    {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
       "topic": "Market",
@@ -66,13 +42,13 @@
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Policy",
+      "topic": "UrbanRenewal",
       "count": 0
     },
     {
       "date": "2026-12-03",
       "dayOfWeek": "Thu",
-      "topic": "Construction",
+      "topic": "Policy",
       "count": 0
     },
     {
@@ -90,25 +66,31 @@
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
-      "count": 2
+      "topic": "UrbanRenewal",
+      "count": 4
     },
     {
       "date": "2026-12-04",
       "dayOfWeek": "Fri",
-      "topic": "Construction",
+      "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Market",
       "count": 6
     },
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Market",
-      "count": 6
+      "topic": "Supply",
+      "count": 2
     },
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Supply",
+      "topic": "UrbanRenewal",
       "count": 2
     },
     {
@@ -116,12 +98,6 @@
       "dayOfWeek": "Sat",
       "topic": "Policy",
       "count": 2
-    },
-    {
-      "date": "2026-12-05",
-      "dayOfWeek": "Sat",
-      "topic": "Construction",
-      "count": 1
     },
     {
       "date": "2026-12-06",
@@ -138,13 +114,13 @@
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
-      "topic": "Policy",
+      "topic": "UrbanRenewal",
       "count": 0
     },
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
-      "topic": "Construction",
+      "topic": "Policy",
       "count": 0
     },
     {
@@ -162,13 +138,13 @@
     {
       "date": "2026-12-07",
       "dayOfWeek": "Mon",
-      "topic": "Policy",
+      "topic": "UrbanRenewal",
       "count": 0
     },
     {
       "date": "2026-12-07",
       "dayOfWeek": "Mon",
-      "topic": "Construction",
+      "topic": "Policy",
       "count": 0
     },
     {
@@ -186,36 +162,108 @@
     {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 3
+      "topic": "UrbanRenewal",
+      "count": 2
     },
     {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
-      "topic": "Construction",
+      "topic": "Policy",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Market",
       "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Supply",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "UrbanRenewal",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Policy",
+      "count": 3
     }
   ],
   "topIssues": [
     {
       "id": 1,
       "status": "ONGOING",
-      "title": "재초환 폐지 청원 5만 명 돌파와 재건축 부담금 논쟁",
-      "summary": "재건축 초과이익환수제 폐지를 요구하는 국민동의청원이 5만 명을 넘기며 국회 상임위로 넘어갔다. 분당 8개 구역과 강남·서초 등 주요 재건축 단지를 중심으로 막대한 부담금 부과에 대한 반발이 커지고 있어, 향후 제도 개편 여부가 재건축 사업성과 정비사업 시장에 중대한 변수가 될 전망이다.",
-      "articleCount": 1,
+      "title": "전세사기 피해 누적·전셋값 급등으로 불안 심화",
+      "summary": "전세사기 피해가 누적 4.3만건에 이르고, 성북구 등에서 전셋값이 급등해 기존 세입자들이 같은 집에 재계약하기 위해서도 큰 부담을 지고 있다. 정부와 LH가 전세사기 피해주택 1.2만채 매입 등 보호대책을 병행하고 있으나, 전·월세 시장 전반의 불안과 체감 고통은 여전히 큰 상황이다.",
+      "articleCount": 3,
       "relatedArticles": [
         {
+          "source": "한국경제(부동산)",
+          "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+          "url": "https://www.hankyung.com/article/202612098522i"
+        },
+        {
           "source": "헤럴드경제(부동산)",
-          "title": "강남서 분당까지 들썩…재초환 폐지 청원 5만명 넘겨 국회 상임위로 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10962819"
+          "title": "성북구선 매달 2년간 633만원 모아야 같은집 전세",
+          "url": "https://biz.heraldcorp.com/article/10963857"
+        },
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
         }
       ]
     },
     {
       "id": 2,
+      "status": "ONGOING",
+      "title": "서울 도심 상가 규제 완화·위반건축물 양성화 통한 공급 확대",
+      "summary": "서울시가 온수·시흥사거리역 일대 상가 규제를 완화해 2247가구를 공급하고, 근생주택·방 쪼개기 등 소규모 위반건축물의 한시적 양성화를 추진하면서 도심 내 주택 공급 확대와 전세난 완화를 노리고 있다. 다만 안전기준·주거환경 확보와 인근 상권·교통 부담 등 부작용 관리가 관건으로 떠오르고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
+          "url": "https://www.mk.co.kr/news/realestate/12229815"
+        },
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "대형 상가·노후 건물 매각 부진과 재건축 기대 약화",
+      "summary": "강남역 금성상가가 14차례 공매에도 유찰되며 감정가 대비 큰 폭의 가격 인하가 예상되는 등 대형 상가·노후 자산 매각이 부진하다. 동시에 규제·사업성 불확실성으로 재건축 기대 심리가 꺾이면서, 도심 정비사업의 속도 조절과 자산가치 재평가 이슈가 부각되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“350억원 깎아도 안 팔려” 강남역 금성상가, 14번 유찰",
+          "url": "https://biz.heraldcorp.com/article/10963856"
+        },
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+          "url": "https://www.hankyung.com/article/2026120377776"
+        }
+      ]
+    },
+    {
+      "id": 4,
       "status": "NEW",
-      "title": "건물신축단가표 개편과 모듈러·전기차 인프라 비용 반영",
-      "summary": "한국부동산원이 2024년 건물신축단가표를 발간하며 모듈러 공동주택 단가를 처음 포함하고, 전기차 스마트 충전설비 단가를 새로 반영했다. 이는 공공·민간 발주공사 설계 및 공사비 산정 시 친환경·스마트 건축 수요 확대를 제도적으로 뒷받침하는 신호로, 향후 모듈러 주택 보급과 전기차 인프라 확충 흐름을 가속할 수 있다.",
+      "title": "건물신축단가표 개편과 모듈러주택·EV 인프라 비용 반영",
+      "summary": "한국부동산원이 올해 건물신축단가표를 내놓으며 모듈러 공동주택 단가와 전기차 스마트 충전설비 단가를 처음 포함했다. 친환경·모듈러 건축 수요 확대와 함께 사업비 산정 기준이 현실화되면서 향후 민간·공공 개발사업의 원가 구조와 수익성 분석에 영향을 줄 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,49 +274,16 @@
       ]
     },
     {
-      "id": 3,
-      "status": "NEW",
-      "title": "위반건축물 한시적 양성화와 서울 전세시장 완화 기대",
-      "summary": "서울시가 근생주택, ‘방 쪼개기’ 등 소규모 주거용 위반건축물에 대해 12년 만에 한시적 양성화를 추진한다. 일정 안전 기준을 충족하면 사용승인이 가능해지면서 비공식 임대 물량이 제도권으로 편입되고, 단기적으로 전세 물량 확충과 전세난 완화에 일부 기여할 것으로 기대된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
-          "url": "https://biz.heraldcorp.com/article/10962412"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "SHIFTING",
-      "title": "극심한 전세난 속 ‘생애최초 매수’ 급증",
-      "summary": "서울 전세난과 전셋값 급등으로 임차인들이 매수로 전환하면서, 최근 서울 주택 매매의 약 절반이 생애최초 구매자로 집계됐다. 전세 수급 불균형이 실수요자의 매매시장 진입을 앞당기며, 전세·매매 시장 간 구조적 이동과 수요 재편이 진행 중이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "극심한 전세난에…서울 매매 절반이 '생애최초'",
-          "url": "https://www.hankyung.com/article/2026120747931"
-        }
-      ]
-    },
-    {
       "id": 5,
       "status": "ONGOING",
-      "title": "여의도 재건축 아파트 가격 급락과 재건축 심리 냉각",
-      "summary": "여의도 재건축 단지 삼익아파트 전용 122m²가 1년 4개월 만에 약 6억 원 하락하는 등, 대출 규제 완화 이후 올랐던 재건축 단지 가격이 급매 중심으로 빠르게 조정되고 있다. 재건축 기대감이 높았던 지역에서 매수세가 위축되며, 정비사업 기대 심리가 전반적으로 식고 있다.",
-      "articleCount": 2,
+      "title": "종부세 급등으로 세부담·시장 불안 확대",
+      "summary": "일부 납세자의 종부세 고지액이 1년 만에 약 10배까지 치솟으면서 세부담 급증에 따른 불만과 시장 불안이 커지고 있다. 과세 기준과 공시가격, 보유구조 조정에 대한 관심이 높아지는 동시에, 정부의 보완 대책과 세제 방향성이 향후 주택 보유·거래 전략의 핵심 변수로 작용하고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "“15%씩 깎아도 팔릴까 말까” 콧대높던 여의도 재건축도 1년 새 6억 빠졌다 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10960204"
-        },
-        {
           "source": "한국경제(부동산)",
-          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
-          "url": "https://www.hankyung.com/article/2026120377776"
+          "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
+          "url": "https://www.hankyung.com/article/202612049067H"
         }
       ]
     }

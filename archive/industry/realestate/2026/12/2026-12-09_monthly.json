@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-10",
+    "to": "2026-12-09"
+  },
+  "kpis": {
+    "collected": 113,
+    "deduped": 113,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 30,
+      "Supply": 23,
+      "Policy": 16,
+      "Construction": 16,
+      "Regulation": 14,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/10-11/16)",
+      "topicCounts": {
+        "Market": 19,
+        "Supply": 14,
+        "Policy": 11,
+        "Construction": 10,
+        "Regulation": 8
+      }
+    },
+    {
+      "week": "Week 2 (11/17-11/23)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 16,
+        "Policy": 6,
+        "Construction": 12,
+        "Regulation": 12
+      }
+    },
+    {
+      "week": "Week 3 (11/24-11/30)",
+      "topicCounts": {
+        "Market": 19,
+        "Supply": 12,
+        "Policy": 10,
+        "Construction": 9,
+        "Regulation": 6
+      }
+    },
+    {
+      "week": "Week 4 (12/01-12/07)",
+      "topicCounts": {
+        "Market": 19,
+        "Supply": 11,
+        "Policy": 9,
+        "Construction": 9,
+        "Regulation": 6
+      }
+    },
+    {
+      "week": "Week 5 (12/08-12/09)",
+      "topicCounts": {
+        "Market": 2,
+        "Supply": 4,
+        "Policy": 4,
+        "Construction": 1,
+        "Regulation": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "전세사기 피해 급증과 LH 피해주택 매입 확대",
+      "summary": "전세사기 누적 피해가 약 4.3만건까지 쌓인 가운데, LH가 피해주택 1.2만채를 매입해 공공임대 전환 등 방식으로 피해자 주거 안정을 지원하는 대규모 구제·매입 정책이 진행 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+          "url": "https://www.hankyung.com/article/202612098522i"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "서울시 상가 규제 완화 통한 역세권 주택 공급 확대",
+      "summary": "서울시가 상가 규제를 완화해 온수·시흥사거리역 일대 등 역세권에 주택 2247가구를 공급하기로 하면서, 상업지역 활용도 제고와 함께 공원·문화시설 확충을 연계하는 복합 개발이 추진되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
+          "url": "https://www.mk.co.kr/news/realestate/12229815"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "강남역 금성상가 14차례 유찰로 드러난 상가 자산가치 하락 우려",
+      "summary": "강남역 인근 금성상가가 감정가보다 350억원가량 낮춘 가격에도 14차례 공매에 실패하면서, 상업용 부동산의 수익성·노후도·도심 재편 이슈가 맞물린 도심 상가 자산가치 재평가 흐름이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“350억원 깎아도 안 팔려” 강남역 금성상가, 14번 유찰",
+          "url": "https://biz.heraldcorp.com/article/10963856"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "건물신축단가표 개편과 모듈러주택·EV 충전설비 단가 첫 반영",
+      "summary": "한국부동산원이 올해 건물신축단가표를 발간하며 모듈러 공동주택과 전기차 스마트 충전설비 단가를 처음 반영해, 친환경·스마트 건축 수요 증가와 공사비 산정 기준 변화가 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록",
+          "url": "https://www.mk.co.kr/news/realestate/12228799"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "소규모 위반건축물 ‘근생주택·방쪼개기’ 한시 양성화와 전세시장 영향",
+      "summary": "서울시가 근생주택과 방 쪼개기 등 소규모 주거용 위반건축물을 한시적으로 양성화해 사용승인을 허용하는 방안을 추진하면서, 안전기준을 전제로 임대주택 공급 확충과 전세난 완화 효과가 주목되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    }
+  ]
+}
