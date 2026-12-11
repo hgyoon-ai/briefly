@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-12",
+    "to": "2026-12-11"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Competition": 24,
+      "Manufacturing": 22,
+      "Demand": 14,
+      "Investment": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/12-11/18)",
+      "topicCounts": {
+        "Roadmap": 10,
+        "Competition": 11,
+        "Manufacturing": 9,
+        "Demand": 4,
+        "Investment": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/19-11/25)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 6,
+        "Manufacturing": 5,
+        "Demand": 3,
+        "Investment": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/26-12/02)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Competition": 5,
+        "Manufacturing": 6,
+        "Demand": 2,
+        "Investment": 1
+      }
+    },
+    {
+      "week": "Week 4 (12/03-12/09)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 3,
+        "Manufacturing": 5,
+        "Demand": 4,
+        "Investment": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/10-12/11)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Competition": 2,
+        "Manufacturing": 2,
+        "Demand": 3,
+        "Investment": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "2.6조 달러를 향하는 반도체 시장과 수요·수주 신뢰성 이슈",
+      "summary": "글로벌 반도체 시장이 2.6조 달러 규모로 성장할 것이란 기대 속에서, 실제 수요를 반영하지 못하는 수주잔고 왜곡 위험이 부각되고 있다. 기업들은 단순 영업 예측을 넘어, 공급망 전반에서 재고·고객사 주문 패턴·최종 수요를 통합 분석하는 ‘수요 센싱’을 핵심 역량으로 재정의하며, 경기 변동과 공급 과잉/부족에 대한 회복력 확보가 전략 과제로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "중국 의존도 축소와 인도 생산 확대를 통한 반도체 공급망 재편",
+      "summary": "지정학 리스크와 관세, 공급 차질 위험을 줄이기 위해 반도체 및 전자 부품 업체들이 중국 편중 생산 구조를 완화하고 있다. Bel Fuse는 인도 내 제조 능력 확대와 노이다 영업 허브 구축을 통해 생산·판매 거점을 다변화하며, 장기적으로 인도를 대체·보완 생산 기지로 키워 글로벌 고객사에 대한 공급 안정성과 리드타임 경쟁력을 강화하려는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+          "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "AI 인프라 수요에 힘입은 엔비디아 실적 급성장",
+      "summary": "엔비디아가 임시 CEO 체제에서도 분기 매출 1,158억 달러를 기록하며 AI 인프라 수요가 실적을 강하게 견인하고 있다. 데이터센터용 GPU와 관련 플랫폼 투자가 폭증하면서 고성능 반도체 시장의 성장세가 지속되고 있고, 이는 메모리·패키징·전력반도체 등 연관 밸류체인 전반의 설비 투자와 공급 능력 확충을 자극하는 요인으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Nvidia Reports $115.8B in Quarterly Revenue Under Interim CEO",
+          "url": "https://www.eetimes.com/nvidia-reports-115-8b-in-quarterly-revenue-under-interim-ceo/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "유럽 미상용 반도체·딥테크 발굴을 통한 혁신·투자 경쟁",
+      "summary": "인텔의 패트 겔싱어와 Playground Global이 유럽 CEA 등 연구기관에 축적된 미상용 기술을 발굴해 스타트업·신사업으로 연결하려는 시도가 진행 중이다. 반도체·컴퓨팅·양자 등 딥테크 영역에서 연구와 상용화 사이의 간극을 메워 유럽발 유니콘을 키우려는 움직임으로, 글로벌 자본 유입과 IP 이전 구조, 정책 지원이 향후 성패를 좌우할 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "차세대 vRAN 상용화와 인텔 Xeon 6 도입을 통한 네트워크·반도체 협력",
+      "summary": "버라이즌과 삼성전자가 인텔 Xeon 6 SoC(최대 72코어)를 탑재한 차세대 vRAN 상용 사이트를 가동하며 소프트웨어 중심 네트워크 전환을 가속하고 있다. 가상화된 RAN은 AI 추론·학습 기능과 에너지 효율, 용량 증대를 동시에 추구해 통신 인프라용 CPU·가속기 시장의 고성능 반도체 수요를 확대하고, 통신사–장비사–반도체 업체 간 협력 구도를 심화시키는 계기가 되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Samsung Newsroom",
+          "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
+          "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran"
+        }
+      ]
+    }
+  ]
+}

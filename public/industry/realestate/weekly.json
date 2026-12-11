@@ -1,238 +1,237 @@
 {
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
   "kpis": {
-    "collected": 24,
-    "deduped": 24,
+    "collected": 16,
+    "deduped": 16,
     "uniqueTopics": 10
   },
   "topTopics": [
     {
       "name": "Market",
-      "count": 20
-    },
-    {
-      "name": "Supply",
-      "count": 12
-    },
-    {
-      "name": "UrbanRenewal",
       "count": 11
     },
     {
-      "name": "Policy",
+      "name": "Supply",
       "count": 10
+    },
+    {
+      "name": "UrbanRenewal",
+      "count": 9
+    },
+    {
+      "name": "Construction",
+      "count": 8
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
       "topic": "Market",
-      "count": 0
+      "count": 1
     },
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
       "topic": "Supply",
       "count": 0
     },
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "UrbanRenewal",
+      "count": 1
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Construction",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Market",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
       "topic": "UrbanRenewal",
       "count": 0
     },
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Policy",
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Construction",
       "count": 0
     },
     {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
       "topic": "Market",
-      "count": 8
+      "count": 1
     },
     {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Supply",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "UrbanRenewal",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Construction",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Market",
+      "count": 3
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
       "topic": "Supply",
       "count": 3
     },
     {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
       "topic": "UrbanRenewal",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Construction",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Market",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Supply",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "UrbanRenewal",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Construction",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Market",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "UrbanRenewal",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Construction",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Market",
       "count": 4
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-05",
-      "dayOfWeek": "Sat",
-      "topic": "Market",
-      "count": 6
-    },
-    {
-      "date": "2026-12-05",
-      "dayOfWeek": "Sat",
-      "topic": "Supply",
-      "count": 2
-    },
-    {
-      "date": "2026-12-05",
-      "dayOfWeek": "Sat",
-      "topic": "UrbanRenewal",
-      "count": 2
-    },
-    {
-      "date": "2026-12-05",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-06",
-      "dayOfWeek": "Sun",
-      "topic": "Market",
-      "count": 0
-    },
-    {
-      "date": "2026-12-06",
-      "dayOfWeek": "Sun",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-12-06",
-      "dayOfWeek": "Sun",
-      "topic": "UrbanRenewal",
-      "count": 0
-    },
-    {
-      "date": "2026-12-06",
-      "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Market",
-      "count": 1
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Supply",
-      "count": 1
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "UrbanRenewal",
-      "count": 0
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "Market",
-      "count": 3
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
       "topic": "Supply",
       "count": 3
     },
     {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "UrbanRenewal",
-      "count": 2
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "Market",
-      "count": 2
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "Supply",
-      "count": 3
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
       "topic": "UrbanRenewal",
       "count": 3
     },
     {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "Policy",
-      "count": 3
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Construction",
+      "count": 5
     }
   ],
   "topIssues": [
     {
       "id": 1,
       "status": "ONGOING",
-      "title": "전세사기 피해 누적·전셋값 급등으로 불안 심화",
-      "summary": "전세사기 피해가 누적 4.3만건에 이르고, 성북구 등에서 전셋값이 급등해 기존 세입자들이 같은 집에 재계약하기 위해서도 큰 부담을 지고 있다. 정부와 LH가 전세사기 피해주택 1.2만채 매입 등 보호대책을 병행하고 있으나, 전·월세 시장 전반의 불안과 체감 고통은 여전히 큰 상황이다.",
-      "articleCount": 3,
+      "title": "정부·지자체 미분양 주택 매입 확대에도 건설사 참여 부진",
+      "summary": "정부가 민간택지 미분양 주택을 기준가격의 최대 100%까지 매입해주겠다는 확약 제도를 내놨지만, 감정평가액과 실제 분양가 차이로 원가 회수가 어렵다는 이유에서 건설사들이 소극적인 태도를 보이고 있다. 미분양 해소와 공급 안정이라는 정책 목표와 업계의 수익성·재무부담 우려가 맞부딪치며, 단기 실효성에 대한 회의론이 커지는 상황이다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
-          "url": "https://www.hankyung.com/article/202612098522i"
-        },
-        {
           "source": "헤럴드경제(부동산)",
-          "title": "성북구선 매달 2년간 633만원 모아야 같은집 전세",
-          "url": "https://biz.heraldcorp.com/article/10963857"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
-          "url": "https://biz.heraldcorp.com/article/10962412"
+          "title": "“원가도 못 건지는데” 미분양 100% 사준다는 정부에도 건설사 시큰둥 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10966868"
         }
       ]
     },
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "서울 도심 상가 규제 완화·위반건축물 양성화 통한 공급 확대",
-      "summary": "서울시가 온수·시흥사거리역 일대 상가 규제를 완화해 2247가구를 공급하고, 근생주택·방 쪼개기 등 소규모 위반건축물의 한시적 양성화를 추진하면서 도심 내 주택 공급 확대와 전세난 완화를 노리고 있다. 다만 안전기준·주거환경 확보와 인근 상권·교통 부담 등 부작용 관리가 관건으로 떠오르고 있다.",
-      "articleCount": 2,
+      "title": "전세사기 피해 4.3만건…LH의 대규모 피해주택 매입과 임대시장 파장",
+      "summary": "전세사기 누적 피해가 4만3000건에 이르자 LH가 피해주택 1만2000채를 매입해 공공임대 등으로 활용하는 방안을 추진하고 있다. 전세 사각지대 보호와 사회적 비용 완화에는 도움이 되지만, 시장에선 LH의 대량 매입이 특정 지역 매물 잠김과 전세·월세 구조 변화 등 추가 부작용으로 이어질 수 있다는 전망도 제기된다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
-          "url": "https://www.mk.co.kr/news/realestate/12229815"
-        },
+          "source": "한국경제(부동산)",
+          "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+          "url": "https://www.hankyung.com/article/202612098522i"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "서울 소규모 불법 주거용 건축물 한시적 양성화 추진",
+      "summary": "서울시가 근생주택, 방쪼개기 등 소규모 주거용 위반건축물에 대해 12년 만에 한시적 양성화를 추진한다. 일정 안전기준을 충족하면 사용승인을 허용해 임대시장에 숨은 주거공급을 제도권으로 편입시키겠다는 취지로, 전세난 완화 기대와 함께 안전·주거품질 저하 우려가 동시에 제기된다.",
+      "articleCount": 1,
+      "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
           "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
@@ -241,10 +240,29 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
+      "status": "NEW",
+      "title": "서울 도심 모아타운·공영부지 활용한 중소규모 주택공급 본격화",
+      "summary": "서울 서대문구 연희동 모아타운(550가구)과 영등포구 당산동 공영주차장 부지 ‘아이 키우기 좋은 아파트’(380가구) 추진으로, 저층 주거지 정비와 공공부지 활용을 결합한 중소규모 공급 모델이 확대되고 있다. 노후 주거지 개선과 실수요자 중심 맞춤형 공급이 동시에 진행되며 도심 내 주거 여건 변화가 가속화되는 양상이다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
+          "url": "https://www.hankyung.com/article/202612113898i"
+        },
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울시, 당산동에 ‘아이 키우기 좋은 아파트’ 380가구 첫 공급",
+          "url": "https://www.mk.co.kr/news/realestate/12231801"
+        }
+      ]
+    },
+    {
+      "id": 5,
       "status": "ONGOING",
-      "title": "대형 상가·노후 건물 매각 부진과 재건축 기대 약화",
-      "summary": "강남역 금성상가가 14차례 공매에도 유찰되며 감정가 대비 큰 폭의 가격 인하가 예상되는 등 대형 상가·노후 자산 매각이 부진하다. 동시에 규제·사업성 불확실성으로 재건축 기대 심리가 꺾이면서, 도심 정비사업의 속도 조절과 자산가치 재평가 이슈가 부각되고 있다.",
+      "title": "서울 핵심 상권 노후 상가·재건축 사업의 투자 매력 약화",
+      "summary": "강남역 인근 서초동 금성상가가 감정가 1300억원대임에도 14차례 공매에서 유찰되며 최저 입찰가가 대폭 하락할 전망이다. 동시에 잠실 장미아파트 등 대형 재건축 수주전이 이어지고 있으나, 금리·경기 둔화와 규제 변수로 핵심 입지 노후 상가·주거 재정비 사업의 수익성과 매력에 대한 시장 평가가 보수적으로 변하고 있다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -253,37 +271,9 @@
           "url": "https://biz.heraldcorp.com/article/10963856"
         },
         {
-          "source": "한국경제(부동산)",
-          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
-          "url": "https://www.hankyung.com/article/2026120377776"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "건물신축단가표 개편과 모듈러주택·EV 인프라 비용 반영",
-      "summary": "한국부동산원이 올해 건물신축단가표를 내놓으며 모듈러 공동주택 단가와 전기차 스마트 충전설비 단가를 처음 포함했다. 친환경·모듈러 건축 수요 확대와 함께 사업비 산정 기준이 현실화되면서 향후 민간·공공 개발사업의 원가 구조와 수익성 분석에 영향을 줄 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록",
-          "url": "https://www.mk.co.kr/news/realestate/12228799"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "종부세 급등으로 세부담·시장 불안 확대",
-      "summary": "일부 납세자의 종부세 고지액이 1년 만에 약 10배까지 치솟으면서 세부담 급증에 따른 불만과 시장 불안이 커지고 있다. 과세 기준과 공시가격, 보유구조 조정에 대한 관심이 높아지는 동시에, 정부의 보완 대책과 세제 방향성이 향후 주택 보유·거래 전략의 핵심 변수로 작용하고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
-          "url": "https://www.hankyung.com/article/202612049067H"
+          "source": "헤럴드경제(부동산)",
+          "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
+          "url": "https://biz.heraldcorp.com/article/10967201"
         }
       ]
     }

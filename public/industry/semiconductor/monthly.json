@@ -1,121 +1,107 @@
 {
   "range": {
-    "from": "2026-11-10",
-    "to": "2026-12-09"
+    "from": "2026-11-12",
+    "to": "2026-12-11"
   },
   "kpis": {
-    "collected": 52,
-    "deduped": 52,
+    "collected": 48,
+    "deduped": 48,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
-      "Competition": 26,
-      "Manufacturing": 20,
-      "Investment": 15,
-      "Demand": 13,
+      "Competition": 24,
+      "Manufacturing": 22,
+      "Demand": 14,
+      "Investment": 14,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/10-11/16)",
-      "topicCounts": {
-        "Roadmap": 12,
-        "Competition": 12,
-        "Manufacturing": 6,
-        "Investment": 5,
-        "Demand": 6
-      }
-    },
-    {
-      "week": "Week 2 (11/17-11/23)",
+      "week": "Week 1 (11/12-11/18)",
       "topicCounts": {
         "Roadmap": 10,
-        "Competition": 12,
-        "Manufacturing": 7,
-        "Investment": 5,
-        "Demand": 6
+        "Competition": 11,
+        "Manufacturing": 9,
+        "Demand": 4,
+        "Investment": 3
       }
     },
     {
-      "week": "Week 3 (11/24-11/30)",
+      "week": "Week 2 (11/19-11/25)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 6,
+        "Manufacturing": 5,
+        "Demand": 3,
+        "Investment": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/26-12/02)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Competition": 5,
+        "Manufacturing": 6,
+        "Demand": 2,
+        "Investment": 1
+      }
+    },
+    {
+      "week": "Week 4 (12/03-12/09)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 3,
+        "Manufacturing": 5,
+        "Demand": 4,
+        "Investment": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/10-12/11)",
       "topicCounts": {
         "Roadmap": 3,
         "Competition": 2,
-        "Manufacturing": 5,
-        "Investment": 4,
-        "Demand": 2
-      }
-    },
-    {
-      "week": "Week 4 (12/01-12/07)",
-      "topicCounts": {
-        "Roadmap": 8,
-        "Competition": 5,
-        "Manufacturing": 6,
-        "Investment": 3,
-        "Demand": 2
-      }
-    },
-    {
-      "week": "Week 5 (12/08-12/09)",
-      "topicCounts": {
-        "Roadmap": 1,
-        "Competition": 1,
-        "Manufacturing": 0,
-        "Investment": 2,
-        "Demand": 1
+        "Manufacturing": 2,
+        "Demand": 3,
+        "Investment": 1
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "ONGOING",
-      "title": "양자컴퓨팅 산업 적용을 위한 알고리즘·오류·시스템 통합 과제",
-      "summary": "산업 현장에서 양자컴퓨터를 활용하려면 기존 공정·설계 워크플로와 연동 가능한 양자 알고리즘 재설계, 오류 보정·오류 내성 구조, 그리고 기존 반도체·클라우드 인프라와의 하이브리드 통합 전략이 핵심 과제로 부상하고 있다.",
+      "status": "SHIFTING",
+      "title": "2.6조 달러를 향하는 반도체 시장과 수요·수주 신뢰성 이슈",
+      "summary": "글로벌 반도체 시장이 2.6조 달러 규모로 성장할 것이란 기대 속에서, 실제 수요를 반영하지 못하는 수주잔고 왜곡 위험이 부각되고 있다. 기업들은 단순 영업 예측을 넘어, 공급망 전반에서 재고·고객사 주문 패턴·최종 수요를 통합 분석하는 ‘수요 센싱’을 핵심 역량으로 재정의하며, 경기 변동과 공급 과잉/부족에 대한 회복력 확보가 전략 과제로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
-          "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/"
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
         }
       ]
     },
     {
       "id": 2,
       "status": "SHIFTING",
-      "title": "데이터센터 가속기 수명 연장으로 반도체 교체 수요 구조 변화",
-      "summary": "데이터센터 가속기의 사용 기간이 길어지면서 신규 칩 교체 수요가 둔화되고, 대신 단위 와트·단위 면적당 성능을 극대화하는 아키텍처 효율과 전력·열 설계가 반도체 로드맵의 핵심 경쟁축으로 이동하고 있다.",
+      "title": "중국 의존도 축소와 인도 생산 확대를 통한 반도체 공급망 재편",
+      "summary": "지정학 리스크와 관세, 공급 차질 위험을 줄이기 위해 반도체 및 전자 부품 업체들이 중국 편중 생산 구조를 완화하고 있다. Bel Fuse는 인도 내 제조 능력 확대와 노이다 영업 허브 구축을 통해 생산·판매 거점을 다변화하며, 장기적으로 인도를 대체·보완 생산 기지로 키워 글로벌 고객사에 대한 공급 안정성과 리드타임 경쟁력을 강화하려는 흐름을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "The Demographics of Data Center Accelerators",
-          "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/"
+          "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
+          "url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/"
         }
       ]
     },
     {
       "id": 3,
-      "status": "ONGOING",
-      "title": "휴머노이드 로봇 확산이 촉발하는 엣지 AI·센서·전력반도체 수요",
-      "summary": "공장 자동화에서 자율 휴머노이드 로봇으로의 전환이 진행되며, 실시간 제어를 위한 엣지 AI SoC, 고성능 센서, 서보·구동용 전력반도체와 자동차급 신뢰성 패키징 수요가 구조적으로 확대되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Let’s Get Physical (AI) with Humanoid Robotics",
-          "url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/"
-        }
-      ]
-    },
-    {
-      "id": 4,
       "status": "SHIFTING",
-      "title": "엔비디아 AI 인프라 호황이 촉발한 GPU·AI 반도체 수요 재평가",
-      "summary": "엔비디아의 기록적 분기 매출은 AI 데이터센터 인프라에 대한 초강력 수요를 보여주며, 고대역폭 메모리·첨단 패키징·전력 솔루션을 포함한 AI 지향형 반도체 공급망 전반에 대한 투자와 경쟁 구도를 재편하고 있다.",
+      "title": "AI 인프라 수요에 힘입은 엔비디아 실적 급성장",
+      "summary": "엔비디아가 임시 CEO 체제에서도 분기 매출 1,158억 달러를 기록하며 AI 인프라 수요가 실적을 강하게 견인하고 있다. 데이터센터용 GPU와 관련 플랫폼 투자가 폭증하면서 고성능 반도체 시장의 성장세가 지속되고 있고, 이는 메모리·패키징·전력반도체 등 연관 밸류체인 전반의 설비 투자와 공급 능력 확충을 자극하는 요인으로 작용하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,16 +112,30 @@
       ]
     },
     {
-      "id": 5,
-      "status": "NEW",
-      "title": "AI 데이터센터용 고효율·고밀도 전력반도체 솔루션 부상",
-      "summary": "AI 서버 랙 전력 한계를 넘기 위해 ADI가 Silent Switcher·µModule 기반 고효율·고전력밀도·저EMI 전원 솔루션을 제시하면서, 전력 관리 IC·패키징·보드 레벨 통합 설계가 AI 데이터센터 반도체의 핵심 차별화 요소로 부각되고 있다.",
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "유럽 미상용 반도체·딥테크 발굴을 통한 혁신·투자 경쟁",
+      "summary": "인텔의 패트 겔싱어와 Playground Global이 유럽 CEA 등 연구기관에 축적된 미상용 기술을 발굴해 스타트업·신사업으로 연결하려는 시도가 진행 중이다. 반도체·컴퓨팅·양자 등 딥테크 영역에서 연구와 상용화 사이의 간극을 메워 유럽발 유니콘을 키우려는 움직임으로, 글로벌 자본 유입과 IP 이전 구조, 정책 지원이 향후 성패를 좌우할 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026",
-          "url": "https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/"
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "차세대 vRAN 상용화와 인텔 Xeon 6 도입을 통한 네트워크·반도체 협력",
+      "summary": "버라이즌과 삼성전자가 인텔 Xeon 6 SoC(최대 72코어)를 탑재한 차세대 vRAN 상용 사이트를 가동하며 소프트웨어 중심 네트워크 전환을 가속하고 있다. 가상화된 RAN은 AI 추론·학습 기능과 에너지 효율, 용량 증대를 동시에 추구해 통신 인프라용 CPU·가속기 시장의 고성능 반도체 수요를 확대하고, 통신사–장비사–반도체 업체 간 협력 구도를 심화시키는 계기가 되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Samsung Newsroom",
+          "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
+          "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran"
         }
       ]
     }

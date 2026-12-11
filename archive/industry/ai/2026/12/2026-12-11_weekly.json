@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-05",
+    "to": "2026-12-11"
+  },
+  "kpis": {
+    "collected": 10,
+    "deduped": 10,
+    "uniqueTopics": 9
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 8
+    },
+    {
+      "name": "Research",
+      "count": 6
+    },
+    {
+      "name": "Data",
+      "count": 4
+    },
+    {
+      "name": "Safety",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Research",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Data",
+      "count": 1
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Safety",
+      "count": 2
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Data",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 3
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
+      "count": 3
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Data",
+      "count": 2
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Safety",
+      "count": 2
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "NeurIPS 2026을 통해 드러난 차세대 AI 연구 지형",
+      "summary": "마이크로소프트가 NeurIPS 2026에서 기초 연구부터 효율성·실세계 적용까지 포괄하는 다양한 AI 연구를 공개하며, 학계 성과를 전 세계 비즈니스·정부·커뮤니티에 연결하는 응용 연구 로드맵을 제시했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "오픈 데이터 기반 대형 언어 모델 개발 투명성 강화",
+      "summary": "Nemotron 모델 개발 과정에서 사용된 공개 데이터의 출처, 라이선스, 전처리, 품질·다양성 평가 방식을 상세히 공개함으로써, 대형 모델 학습 데이터에 대한 투명성과 재현 가능성을 높이려는 시도가 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "현실 환경 오디오에 강인한 음성 전사 AI",
+      "summary": "Google DeepMind는 잡음, 다중 화자, 반향 등 현실적인 오디오 노이즈에 견딜 수 있는 신규 전사 모델과 학습 기법을 공개해, 실제 서비스 환경에서의 음성 인식 정확도와 신뢰성을 높이는 데 초점을 맞췄다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "자율주행차 안전 검증을 위한 시뮬레이션 기반 평가 플랫폼",
+      "summary": "NVIDIA Halos SAFE는 희귀하고 고위험인 도로 상호작용까지 포괄하는 다양한 운전 시나리오를 시뮬레이션해, 자율주행차의 행동과 안전 성능을 정량적으로 평가·검증하는 인프라로 활용되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+          "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "AI 팩토리 인프라 신뢰성을 위한 GPU 노드 헬스 체크 자동화",
+      "summary": "NVIDIA Health Validation은 작업 배포 전·수리 후 GPU 노드의 상태를 자동 검증해 단일 불량 노드가 전체 AI 워크로드에 미치는 위험을 줄이고, 대규모 AI 팩토리 운영의 안정성을 높이는 도구로 제안된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+        }
+      ]
+    }
+  ]
+}

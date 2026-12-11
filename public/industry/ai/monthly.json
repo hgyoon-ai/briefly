@@ -1,141 +1,141 @@
 {
   "range": {
-    "from": "2026-11-10",
-    "to": "2026-12-09"
+    "from": "2026-11-12",
+    "to": "2026-12-11"
   },
   "kpis": {
-    "collected": 72,
-    "deduped": 72,
+    "collected": 67,
+    "deduped": 67,
     "uniqueTopics": 10,
     "marketShare": {
-      "Tooling": 26,
-      "Models": 20,
-      "Research": 19,
-      "Product": 19,
-      "Infra": 17,
+      "Tooling": 25,
+      "Research": 21,
+      "Models": 21,
+      "Product": 17,
+      "Infra": 16,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/10-11/16)",
+      "week": "Week 1 (11/12-11/18)",
       "topicCounts": {
         "Tooling": 16,
-        "Models": 12,
-        "Research": 9,
-        "Product": 14,
+        "Research": 13,
+        "Models": 10,
+        "Product": 16,
         "Infra": 9
       }
     },
     {
-      "week": "Week 2 (11/17-11/23)",
+      "week": "Week 2 (11/19-11/25)",
       "topicCounts": {
-        "Tooling": 9,
-        "Models": 6,
-        "Research": 8,
-        "Product": 4,
-        "Infra": 7
+        "Tooling": 7,
+        "Research": 5,
+        "Models": 4,
+        "Product": 1,
+        "Infra": 4
       }
     },
     {
-      "week": "Week 3 (11/24-11/30)",
+      "week": "Week 3 (11/26-12/02)",
       "topicCounts": {
-        "Tooling": 6,
-        "Models": 4,
+        "Tooling": 4,
         "Research": 3,
-        "Product": 2,
+        "Models": 4,
+        "Product": 3,
         "Infra": 3
       }
     },
     {
-      "week": "Week 4 (12/01-12/07)",
+      "week": "Week 4 (12/03-12/09)",
       "topicCounts": {
         "Tooling": 9,
-        "Models": 7,
-        "Research": 8,
-        "Product": 6,
+        "Research": 6,
+        "Models": 9,
+        "Product": 8,
         "Infra": 7
       }
     },
     {
-      "week": "Week 5 (12/08-12/09)",
+      "week": "Week 5 (12/10-12/11)",
       "topicCounts": {
-        "Tooling": 3,
+        "Tooling": 1,
+        "Research": 4,
         "Models": 4,
-        "Research": 2,
-        "Product": 2,
-        "Infra": 2
+        "Product": 1,
+        "Infra": 1
       }
     }
   ],
   "topIssues": [
     {
-      "id": "ai-1",
-      "status": "NEW",
-      "title": "SPECTER3로 학술·특허 검색 품질 향상",
-      "summary": "학술 논문과 특허 검색에 특화된 임베딩 모델 SPECTER3가 공개되었다. 대규모 학술·특허 코퍼스에 맞춘 학습을 통해 과학 문헌 검색 정확도와 재현성을 높여 연구·특허 조사 워크플로우의 효율을 개선하는 데 초점이 있다.",
+      "id": 1,
+      "status": "ONGOING",
+      "title": "NeurIPS 2026에서 드러난 차세대 AI 연구 방향",
+      "summary": "마이크로소프트는 NeurIPS 2026에서 기초 모델 연구, 효율성 향상, 실세계 적용을 포괄하는 다양한 논문과 데모를 공개했다. 비즈니스·정부·커뮤니티 전반에 적용 가능한 AI 기술의 연구 단계부터 실제 제품·서비스로 이어지는 로드맵을 제시하며, 차세대 AI 생태계를 선도하려는 전략을 분명히 했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "url": "https://huggingface.co/blog/allenai/specter3"
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
         }
       ]
     },
     {
-      "id": "ai-2",
+      "id": 2,
       "status": "ONGOING",
-      "title": "NVIDIA Health Validation으로 AI 팩토리 GPU 노드 건강 진단",
-      "summary": "대규모 AI 팩토리에서 단일 불량 GPU 노드가 전체 워크로드를 저하시킬 수 있다는 점을 짚으며, NVIDIA Health Validation으로 작업 배포 전·수리 후 GPU 노드 상태를 체계적으로 검사하는 방식을 제시한다.",
+      "title": "Nemotron 공개 데이터셋: 라이선스·품질·투명성 표준화 시도",
+      "summary": "Nemotron 모델에 쓰인 공개 데이터의 출처, 라이선스, 전처리 방식, 품질·다양성 평가 기준이 상세히 공개되었다. 이는 상용·오픈소스 모델 모두에 요구되는 데이터 거버넌스와 투명성의 새로운 기준을 제시하며, AI 개발 과정에서 책임 있는 데이터 사용을 제도화하려는 흐름을 강화한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "실세계 잡음 환경을 겨냥한 고성능 음성 전사 모델 등장",
+      "summary": "Google DeepMind는 잡음, 다중 화자, 반향 등 현실적인 오디오 환경에서도 높은 정확도를 유지하는 신규 전사 모델 접근법을 공개했다. 데이터 구성과 학습 기법, 모델 설계를 통합적으로 개선해 실제 콜센터, 회의, 모바일 환경에 바로 적용 가능한 수준의 견고한 음성 인식 인프라를 목표로 한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "자율주행차 안전 검증을 위한 시뮬레이션 플랫폼 고도화",
+      "summary": "NVIDIA Halos SAFE는 희귀하지만 고위험인 상호작용까지 포함해 자율주행차의 행동과 안전성을 시뮬레이션으로 검증하는 플랫폼이다. 실제 도로에서 수집하기 어려운 극단적·위험 시나리오를 대량 생성·평가해, 규제 대응과 안전 인증에 필요한 객관적 근거를 제공하는 것을 목표로 한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+          "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "AI 팩토리 인프라 신뢰성 확보를 위한 GPU 헬스 체크 자동화",
+      "summary": "NVIDIA Health Validation은 대규모 AI 팩토리에서 GPU 노드의 상태를 작업 투입 전·수리 후에 체계적으로 검증하는 방법을 제시한다. 단일 불량 노드도 전체 학습·추론 워크로드의 성능 저하와 오류를 초래할 수 있음을 강조하며, 하드웨어 헬스 체크를 MLOps 파이프라인의 필수 단계로 편입하는 흐름을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
           "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
           "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
-        }
-      ]
-    },
-    {
-      "id": "ai-3",
-      "status": "ONGOING",
-      "title": "양자 내성 암호 전환 가속을 촉구하는 OpenAI·Anthropic 공동 성명",
-      "summary": "OpenAI와 Anthropic는 일부 온라인 암호체계에서 구조적 약점을 확인했다며, 잠재적 양자 컴퓨팅 위협에 대응하기 위해 NIST 양자내성 암호 표준을 조속히 도입할 것을 각국·업계에 촉구했다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "OpenAI Blog",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        }
-      ]
-    },
-    {
-      "id": "ai-4",
-      "status": "NEW",
-      "title": "NVIDIA NIM 튜닝으로 오픈 모델 추론 처리량 2배 향상",
-      "summary": "NVIDIA NIM 마이크로서비스를 활용해 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화함으로써 오픈 모델 추론 워크로드에서 최대 2배 수준의 처리량 향상을 가능하게 하는 방법을 소개한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
-        }
-      ]
-    },
-    {
-      "id": "ai-5",
-      "status": "ONGOING",
-      "title": "Tensor Flop Utilization으로 LLM 학습 MFU·HFU 계량화",
-      "summary": "NVIDIA는 Tensor Flop Utilization 지표를 통해 대규모 LLM 학습에서 모델 FLOPs 활용도(MFU)와 하드웨어 FLOPs 활용도(HFU)를 정량적으로 측정하는 방법을 제안하며, 텐서 연산 계측·GPU 프로파일링·클러스터 집계 기반의 효율 분석 방식을 설명한다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
         }
       ]
     }

@@ -1,103 +1,55 @@
 {
   "range": {
-    "from": "2026-12-03",
-    "to": "2026-12-09"
+    "from": "2026-12-05",
+    "to": "2026-12-11"
   },
   "kpis": {
-    "collected": 15,
-    "deduped": 15,
-    "uniqueTopics": 10
+    "collected": 10,
+    "deduped": 10,
+    "uniqueTopics": 9
   },
   "topTopics": [
     {
       "name": "Models",
-      "count": 9
-    },
-    {
-      "name": "Tooling",
-      "count": 9
-    },
-    {
-      "name": "Product",
       "count": 8
     },
     {
-      "name": "Infra",
-      "count": 7
+      "name": "Research",
+      "count": 6
+    },
+    {
+      "name": "Data",
+      "count": 4
+    },
+    {
+      "name": "Safety",
+      "count": 4
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Product",
-      "count": 0
-    },
-    {
-      "date": "2026-12-03",
-      "dayOfWeek": "Thu",
-      "topic": "Infra",
-      "count": 0
-    },
-    {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 3
-    },
-    {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
-      "topic": "Tooling",
-      "count": 4
-    },
-    {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
-      "topic": "Product",
-      "count": 3
-    },
-    {
-      "date": "2026-12-04",
-      "dayOfWeek": "Fri",
-      "topic": "Infra",
-      "count": 1
-    },
-    {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
       "topic": "Models",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Tooling",
-      "count": 2
+      "topic": "Research",
+      "count": 0
     },
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Product",
-      "count": 3
+      "topic": "Data",
+      "count": 0
     },
     {
       "date": "2026-12-05",
       "dayOfWeek": "Sat",
-      "topic": "Infra",
-      "count": 4
+      "topic": "Safety",
+      "count": 0
     },
     {
       "date": "2026-12-06",
@@ -108,19 +60,19 @@
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
-      "topic": "Tooling",
+      "topic": "Research",
       "count": 0
     },
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
-      "topic": "Product",
+      "topic": "Data",
       "count": 0
     },
     {
       "date": "2026-12-06",
       "dayOfWeek": "Sun",
-      "topic": "Infra",
+      "topic": "Safety",
       "count": 0
     },
     {
@@ -132,19 +84,19 @@
     {
       "date": "2026-12-07",
       "dayOfWeek": "Mon",
-      "topic": "Tooling",
+      "topic": "Research",
       "count": 0
     },
     {
       "date": "2026-12-07",
       "dayOfWeek": "Mon",
-      "topic": "Product",
+      "topic": "Data",
       "count": 0
     },
     {
       "date": "2026-12-07",
       "dayOfWeek": "Mon",
-      "topic": "Infra",
+      "topic": "Safety",
       "count": 0
     },
     {
@@ -156,19 +108,19 @@
     {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
-      "topic": "Tooling",
-      "count": 1
+      "topic": "Research",
+      "count": 0
     },
     {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
-      "topic": "Product",
-      "count": 1
+      "topic": "Data",
+      "count": 0
     },
     {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
-      "topic": "Infra",
+      "topic": "Safety",
       "count": 0
     },
     {
@@ -180,100 +132,138 @@
     {
       "date": "2026-12-09",
       "dayOfWeek": "Wed",
-      "topic": "Tooling",
+      "topic": "Research",
       "count": 2
     },
     {
       "date": "2026-12-09",
       "dayOfWeek": "Wed",
-      "topic": "Product",
+      "topic": "Data",
       "count": 1
     },
     {
       "date": "2026-12-09",
       "dayOfWeek": "Wed",
-      "topic": "Infra",
+      "topic": "Safety",
+      "count": 2
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Data",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 3
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
+      "count": 3
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Data",
+      "count": 2
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Safety",
       "count": 2
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "과학 논문·특허 검색 특화 임베딩 모델 SPECTER3 공개",
-      "summary": "Hugging Face가 학술 문헌과 특허 데이터에 최적화된 임베딩 모델 SPECTER3를 공개했다. 해당 모델은 도메인 특화 학습을 통해 과학·특허 검색의 정확도와 재현성을 높여, 연구 검색과 IP 리서치 워크플로를 고도화하는 데 초점을 둔다.",
+      "status": "ONGOING",
+      "title": "NeurIPS 2026을 통해 드러난 차세대 AI 연구 지형",
+      "summary": "마이크로소프트가 NeurIPS 2026에서 기초 연구부터 효율성·실세계 적용까지 포괄하는 다양한 AI 연구를 공개하며, 학계 성과를 전 세계 비즈니스·정부·커뮤니티에 연결하는 응용 연구 로드맵을 제시했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-          "url": "https://huggingface.co/blog/allenai/specter3"
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
         }
       ]
     },
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "GPU 노드 헬스·연산 효율을 통한 AI 팩토리 인프라 품질 관리",
-      "summary": "NVIDIA는 AI 팩토리에서 단일 불량 GPU 노드가 전체 워크로드에 미치는 영향을 줄이기 위해 Health Validation으로 노드 상태를 검증하고, Tensor Flop Utilization으로 MFU/HFU를 측정해 대규모 LLM 학습의 연산 효율을 정량 관리하는 방식을 제시했다.",
-      "articleCount": 2,
+      "title": "오픈 데이터 기반 대형 언어 모델 개발 투명성 강화",
+      "summary": "Nemotron 모델 개발 과정에서 사용된 공개 데이터의 출처, 라이선스, 전처리, 품질·다양성 평가 방식을 상세히 공개함으로써, 대형 모델 학습 데이터에 대한 투명성과 재현 가능성을 높이려는 시도가 이어지고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "NVIDIA Developer Blog",
-          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
-        },
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+          "source": "Hugging Face Blog",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
         }
       ]
     },
     {
       "id": 3,
       "status": "NEW",
-      "title": "NVIDIA NIM 튜닝으로 오픈 모델 추론 처리량 2배 향상",
-      "summary": "NVIDIA는 NIM 마이크로서비스를 통해 오픈 모델 추론 파이프라인에서 체크포인트 선택, 최적화, 서빙 구성을 표준화·자동화함으로써 최대 2배 수준의 처리량 향상을 달성하는 운영 방식을 소개했다.",
+      "title": "현실 환경 오디오에 강인한 음성 전사 AI",
+      "summary": "Google DeepMind는 잡음, 다중 화자, 반향 등 현실적인 오디오 노이즈에 견딜 수 있는 신규 전사 모델과 학습 기법을 공개해, 실제 서비스 환경에서의 음성 인식 정확도와 신뢰성을 높이는 데 초점을 맞췄다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "NVIDIA Developer Blog",
-          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
-          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+          "source": "Google DeepMind Blog",
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
         }
       ]
     },
     {
       "id": 4,
-      "status": "ONGOING",
-      "title": "AI 팩토리용 소프트웨어 스택 사전 검증 및 시뮬레이션",
-      "summary": "NVIDIA는 실제 GPU 하드웨어 도착 전에 Mokka를 사용해 AI 팩토리용 소프트웨어 스택을 테스트하고, 이후 DSX Air 시뮬레이션으로 동일 스택을 재검증해 통합 리스크를 줄이는 가상 검증 흐름을 제안했다.",
+      "status": "NEW",
+      "title": "자율주행차 안전 검증을 위한 시뮬레이션 기반 평가 플랫폼",
+      "summary": "NVIDIA Halos SAFE는 희귀하고 고위험인 도로 상호작용까지 포괄하는 다양한 운전 시나리오를 시뮬레이션해, 자율주행차의 행동과 안전 성능을 정량적으로 평가·검증하는 인프라로 활용되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "NVIDIA Developer Blog",
-          "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
-          "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/"
+          "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+          "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/"
         }
       ]
     },
     {
       "id": 5,
       "status": "ONGOING",
-      "title": "AI 보안: 암호 기술 진전과 취약점 대응 자동화",
-      "summary": "OpenAI와 Anthropic는 일부 온라인 암호체계의 약점을 공개하고 NIST 양자내성 암호 표준의 조기 도입을 촉구했으며, 별도로 OpenAI는 Codex 기반 시스템으로 제품 전반의 취약점 평가와 패치 전 방어 수단 테스트를 자동화해 보안 대응을 확장하고 있다.",
-      "articleCount": 2,
+      "title": "AI 팩토리 인프라 신뢰성을 위한 GPU 노드 헬스 체크 자동화",
+      "summary": "NVIDIA Health Validation은 작업 배포 전·수리 후 GPU 노드의 상태를 자동 검증해 단일 불량 노드가 전체 AI 워크로드에 미치는 위험을 줄이고, 대규모 AI 팩토리 운영의 안정성을 높이는 도구로 제안된다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "OpenAI Blog",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        },
-        {
-          "source": "OpenAI Blog",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
+          "source": "NVIDIA Developer Blog",
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
         }
       ]
     }

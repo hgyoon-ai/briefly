@@ -1,69 +1,69 @@
 {
   "range": {
-    "from": "2026-11-10",
-    "to": "2026-12-09"
+    "from": "2026-11-12",
+    "to": "2026-12-11"
   },
   "kpis": {
-    "collected": 113,
-    "deduped": 113,
+    "collected": 108,
+    "deduped": 108,
     "uniqueTopics": 10,
     "marketShare": {
       "Market": 30,
       "Supply": 23,
+      "Construction": 18,
       "Policy": 16,
-      "Construction": 16,
       "Regulation": 14,
-      "Other": 1
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/10-11/16)",
+      "week": "Week 1 (11/12-11/18)",
       "topicCounts": {
         "Market": 19,
-        "Supply": 14,
-        "Policy": 11,
+        "Supply": 13,
         "Construction": 10,
-        "Regulation": 8
-      }
-    },
-    {
-      "week": "Week 2 (11/17-11/23)",
-      "topicCounts": {
-        "Market": 16,
-        "Supply": 16,
-        "Policy": 6,
-        "Construction": 12,
+        "Policy": 8,
         "Regulation": 12
       }
     },
     {
-      "week": "Week 3 (11/24-11/30)",
+      "week": "Week 2 (11/19-11/25)",
       "topicCounts": {
-        "Market": 19,
+        "Market": 14,
+        "Supply": 14,
+        "Construction": 10,
+        "Policy": 7,
+        "Regulation": 8
+      }
+    },
+    {
+      "week": "Week 3 (11/26-12/02)",
+      "topicCounts": {
+        "Market": 21,
+        "Supply": 15,
+        "Construction": 9,
+        "Policy": 13,
+        "Regulation": 8
+      }
+    },
+    {
+      "week": "Week 4 (12/03-12/09)",
+      "topicCounts": {
+        "Market": 20,
         "Supply": 12,
+        "Construction": 10,
         "Policy": 10,
-        "Construction": 9,
-        "Regulation": 6
+        "Regulation": 5
       }
     },
     {
-      "week": "Week 4 (12/01-12/07)",
+      "week": "Week 5 (12/10-12/11)",
       "topicCounts": {
-        "Market": 19,
-        "Supply": 11,
-        "Policy": 9,
-        "Construction": 9,
-        "Regulation": 6
-      }
-    },
-    {
-      "week": "Week 5 (12/08-12/09)",
-      "topicCounts": {
-        "Market": 2,
-        "Supply": 4,
-        "Policy": 4,
-        "Construction": 1,
+        "Market": 4,
+        "Supply": 3,
+        "Construction": 5,
+        "Policy": 2,
         "Regulation": 1
       }
     }
@@ -72,8 +72,36 @@
     {
       "id": 1,
       "status": "ONGOING",
-      "title": "전세사기 피해 급증과 LH 피해주택 매입 확대",
-      "summary": "전세사기 누적 피해가 약 4.3만건까지 쌓인 가운데, LH가 피해주택 1.2만채를 매입해 공공임대 전환 등 방식으로 피해자 주거 안정을 지원하는 대규모 구제·매입 정책이 진행 중이다.",
+      "title": "민간 분양 미분양 매입 확약제 도입에도 건설사 참여 난항",
+      "summary": "정부가 민간택지 미분양 주택을 기준가격의 최대 100%까지 매입해주겠다는 확약 제도를 내놨지만, 건설사들은 감정평가액과 실제 분양가 격차로 원가 회수가 어렵다며 적극적으로 응하지 않는 흐름이다. 미분양 물량 해소와 공급 안정이라는 정책 취지와 달리 실제 시장 효과는 제한적일 수 있다는 관측이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“원가도 못 건지는데” 미분양 100% 사준다는 정부에도 건설사 시큰둥 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10966868"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "서울 소규모 불법 주거용 건축물 한시적 양성화 추진",
+      "summary": "서울에서 근린생활시설을 주거용으로 쓰는 이른바 ‘근생주택’과 불법 세대수 증가 형태의 ‘방 쪼개기’ 주택을 일정 안전 기준 충족 시 한시적으로 양성화하는 방안이 12년 만에 추진된다. 전세 매물 공급 확대와 세입자 보호 효과가 기대되는 동시에, 장기적으로 난개발과 주거 품질 저하 우려가 병존하는 정책 이슈로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "전세사기 대량 피해 지속과 LH의 피해주택 매입 확대",
+      "summary": "전세사기 누적 피해 건수가 4.3만건에 이르면서 사회적 문제로 굳어진 가운데, LH가 피해주택 1.2만채 매입에 나서며 주거 안정 장치로 활용하고 있다. 그러나 피해 규모에 비해 지원 여력이 제한적이라는 지적과 함께, 전세 제도 전반의 구조 개편 필요성이 다시 제기되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,58 +112,30 @@
       ]
     },
     {
-      "id": 2,
-      "status": "ONGOING",
-      "title": "서울시 상가 규제 완화 통한 역세권 주택 공급 확대",
-      "summary": "서울시가 상가 규제를 완화해 온수·시흥사거리역 일대 등 역세권에 주택 2247가구를 공급하기로 하면서, 상업지역 활용도 제고와 함께 공원·문화시설 확충을 연계하는 복합 개발이 추진되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
-          "url": "https://www.mk.co.kr/news/realestate/12229815"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "status": "ONGOING",
-      "title": "강남역 금성상가 14차례 유찰로 드러난 상가 자산가치 하락 우려",
-      "summary": "강남역 인근 금성상가가 감정가보다 350억원가량 낮춘 가격에도 14차례 공매에 실패하면서, 상업용 부동산의 수익성·노후도·도심 재편 이슈가 맞물린 도심 상가 자산가치 재평가 흐름이 부각되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“350억원 깎아도 안 팔려” 강남역 금성상가, 14번 유찰",
-          "url": "https://biz.heraldcorp.com/article/10963856"
-        }
-      ]
-    },
-    {
       "id": 4,
-      "status": "NEW",
-      "title": "건물신축단가표 개편과 모듈러주택·EV 충전설비 단가 첫 반영",
-      "summary": "한국부동산원이 올해 건물신축단가표를 발간하며 모듈러 공동주택과 전기차 스마트 충전설비 단가를 처음 반영해, 친환경·스마트 건축 수요 증가와 공사비 산정 기준 변화가 본격화되고 있다.",
+      "status": "ONGOING",
+      "title": "종부세 폭등으로 세부담·시장 불안 확대",
+      "summary": "일부 납세자의 종합부동산세 고지액이 1년 사이 약 10배까지 급등하면서 세부담 급증에 대한 불만이 확산되고 있다. 투자·보유 전략 조정과 매물 출회 가능성 등 세제 변화가 중장기 주택시장 심리에 미치는 영향이 핵심 관전 포인트로 떠올랐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록",
-          "url": "https://www.mk.co.kr/news/realestate/12228799"
+          "source": "한국경제(부동산)",
+          "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
+          "url": "https://www.hankyung.com/article/202612049067H"
         }
       ]
     },
     {
       "id": 5,
-      "status": "NEW",
-      "title": "소규모 위반건축물 ‘근생주택·방쪼개기’ 한시 양성화와 전세시장 영향",
-      "summary": "서울시가 근생주택과 방 쪼개기 등 소규모 주거용 위반건축물을 한시적으로 양성화해 사용승인을 허용하는 방안을 추진하면서, 안전기준을 전제로 임대주택 공급 확충과 전세난 완화 효과가 주목되고 있다.",
+      "status": "SHIFTING",
+      "title": "재건축 기대치 약화와 정비사업 추진 동력 저하",
+      "summary": "재건축 기대 지역에서 정책·규제 환경 불확실성과 사업성 악화 가능성이 부각되면서 집주인들의 기대 심리가 빠르게 식고 있다. 안전진단·분양 규제·사업비 상승 등이 복합적으로 작용하면서 중장기 재건축 추진 속도가 전반적으로 둔화될 수 있다는 전망이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
-          "url": "https://biz.heraldcorp.com/article/10962412"
+          "source": "한국경제(부동산)",
+          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+          "url": "https://www.hankyung.com/article/2026120377776"
         }
       ]
     }

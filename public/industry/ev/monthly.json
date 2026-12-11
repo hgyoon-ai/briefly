@@ -1,79 +1,112 @@
 {
   "range": {
-    "from": "2026-11-10",
-    "to": "2026-12-09"
+    "from": "2026-11-12",
+    "to": "2026-12-11"
   },
   "kpis": {
-    "collected": 50,
-    "deduped": 50,
+    "collected": 48,
+    "deduped": 48,
     "uniqueTopics": 7,
     "marketShare": {
-      "Roadmap": 26,
+      "Roadmap": 25,
       "Competition": 23,
       "Investment": 21,
       "Demand": 16,
-      "Policy": 14,
+      "Policy": 15,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/10-11/16)",
-      "topicCounts": {
-        "Roadmap": 11,
-        "Competition": 10,
-        "Investment": 6,
-        "Demand": 7,
-        "Policy": 4
-      }
-    },
-    {
-      "week": "Week 2 (11/17-11/23)",
+      "week": "Week 1 (11/12-11/18)",
       "topicCounts": {
         "Roadmap": 12,
-        "Competition": 8,
-        "Investment": 8,
-        "Demand": 7,
-        "Policy": 6
+        "Competition": 9,
+        "Investment": 6,
+        "Demand": 5,
+        "Policy": 8
       }
     },
     {
-      "week": "Week 3 (11/24-11/30)",
+      "week": "Week 2 (11/19-11/25)",
       "topicCounts": {
-        "Roadmap": 8,
+        "Roadmap": 9,
         "Competition": 8,
-        "Investment": 9,
-        "Demand": 6,
+        "Investment": 5,
+        "Demand": 5,
         "Policy": 3
       }
     },
     {
-      "week": "Week 4 (12/01-12/07)",
+      "week": "Week 3 (11/26-12/02)",
       "topicCounts": {
-        "Roadmap": 5,
-        "Competition": 6,
-        "Investment": 5,
+        "Roadmap": 9,
+        "Competition": 9,
+        "Investment": 10,
+        "Demand": 8,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/03-12/09)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Competition": 8,
+        "Investment": 7,
         "Demand": 4,
         "Policy": 5
       }
     },
     {
-      "week": "Week 5 (12/08-12/09)",
+      "week": "Week 5 (12/10-12/11)",
       "topicCounts": {
-        "Roadmap": 2,
+        "Roadmap": 0,
         "Competition": 2,
-        "Investment": 1,
-        "Demand": 0,
-        "Policy": 0
+        "Investment": 2,
+        "Demand": 2,
+        "Policy": 1
       }
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
+      "status": "NEW",
+      "title": "미 하원, 15년간 중국산 자동차·EV 전면 금지 법안 통과",
+      "summary": "미 하원이 중국산 자동차(전기차 포함)의 향후 15년간 미국 시장 진입을 전면 금지하는 법안을 통과시켰다. 2027년 1월 1일부터 중국 업체 차량의 미국 내 판매·수입·심지어 현지 생산까지 막는 강경 조치로, 안보 명분과 달리 소비자 가격 상승, EV 전환 속도 저하, 글로벌 공급망 재편 등 부작용이 클 것이라는 우려가 커지고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
+          "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+        },
+        {
+          "source": "Electrek",
+          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "NEW",
+      "title": "라이브와이어 파산, 전기 모터사이클 시장 성장성에 의문 제기",
+      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청하면서 북미 전기 이륜차 시장에 충격을 줬다. 가장 인지도 높은 EV 모터사이클 브랜드 중 하나의 실패는 고가·니치 시장 중심의 현재 사업 모델로는 수익성과 규모의 경제 확보가 어렵다는 점을 드러내며, 전기 이륜차 보급 속도와 투자 전략 재검토를 촉발하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
       "status": "ONGOING",
-      "title": "테슬라 4680 배터리 수율·생산 차질과 핵심 임원 이탈",
-      "summary": "테슬라의 4680 배터리 담당 부사장 퇴사로, 이미 생산·수율 이슈로 지연 중이던 4680 셀 전략 리스크가 다시 부각되고 있다. 4680은 향후 저가형 및 고성능 EV 라인업 확대의 전제 조건이라, 생산성 개선과 신규 리더십 확보가 단기 핵심 과제로 부상했다.",
+      "title": "테슬라 4680 배터리 차질과 조직 변동, EV 생산 확대의 병목 지속",
+      "summary": "테슬라의 4680 배터리 개발·생산을 이끌던 부사장 본 에글스턴이 조용히 퇴사한 사실이 드러나며, 핵심 차세대 배터리에서의 기술·양산 난제가 계속되고 있음을 시사한다. 4680은 테슬라의 원가 절감과 생산량 확대 전략의 핵심이지만 셀 공급 제약이 차량 생산을 제한하는 병목으로 남아 있어, 향후 출시 일정과 마진 전망에 불확실성을 키우고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +117,10 @@
       ]
     },
     {
-      "id": "ev-2",
+      "id": "ev-4",
       "status": "NEW",
-      "title": "테슬라 FSD v15 출시와 구형 모델용 Grok 지원 확대",
-      "summary": "테슬라는 2026 홀리데이 OTA 업데이트에서 FSD v15를 공개하고, 인텔 칩 기반 구형 모델 3/Y까지 Grok 기능 지원을 확대한다. 자율주행 성능 고도화와 AI 기능 개방을 통해 기존 오너 베이스 락인과 소프트웨어 매출 확대를 노리는 움직임이다.",
+      "title": "테슬라 2026 홀리데이 업데이트: FSD v15와 구형 모델용 Grok 공개",
+      "summary": "테슬라는 2026 홀리데이 소프트웨어 업데이트를 통해 FSD v15를 출시하고, 인텔 칩 기반의 구형 모델 3·Y에도 Grok 기능을 제공하기로 했다. 전기차 하드웨어 성능뿐 아니라 자율주행·AI 기능 업데이트를 통해 차량 가치를 장기간 높이려는 전략으로, 구형 차주 락인과 소프트웨어 매출 확대에 직접적인 영향을 줄 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +131,16 @@
       ]
     },
     {
-      "id": "ev-3",
-      "status": "NEW",
-      "title": "테슬라 HW3 결함 인정으로 드러난 자율주행 하드웨어 리스크",
-      "summary": "일론 머스크가 약 400만대 테슬라 차량에 탑재된 HW3 칩의 메모리 대역폭 결함을 인정하면서, 그간 소프트웨어 한계로 설명되던 FSD 성능 문제가 하드웨어 불량 문제로 전환됐다. 대규모 리콜·보상, 업그레이드 비용, 브랜드 신뢰도 저하가 EV 업계 전반의 안전·규제 이슈로 확산될 수 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
-          "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
-      "status": "NEW",
-      "title": "미국의 중국산·중국계 EV 15년 전면 금지 법안 추진",
-      "summary": "미 하원이 중국 자동차를 2027년부터 15년간 미국 내 판매·수입·생산까지 금지하는 법안을 표결에 부친다. 중국 OEM뿐 아니라 미국 내 합작·현지 공장까지 영향을 받을 수 있어, EV 공급망 재편과 가격 경쟁 구도가 대폭 흔들릴 가능성이 크다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
-          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
-        }
-      ]
-    },
-    {
       "id": "ev-5",
-      "status": "NEW",
-      "title": "글로벌 완성차의 전고체 EV 배터리 베팅 가속",
-      "summary": "Factorial Energy가 세계 상위 10대 완성차 중 6곳과 전고체 배터리 협업을 체결하며, 차세대 배터리 주도권 경쟁이 본격화됐다. 목표 에너지 밀도 450 Wh/kg 수준의 플랫폼을 기반으로 주행거리·충전 시간·팩 설계가 크게 바뀔 수 있어, 2030년대 EV 경쟁 구도를 재편할 잠재력이 크다.",
+      "status": "ONGOING",
+      "title": "미국 태양광 300GW 돌파, 전기차·전력 그리드 전환 가속 기반 확대",
+      "summary": "미국의 태양광 설비 용량이 300GW를 넘어서며 향후 5년 내 두 배 확대 가능성이 제기됐다. 텍사스가 캘리포니아를 제치고 최대 태양광 주로 떠오르면서, 재생에너지 기반의 EV 충전 인프라 확대와 전력 비용 안정화에 긍정적 여건이 마련되고 있다. 이는 EV 보급과 전력 수요 증가를 뒷받침하는 구조적 추세로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-          "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+          "title": "US solar just hit 300 GW. It could double in five years.",
+          "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
         }
       ]
     }
