@@ -1,215 +1,169 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "kpis": {
     "clusters": 20,
     "sources": 2,
-    "new": 13
+    "new": 20
   },
   "clusters": [
     {
-      "id": "cf7f2f6ee849f4cbdcc83a64b19ee87b6ec96168",
-      "name": "Nano Banana 3",
+      "id": "f4236a9d308cc68f54e63392e804dc58d8442d99",
+      "name": "GitHub Sponsors took a $1k fee on a $1k donation",
       "section": "discussions",
       "status": "NEW",
-      "score": 1163.4,
-      "oneLiner": "Nano Banana 3에 관한 구글 블로그 게시물",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "977p · 481c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50810966"
-        },
-        {
-          "label": "Source",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "0a9fa1554fb0a5e1d86a49f6395dbc34234e2869",
-      "name": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 1128.0,
-      "oneLiner": "도널드 크누스의 Claude and The Art of Computer Programming 강연에 관한 글",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "794p · 543c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50809071"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "8980eda5988a00e36e079368aa937a482851fe8d",
-      "name": "Security Update Regarding HashiCorp CI Systems",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 860.4,
-      "oneLiner": "HashiCorp CI 시스템 관련 보안 업데이트 안내",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 보안 관점에서 재점검 흐름이 이어지고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "772p · 331c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50807594"
-        },
-        {
-          "label": "Source",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
-        }
-      ],
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "df603ceac80dfb39a5f360399c36f81fb3d5156f",
-      "name": "The EU is sneaking Chat Control through the backdoor",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 813.0,
-      "oneLiner": "EU의 채팅 통제 시도를 문제삼는 주장성 글",
+      "score": 2828.4,
+      "oneLiner": "GitHub Sponsors가 동일 액수 기부에서 1천달러 수수료를 차감했다",
       "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "763p · 296c"
+          "value": "3028p · 843c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50810882"
+          "url": "https://news.ycombinator.com/item?id=50837118"
         },
         {
           "label": "Source",
-          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
         }
       ],
       "tags": []
     },
     {
-      "id": "4e6513e48f30f63ef87cb84e644708eecfbe552f",
-      "name": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "id": "199be6503fcdd8fad0ab88cdaa0c21d88ace977b",
+      "name": "Worst Car Rental Ever",
       "section": "discussions",
       "status": "NEW",
-      "score": 683.4,
-      "oneLiner": "젠슨 황 청문회 관련 상원의원 기부금 보도를 다룬 기사",
+      "score": 861.0,
+      "oneLiner": "최악의 렌터카 경험을 다룬 블로그 글",
       "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "557p · 291c"
+          "value": "667p · 384c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50812001"
+          "url": "https://news.ycombinator.com/item?id=50843242"
         },
         {
           "label": "Source",
-          "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+          "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
         }
       ],
       "tags": []
     },
     {
-      "id": "6ca42da47b2e0a7cc19932dc911b0bf9cd1d1a86",
-      "name": "wrong-nebula/sculta",
-      "section": "releases",
-      "status": "ONGOING",
-      "score": 616.04,
-      "oneLiner": "AI 에이전트용 순수 Rust 3D 모델링 엔진으로 B-rep, CLI, MCP 서버를 포함",
-      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "14,313"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "1,176"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-09"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.4.6"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/wrong-nebula/sculta"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.4.6"
-        }
-      ],
-      "tags": [
-        "agent tooling"
-      ]
-    },
-    {
-      "id": "75d93a344379ad68003627635bb5c3cba79c0df5",
-      "name": "Local LLM development is here?",
+      "id": "5b054607cbb94044877f30c7d79dbcc327ef5742",
+      "name": "Private equity is making pet care worse, vets and owners say",
       "section": "discussions",
       "status": "NEW",
-      "score": 570.0,
-      "oneLiner": "로컬 LLM 개발 가능성을 논의하는 블로그 글",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "score": 812.4,
+      "oneLiner": "사모펀드가 반려동물 진료를 악화시킨다고 수의사와 주인이 주장한다",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "326p · 312c"
+          "value": "540p · 407c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50806994"
+          "url": "https://news.ycombinator.com/item?id=50842022"
         },
         {
           "label": "Source",
-          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+          "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "10f331ced0a4fc7c97f7fcff505d3a40fa551eb9",
+      "name": "GitLab pushes a prompt injection to every instance",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 811.2,
+      "oneLiner": "GitLab이 모든 인스턴스에 프롬프트 인젝션을 푸시했다는 주장",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "652p · 350c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50843712"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "dd07032ac946c39ca4e42de7a6e514a6ff093303",
+      "name": "Bring back netbooks please",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 784.2,
+      "oneLiner": "넷북의 부활을 요구하는 글",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "435p · 436c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50844197"
+        },
+        {
+          "label": "Source",
+          "url": "https://jetgirl.art/bring-back-netbooks-please/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e2e12623e310917a8bc03000e7073f02a67f9573",
+      "name": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 775.2,
+      "oneLiner": "미 정부와 최첨단 AI 연구소가 오픈 웨이트 모델을 제거하려 한다는 의혹",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "630p · 331c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50847856"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
         }
       ],
       "tags": []
@@ -218,25 +172,25 @@
       "id": "bf35ed11fd26f959fbee3a0ca400b953e9ffe075",
       "name": "larpcity/larp",
       "section": "releases",
-      "status": "ONGOING",
-      "score": 565.92,
-      "oneLiner": "Xbox Series를 Windows D3D12로 호환시키는 오픈소스 호환 레이어 저장소",
-      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "status": "NEW",
+      "score": 704.04,
+      "oneLiner": "LarpCity의 메인 저장소로 읽기 전용 미러 정보를 포함",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "12,612"
+          "value": "15,841"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "2,072"
+          "value": "2,520"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-09"
+          "value": "2026-12-11"
         },
         {
           "source": "GitHub",
@@ -257,234 +211,249 @@
       "tags": []
     },
     {
-      "id": "4370a883113a4748f923c0c92590769c0621271d",
-      "name": "After the Lead Detonation in Iowa",
+      "id": "c432da7acc0645afa3547ccaf80d7775c89f9401",
+      "name": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
       "section": "discussions",
       "status": "NEW",
-      "score": 451.8,
-      "oneLiner": "아이오와에서의 납 폭발 사태 이후 상황을 다룬 글",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "score": 655.2,
+      "oneLiner": "네타냐후 축출과 가디 아이젠코트의 이스라엘 총리 취임을 보도",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "329p · 212c"
+          "value": "420p · 336c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50814491"
+          "url": "https://news.ycombinator.com/item?id=50844068"
         },
         {
           "label": "Source",
-          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+          "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o"
         }
       ],
       "tags": []
     },
     {
-      "id": "ae4262c18d744e0c06b2f3a3cb1a3b863c0aa9f6",
-      "name": "State of AI, 2026",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 411.6,
-      "oneLiner": "2026년 AI 현황을 정리한 글",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "402p · 142c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50810899"
-        },
-        {
-          "label": "Source",
-          "url": "https://openrouter.ai/state-of-ai/2026"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "ebe7092605819d0e7fd92c50904897e2e26200a5",
-      "name": "Frank Miller has died",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 331.8,
-      "oneLiner": "프랭크 밀러의 사망 소식을 전하는 기사",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "291p · 131c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50811152"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "b80468602a3b1f985ae2aee0d9a6c8976b92f224",
-      "name": "Vega",
+      "id": "b0277666ca9ce6a2668275073a97f163b7043e5f",
+      "name": "QwenLM/Qwen-SVG",
       "section": "trending",
       "status": "NEW",
-      "score": 324.0,
-      "oneLiner": "Vega 프로젝트를 소개하는 Niantic Spatial 블로그 글",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "364p · 88c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50813095"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.nianticspatial.com/blog/vega"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "b5adf95d2c396f72d293eef20bc3989f7c17ca95",
-      "name": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "section": "trending",
-      "status": "NEW",
-      "score": 314.4,
-      "oneLiner": "암호학 연구에서 LLM 사용 제한에 반대하는 주장 글",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "300p · 112c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50813672"
-        },
-        {
-          "label": "Source",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "859c46f3939995c2c8634828e602718b4863af92",
-      "name": "Record number of downloads and donations for LibreOffice",
-      "section": "trending",
-      "status": "NEW",
-      "score": 297.6,
-      "oneLiner": "LibreOffice의 다운로드와 기부가 기록적 수준이라는 소식",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "328p · 84c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50810194"
-        },
-        {
-          "label": "Source",
-          "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "2d6918e2076ffa1acbd077411aceef45fef735bc",
-      "name": "mxhm11cr/WSM",
-      "section": "releases",
-      "status": "ONGOING",
-      "score": 266.42,
-      "oneLiner": "Windows 데스크톱에서 macOS 앱을 실행하는 배경 런타임과 통합 창 제공",
-      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "score": 648.62,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "5,967"
+          "value": "2,200"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "387"
+          "value": "71"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-09"
+          "value": "2026-12-11"
         },
         {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.2.6"
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "726p · 103c"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/mxhm11cr/WSM"
+          "url": "https://github.com/QwenLM/Qwen-SVG"
         },
         {
-          "label": "Release",
-          "url": "https://github.com/mxhm11cr/WSM/releases/tag/v0.2.6"
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50837516"
         }
       ],
-      "tags": [
-        "runtime"
-      ]
+      "tags": []
     },
     {
-      "id": "4e1b92f4efff87e0463696aef8d7e8cd375c985e",
-      "name": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-      "section": "trending",
+      "id": "2841125566f20deba214d514eca712baa0bf53f6",
+      "name": "Gemini Transcribe 1",
+      "section": "discussions",
       "status": "NEW",
-      "score": 186.0,
-      "oneLiner": "정부 기밀 유출로 유명한 War Thunder 포럼의 폐쇄 소식",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "score": 646.2,
+      "oneLiner": "Google의 Gemini Transcribe 1 발표 내용",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "298p · 6c"
+          "value": "523p · 277c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50807349"
+          "url": "https://news.ycombinator.com/item?id=50841026"
         },
         {
           "label": "Source",
-          "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "68fca77edbf2fa2df799ca408cd878eb49bb877c",
+      "name": "Evangelion UI",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 631.2,
+      "oneLiner": "Evangelion을 주제로 한 사용자 인터페이스 시연",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "770p · 141c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50842081"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.ff.bio/ui/evangelion"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "befe303d76eb15f7ef02b8576d9c86f3d000901d",
+      "name": "Attention really is all you need",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 624.6,
+      "oneLiner": "어텐션 메커니즘이 핵심임을 주장하는 글",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "629p · 206c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50843521"
+        },
+        {
+          "label": "Source",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c2f6e0ac65c5607b9c0343d001c4fbe0971ffaf8",
+      "name": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 472.8,
+      "oneLiner": "취약점 폭주를 40년의 기술 부채로 설명하는 논문",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "350p · 219c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50842801"
+        },
+        {
+          "label": "Source",
+          "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf"
+        }
+      ],
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "7266be99d92e289c6145244e211c601da42b781b",
+      "name": "Is your son an open source AI hacker?",
+      "section": "trending",
+      "status": "NEW",
+      "score": 428.4,
+      "oneLiner": "당신의 아들이 오픈소스 AI 해커인지 묻는 게시물",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "500p · 107c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50848787"
+        },
+        {
+          "label": "Source",
+          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "4f76005f6e1d0ca44a38b70f72fdf9c37f0dfe49",
+      "name": "tiann/iDroid",
+      "section": "releases",
+      "status": "NEW",
+      "score": 295.22,
+      "oneLiner": "앱을 열면 iOS처럼 보이는 iDroid 저장소",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "6,516"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "729"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-11"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.4"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tiann/iDroid"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/tiann/iDroid/releases/tag/v0.4"
         }
       ],
       "tags": []
@@ -493,25 +462,25 @@
       "id": "8b2d777b4f74ce5a0e94c9b110e304ed34da0fa5",
       "name": "HKUDS/Game-Anything",
       "section": "trending",
-      "status": "ONGOING",
-      "score": 156.8,
-      "oneLiner": "게임으로 학습하는 Game-Anything 프로젝트 저장소",
-      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "status": "NEW",
+      "score": 253.06,
+      "oneLiner": "Game-Anything로 게임을 통해 학습을 돕는 저장소",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,723"
+          "value": "6,045"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "394"
+          "value": "563"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-09"
+          "value": "2026-12-11"
         }
       ],
       "links": [
@@ -523,116 +492,124 @@
       "tags": []
     },
     {
-      "id": "b5222a8899f6b6c1c967a1d263310d515bdc2788",
-      "name": "xikhar/pixelcore",
-      "section": "releases",
-      "status": "ONGOING",
-      "score": 105.88,
-      "oneLiner": "픽셀 아트 게임과 애니메이션 제작을 위한 에이전트 스킬 저장소",
-      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "2,060"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "174"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-09"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.2.0"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/xikhar/pixelcore"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/xikhar/pixelcore/releases/tag/v0.2.0"
-        }
-      ],
-      "tags": [
-        "agent tooling"
-      ]
-    },
-    {
-      "id": "640486f5065e0c198654c05f7ea846701f3a5b8f",
-      "name": "MiniMax-AI/MFlashKV",
+      "id": "dcd849a046e2a4c7ffb28a33b60c59aca59d3fcb",
+      "name": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "section": "trending",
-      "status": "ONGOING",
-      "score": 102.78,
-      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "status": "NEW",
+      "score": 239.4,
+      "oneLiner": "세포 내부 신호망을 매핑한 AlphaFold Kinome 소개",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
       "evidence": [
         {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "2,461"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "217"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-09"
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "303p · 48c"
         }
       ],
       "links": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/MiniMax-AI/MFlashKV"
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50838361"
+        },
+        {
+          "label": "Source",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
         }
       ],
       "tags": []
     },
     {
-      "id": "0a8f1f798d5c6f95bc7f81246ee2bd20e8e0183b",
-      "name": "luka0x12/Lyra",
+      "id": "dd23690297dbbcf86a0c0453e46061b29023b54f",
+      "name": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
       "section": "trending",
-      "status": "ONGOING",
-      "score": 80.02,
-      "oneLiner": "단일 RTX 3060 Ti로 훈련된 326M 파라미터 디코더 트랜스포머와 전체 파이프라인 제공",
-      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "status": "NEW",
+      "score": 220.8,
+      "oneLiner": "DeepSeek이 2500억 달러 규모 IPO 가치 평가를 검토한다는 보도",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "348p · 10c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50842707"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "a404b010c2c0aa7202f3f8e02206aab8dc487103",
+      "name": "RitOnchain/awesome-claude-trading",
+      "section": "trending",
+      "status": "NEW",
+      "score": 184.0,
+      "oneLiner": "Claude 트레이딩 자료를 큐레이션한 유용한 저장소",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "1,887"
+          "value": "4,282"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "227"
+          "value": "636"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-09"
+          "value": "2026-12-11"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/luka0x12/Lyra"
+          "url": "https://github.com/RitOnchain/awesome-claude-trading"
         }
       ],
-      "tags": [
-        "agent tooling"
-      ]
+      "tags": []
+    },
+    {
+      "id": "d0fc656d8c2b30407345d0bc68af1383b6d7d00a",
+      "name": "Covex-Code/covex-neuron",
+      "section": "trending",
+      "status": "NEW",
+      "score": 155.2,
+      "oneLiner": "AWS Trainium용 고성능 LLM 추론 엔진과 NKI 커널 스택 저장소",
+      "whyNow": "스타 증가와 업데이트 흐름이 동시에 관측되는 상승 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,100"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,560"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-11"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Covex-Code/covex-neuron"
+        }
+      ],
+      "tags": []
     }
   ]
 }
