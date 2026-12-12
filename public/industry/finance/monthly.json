@@ -1,70 +1,70 @@
 {
   "range": {
-    "from": "2026-11-12",
-    "to": "2026-12-11"
+    "from": "2026-11-13",
+    "to": "2026-12-12"
   },
   "kpis": {
-    "collected": 48,
-    "deduped": 48,
+    "collected": 46,
+    "deduped": 46,
     "uniqueTopics": 10,
     "marketShare": {
-      "MarketInfra": 40,
+      "MarketInfra": 39,
       "Policy": 28,
-      "Regulation": 12,
-      "Compliance": 11,
-      "Security": 10,
-      "Other": 0
+      "Security": 11,
+      "Regulation": 11,
+      "Compliance": 10,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/12-11/18)",
+      "week": "Week 1 (11/13-11/19)",
       "topicCounts": {
-        "MarketInfra": 11,
-        "Policy": 6,
-        "Regulation": 2,
-        "Compliance": 1,
-        "Security": 4
+        "MarketInfra": 9,
+        "Policy": 5,
+        "Security": 5,
+        "Regulation": 0,
+        "Compliance": 1
       }
     },
     {
-      "week": "Week 2 (11/19-11/25)",
+      "week": "Week 2 (11/20-11/26)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 7,
+        "Security": 2,
+        "Regulation": 4,
+        "Compliance": 3
+      }
+    },
+    {
+      "week": "Week 3 (11/27-12/03)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 5,
+        "Security": 1,
+        "Regulation": 2,
+        "Compliance": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/04-12/10)",
       "topicCounts": {
         "MarketInfra": 8,
-        "Policy": 8,
-        "Regulation": 5,
-        "Compliance": 4,
-        "Security": 3
-      }
-    },
-    {
-      "week": "Week 3 (11/26-12/02)",
-      "topicCounts": {
-        "MarketInfra": 11,
         "Policy": 6,
-        "Regulation": 2,
-        "Compliance": 3,
-        "Security": 2
-      }
-    },
-    {
-      "week": "Week 4 (12/03-12/09)",
-      "topicCounts": {
-        "MarketInfra": 10,
-        "Policy": 8,
+        "Security": 1,
         "Regulation": 4,
-        "Compliance": 3,
-        "Security": 1
+        "Compliance": 3
       }
     },
     {
-      "week": "Week 5 (12/10-12/11)",
+      "week": "Week 5 (12/11-12/12)",
       "topicCounts": {
-        "MarketInfra": 2,
-        "Policy": 2,
-        "Regulation": 0,
-        "Compliance": 0,
-        "Security": 0
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Security": 1,
+        "Regulation": 1,
+        "Compliance": 0
       }
     }
   ],
@@ -72,70 +72,70 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "미국 2경원 규모 퇴직연금, 대체투자 규제 완화로 자본시장 자금 재배치 본격화",
-      "summary": "미 노동부가 퇴직연금(DC·401k 등)에 사모펀드·부동산 등 대체투자 편입을 폭넓게 허용하는 최종 규정을 확정했다. 운용사는 수익률·보수·유동성·가치평가 등 6가지 요건을 충족하면 소송 리스크에서 보호를 받게 돼, 방대한 퇴직연금 자금의 대체투자 유입과 글로벌 자본시장 내 자금 재배치가 가속화될 전망이다.",
+      "title": "해킹·AI 보안 위협 속 ‘실물 금’ 선호 급증",
+      "summary": "디지털 자산과 금융시스템이 해킹·AI 기반 보안 위협에 노출되면서, 전통적 안전자산인 실물 금에 대한 수요가 다시 크게 늘고 있다. 은행권에서 실물 금 관련 문의가 증가하고, 영국 귀금속협회 재고는 10년 만에 최고 수준을 기록했다. 블룸버그 등 글로벌 금융사는 극단적 시장 변동에 대비한 ‘꼬리 위험’ 분산 수단으로 실물 금 비중 확대를 조언하고 있어, 자산배분 전략의 재조정 이슈로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "2경원 규모 美퇴직연금, 대체투자 자유로워진다",
-          "url": "https://www.mk.co.kr/news/stock/12229917"
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
         }
       ]
     },
     {
       "id": 2,
-      "status": "ONGOING",
-      "title": "AI·양자암호 이슈로 커지는 비트코인·이더리움 보안 전환 리스크",
-      "summary": "미국 정부 기관이 기존 공개키 암호 체계의 약점을 경고하며 양자내성암호 전환을 권고하자, 이더리움은 2029년까지 서명체계 교체 로드맵을 제시했으나 비트코인은 시한을 못 박지 못해 불확실성이 커지고 있다. AI 기술 고도화와 맞물려 주요 암호화폐 네트워크의 보안 전환 속도·합의 여부가 가격 변동성과 투자심리에 중대한 변수로 부상했다.",
+      "status": "NEW",
+      "title": "미국 증시 ‘야간거래’ 개시…반도체·레버리지 ETF로 자금 쏠림",
+      "summary": "미국 증시에 야간거래가 도입된 첫 주에 거래대금이 약 403억달러(약 53조원)에 달하며, 전체 거래의 0.6~1.0%를 차지했다. 특히 SOXL, 엔비디아, SOXS, 마이크론 등 반도체 및 레버리지 ETF에 ‘뭉칫돈’이 몰리며 단기 투기수요와 변동성 확대 우려가 동시에 제기된다. 정규장 외 시간대 유동성 확대는 글로벌 투자자들의 전략 선택지를 넓히지만, 레버리지·섹터偏집 리스크 관리가 새로운 과제로 떠올랐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]",
-          "url": "https://www.mk.co.kr/news/it/12229836"
+          "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+          "url": "https://www.mk.co.kr/news/stock/12232543"
         }
       ]
     },
     {
       "id": 3,
+      "status": "SHIFTING",
+      "title": "AI 데이터센터 투자 둔화로 기술·관련주 조정 확대",
+      "summary": "자금 경색과 수익성 우려로 AI 데이터센터 건설이 곳곳에서 중단·지연되며, 관련 성장 기대에 기반해 올랐던 기술주와 인프라주가 조정을 받고 있다. 영국 AI 클라우드 기업 엔스케일이 자금난으로 앤트로픽에 연산을 제공할 미국 데이터센터 공사를 멈추는 등, 고속 성장 스토리를 전제로 한 투자 계획이 현실적인 금융비용·자본조달 한계에 부딪히는 모습이다. 이는 AI 수혜주의 밸류에이션 재평가와 설비투자 사이클 재점검 이슈로 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+          "url": "https://www.mk.co.kr/news/world/12232318"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 잇단 지연",
+      "summary": "카카오의 인적분할 기준일이 내년 3월 1일로 다시 연기되고, 카카오AI의 재상장·변경상장 심사 시한도 3월 23일로 미뤄졌다. 플랫폼 대형주의 지배구조 개편과 신성장 축인 AI 법인의 상장 일정이 늦어지면서, 투자자들은 기업가치 재평가 시점과 지분가치 희석 가능성, 규제환경 변수를 재점검할 수밖에 없는 상황이다. ICT·플랫폼 섹터 전반에 대한 상장·분할 규제와 심사 강화 기조도 함께 주목되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
       "status": "ONGOING",
-      "title": "비트코인 50% 급락과 유동성 경색 우려, 크립토시장 신뢰도 시험대",
-      "summary": "비트코인이 고점 대비 약 50% 급락하면서 거래소 유동성과 레버리지 포지션, 스테이블코인 자금 흐름에 대한 우려가 커지고 있다. 대규모 청산과 환매 압력이 동반되며 ‘자금이 어디로 빠져나갔는가’에 대한 불신이 증폭돼, 규제 강화 논의와 시장 구조 점검 요구가 다시 부각되는 국면이다.",
+      "title": "비트코인 급락과 유동성 불안…가상자산 시장 신뢰 재시험",
+      "summary": "비트코인 가격이 약 50% 급락하면서 가상자산 시장에 패닉이 확산되고, ‘사라진 돈’에 대한 투자자들의 불안이 커지고 있다. 거래소 유동성과 레버리지 청산, 스테이블코인·디파이 연쇄 영향 가능성이 부각되며, 규제당국의 시장 건전성·투명성 강화 압박도 커지는 양상이다. 가상자산이 고위험 투기자산인지, 대체 투자자산으로 자리 잡을 수 있을지에 대한 논쟁이 다시 격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
           "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
           "url": "https://www.mk.co.kr/news/stock/12226212"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "ONGOING",
-      "title": "M&A 미공개정보 이용 200억대 이득 사건, 자본시장 내부통제·집행 강화 압박",
-      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공모해 200억 원대 부당이득을 챙긴 사건이 적발되면서, 상장사·사모펀드 운용사의 내부통제와 이해상충 관리에 대한 규제기관의 압박이 커지고 있다. 향후 미공개정보 이용 단속 강화, 제재 수위 상향, 딜 관련 정보 접근 인력에 대한 컴플라이언스 비용 증가 등이 예상된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
-          "url": "https://www.mk.co.kr/news/stock/12224233"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "SHIFTING",
-      "title": "고금리 장기화 우려 속 기업 재무전략, 성장보다 방어 중심으로 선회",
-      "summary": "국내 주요 대기업들이 내년 가장 큰 경영 리스크로 고금리를 꼽으며, 재무전략을 공격적 투자에서 차입 축소·비용 절감·현금유동성 확보 중심으로 전환하고 있다. 실적 개선 기대에도 불구하고 이자비용 부담과 금융시장 변동성을 고려해 설비투자·M&A 등 대규모 집행을 보수적으로 조정하는 기조가 확산 중이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "내년 최대위협 금리…기업 허리띠 조인다",
-          "url": "https://www.mk.co.kr/news/stock/12223091"
         }
       ]
     }

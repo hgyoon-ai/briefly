@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-13",
+    "to": "2026-12-12"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 24,
+      "Competition": 23,
+      "Investment": 21,
+      "Demand": 17,
+      "Policy": 15,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/13-11/19)",
+      "topicCounts": {
+        "Roadmap": 13,
+        "Competition": 9,
+        "Investment": 7,
+        "Demand": 6,
+        "Policy": 8
+      }
+    },
+    {
+      "week": "Week 2 (11/20-11/26)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 7,
+        "Investment": 5,
+        "Demand": 4,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 3 (11/27-12/03)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Competition": 7,
+        "Investment": 8,
+        "Demand": 6,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/04-12/10)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 6,
+        "Investment": 5,
+        "Demand": 3,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/11-12/12)",
+      "topicCounts": {
+        "Roadmap": 1,
+        "Competition": 1,
+        "Investment": 2,
+        "Demand": 2,
+        "Policy": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "중국, 12개월 누적 전기차 판매량이 내연기관차를 추월",
+      "summary": "지난 1년 동안 중국에서 순수 전기차 판매량이 가솔린·디젤·일반 하이브리드차 판매량 합계를 처음으로 넘어섰고, 11월 한 달 기준으로도 신차 판매의 절반 이상이 전기차로 집계되며 세계 최대 자동차 시장의 구조 전환이 가속화되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+          "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "미국, 태양광 300GW 돌파와 주 단위 전력 수급 대응으로 재생에너지 전환 가속",
+      "summary": "미국 태양광 설치용량이 300GW를 돌파해 향후 5년 내 두 배 성장 가능성이 제기되는 가운데, 아이다호는 200MW 태양광과 100MW 배터리 저장을 결합한 블루버드 에너지 센터를 추진하며 전력 부족과 피크 수요 대응을 위해 태양광+저장 모델을 확산시키고 있습니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "US solar just hit 300 GW. It could double in five years.",
+          "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "미 하원, 중국산 전기차 15년 전면 금지 추진으로 글로벌 EV 공급망 재편 압박",
+      "summary": "미 하원이 중국 자동차(특히 전기차)를 15년간 미국 시장에서 사실상 퇴출하는 법안을 추진·통과시키며, 중국 브랜드의 미국 내 판매·수입·현지 생산을 2027년부터 막을 가능성이 커졌고, 이는 미국 내 차량 가격 상승과 기술 접근 제한, 글로벌 EV 경쟁 구도 변화로 이어질 전망입니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
+          "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+        },
+        {
+          "source": "Electrek",
+          "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "테슬라 4680 배터리 책임자 퇴사로 배터리 기반 생산 확대 로드맵에 변수",
+      "summary": "테슬라 차량 생산 확대의 핵심 요소로 꼽혀온 4680 배터리 셀을 총괄하던 부사장 본 에글스턴이 조용히 퇴사한 사실이 드러나며, 배터리 성능·원가 경쟁력 확보 지연이 향후 생산량과 신차 출시 일정에 영향을 줄 수 있다는 우려가 커지고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "테슬라 2026 홀리데이 업데이트: FSD v15 및 구형 모델 3/Y에 Grok 확대 적용",
+      "summary": "테슬라는 2026 홀리데이 소프트웨어 업데이트에서 FSD v15를 공개하고, 인텔 칩 기반 구형 모델 3·Y에도 Grok 기능을 지원하기로 하면서 자율주행 성능과 인포테인먼트 기능을 동시에 강화해 기존 오너 기반의 락인과 소프트웨어 수익화 전략을 가속하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+        }
+      ]
+    }
+  ]
+}

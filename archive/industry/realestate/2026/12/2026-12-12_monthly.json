@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-13",
+    "to": "2026-12-12"
+  },
+  "kpis": {
+    "collected": 101,
+    "deduped": 101,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 30,
+      "Supply": 23,
+      "Construction": 17,
+      "Policy": 16,
+      "Regulation": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/13-11/19)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 12,
+        "Construction": 8,
+        "Policy": 7,
+        "Regulation": 9
+      }
+    },
+    {
+      "week": "Week 2 (11/20-11/26)",
+      "topicCounts": {
+        "Market": 11,
+        "Supply": 7,
+        "Construction": 6,
+        "Policy": 5,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 3 (11/27-12/03)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 11,
+        "Construction": 6,
+        "Policy": 10,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/04-12/10)",
+      "topicCounts": {
+        "Market": 12,
+        "Supply": 9,
+        "Construction": 4,
+        "Policy": 8,
+        "Regulation": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/11-12/12)",
+      "topicCounts": {
+        "Market": 1,
+        "Supply": 2,
+        "Construction": 1,
+        "Policy": 1,
+        "Regulation": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "서울 아파트값 재하락과 보류지 시장 급랭",
+      "summary": "서울 아파트값이 다시 약세로 돌아서며 분양 보류지까지 ‘6억 인하’에도 거래가 안 되는 등 매수 관망이 심화되고 있다. 금리·대출규제와 향후 추가 하락 우려가 맞물리면서, 과거 ‘로또’로 불리던 보류지 시장도 동반 냉각되는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“6억 낮춰도 안 팔려” 서울 집값 주춤하자 보류지도 ‘찬바람’ [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10967062"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "청라국제도시 주거형 오피스텔 공급 확대",
+      "summary": "인천 청라국제도시 업무단지에 대우건설 ‘청라 아크원 푸르지오’ 주거형 오피스텔이 정당계약 후 선착순 계약에 돌입했다. 배후 수요와 업무·주거 복합수요를 겨냥한 중대형 공급으로, 청라 업무지구 상주인구 확대와 수익형 부동산 수요 분산 효과가 예상된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "대우건설 ‘청라 아크원 푸르지오’ 오피스텔, 14일부터 선착순 계약",
+          "url": "https://biz.heraldcorp.com/article/10967402"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "서울 재건축·모아타운 등 도심 정비사업 구도 변화",
+      "summary": "잠실 장미아파트 재건축 수주전 가열과 서대문 연희동 550가구 규모 모아타운 추진 등 도심 정비사업이 확대되는 가운데, 규제·사업성 불확실성으로 재건축 기대가 꺾인 지역도 나타나고 있다. 정비사업 간 양극화와 속도 차가 향후 서울 주택공급 구조를 좌우할 전망이다.",
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
+          "url": "https://biz.heraldcorp.com/article/10967201"
+        },
+        {
+          "source": "한국경제(부동산)",
+          "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
+          "url": "https://www.hankyung.com/article/202612113898i"
+        },
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+          "url": "https://www.hankyung.com/article/2026120377776"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "전세사기 장기화와 공공 매입을 통한 피해 구제",
+      "summary": "전세사기 피해가 누적 4.3만건에 이르며 사회적 문제로 고착화되는 가운데, LH가 피해주택 1.2만채를 매입해 공공임대 전환·거주 안정 지원에 나서고 있다. 다만 매입 속도·대상 한계로 실질적 구제 범위와 회복까지는 시간이 필요하다는 지적이 나온다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+          "url": "https://www.hankyung.com/article/202612098522i"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "위반 건축물 한시적 양성화와 서울 전세시장 영향",
+      "summary": "근생주택·방 쪼개기 등 소규모 주거용 위반 건축물에 대해 서울시가 12년 만에 한시적 양성화를 추진한다. 안전기준 충족 시 사용승인을 허용해 숨은 임대 재고를 제도권으로 편입하는 조치로, 전세 매물 확대와 임대료 안정 효과가 기대되나 주거 품질·난개발 우려도 병존한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    }
+  ]
+}

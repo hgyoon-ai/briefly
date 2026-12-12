@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-13",
+    "to": "2026-12-12"
+  },
+  "kpis": {
+    "collected": 65,
+    "deduped": 65,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Tooling": 25,
+      "Models": 21,
+      "Research": 21,
+      "Product": 17,
+      "Infra": 16,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/13-11/19)",
+      "topicCounts": {
+        "Tooling": 15,
+        "Models": 8,
+        "Research": 13,
+        "Product": 13,
+        "Infra": 10
+      }
+    },
+    {
+      "week": "Week 2 (11/20-11/26)",
+      "topicCounts": {
+        "Tooling": 5,
+        "Models": 4,
+        "Research": 3,
+        "Product": 1,
+        "Infra": 2
+      }
+    },
+    {
+      "week": "Week 3 (11/27-12/03)",
+      "topicCounts": {
+        "Tooling": 5,
+        "Models": 6,
+        "Research": 6,
+        "Product": 2,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/04-12/10)",
+      "topicCounts": {
+        "Tooling": 5,
+        "Models": 6,
+        "Research": 3,
+        "Product": 5,
+        "Infra": 6
+      }
+    },
+    {
+      "week": "Week 5 (12/11-12/12)",
+      "topicCounts": {
+        "Tooling": 1,
+        "Models": 2,
+        "Research": 0,
+        "Product": 1,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "소매 유통 특화 AI 어시스턴트 고도화: NVIDIA Nemotron 기반 대규모 스케일링",
+      "summary": "리테일 환경에서 동시에 더 많은 고객을 응대할 수 있도록 Nemotron 기반 AI 쇼핑 어시스턴트를 확장하는 방안이 제시됐다. GPU 최적화와 모델 서빙 아키텍처를 활용해 대기 시간을 줄이고, 복수 지점·채널(웹, 앱, 키오스크 등)에 동일 모델을 손쉽게 배포하는 실무 패턴이 핵심이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "차세대 범용 모델 공개: OpenAI GPT‑6.3 Astra 출시",
+      "summary": "OpenAI가 고난도 작업을 겨냥한 신규 플래그십 모델 GPT‑6.3 Astra를 발표했다. 전작 대비 추론·에이전트·멀티모달 성능을 통합적으로 강화해, 복잡한 업무 자동화와 엔터프라이즈 워크플로우 내 심층 통합을 목표로 한다는 점에서 향후 모델·제품 로드맵의 기준점이 된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "NeurIPS 2026에서 본 AI 연구 지형 변화: 효율성·기초 연구·실사용 사례의 결합",
+      "summary": "마이크로소프트는 NeurIPS 2026에서 모델·효율성·응용을 아우르는 연구를 발표하며, 기초 연구 성과를 실제 비즈니스·정부·커뮤니티 문제 해결로 연결하려는 전략을 부각했다. 이는 대규모 모델 중심에서 효율적·도메인 특화형 AI로 무게중심이 이동하는 흐름과 맞물려 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "오픈 데이터 투명성 강화: NVIDIA Nemotron 학습 데이터 공개",
+      "summary": "Hugging Face는 Nemotron 계열 모델의 학습에 사용된 오픈 데이터의 출처, 라이선스, 전처리와 품질 평가 방식을 상세히 공개했다. 이는 대형 모델 개발에서 데이터 거버넌스와 책임성, 재현 가능성을 높이려는 움직임으로, 연구·감사·파생 모델 개발에 활용 가능한 기준을 제시한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "GPU 인프라 신뢰성 확보: AI 팩토리용 NVIDIA Health Validation",
+      "summary": "대규모 AI 팩토리에서 단일 불량 GPU 노드가 전체 학습·추론 워크로드를 저해할 수 있다는 점을 전제로, NVIDIA Health Validation 도구를 활용해 작업 할당 전·수리 후 노드 복귀 시 자동 건강 점검을 수행하는 방법이 제시됐다. 이는 AI 클러스터 운영에서 SRE 수준의 신뢰성 관리가 필수임을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+        }
+      ]
+    }
+  ]
+}
