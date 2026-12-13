@@ -1,131 +1,93 @@
 {
   "range": {
-    "from": "2026-11-13",
-    "to": "2026-12-12"
+    "from": "2026-11-14",
+    "to": "2026-12-13"
   },
   "kpis": {
-    "collected": 101,
-    "deduped": 101,
+    "collected": 104,
+    "deduped": 104,
     "uniqueTopics": 10,
     "marketShare": {
       "Market": 30,
       "Supply": 23,
       "Construction": 17,
       "Policy": 16,
-      "Regulation": 14,
-      "Other": 0
+      "Regulation": 13,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/13-11/19)",
+      "week": "Week 1 (11/14-11/20)",
       "topicCounts": {
-        "Market": 14,
-        "Supply": 12,
-        "Construction": 8,
-        "Policy": 7,
-        "Regulation": 9
+        "Market": 16,
+        "Supply": 19,
+        "Construction": 12,
+        "Policy": 9,
+        "Regulation": 13
       }
     },
     {
-      "week": "Week 2 (11/20-11/26)",
+      "week": "Week 2 (11/21-11/27)",
+      "topicCounts": {
+        "Market": 16,
+        "Supply": 10,
+        "Construction": 9,
+        "Policy": 8,
+        "Regulation": 6
+      }
+    },
+    {
+      "week": "Week 3 (11/28-12/04)",
+      "topicCounts": {
+        "Market": 18,
+        "Supply": 13,
+        "Construction": 10,
+        "Policy": 11,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/05-12/11)",
       "topicCounts": {
         "Market": 11,
-        "Supply": 7,
-        "Construction": 6,
-        "Policy": 5,
-        "Regulation": 5
-      }
-    },
-    {
-      "week": "Week 3 (11/27-12/03)",
-      "topicCounts": {
-        "Market": 14,
-        "Supply": 11,
-        "Construction": 6,
-        "Policy": 10,
-        "Regulation": 5
-      }
-    },
-    {
-      "week": "Week 4 (12/04-12/10)",
-      "topicCounts": {
-        "Market": 12,
-        "Supply": 9,
-        "Construction": 4,
+        "Supply": 10,
+        "Construction": 8,
         "Policy": 8,
         "Regulation": 3
       }
     },
     {
-      "week": "Week 5 (12/11-12/12)",
+      "week": "Week 5 (12/12-12/13)",
       "topicCounts": {
-        "Market": 1,
-        "Supply": 2,
-        "Construction": 1,
-        "Policy": 1,
-        "Regulation": 2
+        "Market": 4,
+        "Supply": 1,
+        "Construction": 0,
+        "Policy": 2,
+        "Regulation": 0
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "ONGOING",
-      "title": "서울 아파트값 재하락과 보류지 시장 급랭",
-      "summary": "서울 아파트값이 다시 약세로 돌아서며 분양 보류지까지 ‘6억 인하’에도 거래가 안 되는 등 매수 관망이 심화되고 있다. 금리·대출규제와 향후 추가 하락 우려가 맞물리면서, 과거 ‘로또’로 불리던 보류지 시장도 동반 냉각되는 추세다.",
+      "status": "NEW",
+      "title": "서울 위반건축물 한시적 양성화로 전세 공급 확대 시도",
+      "summary": "서울시가 근생주택·방 쪼개기 등 소규모 주거용 위반건축물을 12년 만에 한시적으로 양성화해 사용승인을 허용하면, 일정 안전기준 충족을 전제로 전세 매물로 공식 편입되며 단기 전·월세난 완화와 비정형 임대시장의 제도권 편입이 동시에 진행될 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
-          "title": "“6억 낮춰도 안 팔려” 서울 집값 주춤하자 보류지도 ‘찬바람’ [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10967062"
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
         }
       ]
     },
     {
       "id": 2,
-      "status": "NEW",
-      "title": "청라국제도시 주거형 오피스텔 공급 확대",
-      "summary": "인천 청라국제도시 업무단지에 대우건설 ‘청라 아크원 푸르지오’ 주거형 오피스텔이 정당계약 후 선착순 계약에 돌입했다. 배후 수요와 업무·주거 복합수요를 겨냥한 중대형 공급으로, 청라 업무지구 상주인구 확대와 수익형 부동산 수요 분산 효과가 예상된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "대우건설 ‘청라 아크원 푸르지오’ 오피스텔, 14일부터 선착순 계약",
-          "url": "https://biz.heraldcorp.com/article/10967402"
-        }
-      ]
-    },
-    {
-      "id": 3,
       "status": "ONGOING",
-      "title": "서울 재건축·모아타운 등 도심 정비사업 구도 변화",
-      "summary": "잠실 장미아파트 재건축 수주전 가열과 서대문 연희동 550가구 규모 모아타운 추진 등 도심 정비사업이 확대되는 가운데, 규제·사업성 불확실성으로 재건축 기대가 꺾인 지역도 나타나고 있다. 정비사업 간 양극화와 속도 차가 향후 서울 주택공급 구조를 좌우할 전망이다.",
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
-          "url": "https://biz.heraldcorp.com/article/10967201"
-        },
-        {
-          "source": "한국경제(부동산)",
-          "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
-          "url": "https://www.hankyung.com/article/202612113898i"
-        },
-        {
-          "source": "한국경제(부동산)",
-          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
-          "url": "https://www.hankyung.com/article/2026120377776"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "ONGOING",
-      "title": "전세사기 장기화와 공공 매입을 통한 피해 구제",
-      "summary": "전세사기 피해가 누적 4.3만건에 이르며 사회적 문제로 고착화되는 가운데, LH가 피해주택 1.2만채를 매입해 공공임대 전환·거주 안정 지원에 나서고 있다. 다만 매입 속도·대상 한계로 실질적 구제 범위와 회복까지는 시간이 필요하다는 지적이 나온다.",
+      "title": "전세사기 4.3만건 누적…LH 대량 매입으로 피해주택 시장 흡수",
+      "summary": "전세사기 피해가 누적 4.3만건까지 불어나자 LH가 피해주택 1.2만채를 매입해 공공임대 등으로 전환하는 방안을 추진하면서, 피해자 주거안정과 동시에 악성 매물의 시장 정리를 병행하는 구조조정형 공공 개입이 이어지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -136,16 +98,49 @@
       ]
     },
     {
-      "id": 5,
-      "status": "NEW",
-      "title": "위반 건축물 한시적 양성화와 서울 전세시장 영향",
-      "summary": "근생주택·방 쪼개기 등 소규모 주거용 위반 건축물에 대해 서울시가 12년 만에 한시적 양성화를 추진한다. 안전기준 충족 시 사용승인을 허용해 숨은 임대 재고를 제도권으로 편입하는 조치로, 전세 매물 확대와 임대료 안정 효과가 기대되나 주거 품질·난개발 우려도 병존한다.",
+      "id": 3,
+      "status": "ONGOING",
+      "title": "종부세 부담 급등으로 세제·보유전략 재조정 압력 확대",
+      "summary": "일부 납세자의 종합부동산세 고지액이 1년 만에 10배 수준으로 급등하면서 조세 형평성과 예측 가능성 논란이 커지고 있고, 은퇴 고령층·다주택자 등을 중심으로 보유세 완화 요구와 함께 매도·증여·법인전환 등 보유전략 재편 움직임이 나타나고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
+          "source": "한국경제(부동산)",
+          "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
+          "url": "https://www.hankyung.com/article/202612049067H"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "재건축 기대 약화로 정비사업 추진지역 분위기 급변",
+      "summary": "정책·규제 변화와 사업성 불확실성 확대로 일부 재건축 기대지역에서 집주인들의 사업 참여 의지가 약해지고 매수 심리가 위축되면서, 재건축 단지 중심의 투자 기대에서 실수요·장기 보유 중심으로 시장 기조가 재편되는 조짐이 나타나고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+          "url": "https://www.hankyung.com/article/2026120377776"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "서울·수도권 재건축·모아타운 경쟁 심화와 도심 공급 확대",
+      "summary": "잠실 장미아파트 재건축에 현대건설이 출사표를 던지는 등 대형 건설사 간 정비사업 수주전이 이어지는 가운데, 서대문구 연희동 모아타운 550가구 공급 추진 등 중소 규모 정비사업이 병행되며 노후 도심지 재생과 신규 주택공급이 동시에 확대되는 추세다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
           "source": "헤럴드경제(부동산)",
-          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
-          "url": "https://biz.heraldcorp.com/article/10962412"
+          "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
+          "url": "https://biz.heraldcorp.com/article/10967201"
+        },
+        {
+          "source": "한국경제(부동산)",
+          "title": "서대문구 연희동에 모아타운 550가구 공급 추진",
+          "url": "https://www.hankyung.com/article/202612113898i"
         }
       ]
     }
