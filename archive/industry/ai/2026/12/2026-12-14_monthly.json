@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-15",
+    "to": "2026-12-14"
+  },
+  "kpis": {
+    "collected": 60,
+    "deduped": 60,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Tooling": 24,
+      "Models": 22,
+      "Research": 22,
+      "Product": 16,
+      "Infra": 16,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/15-11/21)",
+      "topicCounts": {
+        "Tooling": 14,
+        "Models": 8,
+        "Research": 13,
+        "Product": 10,
+        "Infra": 9
+      }
+    },
+    {
+      "week": "Week 2 (11/22-11/28)",
+      "topicCounts": {
+        "Tooling": 6,
+        "Models": 4,
+        "Research": 3,
+        "Product": 2,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 3 (11/29-12/05)",
+      "topicCounts": {
+        "Tooling": 11,
+        "Models": 11,
+        "Research": 10,
+        "Product": 8,
+        "Infra": 8
+      }
+    },
+    {
+      "week": "Week 4 (12/06-12/12)",
+      "topicCounts": {
+        "Tooling": 5,
+        "Models": 10,
+        "Research": 6,
+        "Product": 4,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/13-12/14)",
+      "topicCounts": {
+        "Tooling": 0,
+        "Models": 0,
+        "Research": 0,
+        "Product": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "GPT‑6.3 Astra 출시: 차세대 범용 플래그십 모델 등장",
+      "summary": "OpenAI가 고난도 지식·추론·에이전트 작업을 겨냥한 GPT‑6.3 Astra를 새 플래그십 모델로 공개했다. 다중 작업 처리, 도구 사용, 장시간 컨텍스트 유지 등에서 성능을 끌어올려 기업·개발자의 고난도 워크로드를 단일 모델로 통합하려는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "대형 AI 학회 NeurIPS 2026에서 드러난 차세대 AI 연구 방향",
+      "summary": "Microsoft가 NeurIPS 2026에서 기초 모델, 효율성 개선, 실세계 적용을 포괄하는 연구 성과를 발표하며 미래 AI 로드맵을 제시했다. 모델 구조 혁신, 비용·에너지 절감, 산업·공공 부문 활용 사례 연구가 결합되며, 학계 연구가 상용·정책 영역까지 이어지는 연결 고리가 강화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "Nemotron 오픈 데이터 공개로 가속되는 투명한 대규모 모델 개발",
+      "summary": "Nemotron 모델 학습에 사용된 공개 데이터 구성이 상세히 공개되며, 대규모 언어모델 개발에서 데이터 출처·라이선스·전처리·품질 지표를 명시하는 투명성 흐름이 강화되고 있다. 이는 재현 가능 연구와 책임 있는 AI 개발, 상용 모델에 대한 규제·감사의 기반을 동시에 뒷받침한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "GPU 자원 신뢰성·효율성 관리: AI 팩토리 인프라 운영 고도화",
+      "summary": "대규모 AI 팩토리 운영에서 GPU 노드 상태 검증과 FLOPs 활용도 측정이 핵심 과제로 부상했다. NVIDIA Health Validation은 불량 노드로 인한 워크로드 리스크를 줄이고, Tensor Flop Utilization은 LLM 학습의 MFU·HFU를 계측해 클러스터 수준 효율성을 정량화한다. AI 인프라 운영이 단순 확장보다 ‘건강·효율 모니터링’ 중심으로 고도화되는 추세다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+          "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "NIM 튜닝과 Nemotron 기반 리테일 AI로 본 오픈 모델 실전 배포 전략",
+      "summary": "NVIDIA는 Nemotron을 활용한 리테일 AI 어시스턴트 확장 사례와 NIM 튜닝으로 오픈 모델 추론 처리량을 최대 2배까지 높이는 방법을 소개했다. 체크포인트 선택·최적화·서빙 구성을 마이크로서비스로 표준화해 대규모 상거래·고객 지원 등에서 오픈 모델을 안정적으로 프로덕션에 투입하려는 움직임이 가속되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+        }
+      ]
+    }
+  ]
+}

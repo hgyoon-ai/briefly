@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-08",
+    "to": "2026-12-14"
+  },
+  "kpis": {
+    "collected": 13,
+    "deduped": 13,
+    "uniqueTopics": 9
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 10
+    },
+    {
+      "name": "Research",
+      "count": 6
+    },
+    {
+      "name": "Tooling",
+      "count": 5
+    },
+    {
+      "name": "Product",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 3
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Research",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 4
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
+      "count": 3
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "NVIDIA Nemotron 기반 리테일 AI 어시스턴트 확장",
+      "summary": "NVIDIA Nemotron을 활용해 리테일 매장에서 동시에 더 많은 쇼핑객을 응대할 수 있도록 AI 어시스턴트의 처리량과 확장성을 높이는 방법이 제시된다. 모델·인프라 최적화를 통해 다수 대화를 병렬 처리하고, 실제 상점 환경에서 안정적인 응답 품질을 유지하는 것이 핵심이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "GPT‑6.3 Astra: 차세대 범용 플래그십 모델 출시",
+      "summary": "OpenAI가 고난도 작업을 겨냥한 플래그십 모델 GPT‑6.3 Astra를 공개했다. 추론·도구 활용·에이전트형 워크플로 등 복합 작업에서의 성능 향상을 내세우며, 기업·개발자용 생산성 향상과 고정밀 응용을 지원하는 것을 목표로 한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "Microsoft의 NeurIPS 2026 AI 연구 로드맵",
+      "summary": "Microsoft는 NeurIPS 2026에서 기초 모델, 효율적 학습·추론, 실세계 적용성에 초점을 둔 연구를 공개하며 향후 AI 기술 발전 방향을 제시했다. 연구 성과는 비즈니스·정부·커뮤니티 등 다양한 영역으로 이전 가능한 플랫폼·툴·모델 개선으로 이어지는 중장기 과제를 포함한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "Nemotron 공개 데이터셋 투명성 및 책임 있는 모델 개발",
+      "summary": "Nemotron 모델에 활용된 공개 데이터의 출처, 라이선스, 전처리, 품질·다양성 평가, 메타데이터 구조 등이 세부적으로 공개되며, 대형 모델 개발에서 데이터 투명성과 책임 있는 사용 원칙을 강화하려는 움직임이 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "AI 팩토리 GPU 노드 헬스 검증과 운영 안정성",
+      "summary": "NVIDIA Health Validation 도입으로 대규모 AI 팩토리에서 GPU 노드의 상태를 선제적으로 평가·검증하는 운영 패턴이 확산되고 있다. 작업 투입 전·수리 후 노드 복귀 시 헬스 체크를 자동화해, 단일 불량 노드로 인한 대규모 워크로드 장애 리스크를 줄이는 것이 목적이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "range": {
+    "from": "2026-11-15",
+    "to": "2026-12-14"
+  },
+  "kpis": {
+    "collected": 47,
+    "deduped": 47,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 26,
+      "Manufacturing": 23,
+      "Competition": 23,
+      "Investment": 15,
+      "Demand": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/15-11/21)",
+      "topicCounts": {
+        "Roadmap": 13,
+        "Manufacturing": 10,
+        "Competition": 16,
+        "Investment": 7,
+        "Demand": 7
+      }
+    },
+    {
+      "week": "Week 2 (11/22-11/28)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 5,
+        "Competition": 2,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 3 (11/29-12/05)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Manufacturing": 7,
+        "Competition": 6,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/06-12/12)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 5,
+        "Competition": 4,
+        "Investment": 4,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/13-12/14)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Manufacturing": 0,
+        "Competition": 0,
+        "Investment": 0,
+        "Demand": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "2.6조 달러를 향하는 글로벌 반도체 수요·공급망 전략 재점검",
+      "summary": "반도체 시장이 2.6조 달러 규모로 성장할 수 있다는 전망 속에서, 수요 예측 및 주문서 신뢰도가 공급망 리스크 관리의 핵심 이슈로 부상하고 있다. 단순 영업 관리가 아닌, 수요 센싱 고도화와 재고·생산 계획 최적화가 업계 전반의 중장기 전략 과제로 부각된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "차량용·AI·헬스케어를 겨냥한 차세대 NVM 솔루션 경쟁 심화",
+      "summary": "AI, 자동차, 헬스케어 분야의 데이터 폭증에 대응하기 위해 보안성과 성능을 강화한 차세대 NVM(특히 3D NOR 등 플래시 기반 솔루션) 수요가 확대되고 있다. Macronix 사례에서 보이듯, 애플리케이션 특화 메모리와 고신뢰성·보안 기능을 결합한 제품 전략이 주요 차별화 포인트로 부상한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+          "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "완성차 업체의 자체 칩 설계 본격화와 시스템 반도체 수직 통합",
+      "summary": "폭스바겐이 자율주행 보조, 인포테인먼트, 물리 AI를 위한 ‘Lambda 51°’ 칩을 자체 설계하겠다고 밝히며, 소프트웨어 정의 차량(SDV) 경쟁에서 칩 내재화 움직임을 가속하고 있다. 이는 차량용 시스템 반도체 공급망 재편과 팹리스·파운드리 협력 구조 변화의 촉매로 작용할 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+          "url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "유럽 미상용 기술을 노리는 빅테크·VC의 반도체·딥테크 투자 선점",
+      "summary": "인텔의 패트 겔싱어와 Playground Global이 유럽 CEA 등 연구기관의 미상용 딥테크를 발굴해 글로벌 시장으로 연결하려는 시도를 강화하고 있다. 반도체와 연관된 신소재·AI·컴퓨팅 기술이 상용화 단계로 넘어가는 과정에서, 유럽 기술과 글로벌 자본·생태계 간 브리지 전략이 투자·정책 이슈로 부각된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    }
+  ]
+}

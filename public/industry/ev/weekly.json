@@ -1,25 +1,25 @@
 {
   "range": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-08",
+    "to": "2026-12-14"
   },
   "kpis": {
-    "collected": 10,
-    "deduped": 10,
+    "collected": 8,
+    "deduped": 8,
     "uniqueTopics": 6
   },
   "topTopics": [
     {
       "name": "Investment",
-      "count": 9
-    },
-    {
-      "name": "Competition",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Demand",
-      "count": 7
+      "count": 6
+    },
+    {
+      "name": "Competition",
+      "count": 6
     },
     {
       "name": "Roadmap",
@@ -28,46 +28,22 @@
   ],
   "topicTrend": [
     {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-07",
-      "dayOfWeek": "Mon",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
       "topic": "Investment",
-      "count": 2
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "Competition",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-12-08",
       "dayOfWeek": "Tue",
       "topic": "Demand",
-      "count": 1
+      "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 0
     },
     {
       "date": "2026-12-08",
@@ -84,14 +60,14 @@
     {
       "date": "2026-12-09",
       "dayOfWeek": "Wed",
-      "topic": "Competition",
-      "count": 2
+      "topic": "Demand",
+      "count": 0
     },
     {
       "date": "2026-12-09",
       "dayOfWeek": "Wed",
-      "topic": "Demand",
-      "count": 0
+      "topic": "Competition",
+      "count": 2
     },
     {
       "date": "2026-12-09",
@@ -108,13 +84,13 @@
     {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 1
     },
     {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 1
     },
     {
@@ -132,13 +108,13 @@
     {
       "date": "2026-12-11",
       "dayOfWeek": "Fri",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 1
     },
     {
       "date": "2026-12-11",
       "dayOfWeek": "Fri",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 1
     },
     {
@@ -156,14 +132,14 @@
     {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
-      "topic": "Competition",
-      "count": 1
+      "topic": "Demand",
+      "count": 2
     },
     {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
-      "topic": "Demand",
-      "count": 2
+      "topic": "Competition",
+      "count": 1
     },
     {
       "date": "2026-12-12",
@@ -180,42 +156,80 @@
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
-      "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
       "topic": "Demand",
       "count": 2
     },
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
       "topic": "Roadmap",
       "count": 2
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 0
     }
   ],
   "topIssues": [
     {
-      "id": "ev-1",
-      "status": "SHIFTING",
-      "title": "중국, 12개월 기준 처음으로 전기차 판매가 내연기관차 추월",
-      "summary": "지난 12개월간 중국에서 순수 전기차 판매량이 가솔린·디젤·일반 하이브리드를 합친 판매량을 넘어섰고, 11월에는 신차의 절반 이상이 BEV로 집계됐다. 세계 최대 자동차 시장에서 수요 중심의 구조 전환이 가속화되며 글로벌 EV 가격·라인업·투자 전략에 중장기적인 영향을 줄 수 있는 수요 패턴 변화 이슈다.",
+      "id": 1,
+      "status": "NEW",
+      "title": "유럽 대형 화물 운송 부문, 전기 세미 트럭 본격 도입 가속",
+      "summary": "스페인 물류사 Ferquiastur가 1,100마력급 IVECO 전기 세미 트럭 30대를 도입하며, 장거리·대형 화물 운송에서 배터리 전기 트럭 상용화가 본격화되고 있다. 이는 대형 트럭 전동화의 기술·비즈니스 타당성을 검증하는 사례로, 향후 유럽 내 규제 강화와 함께 전기 화물차 수요 확대에 영향을 줄 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Fully electric cars just outsold ICE cars in China over 12 months",
-          "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
+          "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+          "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/"
         }
       ]
     },
     {
-      "id": "ev-2",
+      "id": 2,
+      "status": "ONGOING",
+      "title": "미국 전력 부족 대응: 태양광+배터리 결합형 프로젝트 확대",
+      "summary": "아이다호에서 200MW 태양광과 100MW 배터리 저장을 결합한 블루버드 에너지 센터 프로젝트가 추진되며, 2028년 예상 전력 부족을 재생에너지와 저장장치로 메우려는 움직임이 구체화되고 있다. 이는 EV 보급으로 인한 전력 수요 증가를 대비해, 태양광·ESS 기반의 지역 전력 인프라 투자가 계속 확대되는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "미 하원, 중국산 EV 15년 간 사실상 수입 금지 법안 통과",
-      "summary": "미 하원이 향후 15년간 중국산 자동차, 특히 전기차의 미국 시장 진입을 금지하는 법안을 통과시켰다. 이는 단기적으로 미국 내 전기차 가격 상승과 선택지 축소를, 중장기적으로는 역내 생산·보조금 중심의 블록화 경쟁 심화를 초래할 수 있는 정책 이슈로, 글로벌 EV 공급망과 경쟁 구도 재편의 촉매로 작용할 가능성이 크다.",
+      "title": "미국, 중국산 EV 장기 금지 추진으로 글로벌 EV 공급망 재편 압박",
+      "summary": "미 하원이 향후 15년간 중국산 자동차, 특히 전기차의 미국 시장 진입을 사실상 막는 법안을 통과시키면서, EV 가격 상승과 기술 접근 제한, 글로벌 공급망 재편 우려가 커지고 있다. 이는 중국 OEM의 미국 진출을 차단하는 동시에 북미 내 생산 확대 압박을 높여, 중장기적으로 미국 EV 시장 경쟁 구도와 가격 구조에 큰 변화를 야기할 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,44 +240,30 @@
       ]
     },
     {
-      "id": "ev-3",
-      "status": "ONGOING",
-      "title": "테슬라 4680 배터리 책임자 퇴사, 셀 생산 병목 장기화 우려",
-      "summary": "테슬라의 4680 배터리 개발·생산을 총괄하던 부사장 본 에글스턴이 조용히 퇴사한 사실이 확인됐다. 4680은 코어 차종 생산 확대와 원가 절감을 위한 핵심 기술로, 리더십 공백과 이미 지연 중인 셀 양산 문제로 인해 향후 생산 로드맵, 신차 출시 속도, 원가 구조에 대한 불확실성이 지속되는 기술·제조 이슈다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
+      "id": 4,
       "status": "NEW",
-      "title": "지커, 누적 100만 대 인도 및 남미 진출로 글로벌 EV 경쟁 심화",
-      "summary": "지커가 글로벌 누적 인도 100만 대를 돌파하고 연간 판매 80% 이상 성장세를 바탕으로 남미 등 해외시장 확장을 본격화한다. 이는 중국계 신흥 브랜드의 양산 역량과 브랜드 파워가 빠르게 강화되고 있음을 보여주며, 북미·유럽을 넘어 신흥 시장까지 EV 경쟁이 확산되는 구조적 경쟁 이슈로 볼 수 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
-          "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
-      "status": "NEW",
-      "title": "할리 데이비슨 전기 모터사이클 자회사 라이브와이어 파산보호 신청",
-      "summary": "미국 대표 전기 모터사이클 브랜드 중 하나인 라이브와이어가 챕터11 파산보호를 신청했다. 프리미엄 전기 이륜차 시장에서 수요 창출과 수익성 확보에 실패한 사례로, EV 이륜·마이크로모빌리티 부문이 여전히 제품-가격-인프라 정합성을 찾지 못했음을 보여주는 수요·사업성 리스크 이슈다.",
+      "title": "전기 이륜차 시장 충격: 라이브와이어 파산보호 신청",
+      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청하며, 북미 전기 이륜차 시장의 수익성 한계와 수요 불확실성이 다시 부각됐다. 강력한 브랜드 인지도에도 불구하고 고가 포지셔닝과 제한적인 시장 규모가 부담으로 작용한 것으로 보이며, 향후 전기 모터사이클 업체들의 가격 전략 및 파트너십 구조 조정이 가속될 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
           "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "테슬라 4680 배터리 리더 사임으로 셀 공급·증산 리스크 재부각",
+      "summary": "테슬라의 4680 배터리 담당 부사장 본 에글스턴이 조용히 퇴사한 사실이 알려지며, 4680 셀 생산성·수율 문제로 인한 차량 생산 차질 우려가 다시 떠오르고 있다. 4680은 테슬라의 원가 절감과 차종 확대 전략의 핵심 기술인 만큼, 리더십 공백이 중단기 로드맵과 경쟁력에 어떤 영향을 미칠지 모니터링이 필요하다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
         }
       ]
     }
