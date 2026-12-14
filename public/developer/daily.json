@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "kpis": {
     "clusters": 20,
     "sources": 2,
@@ -7,97 +7,163 @@
   },
   "clusters": [
     {
-      "id": "01d741351a733b53c72ececa20215c781050cda0",
-      "name": "openai/math",
+      "id": "1c2fc6e8a44437b8c8887214f266c1b50c61cc6e",
+      "name": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
       "section": "discussions",
       "status": "NEW",
-      "score": 1784.3,
-      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "19,707"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "2,161"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-13"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "554p · 517c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/openai/math"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50867875"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "a6ddaefbb89befffcfc3d2c14862329ab5acd2ec",
-      "name": "Apple Store subscription trial sign-ups",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 626.4,
-      "oneLiner": "Apple Store subscription trial sign-ups에 대한 공유/분석 글입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "480p · 282c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50864336"
-        },
-        {
-          "label": "Source",
-          "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "3088a63c80b289909c93bdb321660365e22a3add",
-      "name": "I found re-used images in Alzheimer's papers",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 588.0,
-      "oneLiner": "I found re-used images in Alzheimer's papers에 대한 공유/분석 글입니다.",
+      "score": 1121.4,
+      "oneLiner": "As medical bills crush Americans, healthcare CEOs take home $4.3B에 대한 공유/분석 글입니다.",
       "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "512p · 234c"
+          "value": "485p · 692c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50870018"
+          "url": "https://news.ycombinator.com/item?id=50875995"
         },
         {
           "label": "Source",
-          "url": "https://science.caseyhandmer.com/alzheimers/"
+          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "95e71326e82793eef158f765116e8ceda97f39b4",
+      "name": "Young viewers are losing interest in AI-made content",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1027.8,
+      "oneLiner": "Young viewers are losing interest in AI-made content에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "501p · 606c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50883914"
+        },
+        {
+          "label": "Source",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "702dfb88d22ba6a68e47cbcd6647bb62ea075b0f",
+      "name": "First steps on a new server",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 611.4,
+      "oneLiner": "First steps on a new server에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "531p · 244c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50876802"
+        },
+        {
+          "label": "Source",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "72d897f34b666e8e202d74fbf8ebcce66700679c",
+      "name": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 610.8,
+      "oneLiner": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "542p · 238c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50880229"
+        },
+        {
+          "label": "Source",
+          "url": "https://gravitylinux.org/blog/m4-release/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c688d666f82d47179a5aa57c590b07ed98caf957",
+      "name": "Disappearing White Christmas",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 566.4,
+      "oneLiner": "Disappearing White Christmas에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "448p · 248c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50874752"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ea79872d178dab06ab6ce2e62e203161328fbf63",
+      "name": "AI is writing the equivalent of the public internet every 15 days",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 557.4,
+      "oneLiner": "AI is writing the equivalent of the public internet every 15 days에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "409p · 260c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50879862"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
         }
       ],
       "tags": []
@@ -107,29 +173,29 @@
       "name": "tiann/iDroid",
       "section": "releases",
       "status": "ONGOING",
-      "score": 470.5,
+      "score": 534.78,
       "oneLiner": "Open an app. You're in iOS.",
-      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "10,689"
+          "value": "12,209"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "1,147"
+          "value": "1,321"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-13"
+          "value": "2026-12-14"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v0.6"
+          "value": "v0.7.1"
         }
       ],
       "links": [
@@ -139,345 +205,142 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/tiann/iDroid/releases/tag/v0.6"
+          "url": "https://github.com/tiann/iDroid/releases/tag/v0.7.1"
         }
       ],
       "tags": []
     },
     {
-      "id": "284b3bab480499506b6555b52be7a852e0d31be1",
-      "name": "The extended Riemann hypothesis",
+      "id": "440403ff11c48857e2d657a250fad0a19ed6f7c6",
+      "name": "Apple's password reset was offline with error 503",
       "section": "discussions",
       "status": "NEW",
-      "score": 442.8,
-      "oneLiner": "The extended Riemann hypothesis에 대한 공유/분석 글입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 496.8,
+      "oneLiner": "Apple's password reset was offline with error 503에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "364p · 187c"
+          "value": "382p · 223c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50870672"
+          "url": "https://news.ycombinator.com/item?id=50875702"
         },
         {
           "label": "Source",
-          "url": "https://math.mit.edu/~drew/erh/"
+          "url": "https://iforgot.apple.com/"
         }
       ],
       "tags": []
     },
     {
-      "id": "6497ad73691db4168f1ba26d472f4b61d08cdb7b",
-      "name": "Southern Ocean nears shell-dissolving threshold",
+      "id": "7da909012b2d3a711a68595afeb14cad24be1341",
+      "name": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
       "section": "discussions",
       "status": "NEW",
-      "score": 381.0,
-      "oneLiner": "Southern Ocean nears shell-dissolving threshold에 대한 공유/분석 글입니다.",
+      "score": 397.8,
+      "oneLiner": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot에 대한 공유/분석 글입니다.",
       "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "203p · 216c"
+          "value": "363p · 150c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50866496"
+          "url": "https://news.ycombinator.com/item?id=50876644"
         },
         {
           "label": "Source",
-          "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold"
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
         }
       ],
       "tags": []
     },
     {
-      "id": "ee8fcbff0741828ad81c56a6e63ae3d3c8d06309",
-      "name": "Critical security update in Home Assistant 2026.12.2",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 325.2,
-      "oneLiner": "Critical security update in Home Assistant 2026.12.2에 대한 공유/분석 글입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 보안 관점에서 재점검 흐름이 이어지고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "230p · 156c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50867211"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
-        }
-      ],
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "07fe2864d0a0d9a84f5d504eda44f88db2319ff2",
-      "name": "McFredward/TableTop-Beamer",
-      "section": "releases",
-      "status": "NEW",
-      "score": 320.92,
-      "oneLiner": "Atmospheric projection mapping for tabletop board games.",
-      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "360"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "16"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-13"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v2.2.1"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "337p · 70c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/McFredward/TableTop-Beamer"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/McFredward/TableTop-Beamer/releases/tag/v2.2.1"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50867196"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "bf0fa7e156272e265b4769a09d443d246a863702",
-      "name": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "id": "631686c7befc0ed7d11196c3650a965074311d2a",
+      "name": "I’m leaving Canonical and planning to support open source software in Namibia",
       "section": "trending",
       "status": "NEW",
-      "score": 317.4,
-      "oneLiner": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "score": 355.8,
+      "oneLiner": "I’m leaving Canonical and planning to support open source software in Namibia에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "335p · 97c"
+          "value": "405p · 94c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50867581"
+          "url": "https://news.ycombinator.com/item?id=50882876"
         },
         {
           "label": "Source",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
-        }
-      ],
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "3f83d0e8bdb33fa3f4f1462033a83f30de45ecef",
-      "name": "plainprince/pwb",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 304.96,
-      "oneLiner": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 회귀/테스트 자동화 관점에서 주목이 이어지고 있습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "148"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "12"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-13"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "228p · 135c"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/plainprince/pwb"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50864434"
-        }
-      ],
-      "tags": [
-        "testing"
-      ]
-    },
-    {
-      "id": "4d8d970efc2695deccbc3d7e92585b02cc832c13",
-      "name": "skuza-oss/vodka",
-      "section": "releases",
-      "status": "ONGOING",
-      "score": 297.96,
-      "oneLiner": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "6,613"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "672"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-13"
-        },
-        {
-          "source": "GitHub",
-          "metric": "release",
-          "value": "v0.7.0"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/skuza-oss/vodka"
-        },
-        {
-          "label": "Release",
-          "url": "https://github.com/skuza-oss/vodka/releases/tag/v0.7.0"
+          "url": "https://vurt.org/articles/leaving-canonical/"
         }
       ],
       "tags": []
     },
     {
-      "id": "0e38a1271d99b34d813113d966a5e799276d12c4",
-      "name": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "id": "58b5f7405556d705bc5da6f24cb8a53dceef81bd",
+      "name": "Engineered fabric cools skin by up to 12°C in extreme heat",
       "section": "discussions",
       "status": "NEW",
-      "score": 285.6,
-      "oneLiner": "Seagate has sold out all of next years HDD supply, raising prices to test demand에 대한 공유/분석 글입니다.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 회귀/테스트 자동화 관점에서 주목이 이어지고 있습니다.",
+      "score": 338.4,
+      "oneLiner": "Engineered fabric cools skin by up to 12°C in extreme heat에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "194p · 141c"
+          "value": "300p · 132c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50871734"
+          "url": "https://news.ycombinator.com/item?id=50875205"
         },
         {
           "label": "Source",
-          "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
-        }
-      ],
-      "tags": [
-        "testing"
-      ]
-    },
-    {
-      "id": "13ff82784e47554126b659354c14dd20aeaf0426",
-      "name": "Cat Petting Simulator",
-      "section": "trending",
-      "status": "NEW",
-      "score": 283.8,
-      "oneLiner": "Cat Petting Simulator에 대한 공유/분석 글입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "287p · 93c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50869171"
-        },
-        {
-          "label": "Source",
-          "url": "https://pet-the-cat.pages.dev/"
+          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
         }
       ],
       "tags": []
     },
     {
-      "id": "8b2d777b4f74ce5a0e94c9b110e304ed34da0fa5",
-      "name": "HKUDS/Game-Anything",
+      "id": "3922c4b328cee20ffbe755badd56a1414169d06e",
+      "name": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
       "section": "trending",
-      "status": "ONGOING",
-      "score": 281.34,
-      "oneLiner": "Game-Anything: Play Games. Learn Anything",
-      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "status": "NEW",
+      "score": 294.6,
+      "oneLiner": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "6,716"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "635"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-13"
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "291p · 100c"
         }
       ],
       "links": [
         {
-          "label": "GitHub",
-          "url": "https://github.com/HKUDS/Game-Anything"
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50883369"
+        },
+        {
+          "label": "Source",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
         }
       ],
       "tags": []
@@ -487,24 +350,24 @@
       "name": "51bodila/all-uncensored-ai",
       "section": "trending",
       "status": "ONGOING",
-      "score": 251.4,
+      "score": 271.06,
       "oneLiner": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "5,979"
+          "value": "6,447"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "612"
+          "value": "659"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-13"
+          "value": "2026-12-14"
         }
       ],
       "links": [
@@ -516,28 +379,79 @@
       "tags": []
     },
     {
-      "id": "aceba6e1698285dad495c72d30911efe1621ed4b",
-      "name": "Installing PWA just became way easier",
+      "id": "dfa73409c19ffd6991b5ad6f964a55cf0fad8642",
+      "name": "pirateface/pirateface_cli",
+      "section": "releases",
+      "status": "NEW",
+      "score": 256.1,
+      "oneLiner": "Your BitTorrent swiss army knife for AI model P2P sharing",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "135"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "15"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-14"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "300p · 42c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pirateface/pirateface_cli"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/pirateface/pirateface_cli/releases/tag/v0.3.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50876782"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e8985f5fd21b127fb0e569ecdbe450781b5ad6a5",
+      "name": "Global Azure Outage",
       "section": "trending",
       "status": "NEW",
-      "score": 198.0,
-      "oneLiner": "Installing PWA just became way easier에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "score": 219.0,
+      "oneLiner": "Global Azure Outage에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "186p · 72c"
+          "value": "249p · 58c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50871407"
+          "url": "https://news.ycombinator.com/item?id=50880412"
         },
         {
           "label": "Source",
-          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+          "url": "https://azure.status.microsoft/en-us/status"
         }
       ],
       "tags": []
@@ -546,25 +460,25 @@
       "id": "a404b010c2c0aa7202f3f8e02206aab8dc487103",
       "name": "RitOnchain/awesome-claude-trading",
       "section": "trending",
-      "status": "NEW",
-      "score": 192.32,
+      "status": "ONGOING",
+      "score": 195.2,
       "oneLiner": "Curated list of awesome Claude trading resources.",
       "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "4,477"
+          "value": "4,542"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "662"
+          "value": "676"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-13"
+          "value": "2026-12-14"
         }
       ],
       "links": [
@@ -576,82 +490,28 @@
       "tags": []
     },
     {
-      "id": "360ca496730946ac5fd5ecdacf04cdd3a70dbc10",
-      "name": "Where we live, and where we don't",
-      "section": "trending",
-      "status": "NEW",
-      "score": 190.8,
-      "oneLiner": "Where we live, and where we don't에 대한 공유/분석 글입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "186p · 66c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50866224"
-        },
-        {
-          "label": "Source",
-          "url": "https://wherewelive.bogachev.fr/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "5bd63bb975d0e2a01fd6575194c111d867c430dd",
-      "name": "QEMU is wasting your time",
-      "section": "trending",
-      "status": "NEW",
-      "score": 184.2,
-      "oneLiner": "QEMU is wasting your time에 대한 공유/분석 글입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "171p · 68c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50867684"
-        },
-        {
-          "label": "Source",
-          "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "d3bc2440ced5a6ba6c6db6d7a8a3e42bd0bffe2e",
       "name": "51bodila/quant-trading-math",
       "section": "trending",
-      "status": "NEW",
-      "score": 164.14,
+      "status": "ONGOING",
+      "score": 170.76,
       "oneLiner": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다. 회귀/테스트 자동화 관점에서 주목이 이어지고 있습니다.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,689"
+          "value": "3,844"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "829"
+          "value": "850"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-13"
+          "value": "2026-12-14"
         }
       ],
       "links": [
@@ -662,6 +522,137 @@
       ],
       "tags": [
         "testing"
+      ]
+    },
+    {
+      "id": "89ac1eba6ba79d81895d85e999775498263d61d3",
+      "name": "anshpay/simbox",
+      "section": "releases",
+      "status": "NEW",
+      "score": 155.72,
+      "oneLiner": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,243"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "300"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-14"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.1.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anshpay/simbox"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/anshpay/simbox/releases/tag/v0.1.1"
+        }
+      ],
+      "tags": [
+        "runtime",
+        "testing"
+      ]
+    },
+    {
+      "id": "9eeeb16345da02c86b29cff5d17d9afc9fb698db",
+      "name": "Misakago/banana-live2d-studio",
+      "section": "releases",
+      "status": "NEW",
+      "score": 154.44,
+      "oneLiner": "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,180"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "362"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-14"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.1.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Misakago/banana-live2d-studio"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Misakago/banana-live2d-studio/releases/tag/v1.1.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "fa98676e8962711569acc913b22562d1d2458464",
+      "name": "sai2fast/zword",
+      "section": "releases",
+      "status": "NEW",
+      "score": 142.46,
+      "oneLiner": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,879"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "365"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-14"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.2.2"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sai2fast/zword"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/sai2fast/zword/releases/tag/v0.2.2"
+        }
+      ],
+      "tags": [
+        "agent tooling"
       ]
     }
   ]
