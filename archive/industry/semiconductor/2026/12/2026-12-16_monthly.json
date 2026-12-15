@@ -1,0 +1,134 @@
+{
+  "range": {
+    "from": "2026-11-17",
+    "to": "2026-12-16"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 26,
+      "Manufacturing": 22,
+      "Competition": 22,
+      "Investment": 16,
+      "Demand": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/17-11/23)",
+      "topicCounts": {
+        "Roadmap": 12,
+        "Manufacturing": 9,
+        "Competition": 14,
+        "Investment": 6,
+        "Demand": 7
+      }
+    },
+    {
+      "week": "Week 2 (11/24-11/30)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 5,
+        "Competition": 2,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/01-12/07)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Manufacturing": 6,
+        "Competition": 5,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/08-12/14)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 5,
+        "Competition": 3,
+        "Investment": 4,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/15-12/16)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Manufacturing": 0,
+        "Competition": 0,
+        "Investment": 1,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "온디바이스 AI 확산에 맞춘 차세대 메모리·스토리지 경쟁 가속",
+      "summary": "삼성과 SK hynix가 온디바이스 및 AI 데이터센터 수요에 맞춘 차세대 메모리 비전을 제시하며 반도체 업계의 ‘AI 최적화 메모리·스토리지’ 경쟁이 본격화되고 있습니다. 삼성은 UFS 5.0을 업계 최초 온디바이스 AI 특화 저장장치로 내세우고, SK hynix는 IEDM 2026 기조연설에서 ‘AI 메모리 플랫폼’ 전략을 발표하며 메모리 성능이 곧 AI 성능이라는 관점을 강조했습니다. 이는 모바일·PC에서 엣지·클라우드까지 AI 워크로드 전반을 겨냥한 고대역폭·저지연 메모리 통합 플랫폼 경쟁이 향후 수년간 핵심 이슈가 될 것임을 시사합니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Samsung Newsroom",
+          "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
+          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
+        },
+        {
+          "source": "SK hynix Newsroom",
+          "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
+          "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "AI·자동차·헬스케어용 비휘발성 메모리(NVM) 고도화",
+      "summary": "AI, 자동차, 의료기기 등 고신뢰·고성능이 요구되는 애플리케이션을 겨냥해 Macronix가 3D NOR와 고성능 플래시 기반 NVM 솔루션을 강화하고 있습니다. 고속 부트, 코드 저장, 보안 요구를 동시에 충족하는 특화형 NVM 수요가 늘면서, 전통적인 NAND·DRAM 외에 애플리케이션 맞춤형 NVM 포트폴리오가 차세대 시스템 설계의 중요한 축으로 부상하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
+          "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "3D IC 설계 패러다임 전환: 시스템 수준 통합 설계로의 이동",
+      "summary": "3D IC(적층 반도체) 설계가 공정·패키징·회로 설계를 분리해 보던 기존 방식에서 벗어나, 시스템 레벨에서 통합 최적화하는 방향으로 재편되고 있습니다. 이는 HBM, 칩렛, 2.5D/3D 패키징 확산과 맞물려 전력·열·신호 무결성·수율을 동시에 고려하는 ‘엔드 투 엔드’ 설계 툴과 협업 체계가 필수라는 점을 부각시키며, EDA·파운드리·팹리스 간 생태계 재정렬을 촉발하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
+          "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "화창베이 ‘산자이(짝퉁)폰’ 생태계 연구: 비공식 모바일 하드웨어 공급망",
+      "summary": "중국 선전 화창베이의 ‘산자이(짝퉁) 모바일폰’ 산업에 대한 연구가 공개되며, 비공식 모바일 하드웨어 공급망의 구조와 글로벌 유통 경로가 조명되고 있습니다. 저가·커스터마이즈 단말을 빠르게 설계·조립·판매하는 이 생태계는 반도체·부품 조달, 레퍼런스 디자인 재활용, 회색지대 유통망을 통해 형성되며, 공식 스마트폰·칩 공급사들의 가격 전략과 신흥시장 점유율에도 간접적인 영향을 미치는 요소로 분석됩니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/"
+        }
+      ]
+    }
+  ]
+}

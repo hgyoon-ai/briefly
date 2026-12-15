@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-17",
+    "to": "2026-12-16"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 36,
+      "Policy": 26,
+      "Regulation": 16,
+      "Security": 11,
+      "Compliance": 10,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/17-11/23)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 7,
+        "Regulation": 2,
+        "Security": 7,
+        "Compliance": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/24-11/30)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 4,
+        "Regulation": 2,
+        "Security": 2,
+        "Compliance": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/01-12/07)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Regulation": 3,
+        "Security": 0,
+        "Compliance": 1
+      }
+    },
+    {
+      "week": "Week 4 (12/08-12/14)",
+      "topicCounts": {
+        "MarketInfra": 6,
+        "Policy": 5,
+        "Regulation": 5,
+        "Security": 2,
+        "Compliance": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/15-12/16)",
+      "topicCounts": {
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Regulation": 2,
+        "Security": 0,
+        "Compliance": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "금리 고착 장기화 우려 속 기업 재무·투자 전략 전면 방어 모드 전환",
+      "summary": "내년에도 고금리 기조가 쉽게 꺾이지 않을 것이란 전망이 확산되면서 국내 대기업들이 현금보존, 차입구조 재조정, 설비·M&A 투자 축소 등 방어형 재무전략으로 선회하고 있다. 이는 기업 실적은 완만히 개선되더라도 금융비용 부담과 자금시장 경색 가능성을 최대 리스크로 인식해 유동성 관리와 재무안정성 강화에 우선순위를 두는 흐름이 강화되고 있음을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "디지털 자산 변동성 재부각…비트코인 폭락과 스테이블코인 결제 실험의 병행",
+      "summary": "비트코인 가격이 약 50% 급락하면서 거래소 유동성, 레버리지 청산, 자금이 어디로 이동했는지에 대한 불확실성이 커지고 있다. 동시에 카드사와 글로벌 거래소·운용사가 협력해 달러 스테이블코인으로 결제하고 국내 가맹점에는 원화로 정산하는 구조를 시험하는 등, 가격 변동성이 큰 비트코인과 안정성을 지향하는 스테이블코인이 금융·결제 영역에서 상반된 방향으로 주목받고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+          "url": "https://www.mk.co.kr/news/economy/12220665"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "국내 자본시장 내부자 거래·정보유출 단속 강화",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원이 M&A 미공개 정보를 이용해 200억원대 부당이득을 챙긴 사건이 적발되면서 자본시장 내 내부정보 유출과 구조적 이해상충에 대한 우려가 커지고 있다. 금융당국·사법당국은 미공개 정보 이용, 특정경제범죄 가중처벌 등 강력한 법 적용을 예고하고 있어 향후 기업 M&A와 투자은행, 사모펀드 거래 전반에 대한 규제·감시 강도가 높아질 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 지연과 플랫폼 규제 환경 불확실성",
+      "summary": "카카오의 인적분할 일정이 내년 3월로, 카카오AI 재상장·변경상장 심사 완료 시점도 같은 달로 연기되면서 대형 플랫폼 기업의 지배구조 개편과 신사업 상장 전략이 규제·심사 일정에 크게 영향을 받는 양상이 드러났다. ICT·플랫폼 기업 분할 상장에 대한 투자자 보호, 공모가 산정, 정보공시 기준 등 규제 환경이 재정비되는 과정에서 빅테크 관련 상장·재상장 계획 전반에 불확실성이 확대되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "AI 보안 리스크 부각 속 사이버 공격 대비 자산·보안 투자 재평가",
+      "summary": "생성형 AI 확산으로 사이버 공격의 정교함과 빈도가 커질 것이란 우려가 커지면서, 은행 계좌·국가 기밀 등 디지털 자산 방어의 취약성이 화두가 되고 있다. 이에 따라 실물 금과 같은 오프라인 안전자산에 대한 수요와, 보안 소프트웨어·솔루션 기업에 대한 투자 관심이 동시에 확대되며 자산배분과 리스크 관리 전략 전반을 재조정하려는 움직임이 나타나고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "작년 1257억서 올해 5166억으로 폭등…안철수, 안랩 주가 뛰자 재산도 급증",
+          "url": "https://www.mk.co.kr/news/it/12235043"
+        }
+      ]
+    }
+  ]
+}

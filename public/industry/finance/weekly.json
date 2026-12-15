@@ -1,81 +1,33 @@
 {
   "range": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
   "kpis": {
     "collected": 10,
     "deduped": 10,
-    "uniqueTopics": 6
+    "uniqueTopics": 4
   },
   "topTopics": [
     {
       "name": "Regulation",
-      "count": 5
+      "count": 6
     },
     {
       "name": "MarketInfra",
-      "count": 5
+      "count": 3
     },
     {
       "name": "Policy",
-      "count": 4
+      "count": 2
     },
     {
       "name": "Security",
-      "count": 2
+      "count": 1
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "Regulation",
-      "count": 0
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "MarketInfra",
-      "count": 0
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-12-08",
-      "dayOfWeek": "Tue",
-      "topic": "Security",
-      "count": 0
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "Regulation",
-      "count": 1
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "MarketInfra",
-      "count": 2
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-09",
-      "dayOfWeek": "Wed",
-      "topic": "Security",
-      "count": 1
-    },
-    {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
       "topic": "Regulation",
@@ -192,6 +144,54 @@
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Regulation",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
       "topic": "Security",
       "count": 0
     }
@@ -199,23 +199,28 @@
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "행동주의 투자자 칼 아이칸, 채무불이행(디폴트) 위기",
-      "summary": "KT&G에 대한 공세로 한국에 알려졌던 미국 행동주의 투자자 칼 아이칸의 투자회사가 디폴트 위기에 직면했다. 레버리지와 구조적 취약성이 드러나면서 행동주의 펀드 리스크와 관련 채권·지분 투자자에 대한 경고 신호로 작용하고 있다.",
-      "articleCount": 1,
+      "status": "ONGOING",
+      "title": "AI 보안 리스크 확산 속 실물 금·금 가격 전망 주간 동향",
+      "summary": "AI 활용 해킹 위협이 커지면서 은행 등 금융권에서 실물 금에 대한 문의와 수요가 늘고 있다. 영국 귀금속협회 재고가 10년 내 최고 수준을 기록하는 등 안전자산 선호가 재부각되는 한편, 올해 금값은 24% 급락해 역대 최악 수준의 성과를 보였다. 원화 강세까지 겹치며 국내 금 투자 손실이 확대됐지만, 증권가는 내년 금 가격 반등과 강세장 재개 가능성을 점진적으로 점치고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "KT&G 공격했던 칼 아이칸, 디폴트 위기",
-          "url": "https://www.mk.co.kr/news/stock/12233947"
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
+          "url": "https://www.mk.co.kr/news/stock/12233076"
         }
       ]
     },
     {
       "id": 2,
       "status": "NEW",
-      "title": "힐튼, 나스닥 이전 및 나스닥100 편입으로 호텔 자산경량화 모델 부각",
-      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입된다. 건물을 직접 소유하지 않고 수수료 기반으로 수익을 내는 ‘자산 경량화’ 비즈니스 모델이 재평가되며, 글로벌 리츠·호텔 체인 투자전략에 시사점을 주고 있다.",
+      "title": "나스닥100 편입 힐튼, 자산 경량화 비즈니스 모델로 재조명",
+      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 새로 편입되면서 글로벌 호텔 체인 가운데 대표 성장주로 부각되고 있다. 호텔 건물을 소유하기보다 브랜드·운영을 제공하고 수수료를 받는 ‘자산 경량화’ 모델을 통해 안정적인 캐시플로와 수익성을 확보하며, 인덱스 편입에 따른 패시브 자금 유입 기대도 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -227,43 +232,43 @@
     },
     {
       "id": 3,
-      "status": "NEW",
-      "title": "해킹·AI 보안 우려 확산 속 실물 금 투자 수요 급증",
-      "summary": "디지털 자산과 계좌 해킹 리스크가 커지면서 실물 금에 대한 관심이 전 세계적으로 높아지고 있다. 은행권의 실물 금 문의가 증가하고, 영국 귀금속협회 재고가 10년 내 최고 수준을 기록하는 등 극단적 위험(테일 리스크) 헤지 수단으로 금이 다시 부각되고 있다.",
+      "status": "ONGOING",
+      "title": "국내 증권사 목표주가 조정과 기업 가치 평가 신뢰도 논란",
+      "summary": "최근 한 달 동안 국내 증권사들이 시가총액 상위 100대 기업 중 약 75%의 목표주가를 낮추며 ‘주가 하락 후 뒤늦은 하향 조정’ 관행이 다시 도마 위에 올랐다. 상장 자회사 주가 부진으로 주요 지주사들의 목표가도 두 자릿수 비율로 하향되는 등 시장 변화가 빠르게 반영되지 못했다는 비판이 제기되며, 리서치 신뢰도와 정보 비대칭 문제가 재조명되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
-          "url": "https://www.mk.co.kr/news/world/12232593"
+          "title": "주가 빠져야 목표가 내리기 ‘뒷북’…시총 100대 기업 75% 한 달새 뚝",
+          "url": "https://www.mk.co.kr/news/stock/12234982"
         }
       ]
     },
     {
       "id": 4,
       "status": "NEW",
-      "title": "올해 급락한 금 가격, 내년 반등 가능성 주목",
-      "summary": "작년 급등했던 금값이 올해 원화 강세와 글로벌 가격 하락이 겹치며 국내 현물시장 개설 이후 최악의 조정을 겪었다. 다만 증권가는 인플레이션 둔화, 통화정책 전환 기대 등을 근거로 내년 금 가격 반등과 금 관련 금융상품 재평가 가능성을 전망하고 있다.",
+      "title": "행동주의 투자자 칼 아이칸 유동성 위기, 글로벌 금융시장 파장 주시",
+      "summary": "KT&G에 대한 행동주의 공세로 국내 투자자에게도 잘 알려진 칼 아이칸의 투자회사가 채무 불이행(디폴트) 위기에 직면했다. 레버리지와 집중투자를 활용하는 행동주의 펀드 특성상 유동성 압박이 커질 경우, 보유 지분 매각과 주주행동 약화 등을 통해 개별 종목 및 관련 시장 변동성을 키울 수 있다는 점에서 글로벌 금융시장과 국내 관련 종목에 미칠 영향을 두고 경계감이 높아지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
-          "url": "https://www.mk.co.kr/news/stock/12233076"
+          "title": "KT&G 공격했던 칼 아이칸, 디폴트 위기",
+          "url": "https://www.mk.co.kr/news/stock/12233947"
         }
       ]
     },
     {
       "id": 5,
       "status": "NEW",
-      "title": "미국 반려동물 사료 기업 츄이, 실적 서프라이즈로 급등",
-      "summary": "미국 반려동물 사료·용품 이커머스 업체 츄이가 실적 발표 후 주가가 28% 급등했다. 소비 경기 둔화 속에서도 반려동물 지출은 견조해 ‘펫코노미’ 관련 종목이 방어적 성장주로 부각되고 있으며, 아마존과 차별화된 구독·배송 모델이 투자 포인트로 평가된다.",
+      "title": "미국 ETF 야간거래 본격화와 레버리지·반도체 종목 쏠림",
+      "summary": "미국 증시 야간거래가 시작된 첫 주에 전체 거래대금이 약 403억 달러(약 53조 원)에 달하며, 레버리지·반도체 관련 ETF에 거래가 집중됐다. SOXL·엔비디아·SOXS·마이크론 순으로 야간 거래대금이 많았고, 이는 글로벌 개인·단기투자자들의 고위험·고수익 상품 선호와 인공지능·반도체 랠리에 대한 베팅이 야간 시간대까지 확장되고 있음을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“반도체 아니에요”…요즘 월가가 찜한 ‘개밥’, 실적발표 후 28% 폭등 [매일뉴욕]",
-          "url": "https://www.mk.co.kr/news/stock/12233035"
+          "title": "반도체·레버리지 ETF ‘뭉칫돈’…美 야간거래 첫주 53조원",
+          "url": "https://www.mk.co.kr/news/stock/12232543"
         }
       ]
     }

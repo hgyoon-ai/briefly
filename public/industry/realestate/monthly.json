@@ -1,103 +1,112 @@
 {
   "range": {
-    "from": "2026-11-15",
-    "to": "2026-12-14"
+    "from": "2026-11-17",
+    "to": "2026-12-16"
   },
   "kpis": {
-    "collected": 106,
-    "deduped": 106,
+    "collected": 105,
+    "deduped": 105,
     "uniqueTopics": 10,
     "marketShare": {
       "Market": 30,
       "Supply": 23,
       "Policy": 17,
       "Construction": 17,
-      "Regulation": 13,
+      "Regulation": 14,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/15-11/21)",
+      "week": "Week 1 (11/17-11/23)",
       "topicCounts": {
-        "Market": 17,
-        "Supply": 19,
-        "Policy": 8,
-        "Construction": 12,
+        "Market": 15,
+        "Supply": 16,
+        "Policy": 5,
+        "Construction": 10,
         "Regulation": 14
       }
     },
     {
-      "week": "Week 2 (11/22-11/28)",
+      "week": "Week 2 (11/24-11/30)",
       "topicCounts": {
-        "Market": 16,
-        "Supply": 10,
-        "Policy": 9,
-        "Construction": 9,
-        "Regulation": 6
+        "Market": 14,
+        "Supply": 9,
+        "Policy": 7,
+        "Construction": 6,
+        "Regulation": 5
       }
     },
     {
-      "week": "Week 3 (11/29-12/05)",
+      "week": "Week 3 (12/01-12/07)",
       "topicCounts": {
-        "Market": 24,
-        "Supply": 15,
-        "Policy": 13,
-        "Construction": 13,
-        "Regulation": 8
-      }
-    },
-    {
-      "week": "Week 4 (12/06-12/12)",
-      "topicCounts": {
-        "Market": 11,
+        "Market": 20,
         "Supply": 12,
-        "Policy": 9,
+        "Policy": 10,
+        "Construction": 10,
+        "Regulation": 7
+      }
+    },
+    {
+      "week": "Week 4 (12/08-12/14)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 12,
+        "Policy": 11,
         "Construction": 9,
         "Regulation": 5
       }
     },
     {
-      "week": "Week 5 (12/13-12/14)",
+      "week": "Week 5 (12/15-12/16)",
       "topicCounts": {
-        "Market": 1,
+        "Market": 3,
         "Supply": 2,
-        "Policy": 3,
+        "Policy": 2,
         "Construction": 1,
-        "Regulation": 1
+        "Regulation": 3
       }
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "realestate-1",
       "status": "ONGOING",
-      "title": "LH 조직개편·분사 논의 지연과 공공주택 공급 로드맵",
-      "summary": "정부의 LH 분사·조직개편 논의가 연내 마무리에서 내년 이후로 미뤄질 가능성이 커졌다. 이성훈 LH 사장은 충분한 검토와 협의를 강조하며 속도 조절에 나선 한편, 향후 5년간 100만 가구 공급 계획과 함께 대출 확대보다는 규제·공급 병행을 통한 주거 안정 기조를 분명히 하고 있다.",
-      "articleCount": 3,
+      "title": "소형주택 위주 재개발·재건축 단지 녹지기준 완화",
+      "summary": "소형주택을 전체 가구의 3분의 2 이상 공급하는 재개발·재건축 사업장은 공원·녹지 확보 기준이 가구당 3㎡에서 2㎡로 완화된다. 대단지 정비사업의 사업성 제고와 소형주택 공급 유도를 위한 규제 완화 흐름이 이어지고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "LH 분사 올해 넘길 듯 … 이성훈 \"검토 아직 부족\"",
-          "url": "https://www.mk.co.kr/news/realestate/12233802"
+          "title": "소형 많이 짓는 재개발 녹지규제 완화",
+          "url": "https://www.mk.co.kr/news/realestate/12234897"
         },
         {
           "source": "한국경제(부동산)",
-          "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
-          "url": "https://www.hankyung.com/article/202612148643i"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "LH 사장 “대출 확대가 집값·주거비 자극…규제·공급 병행” [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10968870"
+          "title": "대단지 재건축 규제 완화…녹지기준 가구당 3→2㎡",
+          "url": "https://www.hankyung.com/article/2026121517961"
         }
       ]
     },
     {
-      "id": 2,
+      "id": "realestate-2",
+      "status": "ONGOING",
+      "title": "LH 5년간 100만 가구 공급 계획과 가계부채 부담 인식",
+      "summary": "이성훈 LH 사장은 향후 5년간 100만 가구 공급 계획을 제시하면서도 \"더 빚내 집 살 때는 아니다\"라며 가계부채와 금리 부담을 고려한 신중한 내 집 마련을 강조했다. 공공 주도 공급 확대와 가계부채 리스크 관리가 동시에 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
+          "url": "https://www.hankyung.com/article/202612148643i"
+        }
+      ]
+    },
+    {
+      "id": "realestate-3",
       "status": "NEW",
-      "title": "LH, 전세임대 계약 심사에 AI 도입…공공임대 행정 디지털 전환",
-      "summary": "LH가 최대 수십 장에 이르는 전세임대 계약서류를 AI로 검토하는 시스템을 도입하면서, 공공전세·임대주택 심사 과정의 효율화와 오류 최소화에 나섰다. 서류 검토 자동화를 통해 처리 기간 단축과 민원 감소가 기대되며, 공공임대 행정 전반의 디지털 전환 신호탄으로 해석된다.",
+      "title": "LH, 전세임대 계약서류 AI 자동검토 도입",
+      "summary": "LH가 전세임대 계약서류 약 60장을 인공지능으로 검토하는 시스템을 도입한다. 방대한 임대차 서류 처리의 효율성과 정확도를 높여 전세임대 업무 속도 개선과 분쟁 예방이 기대된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -108,49 +117,30 @@
       ]
     },
     {
-      "id": 3,
-      "status": "NEW",
-      "title": "서울 소규모 위반건축물 한시적 양성화…전세 공급 확대 기대",
-      "summary": "서울시가 근생주택, 방 쪼개기 등 소규모 주거용 위반건축물에 대해 12년 만에 한시적 양성화를 추진한다. 일정 안전기준을 충족할 경우 사용승인을 허용해 임대시장에 합법 공급으로 편입시키려는 조치로, 전세난 완화 기대와 함께 안전·품질 저하 우려가 맞물려 논쟁이 이어지고 있다.",
+      "id": "realestate-4",
+      "status": "ONGOING",
+      "title": "현대건설, 고급 주거 브랜드와 자산관리 서비스 결합",
+      "summary": "현대건설이 고급 아파트 브랜드 '디에이치' 입주민을 대상으로 신한금융의 '신한 프리미어'와 협업한 자산관리 서비스를 제공한다. 고급 주거단지에 금융·세무·부동산 컨설팅을 결합하는 프리미엄 주거 서비스 경쟁이 확산되는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
-          "url": "https://biz.heraldcorp.com/article/10962412"
+          "source": "매일경제(부동산)",
+          "title": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
+          "url": "https://www.mk.co.kr/news/realestate/12234896"
         }
       ]
     },
     {
-      "id": 4,
+      "id": "realestate-5",
       "status": "ONGOING",
-      "title": "재건축·재개발 수주 경쟁 본격화…대형건설사 정비사업 확대",
-      "summary": "두산건설의 정비사업 수주액이 올해 6조원을 돌파하고, 현대건설이 잠실 장미아파트 재건축 수주전에 뛰어드는 등 대형 건설사의 도시정비사업 확대가 두드러지고 있다. 정비사업 수주 경쟁 심화로 설계·커뮤니티·브랜드 차별화가 가속화되는 가운데, 서울 핵심지 재건축을 둘러싼 수주전이 지속될 전망이다.",
-      "articleCount": 2,
+      "title": "잠실 장미아파트 재건축 수주 경쟁과 대형 단지 정비전",
+      "summary": "현대건설이 송파구 잠실 장미아파트 재건축 수주에 나서며 신속한 재건축과 차별화된 단지 계획을 내세웠다. 잠실 일대 마지막 대형 재건축 물량을 둘러싼 대형 건설사들의 정비사업 경쟁이 본격화되고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "두산건설 정비사업 올해 6조 돌파",
-          "url": "https://www.mk.co.kr/news/realestate/12233800"
-        },
         {
           "source": "헤럴드경제(부동산)",
           "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
           "url": "https://biz.heraldcorp.com/article/10967201"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "종부세 급등 논란…일부 납세자 세부담 10배 증가",
-      "summary": "일부 보유자들의 종합부동산세 고지액이 1년 새 최대 10배까지 뛰면서 세부담 급증 논란이 커지고 있다. 고가·다주택 보유층을 중심으로 종부세 완화 요구가 재점화되는 가운데, 조세 형평성과 부동산 시장 안정 사이에서 추가 제도 조정 논의가 이어질 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "7만원이 75만원 됐다…1년 만에 10배 뛴 종부세 고지서 '발칵'",
-          "url": "https://www.hankyung.com/article/202612049067H"
         }
       ]
     }

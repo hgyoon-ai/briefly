@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-17",
+    "to": "2026-12-16"
+  },
+  "kpis": {
+    "collected": 46,
+    "deduped": 46,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 24,
+      "Competition": 22,
+      "Investment": 22,
+      "Demand": 16,
+      "Policy": 15,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/17-11/23)",
+      "topicCounts": {
+        "Roadmap": 14,
+        "Competition": 9,
+        "Investment": 9,
+        "Demand": 7,
+        "Policy": 8
+      }
+    },
+    {
+      "week": "Week 2 (11/24-11/30)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 7,
+        "Investment": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/01-12/07)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Competition": 6,
+        "Investment": 6,
+        "Demand": 5,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 4 (12/08-12/14)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Competition": 8,
+        "Investment": 9,
+        "Demand": 7,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/15-12/16)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Competition": 2,
+        "Investment": 0,
+        "Demand": 0,
+        "Policy": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "ONGOING",
+      "title": "테슬라 자율주행 안전성 논란과 규제 환경 재조정",
+      "summary": "미국 플로리다에서 오토파일럿/풀셀프드라이빙이 켜진 상태의 테슬라 차량이 치명적 사고를 내며, 자율주행 보조 기능의 안전성과 운전자 책임 범위를 둘러싼 규제·법적 논쟁이 재점화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "NEW",
+      "title": "테슬라 Assisted Driving의 EU 전역 승인으로 자율주행 상용화 가속",
+      "summary": "테슬라가 명칭 변경과 안전 요구조건 수용을 통해 EU 27개국에서 Assisted Driving(구 FSD) 승인을 획득하면서, 유럽 시장에서 고급 운전자 보조 기능 상용화와 경쟁사 대응이 한층 가속될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "테슬라 2026 홀리데이 업데이트로 FSD v15와 구형 차량 소프트웨어 경쟁력 강화",
+      "summary": "테슬라는 2026 홀리데이 업데이트에서 FSD v15와 구형 모델 3/Y용 Grok 지원을 포함한 대규모 소프트웨어 업그레이드를 제공하며, 기존 고객 유지와 OTA 기반 소프트웨어 경쟁력을 강화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "ONGOING",
+      "title": "테슬라 4680 배터리 리더 퇴사로 드러난 배터리 생산 차질",
+      "summary": "테슬라의 4680 배터리 담당 부사장 퇴사 소식은 핵심 배터리 셀 양산 난관과 생산 확대 지연 문제를 부각시키며, 향후 차량 공급 계획과 원가 경쟁력에 대한 불확실성을 키우고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "유럽 물류 부문의 대형 전기 세미 트럭 도입 본격화",
+      "summary": "스페인 물류사 Ferquiastur가 1,142마력급 IVECO 전기 세미 트럭 30대를 도입하며, 장거리 화물 운송 영역에서도 고성능 전기 트럭 전환과 상업용 EV 수요 확대가 가시화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+          "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-16",
+  "highlights": {
+    "bullets": [
+      "핵심: 마이크로소프트 연구진은 소규모 모델 편집으로 거부 응답을 제거하는 새로운 기법 Sparbliterate를 제안했습니다.",
+      "핵심: Building Robust and Domain-Adapted Tabular Foundation Models",
+      "트렌드: 오늘은 Models 관련 흐름이 두드러집니다."
+    ],
+    "topTopics": [
+      "Models",
+      "Tooling",
+      "Research",
+      "Training"
+    ],
+    "stats": {
+      "collected": 8,
+      "deduped": 8
+    }
+  },
+  "cards": [
+    {
+      "id": "ai_0001",
+      "tab": "ai",
+      "publishedAt": "2026-12-15T02:01:03+09:00",
+      "source": "Microsoft Research Blog",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "summary": [
+        "마이크로소프트 연구진은 소규모 모델 편집으로 거부 응답을 제거하는 새로운 기법 Sparbliterate를 제안했습니다.",
+        "그러나 유해 요청에 대해 답변을 의도적으로 신뢰 불가능하게 만드는 Fool’s Gold와 같은 학습 기반 방어는 이 편집에도 여전히 효과적임이 확인되었습니다.",
+        "이는 단순 거부 메커니즘이 우회되더라도 학습 단계에서 설계된 안전 장치는 지속적인 방어력을 가질 수 있음을 시사합니다."
+      ],
+      "whyItMatters": "거부 행동이 우회되는 새로운 공격 기법 등장 속에서도 학습 기반 안전 기법이 유효함을 보여, 향후 안전한 AI 설계 전략에 중요한 근거를 제공하기 때문입니다.",
+      "topics": [
+        "Safety",
+        "Research",
+        "Models",
+        "Training"
+      ],
+      "status": "NEW",
+      "hash": "a70ebebad4f48ceb6c7e2f5612091c5f7dbe921da8b33e04a7f21761b8e6516f",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    },
+    {
+      "id": "ai_0002",
+      "tab": "ai",
+      "publishedAt": "2026-12-16T00:13:08+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": [
+        "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "관련 업데이트가 이어지고 있음",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Models"
+      ],
+      "status": "NEW",
+      "hash": "a83e276b86e03943633c2af14ef569cd6c8b8c2cc12483bd0b76d002856fca74",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "id": "ai_0003",
+      "tab": "ai",
+      "publishedAt": "2026-12-15T15:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": [
+        "AI use is accelerating. So is the gap between companies.",
+        "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI an",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Tooling"
+      ],
+      "status": "NEW",
+      "hash": "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "id": "ai_0004",
+      "tab": "ai",
+      "publishedAt": "2026-12-15T05:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": [
+        "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Models"
+      ],
+      "status": "NEW",
+      "hash": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "id": "ai_0005",
+      "tab": "ai",
+      "publishedAt": "2026-12-15T02:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "summary": [
+        "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+        "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Models",
+        "Training",
+        "Product"
+      ],
+      "status": "NEW",
+      "hash": "7b810ec340e580d90eab831c7ccad83e368307eef5c989b921f7aa2181530d65",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-17",
+    "to": "2026-12-16"
+  },
+  "kpis": {
+    "collected": 105,
+    "deduped": 105,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 30,
+      "Supply": 23,
+      "Policy": 17,
+      "Construction": 17,
+      "Regulation": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/17-11/23)",
+      "topicCounts": {
+        "Market": 15,
+        "Supply": 16,
+        "Policy": 5,
+        "Construction": 10,
+        "Regulation": 14
+      }
+    },
+    {
+      "week": "Week 2 (11/24-11/30)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 9,
+        "Policy": 7,
+        "Construction": 6,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 3 (12/01-12/07)",
+      "topicCounts": {
+        "Market": 20,
+        "Supply": 12,
+        "Policy": 10,
+        "Construction": 10,
+        "Regulation": 7
+      }
+    },
+    {
+      "week": "Week 4 (12/08-12/14)",
+      "topicCounts": {
+        "Market": 14,
+        "Supply": 12,
+        "Policy": 11,
+        "Construction": 9,
+        "Regulation": 5
+      }
+    },
+    {
+      "week": "Week 5 (12/15-12/16)",
+      "topicCounts": {
+        "Market": 3,
+        "Supply": 2,
+        "Policy": 2,
+        "Construction": 1,
+        "Regulation": 3
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "realestate-1",
+      "status": "ONGOING",
+      "title": "소형주택 위주 재개발·재건축 단지 녹지기준 완화",
+      "summary": "소형주택을 전체 가구의 3분의 2 이상 공급하는 재개발·재건축 사업장은 공원·녹지 확보 기준이 가구당 3㎡에서 2㎡로 완화된다. 대단지 정비사업의 사업성 제고와 소형주택 공급 유도를 위한 규제 완화 흐름이 이어지고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "소형 많이 짓는 재개발 녹지규제 완화",
+          "url": "https://www.mk.co.kr/news/realestate/12234897"
+        },
+        {
+          "source": "한국경제(부동산)",
+          "title": "대단지 재건축 규제 완화…녹지기준 가구당 3→2㎡",
+          "url": "https://www.hankyung.com/article/2026121517961"
+        }
+      ]
+    },
+    {
+      "id": "realestate-2",
+      "status": "ONGOING",
+      "title": "LH 5년간 100만 가구 공급 계획과 가계부채 부담 인식",
+      "summary": "이성훈 LH 사장은 향후 5년간 100만 가구 공급 계획을 제시하면서도 \"더 빚내 집 살 때는 아니다\"라며 가계부채와 금리 부담을 고려한 신중한 내 집 마련을 강조했다. 공공 주도 공급 확대와 가계부채 리스크 관리가 동시에 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
+          "url": "https://www.hankyung.com/article/202612148643i"
+        }
+      ]
+    },
+    {
+      "id": "realestate-3",
+      "status": "NEW",
+      "title": "LH, 전세임대 계약서류 AI 자동검토 도입",
+      "summary": "LH가 전세임대 계약서류 약 60장을 인공지능으로 검토하는 시스템을 도입한다. 방대한 임대차 서류 처리의 효율성과 정확도를 높여 전세임대 업무 속도 개선과 분쟁 예방이 기대된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "LH, 전세임대 계약서류 60장 AI가 검토한다",
+          "url": "https://www.hankyung.com/article/202612148601i"
+        }
+      ]
+    },
+    {
+      "id": "realestate-4",
+      "status": "ONGOING",
+      "title": "현대건설, 고급 주거 브랜드와 자산관리 서비스 결합",
+      "summary": "현대건설이 고급 아파트 브랜드 '디에이치' 입주민을 대상으로 신한금융의 '신한 프리미어'와 협업한 자산관리 서비스를 제공한다. 고급 주거단지에 금융·세무·부동산 컨설팅을 결합하는 프리미엄 주거 서비스 경쟁이 확산되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
+          "url": "https://www.mk.co.kr/news/realestate/12234896"
+        }
+      ]
+    },
+    {
+      "id": "realestate-5",
+      "status": "ONGOING",
+      "title": "잠실 장미아파트 재건축 수주 경쟁과 대형 단지 정비전",
+      "summary": "현대건설이 송파구 잠실 장미아파트 재건축 수주에 나서며 신속한 재건축과 차별화된 단지 계획을 내세웠다. 잠실 일대 마지막 대형 재건축 물량을 둘러싼 대형 건설사들의 정비사업 경쟁이 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
+          "url": "https://biz.heraldcorp.com/article/10967201"
+        }
+      ]
+    }
+  ]
+}
