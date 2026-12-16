@@ -7,140 +7,124 @@
   },
   "clusters": [
     {
-      "id": "0e7f0ea7138d4c2acfaa559b3bdd1c9de469b6f8",
-      "name": "Skydive",
+      "id": "7f9dfb3ddfa3a77845887bfe3305ba66a10d5486",
+      "name": "lostfnm/hotd0g",
       "section": "discussions",
       "status": "NEW",
-      "score": 2556.0,
-      "oneLiner": "Skydive에 대한 공유/분석 글입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 2670.22,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,498"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "315"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-16"
+        },
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "1568p · 1346c"
+          "value": "2172p · 1084c"
         }
       ],
       "links": [
         {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50895017"
+          "label": "GitHub",
+          "url": "https://github.com/lostfnm/hotd0g"
         },
         {
-          "label": "Source",
-          "url": "https://openai.com/index/meet-skydive/"
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50906571"
         }
       ],
       "tags": []
     },
     {
-      "id": "456b2ecec4763e0ed964a157ca996c589472f938",
-      "name": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "id": "33823b5070db7354b3f13082c83ee9a37c240f69",
+      "name": "OpenPilot 1.0",
       "section": "discussions",
       "status": "NEW",
-      "score": 910.2,
-      "oneLiner": "GPT-6.3 Astra is a beast at video creation and 3D modeling에 대한 공유/분석 글입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "score": 887.4,
+      "oneLiner": "OpenPilot 1.0에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "783p · 367c"
+          "value": "859p · 310c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50899404"
+          "url": "https://news.ycombinator.com/item?id=50909348"
         },
         {
           "label": "Source",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-        }
-      ],
-      "tags": [
-        "editor"
-      ]
-    },
-    {
-      "id": "952d1921a6d4b409223bcca0d545349fac4b67b6",
-      "name": "Gemini Agent",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 709.8,
-      "oneLiner": "Gemini Agent에 대한 공유/분석 글입니다.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "595p · 294c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50893169"
-        },
-        {
-          "label": "Source",
-          "url": "https://gemini.google/overview/agent/"
-        }
-      ],
-      "tags": [
-        "agent tooling"
-      ]
-    },
-    {
-      "id": "a13d2933e960bc35f99037ac4d5913dac56be81b",
-      "name": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 668.4,
-      "oneLiner": "Wait till AI turns its attention to papers in the humanities and social sciences에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "272p · 421c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50894420"
-        },
-        {
-          "label": "Source",
-          "url": "https://twitter.com/paulg/status/2132515722815316160"
+          "url": "https://blog.comma.ai/openpilot1.0/"
         }
       ],
       "tags": []
     },
     {
-      "id": "dca8774b1ea4327f3826a56d124eedebc0c6db8c",
-      "name": "Permission received from Arm to keep running this site",
-      "section": "trending",
+      "id": "52c57aa226f6043a9adc2539265c4651436e49c0",
+      "name": "We call upon Congress to protect open source and open-weight A.I.",
+      "section": "discussions",
       "status": "NEW",
-      "score": 666.6,
-      "oneLiner": "Permission received from Arm to keep running this site에 대한 공유/분석 글입니다.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "score": 798.6,
+      "oneLiner": "We call upon Congress to protect open source and open-weight A.I.에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "903p · 104c"
+          "value": "791p · 270c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50894458"
+          "url": "https://news.ycombinator.com/item?id=50913048"
         },
         {
           "label": "Source",
-          "url": "https://arm.jonpalmisc.com/?date=20261214"
+          "url": "https://openintelligence.foundation/protect-open-models/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "9bcab564bb7edbf1dbcab1f9e39204682266187d",
+      "name": "Principles of Loop Engineering",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 792.6,
+      "oneLiner": "Principles of Loop Engineering에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "561p · 380c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50903585"
+        },
+        {
+          "label": "Source",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/"
         }
       ],
       "tags": []
@@ -150,24 +134,24 @@
       "name": "tiann/iDroid",
       "section": "releases",
       "status": "NEW",
-      "score": 599.84,
+      "score": 624.9,
       "oneLiner": "Open an app. You're in iOS.",
       "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "13,740"
+          "value": "14,331"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "1,512"
+          "value": "1,583"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
         },
         {
           "source": "GitHub",
@@ -188,191 +172,210 @@
       "tags": []
     },
     {
-      "id": "ca614631f5f860b42b4c0923e1a5b2ae9d1cfafc",
-      "name": "No home",
+      "id": "c8eb7a8e803e8611d212b3664f3500294a0f4eed",
+      "name": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "section": "discussions",
       "status": "NEW",
-      "score": 540.0,
-      "oneLiner": "No home에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 589.2,
+      "oneLiner": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video] 관련 발표/데모 영상입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 발표 영상/데모 기반으로 확산 중입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "504p · 198c"
+          "value": "662p · 160c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50894248"
+          "url": "https://news.ycombinator.com/item?id=50912948"
         },
         {
           "label": "Source",
-          "url": "https://ethanmarcotte.com/wrote/no-home/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "2fb4419e5ac73f2adf59bf46737345c173cb0d2c",
-      "name": "Technical Review at Oxide",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 456.0,
-      "oneLiner": "Technical Review at Oxide에 대한 공유/분석 글입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "460p · 150c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50895419"
-        },
-        {
-          "label": "Source",
-          "url": "https://rfd.shared.oxide.computer/rfd/0801"
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
         }
       ],
       "tags": [
-        "editor"
+        "editor",
+        "testing"
       ]
     },
     {
-      "id": "a895b3d8ff378b7ff53ce295b30498de13b84412",
-      "name": "ds-kimi/keytremor",
+      "id": "571799a4a05cd1c2c36fd7e06ca58d40fbe2e5d4",
+      "name": "walidboulanouar/freefall",
       "section": "releases",
       "status": "NEW",
-      "score": 450.7,
-      "oneLiner": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "score": 542.7,
+      "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "415"
+          "value": "12,007"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "35"
+          "value": "2,121"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v1.0.0"
-        },
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "419p · 135c"
+          "value": "v0.2.0"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/ds-kimi/keytremor"
+          "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "label": "Release",
-          "url": "https://github.com/ds-kimi/keytremor/releases/tag/v1.0.0"
-        },
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50896804"
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0"
         }
       ],
       "tags": [
-        "eval"
+        "agent tooling"
       ]
     },
     {
-      "id": "04d1e22345d5b1b7c43fbdb50aa401b620646108",
-      "name": "Tell Congress: No ID Checks for Open Models",
+      "id": "a1c7cf5af141edf61303455712414b50e60d2ad3",
+      "name": "AI was cheap until we couldn't work without it",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 480.0,
+      "oneLiner": "AI was cheap until we couldn't work without it에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "242p · 279c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50911359"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c76828d5d7bafc9fce03a80b95c306728210641a",
+      "name": "I figured out how to handle cell phones in my classroom",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 472.8,
+      "oneLiner": "I figured out how to handle cell phones in my classroom에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "332p · 228c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50915069"
+        },
+        {
+          "label": "Source",
+          "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "49fc06ca910b4b0b2902614a3e5c759b7995e637",
+      "name": "Go Contributions in the LLM Era",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 441.6,
+      "oneLiner": "Go Contributions in the LLM Era에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "432p · 152c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50905666"
+        },
+        {
+          "label": "Source",
+          "url": "https://go.dev/blog/llm-era"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "bc8865832337ae3931632795cb5e94cf893c0ade",
+      "name": "Gemini Decision 2",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 396.0,
+      "oneLiner": "Gemini Decision 2에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "420p · 120c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50911482"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f32330026b4e265bd6d3abf58e709a787f076369",
+      "name": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "section": "trending",
       "status": "NEW",
-      "score": 447.0,
-      "oneLiner": "Tell Congress: No ID Checks for Open Models에 대한 공유/분석 글입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "score": 350.4,
+      "oneLiner": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "521p · 112c"
+          "value": "372p · 106c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50892409"
+          "url": "https://news.ycombinator.com/item?id=50910525"
         },
         {
           "label": "Source",
-          "url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "a4c62349a8a3d5528b8232b4f1e5edcecd0f8940",
-      "name": "I cut GTA Online loading times by 70% (2021)",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 435.6,
-      "oneLiner": "I cut GTA Online loading times by 70% (2021)에 대한 공유/분석 글입니다.",
-      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "384p · 171c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50893962"
-        },
-        {
-          "label": "Source",
-          "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "a6d831f6066c669e87fc05a4695859b4597b9eeb",
-      "name": "I got hacked and now treat local security with more care",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 433.2,
-      "oneLiner": "I got hacked and now treat local security with more care에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 보안 관점에서 재점검 흐름이 이어지고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "384p · 169c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50895210"
-        },
-        {
-          "label": "Source",
-          "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+          "url": "https://www.health100.com/phr_privacy_policy"
         }
       ],
       "tags": [
@@ -380,55 +383,28 @@
       ]
     },
     {
-      "id": "9bcab564bb7edbf1dbcab1f9e39204682266187d",
-      "name": "Principles of Loop Engineering",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 370.2,
-      "oneLiner": "Principles of Loop Engineering에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "283p · 167c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50903585"
-        },
-        {
-          "label": "Source",
-          "url": "https://jonathannen.com/principles-of-loop-engineering/"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "0dd4a5e021eb770ae287c932a30c7c94ac0c6f68",
       "name": "51bodila/all-uncensored-ai",
       "section": "trending",
       "status": "NEW",
-      "score": 291.04,
+      "score": 297.28,
       "oneLiner": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "6,920"
+          "value": "7,067"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "712"
+          "value": "730"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
         }
       ],
       "links": [
@@ -440,87 +416,70 @@
       "tags": []
     },
     {
-      "id": "bb6b81fd9e580058af5f67bb79274dc8cd5350db",
-      "name": "Unauthorized access to the information system of France's Ministry of Finance",
+      "id": "7a525fc010d5959c6038b6e42a870fc24351bd5b",
+      "name": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "section": "trending",
       "status": "NEW",
-      "score": 253.2,
-      "oneLiner": "Unauthorized access to the information system of France's Ministry of Finance에 대한 공유/분석 글입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 269.4,
+      "oneLiner": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "282p · 70c"
+          "value": "217p · 116c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50897197"
+          "url": "https://news.ycombinator.com/item?id=50906767"
         },
         {
           "label": "Source",
-          "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+          "url": "https://jo3-l.dev/posts/chonky-sdk/"
         }
       ],
-      "tags": [
-        "security"
-      ]
+      "tags": []
     },
     {
-      "id": "a6cdf52842b4ddcc45bcaa8e1dbd338ae1512e3e",
-      "name": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "id": "87bda4cae6da8e5af5e00bf9ff95c34b1bee0bc2",
+      "name": "tenderlove/zruby",
       "section": "trending",
       "status": "NEW",
-      "score": 208.2,
-      "oneLiner": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware에 대한 공유/분석 글입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "score": 219.26,
+      "oneLiner": "A Ruby implementation in Zig",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
       "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "328"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "17"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-16"
+        },
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "289p · 29c"
+          "value": "257p · 43c"
         }
       ],
       "links": [
         {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50893491"
+          "label": "GitHub",
+          "url": "https://github.com/tenderlove/zruby"
         },
         {
-          "label": "Source",
-          "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
-        }
-      ],
-      "tags": [
-        "editor",
-        "security"
-      ]
-    },
-    {
-      "id": "b89288c88b55a3ae73cdb4ef0195c3bb97524dcd",
-      "name": "Simulating iOS and Android",
-      "section": "trending",
-      "status": "NEW",
-      "score": 183.0,
-      "oneLiner": "Simulating iOS and Android에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "243p · 31c"
-        }
-      ],
-      "links": [
-        {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=50894740"
-        },
-        {
-          "label": "Source",
-          "url": "https://peachsim.com/why"
+          "url": "https://news.ycombinator.com/item?id=50906148"
         }
       ],
       "tags": []
@@ -530,24 +489,24 @@
       "name": "51bodila/quant-trading-math",
       "section": "trending",
       "status": "NEW",
-      "score": 175.86,
+      "score": 178.24,
       "oneLiner": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,961"
+          "value": "4,016"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "871"
+          "value": "880"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
         }
       ],
       "links": [
@@ -565,24 +524,24 @@
       "name": "Misakago/langcore-live2d-studio",
       "section": "releases",
       "status": "NEW",
-      "score": 164.26,
+      "score": 167.38,
       "oneLiner": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,414"
+          "value": "3,488"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "385"
+          "value": "393"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
         },
         {
           "source": "GitHub",
@@ -603,39 +562,123 @@
       "tags": []
     },
     {
-      "id": "571799a4a05cd1c2c36fd7e06ca58d40fbe2e5d4",
-      "name": "walidboulanouar/freefall",
-      "section": "trending",
+      "id": "6da0277491a1c62bfddadd2760d4a879567378ff",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "section": "releases",
       "status": "NEW",
-      "score": 151.92,
-      "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "score": 137.06,
+      "oneLiner": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,496"
+          "value": "2,812"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "604"
+          "value": "229"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-15"
+          "value": "2026-12-16"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/walidboulanouar/freefall"
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "895c5d6b0f8240079206e281aa2c680dbcfdb882",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "section": "trending",
+      "status": "NEW",
+      "score": 127.86,
+      "oneLiner": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "whyNow": "스타 증가와 업데이트 흐름이 동시에 관측되는 상승 구간입니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,017"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "359"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-16"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
         }
       ],
       "tags": [
-        "agent tooling"
+        "editor"
       ]
+    },
+    {
+      "id": "7477168f750dd8e308fa659944995519571493ae",
+      "name": "petergpt/cpp-3d-styles",
+      "section": "releases",
+      "status": "NEW",
+      "score": 106.38,
+      "oneLiner": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,030"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "259"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-16"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.0.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/petergpt/cpp-3d-styles"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/petergpt/cpp-3d-styles/releases/tag/v1.0.0"
+        }
+      ],
+      "tags": []
     }
   ]
 }
