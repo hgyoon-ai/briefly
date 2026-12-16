@@ -4,27 +4,27 @@
     "to": "2026-12-16"
   },
   "kpis": {
-    "collected": 63,
-    "deduped": 63,
+    "collected": 57,
+    "deduped": 57,
     "uniqueTopics": 10,
     "marketShare": {
-      "Models": 24,
+      "Models": 26,
       "Tooling": 23,
       "Research": 21,
-      "Product": 16,
-      "Infra": 15,
-      "Other": 1
+      "Infra": 17,
+      "Product": 14,
+      "Other": 0
     }
   },
   "weeklyData": [
     {
       "week": "Week 1 (11/17-11/23)",
       "topicCounts": {
-        "Models": 7,
-        "Tooling": 12,
-        "Research": 11,
-        "Product": 9,
-        "Infra": 9
+        "Models": 6,
+        "Tooling": 8,
+        "Research": 8,
+        "Infra": 7,
+        "Product": 3
       }
     },
     {
@@ -33,18 +33,18 @@
         "Models": 4,
         "Tooling": 6,
         "Research": 3,
-        "Product": 2,
-        "Infra": 3
+        "Infra": 3,
+        "Product": 2
       }
     },
     {
       "week": "Week 3 (12/01-12/07)",
       "topicCounts": {
-        "Models": 10,
-        "Tooling": 10,
-        "Research": 9,
-        "Product": 7,
-        "Infra": 8
+        "Models": 7,
+        "Tooling": 9,
+        "Research": 8,
+        "Infra": 7,
+        "Product": 6
       }
     },
     {
@@ -53,69 +53,69 @@
         "Models": 10,
         "Tooling": 5,
         "Research": 6,
-        "Product": 4,
-        "Infra": 3
+        "Infra": 3,
+        "Product": 4
       }
     },
     {
       "week": "Week 5 (12/15-12/16)",
       "topicCounts": {
-        "Models": 4,
-        "Tooling": 1,
+        "Models": 3,
+        "Tooling": 0,
         "Research": 1,
-        "Product": 1,
-        "Infra": 0
+        "Infra": 1,
+        "Product": 2
       }
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ai-1",
       "status": "NEW",
-      "title": "도메인 특화 테이블러 파운데이션 모델 부상",
-      "summary": "Hugging Face와 IBM 연구진이 도메인에 특화된 강건한 테이블러 파운데이션 모델을 제안하며, 범용 LLM을 넘어 구조화 데이터용 대형 기초 모델 시장이 본격 형성되는 흐름을 보여준다.",
+      "title": "음악 생성 AI의 공동 창작 단계 진입",
+      "summary": "Google DeepMind의 Lyria 4는 단순한 음악 자동 생성에서 벗어나, 아티스트가 프롬프트·편집·피드백을 통해 함께 곡을 만들어가는 ‘공동 제작(co-production)’ 워크플로를 강조한다. 이는 음악 제작 도구로서의 생성형 AI 상용화를 한 단계 진전시키는 업데이트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
+      "status": "NEW",
+      "title": "테이블 데이터용 LLM: NVIDIA Kumo-Labs 탭큘러 모델",
+      "summary": "NVIDIA Kumo-Labs의 Tabular Language Prediction 모델은 LLM에 테이블 데이터용 인컨텍스트 러닝 능력을 부여해, 스키마가 다양한 표 데이터를 프롬프트만으로 분석·예측할 수 있게 한다. 구조화 데이터 분석에 특화된 LLM 활용 경로가 열리고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Hugging Face Blog",
-          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
         }
       ]
     },
     {
-      "id": 2,
+      "id": "ai-3",
       "status": "NEW",
-      "title": "엔터프라이즈 AI 채택 가속과 기업 간 격차 확대",
-      "summary": "2026년 엔터프라이즈 AI 활용이 2배 이상 성장하고 에이전트가 산업 전반으로 확산되면서, 선도 기업과 후발 기업 사이의 생산성과 경쟁력 격차가 빠르게 벌어지는 추세가 강조된다.",
+      "title": "리테일 특화 AI 어시스턴트 확장: NVIDIA Nemotron 활용",
+      "summary": "NVIDIA Nemotron 기반 리테일 AI 어시스턴트는 더 많은 동시 쇼핑객 질의를 처리하도록 스케일링하는 방법을 제시한다. 도메인 특화 모델·툴링을 활용해 고객 응대 자동화 품질을 유지하면서도 처리량과 비용 효율을 높이는 상용 레퍼런스로 주목된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "OpenAI Blog",
-          "title": "AI use is accelerating. So is the gap between companies.",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
+          "source": "NVIDIA Developer Blog",
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
         }
       ]
     },
     {
-      "id": 3,
-      "status": "NEW",
-      "title": "모델 편집으로 거부 제거 vs 학습 기반 안전 방어의 지속성",
-      "summary": "소규모 파라미터 편집으로 안전 거부 응답을 우회할 수 있는 Sparbliterate 기법이 제안됐지만, 유해 질의에 대해 의도적으로 신뢰 불가능한 출력을 유도하는 Fool’s Gold 같은 학습 기반 방어는 이러한 편집에도 상당 부분 유지되는 것으로 나타났다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Microsoft Research Blog",
-          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
-        }
-      ]
-    },
-    {
-      "id": 4,
+      "id": "ai-4",
       "status": "ONGOING",
-      "title": "NeurIPS 2026에서 드러난 차세대 AI 연구 지형",
-      "summary": "마이크로소프트는 NeurIPS 2026에서 효율성, 기초 연구, 대규모 모델, 실세계 적용을 아우르는 연구를 대거 공개하며, 연구-제품-사회 적용을 잇는 파이프라인을 강화하는 방향을 제시하고 있다.",
+      "title": "NeurIPS 2026에서 드러난 차세대 AI 연구 방향",
+      "summary": "마이크로소프트는 NeurIPS 2026에서 기초 모델, 효율적 학습, 안전하고 책임 있는 AI, 산업·공공 부문 활용 사례까지 폭넓은 연구를 발표했다. 연구에서 실제 제품과 서비스로 이어지는 ‘연구–배포’ 파이프라인을 강화하는 흐름이 지속되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,10 +126,10 @@
       ]
     },
     {
-      "id": 5,
+      "id": "ai-5",
       "status": "ONGOING",
-      "title": "Nemotron 오픈 데이터 공개로 모델 데이터셋 투명성 강화",
-      "summary": "Hugging Face가 Nemotron 모델의 데이터 출처, 라이선스, 전처리, 품질·다양성 평가를 상세 공개하며, 대형 모델 훈련 데이터에 대한 투명성과 책임 있는 데이터 사용 기준을 높이고 있다.",
+      "title": "Nemotron 공개 데이터 세트 투명성 강화",
+      "summary": "Nemotron 모델에 사용된 공개 데이터의 출처, 라이선스, 전처리 기준, 품질·다양성 평가와 메타데이터가 상세히 공개되었다. 대형 모델 학습 데이터에 대한 투명성과 책임 있는 데이터 거버넌스 요구가 계속 커지는 가운데, 이를 충족하려는 시도로 볼 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {

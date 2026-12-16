@@ -10,12 +10,12 @@
   },
   "topTopics": [
     {
-      "name": "Market",
+      "name": "Policy",
       "count": 13
     },
     {
-      "name": "Policy",
-      "count": 10
+      "name": "Market",
+      "count": 11
     },
     {
       "name": "Supply",
@@ -23,20 +23,20 @@
     },
     {
       "name": "UrbanRenewal",
-      "count": 9
+      "count": 7
     }
   ],
   "topicTrend": [
     {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
-      "topic": "Market",
+      "topic": "Policy",
       "count": 0
     },
     {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
-      "topic": "Policy",
+      "topic": "Market",
       "count": 0
     },
     {
@@ -50,6 +50,12 @@
       "dayOfWeek": "Thu",
       "topic": "UrbanRenewal",
       "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Policy",
+      "count": 2
     },
     {
       "date": "2026-12-11",
@@ -60,12 +66,6 @@
     {
       "date": "2026-12-11",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-11",
-      "dayOfWeek": "Fri",
       "topic": "Supply",
       "count": 3
     },
@@ -74,6 +74,12 @@
       "dayOfWeek": "Fri",
       "topic": "UrbanRenewal",
       "count": 3
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 1
     },
     {
       "date": "2026-12-12",
@@ -84,12 +90,6 @@
     {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
       "topic": "Supply",
       "count": 2
     },
@@ -98,6 +98,12 @@
       "dayOfWeek": "Sat",
       "topic": "UrbanRenewal",
       "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Policy",
+      "count": 2
     },
     {
       "date": "2026-12-13",
@@ -108,12 +114,6 @@
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
       "topic": "Supply",
       "count": 1
     },
@@ -126,18 +126,18 @@
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
+      "topic": "Policy",
+      "count": 3
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
       "topic": "Market",
       "count": 1
     },
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
       "topic": "Supply",
       "count": 2
     },
@@ -150,107 +150,93 @@
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Market",
-      "count": 3
+      "topic": "Policy",
+      "count": 0
     },
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 2
+      "topic": "Market",
+      "count": 0
     },
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
       "topic": "Supply",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
       "topic": "UrbanRenewal",
-      "count": 3
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Market",
       "count": 0
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
       "topic": "Policy",
-      "count": 0
+      "count": 5
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Market",
+      "count": 1
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
       "topic": "Supply",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
       "topic": "UrbanRenewal",
-      "count": 0
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": "realestate-1",
-      "status": "ONGOING",
-      "title": "소형 주택 많이 짓는 재개발·재건축 단지 녹지기준 완화",
-      "summary": "재개발·재건축 사업장에서 전체 가구의 3분의 2 이상을 소형주택으로 공급하면 의무 공원·녹지 기준이 가구당 3㎡에서 2㎡로 완화된다. 대단지 재건축까지 포함한 녹지 규제 완화 기조가 이어지며 도심 내 소형 주택 공급 확대를 위한 인센티브가 강화되는 추세다.",
-      "articleCount": 2,
+      "status": "NEW",
+      "title": "전통시장 정비사업을 활용한 도심 주택공급 확대 논의",
+      "summary": "노후 전통시장을 도시정비사업 방식으로 재정비해 도심 내 주택공급을 늘리자는 논의가 이어지고 있다. 상권 보호와 임대인·임차인 보상체계 설계, 소규모 정비 특례 등과 연계한 정책 지원이 핵심 이슈로 부상했다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "소형 많이 짓는 재개발 녹지규제 완화",
-          "url": "https://www.mk.co.kr/news/realestate/12234897"
-        },
-        {
           "source": "한국경제(부동산)",
-          "title": "대단지 재건축 규제 완화…녹지기준 가구당 3→2㎡",
-          "url": "https://www.hankyung.com/article/2026121517961"
+          "title": "전통시장 정비사업, 주택공급 단비 될까",
+          "url": "https://www.hankyung.com/article/2026121645091"
         }
       ]
     },
     {
       "id": "realestate-2",
       "status": "NEW",
-      "title": "LH, 향후 5년간 100만 가구 공급 계획",
-      "summary": "이성훈 LH 사장은 가계부채 부담으로 ‘더 빚내 집 살 상황이 아니다’라고 진단하면서도 공공부문이 향후 5년간 100만 가구를 공급해 주거 안정을 뒷받침하겠다는 계획을 밝혔다. 공공 주도 대량 공급 기조가 당분간 유지될 가능성이 커졌다.",
+      "title": "주택 착공 10년 새 85% 급감…공급 정상화 위한 규제 완화 요구",
+      "summary": "최근 10년간 주택 착공 물량이 85% 급감한 가운데, 업계와 연구기관이 주택 수 제외 특례 확대, 세제·대출 규제 완화 등 공급 정상화를 위한 정책 전환을 요구하고 있다. 민간 사업성 회복과 금융 접근성 개선이 핵심 대안으로 제시된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
-          "url": "https://www.hankyung.com/article/202612148643i"
+          "source": "헤럴드경제(부동산)",
+          "title": "주택 착공 10년 새 85% 급감…“주택 수 제외 특례 확대, 대출 규제 풀어야”",
+          "url": "https://biz.heraldcorp.com/article/10971675"
         }
       ]
     },
     {
       "id": "realestate-3",
       "status": "NEW",
-      "title": "LH, 전세임대 계약서류에 AI 검토 도입",
-      "summary": "LH가 전세임대 관련 최대 60장에 달하는 계약서류를 인공지능이 검토하는 시스템을 도입한다. 전세임대 심사·서류 검토 업무 효율화를 통해 처리 기간을 단축하고, 누락·오류를 줄여 임차인 보호와 행정 효율성 제고를 동시에 노린 조치다.",
-      "articleCount": 1,
+      "title": "대형 건설사 도시정비 수주 경쟁과 실적 확대",
+      "summary": "도시정비사업 시장에서 대형 건설사들의 수주 경쟁이 심화되고 있다. 두산건설은 올해 정비사업 수주액이 6조원을 돌파했고, 현대건설은 잠실 장미아파트 재건축 사업에 출사표를 던지는 등 도심 재개발·재건축 수주전이 지속 확대되는 흐름이다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "LH, 전세임대 계약서류 60장 AI가 검토한다",
-          "url": "https://www.hankyung.com/article/202612148601i"
-        }
-      ]
-    },
-    {
-      "id": "realestate-4",
-      "status": "ONGOING",
-      "title": "현대건설, 잠실 장미아파트 재건축 사업 본격화",
-      "summary": "현대건설이 송파구 잠실 장미아파트 재건축 수주전에 본격적으로 뛰어들며 ‘잠실 마지막 퍼즐’ 사업지 선점을 노리고 있다. 신속한 재건축 추진과 고급화·특화 설계를 앞세워 경쟁 건설사와 차별화를 꾀하는 등 강남·잠실권 재건축 시장 경쟁이 심화되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
+          "source": "매일경제(부동산)",
+          "title": "두산건설 정비사업 올해 6조 돌파",
+          "url": "https://www.mk.co.kr/news/realestate/12233800"
+        },
         {
           "source": "헤럴드경제(부동산)",
           "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
@@ -259,16 +245,35 @@
       ]
     },
     {
+      "id": "realestate-4",
+      "status": "NEW",
+      "title": "LH의 공공주택 100만 가구 공급 계획과 조직 갈등 변수",
+      "summary": "LH가 향후 5년간 100만 가구 공급 계획을 밝힌 가운데, 정부의 조직 분리 추진에 반발한 LH노조가 총파업을 예고해 공공주도 공급 확대 정책에 변수가 되고 있다. 공급 목표 달성과 조직 개편, 노사 갈등 관리가 동시에 중요한 이슈로 떠올랐다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
+          "url": "https://www.hankyung.com/article/202612148643i"
+        },
+        {
+          "source": "매일경제(부동산)",
+          "title": "총파업 예고한 LH노조… 공공주도 '닥공'도 암초",
+          "url": "https://www.mk.co.kr/news/realestate/12235794"
+        }
+      ]
+    },
+    {
       "id": "realestate-5",
       "status": "NEW",
-      "title": "고급 아파트 입주민 대상 자산관리·컨시어지 서비스 확대",
-      "summary": "현대건설이 고급 아파트 브랜드 ‘디에이치’ 입주민을 대상으로 신한금융의 자산관리 브랜드와 연계한 부동산·세무·투자 컨설팅 서비스를 제공한다. 하이엔드 주거단지에서 금융·자산관리와 결합한 라이프스타일 서비스가 차별화 요소로 부각되는 흐름이 강화되고 있다.",
+      "title": "전세임대 업무에 AI 도입…공공 임대주택 행정 혁신",
+      "summary": "LH가 전세임대 계약서류 수십 장을 AI로 검토하는 시스템을 도입하며, 공공 임대주택 행정의 효율화와 오류 감소를 추진하고 있다. 임대계약 심사 자동화, 업무 처리기간 단축 등 디지털 전환이 확산되는 추세다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
-          "url": "https://www.mk.co.kr/news/realestate/12234896"
+          "source": "한국경제(부동산)",
+          "title": "LH, 전세임대 계약서류 60장 AI가 검토한다",
+          "url": "https://www.hankyung.com/article/202612148601i"
         }
       ]
     }

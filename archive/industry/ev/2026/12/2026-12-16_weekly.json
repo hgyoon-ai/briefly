@@ -10,15 +10,15 @@
   },
   "topTopics": [
     {
-      "name": "Competition",
-      "count": 6
-    },
-    {
       "name": "Demand",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Investment",
+      "count": 7
+    },
+    {
+      "name": "Competition",
       "count": 6
     },
     {
@@ -30,12 +30,6 @@
     {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
-      "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-12-10",
-      "dayOfWeek": "Thu",
       "topic": "Demand",
       "count": 1
     },
@@ -48,14 +42,14 @@
     {
       "date": "2026-12-10",
       "dayOfWeek": "Thu",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-11",
-      "dayOfWeek": "Fri",
       "topic": "Competition",
       "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 0
     },
     {
       "date": "2026-12-11",
@@ -67,6 +61,12 @@
       "date": "2026-12-11",
       "dayOfWeek": "Fri",
       "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Competition",
       "count": 1
     },
     {
@@ -78,12 +78,6 @@
     {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
-      "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
       "topic": "Demand",
       "count": 2
     },
@@ -96,13 +90,13 @@
     {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
-      "topic": "Roadmap",
+      "topic": "Competition",
       "count": 1
     },
     {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Competition",
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
       "count": 1
     },
     {
@@ -120,18 +114,18 @@
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
       "topic": "Roadmap",
       "count": 2
     },
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
       "topic": "Demand",
       "count": 0
     },
@@ -144,14 +138,14 @@
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Roadmap",
+      "topic": "Competition",
       "count": 0
     },
     {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Competition",
-      "count": 1
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 0
     },
     {
       "date": "2026-12-15",
@@ -168,59 +162,46 @@
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
       "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
       "count": 1
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
       "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Investment",
-      "count": 0
+      "count": 2
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
       "topic": "Roadmap",
-      "count": 1
+      "count": 2
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
-      "status": "ONGOING",
-      "title": "테슬라 자율주행 안전성 논란: 사망 사고와 EU 전역 승인 동시 진행",
-      "summary": "미국 플로리다에서 오토파일럿/풀셀프드라이빙이 켜진 테슬라 차량 사망 사고가 발생한 가운데, 테슬라 Assisted Driving(구 FSD)은 속도 제한, 운전자 모니터링 강화 등 조건을 수용하며 EU 27개국에서 판매 승인 투표를 통과했다. 자율주행 기능의 상용화가 규제 승인 확대와 동시에 안전성 검증 압력도 커지는 국면으로 접어들고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
-        },
-        {
-          "source": "Electrek",
-          "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
-        }
-      ]
-    },
-    {
-      "id": "ev-2",
       "status": "SHIFTING",
-      "title": "중국에서 전기차가 내연기관차 판매 추월: 글로벌 EV 전환의 분수령",
-      "summary": "지난 12개월 동안 중국에서 순수 전기차 판매가 가솔린·디젤·일반 하이브리드를 모두 합친 판매량을 처음으로 넘어섰다. 세계 최대 자동차 시장에서 EV가 양적 우위를 확보했다는 점에서 글로벌 OEM의 전략 전환 압박이 커지고, 배터리 공급망·충전 인프라 확대 경쟁이 한층 가속화되는 계기가 되고 있다.",
+      "title": "중국, 12개월 누적으로 EV 판매가 내연기관차 추월",
+      "summary": "지난 12개월 동안 중국에서 순수 전기차 판매가 가솔린·디젤·일반 하이브리드 판매 합계를 처음으로 넘어섰고, 11월 신규 판매의 절반 이상이 순수 전기차로 집계됐다. 세계 최대 자동차 시장에서 EV가 주력 파워트레인으로 전환되는 구조적 변화가 가속화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -231,10 +212,10 @@
       ]
     },
     {
-      "id": "ev-3",
+      "id": "ev-2",
       "status": "NEW",
-      "title": "미 하원, 중국산 EV 15년 금지 법안 통과: 보호무역 강화와 EV 보급 비용 상승 우려",
-      "summary": "미 하원이 향후 15년간 중국산 자동차, 특히 전기차의 미국 시장 진입을 막는 법안을 통과시키면서, 미국 내 차량 가격 상승과 첨단 EV 기술 접근 제한이 우려되고 있다. 단기적으로 국내 제조업 보호 효과가 있을 수 있지만, 글로벌 경쟁력 약화와 전동화 전환 지연을 초래할 수 있다는 비판이 커지고 있다.",
+      "title": "미 하원, 중국산 EV·자동차 15년 금지 법안 통과",
+      "summary": "미 하원이 향후 15년간 중국산 자동차, 특히 전기차의 미국 시장 진입을 금지하는 법안을 통과시켰다. 이로 인해 미국 내 차량 가격 상승과 첨단 EV 기술 접근 제한, 글로벌 EV 공급망 분절 심화 등 부작용이 우려된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -245,24 +226,38 @@
       ]
     },
     {
-      "id": "ev-4",
-      "status": "NEW",
-      "title": "상용 물류 부문의 전동화 가속: 스페인 Ferquiastur의 고출력 전기 세미트럭 도입",
-      "summary": "스페인 물류업체 Ferquiastur가 1,142마력급 IVECO 전기 세미트럭 30대를 신규 도입하며 중·대형 상용차 부문의 전동화를 본격화하고 있다. 고성능, 제로 배출 트럭이 실제 물류 운영에 투입되면서, 도심 규제 대응과 연료비 절감, 탄소 감축 목표 달성에 어떤 경제성을 제공할지 주목된다.",
+      "id": "ev-3",
+      "status": "ONGOING",
+      "title": "BYD Denza Z9 GT, 중국 럭셔리 EV GT 시장 장악 및 글로벌 확장",
+      "summary": "BYD의 전기 GT 모델 Denza Z9 GT가 7개월 연속 중국 럭셔리 NEV GT 판매 1위를 기록하며 고급 세그먼트에서 내연기관 및 전통 럭셔리 브랜드를 압박하고 있다. BYD는 이 모델을 유럽·영국·인도·호주 등으로 확대 출시하며 글로벌 럭셔리 EV 시장 공세를 강화 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
-          "url": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/"
+          "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
+          "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "ONGOING",
+      "title": "테슬라 오토파일럿/FSD 사용 중 치명적 사고, 규제 리스크 재점화",
+      "summary": "플로리다 고속도로에서 테슬라 모델 Y가 반대 차선으로 돌진해 12세 소년이 사망한 사고 당시, 차량에 오토파일럿/FSD가 작동 중이었던 것으로 테슬라의 NHTSA 보고서에서 확인됐다. 운전 보조 시스템 안전성, 운전자 책임 범위, 규제 강화 필요성에 대한 논쟁이 다시 고조되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
         }
       ]
     },
     {
       "id": "ev-5",
       "status": "NEW",
-      "title": "전기 모터사이클 시장 충격: 라이브와이어 파산보호 신청",
-      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청했다. 대표적인 프리미엄 전기 이륜차 브랜드의 위기는 고가·니치 중심 EV 바이크 비즈니스 모델의 한계를 드러내며, 향후 저가 모델 확대와 공용 플랫폼 전략 등 시장 재편을 촉발할 가능성이 크다.",
+      "title": "라이브와이어 파산, 전기 모터사이클 시장 성장성에 의문 제기",
+      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청했다. 미국에서 가장 인지도 높은 전기 모터사이클 브랜드 중 하나의 부진은 프리미엄 전기 이륜차 세그먼트의 수요 한계와 사업 모델 재검토 필요성을 드러낸다.",
       "articleCount": 1,
       "relatedArticles": [
         {

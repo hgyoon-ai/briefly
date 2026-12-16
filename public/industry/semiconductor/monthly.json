@@ -4,15 +4,15 @@
     "to": "2026-12-16"
   },
   "kpis": {
-    "collected": 50,
-    "deduped": 50,
+    "collected": 47,
+    "deduped": 47,
     "uniqueTopics": 7,
     "marketShare": {
-      "Roadmap": 26,
-      "Manufacturing": 22,
-      "Competition": 22,
+      "Roadmap": 27,
+      "Manufacturing": 23,
+      "Competition": 21,
       "Investment": 16,
-      "Demand": 14,
+      "Demand": 13,
       "Other": 0
     }
   },
@@ -20,11 +20,11 @@
     {
       "week": "Week 1 (11/17-11/23)",
       "topicCounts": {
-        "Roadmap": 12,
-        "Manufacturing": 9,
-        "Competition": 14,
-        "Investment": 6,
-        "Demand": 7
+        "Roadmap": 10,
+        "Manufacturing": 7,
+        "Competition": 12,
+        "Investment": 5,
+        "Demand": 6
       }
     },
     {
@@ -40,9 +40,9 @@
     {
       "week": "Week 3 (12/01-12/07)",
       "topicCounts": {
-        "Roadmap": 8,
-        "Manufacturing": 6,
-        "Competition": 5,
+        "Roadmap": 6,
+        "Manufacturing": 4,
+        "Competition": 3,
         "Investment": 3,
         "Demand": 2
       }
@@ -50,21 +50,21 @@
     {
       "week": "Week 4 (12/08-12/14)",
       "topicCounts": {
-        "Roadmap": 6,
-        "Manufacturing": 5,
-        "Competition": 3,
-        "Investment": 4,
-        "Demand": 5
+        "Roadmap": 5,
+        "Manufacturing": 4,
+        "Competition": 2,
+        "Investment": 3,
+        "Demand": 3
       }
     },
     {
       "week": "Week 5 (12/15-12/16)",
       "topicCounts": {
-        "Roadmap": 0,
-        "Manufacturing": 0,
+        "Roadmap": 1,
+        "Manufacturing": 1,
         "Competition": 0,
         "Investment": 1,
-        "Demand": 1
+        "Demand": 0
       }
     }
   ],
@@ -72,61 +72,70 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "온디바이스 AI 확산에 맞춘 차세대 메모리·스토리지 경쟁 가속",
-      "summary": "삼성과 SK hynix가 온디바이스 및 AI 데이터센터 수요에 맞춘 차세대 메모리 비전을 제시하며 반도체 업계의 ‘AI 최적화 메모리·스토리지’ 경쟁이 본격화되고 있습니다. 삼성은 UFS 5.0을 업계 최초 온디바이스 AI 특화 저장장치로 내세우고, SK hynix는 IEDM 2026 기조연설에서 ‘AI 메모리 플랫폼’ 전략을 발표하며 메모리 성능이 곧 AI 성능이라는 관점을 강조했습니다. 이는 모바일·PC에서 엣지·클라우드까지 AI 워크로드 전반을 겨냥한 고대역폭·저지연 메모리 통합 플랫폼 경쟁이 향후 수년간 핵심 이슈가 될 것임을 시사합니다.",
-      "articleCount": 2,
+      "title": "포토닉 메모리 스타트업 투자로 차세대 AI용 광반도체 부상",
+      "summary": "네덜란드 포토닉 메모리 스타트업의 프리-시드 투자 유치는 전통 전자식 메모리를 보완·대체할 수 있는 광기반 메모리와 포토닉 컴퓨팅의 상용화 신호탄으로, AI 가속용 차세대 메모리·컴퓨팅 반도체 로드맵에 새로운 축을 더하고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Samsung Newsroom",
-          "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
-        },
-        {
-          "source": "SK hynix Newsroom",
-          "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-          "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/"
+          "source": "EE Times",
+          "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
+          "url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/"
         }
       ]
     },
     {
       "id": 2,
       "status": "NEW",
-      "title": "AI·자동차·헬스케어용 비휘발성 메모리(NVM) 고도화",
-      "summary": "AI, 자동차, 의료기기 등 고신뢰·고성능이 요구되는 애플리케이션을 겨냥해 Macronix가 3D NOR와 고성능 플래시 기반 NVM 솔루션을 강화하고 있습니다. 고속 부트, 코드 저장, 보안 요구를 동시에 충족하는 특화형 NVM 수요가 늘면서, 전통적인 NAND·DRAM 외에 애플리케이션 맞춤형 NVM 포트폴리오가 차세대 시스템 설계의 중요한 축으로 부상하고 있습니다.",
+      "title": "배터리-프리 엣지 비전, 실사용 환경에서의 물리적 한계 부각",
+      "summary": "광전지 기반 무배터리 엣지 비전 카메라는 저전력 MCU·NPU 조합으로 실험실에서는 가능성이 입증됐지만, 실제 건물 환경에서는 조명 변화와 에너지 수집 편차로 안정 동작이 어려워 초저전력 반도체만으로는 해결이 제한적임이 드러나며, 시스템·전원 설계까지 아우르는 통합 반도체 로드맵 필요성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Macronix NVM: Overcoming Next-Gen Storage Hurdles in AI, Automotive, and Healthcare",
-          "url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/"
+          "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+          "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/"
         }
       ]
     },
     {
       "id": 3,
-      "status": "NEW",
-      "title": "3D IC 설계 패러다임 전환: 시스템 수준 통합 설계로의 이동",
-      "summary": "3D IC(적층 반도체) 설계가 공정·패키징·회로 설계를 분리해 보던 기존 방식에서 벗어나, 시스템 레벨에서 통합 최적화하는 방향으로 재편되고 있습니다. 이는 HBM, 칩렛, 2.5D/3D 패키징 확산과 맞물려 전력·열·신호 무결성·수율을 동시에 고려하는 ‘엔드 투 엔드’ 설계 툴과 협업 체계가 필수라는 점을 부각시키며, EDA·파운드리·팹리스 간 생태계 재정렬을 촉발하고 있습니다.",
+      "status": "SHIFTING",
+      "title": "2.6조 달러 반도체 시장 전망 속 수요 센싱·오더북 신뢰성 재조명",
+      "summary": "글로벌 반도체 시장이 2.6조 달러 규모로 성장할 수 있다는 전망과 함께, 단순 매출 예측이 아닌 정교한 수요 센싱과 오더북 검증이 공급망 회복력의 핵심으로 부각되며, IDM·파운드리·팹리스 모두가 수요 데이터 기반의 생산·투자 의사결정을 재정비해야 하는 국면에 접어들고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
-          "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/"
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
         }
       ]
     },
     {
       "id": 4,
-      "status": "NEW",
-      "title": "화창베이 ‘산자이(짝퉁)폰’ 생태계 연구: 비공식 모바일 하드웨어 공급망",
-      "summary": "중국 선전 화창베이의 ‘산자이(짝퉁) 모바일폰’ 산업에 대한 연구가 공개되며, 비공식 모바일 하드웨어 공급망의 구조와 글로벌 유통 경로가 조명되고 있습니다. 저가·커스터마이즈 단말을 빠르게 설계·조립·판매하는 이 생태계는 반도체·부품 조달, 레퍼런스 디자인 재활용, 회색지대 유통망을 통해 형성되며, 공식 스마트폰·칩 공급사들의 가격 전략과 신흥시장 점유율에도 간접적인 영향을 미치는 요소로 분석됩니다.",
+      "status": "SHIFTING",
+      "title": "인텔의 유럽 ‘언빌트 테크’ 발굴, 반도체·딥테크 투자 지형 변화 예고",
+      "summary": "패트 겔싱어가 Playground Global과 함께 유럽 CEA 등 연구소의 상용화 전 단계 기술을 발굴·투자하는 전략을 본격화하면서, 파운드리·고성능 컴퓨팅·신소자 등 딥테크 반도체 분야에서 유럽발 스타트업과 새로운 공급망 축이 형성될 가능성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
-          "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/"
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "삼성, 에너지 절감형 스마트홈 확대로 전력·파워반도체 수요 생태계 확장",
+      "summary": "삼성전자가 미국 42개 주로 ‘Smart Home Savings’ 서비스를 확대하며 가전·에너지 관리 플랫폼을 확장함에 따라, 스마트 계량·전력관리 IC·통신 칩 등 관련 시스템 반도체 수요와 전력 효율 최적화용 솔루션 시장이 지속적으로 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Samsung Newsroom",
+          "title": "Samsung Expands Smart Home Savings to 42 US States",
+          "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states"
         }
       ]
     }

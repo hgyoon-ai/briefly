@@ -4,67 +4,67 @@
     "to": "2026-12-16"
   },
   "kpis": {
-    "collected": 46,
-    "deduped": 46,
+    "collected": 44,
+    "deduped": 44,
     "uniqueTopics": 7,
     "marketShare": {
-      "Roadmap": 24,
+      "Roadmap": 23,
+      "Investment": 23,
       "Competition": 22,
-      "Investment": 22,
-      "Demand": 16,
-      "Policy": 15,
-      "Other": 1
+      "Demand": 18,
+      "Policy": 14,
+      "Other": 0
     }
   },
   "weeklyData": [
     {
       "week": "Week 1 (11/17-11/23)",
       "topicCounts": {
-        "Roadmap": 14,
-        "Competition": 9,
-        "Investment": 9,
+        "Roadmap": 12,
+        "Investment": 8,
+        "Competition": 8,
         "Demand": 7,
-        "Policy": 8
+        "Policy": 6
       }
     },
     {
       "week": "Week 2 (11/24-11/30)",
       "topicCounts": {
-        "Roadmap": 7,
-        "Competition": 7,
-        "Investment": 7,
-        "Demand": 4,
-        "Policy": 2
+        "Roadmap": 8,
+        "Investment": 9,
+        "Competition": 8,
+        "Demand": 6,
+        "Policy": 3
       }
     },
     {
       "week": "Week 3 (12/01-12/07)",
       "topicCounts": {
-        "Roadmap": 6,
+        "Roadmap": 5,
+        "Investment": 5,
         "Competition": 6,
-        "Investment": 6,
-        "Demand": 5,
-        "Policy": 6
+        "Demand": 4,
+        "Policy": 5
       }
     },
     {
       "week": "Week 4 (12/08-12/14)",
       "topicCounts": {
         "Roadmap": 5,
-        "Competition": 8,
-        "Investment": 9,
-        "Demand": 7,
-        "Policy": 3
+        "Investment": 7,
+        "Competition": 6,
+        "Demand": 6,
+        "Policy": 2
       }
     },
     {
       "week": "Week 5 (12/15-12/16)",
       "topicCounts": {
         "Roadmap": 2,
+        "Investment": 1,
         "Competition": 2,
-        "Investment": 0,
-        "Demand": 0,
-        "Policy": 2
+        "Demand": 1,
+        "Policy": 1
       }
     }
   ],
@@ -72,38 +72,34 @@
     {
       "id": "ev-1",
       "status": "ONGOING",
-      "title": "테슬라 자율주행 안전성 논란과 규제 환경 재조정",
-      "summary": "미국 플로리다에서 오토파일럿/풀셀프드라이빙이 켜진 상태의 테슬라 차량이 치명적 사고를 내며, 자율주행 보조 기능의 안전성과 운전자 책임 범위를 둘러싼 규제·법적 논쟁이 재점화되고 있다.",
-      "articleCount": 1,
+      "title": "BYD·지커, 프리미엄 EV 시장에서 글로벌 확장 가속",
+      "summary": "BYD의 전기 GT 세단 Denza Z9 GT가 중국 럭셔리 NEV GT 부문에서 7개월 연속 1위를 이어가며 유럽·영국·인도·호주 등으로 판매를 확대하고 있다. 동시에 지커는 누적 100만 대 인도와 연간 80% 이상의 판매 성장률을 발판으로 남미 진출을 추진 중이다. 중국계 브랜드가 프리미엄 EV와 글로벌 시장을 동시 공략하며, 기존 럭셔리 브랜드의 2026년 판매 목표를 단기간에 위협하는 수준까지 올라와 프리미엄 EV 경쟁 구도가 재편되고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+          "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
+          "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+          "url": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/"
         }
       ]
     },
     {
       "id": "ev-2",
-      "status": "NEW",
-      "title": "테슬라 Assisted Driving의 EU 전역 승인으로 자율주행 상용화 가속",
-      "summary": "테슬라가 명칭 변경과 안전 요구조건 수용을 통해 EU 27개국에서 Assisted Driving(구 FSD) 승인을 획득하면서, 유럽 시장에서 고급 운전자 보조 기능 상용화와 경쟁사 대응이 한층 가속될 전망이다.",
-      "articleCount": 1,
+      "status": "ONGOING",
+      "title": "테슬라 자율주행·안전 이슈: FSD v15 출시와 치명적 사고 조사",
+      "summary": "테슬라는 2026 홀리데이 업데이트를 통해 FSD v15를 공개하고, 인텔 칩 기반 구형 모델 3·Y에까지 Grok 기능을 확장하며 소프트웨어 경쟁력을 강화하고 있다. 그러나 플로리다에서 발생한 모델 Y 치명적 사고에서 오토파일럿/FSD가 작동 중이었다는 사실이 NHTSA 보고서로 확인되며, 자율주행 기능의 안전성과 규제 리스크가 다시 부각됐다. 기능 고도화와 동시에 사고 조사·정책 논쟁이 심화되는 양상이다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
-        }
-      ]
-    },
-    {
-      "id": "ev-3",
-      "status": "NEW",
-      "title": "테슬라 2026 홀리데이 업데이트로 FSD v15와 구형 차량 소프트웨어 경쟁력 강화",
-      "summary": "테슬라는 2026 홀리데이 업데이트에서 FSD v15와 구형 모델 3/Y용 Grok 지원을 포함한 대규모 소프트웨어 업그레이드를 제공하며, 기존 고객 유지와 OTA 기반 소프트웨어 경쟁력을 강화하고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
+          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
+        },
         {
           "source": "Electrek",
           "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
@@ -112,10 +108,10 @@
       ]
     },
     {
-      "id": "ev-4",
+      "id": "ev-3",
       "status": "ONGOING",
-      "title": "테슬라 4680 배터리 리더 퇴사로 드러난 배터리 생산 차질",
-      "summary": "테슬라의 4680 배터리 담당 부사장 퇴사 소식은 핵심 배터리 셀 양산 난관과 생산 확대 지연 문제를 부각시키며, 향후 차량 공급 계획과 원가 경쟁력에 대한 불확실성을 키우고 있다.",
+      "title": "테슬라 4680 배터리 수장 퇴사로 드러난 생산·확장 차질",
+      "summary": "테슬라의 4680 배터리 개발·생산을 이끌던 부사장 본 에글스턴이 약 한 달 전 조용히 퇴사한 것으로 드러났다. 4680 셀은 차량 생산 확대와 원가 절감을 위한 핵심 기술로 꼽혀 왔지만, 실제 생산성과 수율 문제로 모델 생산이 제약을 받는 상황에서 수장 이탈이 발생한 만큼, 향후 공정 개선 속도와 공급 안정성에 대한 시장의 우려가 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,10 +122,24 @@
       ]
     },
     {
+      "id": "ev-4",
+      "status": "NEW",
+      "title": "라이브와이어 파산, 전기 모터사이클 시장 구조조정 신호",
+      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청했다. 미국에서 가장 인지도가 높은 전기 모터사이클 브랜드 중 하나였던 만큼, 이번 사태는 전기 이륜차 시장의 수요 불확실성과 수익성 한계를 드러낸다. 단기적으로는 투자 위축과 업체 재편이 불가피하며, 중장기적으로 가격·성능·충전 인프라를 둘러싼 비즈니스 모델 재검토가 가속될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+        }
+      ]
+    },
+    {
       "id": "ev-5",
       "status": "NEW",
-      "title": "유럽 물류 부문의 대형 전기 세미 트럭 도입 본격화",
-      "summary": "스페인 물류사 Ferquiastur가 1,142마력급 IVECO 전기 세미 트럭 30대를 도입하며, 장거리 화물 운송 영역에서도 고성능 전기 트럭 전환과 상업용 EV 수요 확대가 가시화되고 있다.",
+      "title": "상용차 부문 전동화: 유럽 전기 세미 트럭 도입 본격화",
+      "summary": "스페인 물류업체 Ferquiastur가 IVECO 전기 세미 트럭 30대를 신규 도입하며 대형 트럭 전동화를 추진하고 있다. 각 차량은 1,100마력 이상급 전기 파워트레인을 갖춘 고성능 모델로, 규제 대응을 넘어 운송 효율·이미지 제고를 노린 투자다. 유럽 물류 업계에서 실차 도입을 통한 대규모 시운전·운영 사례가 늘어나며 전기 상용차 시장 형성 속도가 빨라지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {

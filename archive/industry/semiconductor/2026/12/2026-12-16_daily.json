@@ -2,50 +2,52 @@
   "date": "2026-12-16",
   "highlights": {
     "bullets": [
-      "핵심: [CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-      "핵심: Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+      "핵심: 광전지 기반 배터리-프리 엣지 비전 카메라는 실험실 환경에서는 저전력 MCU와 NPU 조합으로 충분히 동작 가능한 것으로 제시됩니다.",
+      "핵심: Dutch Photonic Memory Startup Raises Pre-Seed",
       "트렌드: 오늘은 Earnings 관련 흐름이 두드러집니다."
     ],
     "topTopics": [
       "Earnings",
-      "Roadmap",
       "Demand",
-      "Investment"
+      "Manufacturing",
+      "Roadmap"
     ],
     "stats": {
-      "collected": 15,
-      "deduped": 15
+      "collected": 13,
+      "deduped": 13
     }
   },
   "cards": [
     {
       "id": "semiconductor_0001",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-16T00:25:00+09:00",
-      "source": "Samsung Newsroom",
-      "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
+      "publishedAt": "2026-12-16T15:40:19+09:00",
+      "source": "EE Times",
+      "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
       "summary": [
-        "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
-        "As AI moves beyond massive data centers and into the smartphones and PCs we use every day, the demands placed on memory ",
-        "관련 업데이트가 이어지고 있음"
+        "광전지 기반 배터리-프리 엣지 비전 카메라는 실험실 환경에서는 저전력 MCU와 NPU 조합으로 충분히 동작 가능한 것으로 제시됩니다.",
+        "그러나 실제 건물 환경에서는 연산 자체보다 조명 조건, 에너지 수집 편차 등 물리적 제약으로 인해 안정적인 무배터리 동작이 어려운 한계가 드러납니다.",
+        "기사에서는 배터리-프리 엣지 비전이 현실적으로 적용 가능한 사용 사례와, 물리 법칙과 환경 제약 때문에 실패하거나 제한되는 영역을 구분해 설명합니다."
       ],
-      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "whyItMatters": "엣지 AI 카메라의 에너지 구조와 배터리 의존도에 대한 현실적 한계를 짚어, 향후 저전력 AI·센서 설계 및 제품 로드맵 수립에 중요한 기술적 기준점을 제공하기 때문입니다.",
       "topics": [
-        "Demand"
+        "Manufacturing",
+        "Roadmap",
+        "Investment"
       ],
       "status": "NEW",
-      "hash": "1c03895f564efef40175e0de60fed988d39ee08589c7394f8b5a589c8c5e13e8",
-      "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
+      "hash": "f566078ac1f1a758201dd5dbbcd0d124c477341f432aaa011dccc714cc9ac40e",
+      "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/"
     },
     {
       "id": "semiconductor_0002",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-15T23:28:33+09:00",
+      "publishedAt": "2026-12-16T18:00:00+09:00",
       "source": "EE Times",
-      "title": "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
+      "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
       "summary": [
-        "Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”",
-        "<p>A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global reach and im",
+        "Dutch Photonic Memory Startup Raises Pre-Seed",
+        "<p>The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI.</p> <p>",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
@@ -53,18 +55,18 @@
         "Earnings"
       ],
       "status": "NEW",
-      "hash": "90230137cfb11044e580db71b8e509424673a55c71bff69f6e6dc1e11a8f2c58",
-      "url": "https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/"
+      "hash": "afcba2b56576979e9884fc0283b82364440b4c8ae441a8a81fc0685ff532ce9a",
+      "url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/"
     },
     {
       "id": "semiconductor_0003",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-15T23:18:52+09:00",
-      "source": "EE Times",
-      "title": "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
+      "publishedAt": "2026-12-16T17:00:00+09:00",
+      "source": "Samsung Newsroom",
+      "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
       "summary": [
-        "Designing What’s Next: Breaking Down Silos for the Future of 3D IC",
-        "<p>Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level approach.",
+        "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+        "Two researchers from Samsung Electronics have been named 2027 Fellows of the Institute of Electrical and Electronics Eng",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
@@ -72,18 +74,18 @@
         "Earnings"
       ],
       "status": "NEW",
-      "hash": "3d79a58df12a879dbba1d5b0de6fede8f2cd7c842da9a99e888ddf2fcc8f4117",
-      "url": "https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/"
+      "hash": "7d61ce7fe89b526cb666b86afb307433bfa9ae4013ff9f7089d8c7057ee3aa5c",
+      "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies"
     },
     {
       "id": "semiconductor_0004",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-15T17:00:00+09:00",
+      "publishedAt": "2026-12-16T17:00:00+09:00",
       "source": "Samsung Newsroom",
-      "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
+      "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
       "summary": [
-        "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
-        "Accessibility is woven into the TV viewing experience in ways that may not always be obvious. From reading subtitles alo",
+        "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+        "Samsung Electronics today announced that it has entered into a strategic partnership with Meritage Homes Corporation, on",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
@@ -91,27 +93,8 @@
         "Earnings"
       ],
       "status": "NEW",
-      "hash": "670ddd4739b2735c933ac507d4914dc4dbb1ef449b3ab94f5a8eeaa42d6f6d0a",
-      "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition"
-    },
-    {
-      "id": "semiconductor_0005",
-      "tab": "semiconductor",
-      "publishedAt": "2026-12-15T14:24:38+09:00",
-      "source": "SK hynix Newsroom",
-      "title": "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-      "summary": [
-        "‘Memory performance is AI performance’: SK hynix presents vision for integrated AI memory platform in IEDM 2026 plenary keynote",
-        "▲ AI memory platform and future expansion",
-        "관련 업데이트가 이어지고 있음"
-      ],
-      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
-      "topics": [
-        "Investment"
-      ],
-      "status": "NEW",
-      "hash": "4429f0b06fd46a59585b92f295e3a7d4529811f8c7858a68e09810507d9549a3",
-      "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026-06/"
+      "hash": "aa26414fe258778cbcf5521d2f976e6d140e9e0a08355fb9cd273c1336dfdae6",
+      "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets"
     }
   ]
 }
