@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-17",
+  "highlights": {
+    "bullets": [
+      "핵심: 광발전(태양광) 기반 배터리 없는 엣지 비전 카메라는 실험실 환경에서는 계산 성능과 전력 효율 측면에서 유망하게 보인다.",
+      "핵심: 고속 PCB 설계를 위한 차동 페어 라우팅 실무 가이드로, 두 도체를 드라이버부터 리시버까지 전기적으로 동일하게 유지하는 방법을 제시한다.",
+      "트렌드: 오늘은 Earnings 관련 흐름이 두드러집니다."
+    ],
+    "topTopics": [
+      "Roadmap",
+      "Manufacturing",
+      "Earnings",
+      "Investment"
+    ],
+    "stats": {
+      "collected": 10,
+      "deduped": 10
+    }
+  },
+  "cards": [
+    {
+      "id": "semiconductor_0001",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-16T15:40:19+09:00",
+      "source": "EE Times",
+      "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
+      "summary": [
+        "광발전(태양광) 기반 배터리 없는 엣지 비전 카메라는 실험실 환경에서는 계산 성능과 전력 효율 측면에서 유망하게 보인다.",
+        "그러나 실제 건물·현장에 설치하면 조도 변화와 전원 가용성 제약으로 인해 연속적인 추론과 통신에 필요한 에너지가 안정적으로 공급되지 않는다.",
+        "결국 특정 조명·사용 패턴에 한정된 니치(niche) 용도에는 적합하지만, 범용 배터리 프리 엣지 비전 적용에는 물리적 한계가 존재한다."
+      ],
+      "whyItMatters": "배터리 없는 엣지 비전은 전력 자립형 AI 센서 네트워크의 상용 가능성과 한계를 동시에 보여주며, 차세대 저전력 AI 하드웨어·시스템 로드맵과 투자 우선순위에 직접적인 시사점을 주기 때문이다.",
+      "topics": [
+        "Roadmap",
+        "Investment",
+        "Manufacturing"
+      ],
+      "status": "NEW",
+      "hash": "f566078ac1f1a758201dd5dbbcd0d124c477341f432aaa011dccc714cc9ac40e",
+      "url": "https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/"
+    },
+    {
+      "id": "semiconductor_0002",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-17T00:00:00+09:00",
+      "source": "EE Times",
+      "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
+      "summary": [
+        "고속 PCB 설계를 위한 차동 페어 라우팅 실무 가이드로, 두 도체를 드라이버부터 리시버까지 전기적으로 동일하게 유지하는 방법을 제시한다.",
+        "불균형한 차동 페어가 신호 눈 다이어그램 폐쇄, EMC 시험 실패, 보드 재설계 등 고비용 문제로 이어지는 메커니즘을 설명한다.",
+        "신호 무결성과 EMI 성능을 동시에 확보하기 위한 차동 페어 레이아웃 기준과 실무 체크리스트를 제공한다."
+      ],
+      "whyItMatters": "고속 인터페이스 설계에서 차동 페어 라우팅 품질은 제품의 신뢰성, 인증 통과 여부, 재설계 비용에 직결되기 때문에 설계·검증팀 모두에게 영향도가 크다.",
+      "topics": [
+        "Manufacturing",
+        "Roadmap",
+        "Demand"
+      ],
+      "status": "NEW",
+      "hash": "d98fd350a615e0aaeea2deb69fac3e47ad7f6de38ffb998ebe4a7fa7bd26ecd5",
+      "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/"
+    },
+    {
+      "id": "semiconductor_0003",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-16T23:00:00+09:00",
+      "source": "Samsung Newsroom",
+      "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+      "summary": [
+        "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+        "Samsung Electronics today announced a strategic partnership agreement with KDDI to continue modernizing its network acro",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Earnings"
+      ],
+      "status": "NEW",
+      "hash": "b72a55d102e262491ea01c42af521151de808cdb4657ac6e6d3a245d3faf4c62",
+      "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
+    },
+    {
+      "id": "semiconductor_0004",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-16T17:00:00+09:00",
+      "source": "Samsung Newsroom",
+      "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+      "summary": [
+        "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+        "Two researchers from Samsung Electronics have been named 2027 Fellows of the Institute of Electrical and Electronics Eng",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Earnings"
+      ],
+      "status": "NEW",
+      "hash": "7d61ce7fe89b526cb666b86afb307433bfa9ae4013ff9f7089d8c7057ee3aa5c",
+      "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-11",
+    "to": "2026-12-17"
+  },
+  "kpis": {
+    "collected": 14,
+    "deduped": 14,
+    "uniqueTopics": 6
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 9
+    },
+    {
+      "name": "Product",
+      "count": 6
+    },
+    {
+      "name": "Infra",
+      "count": 2
+    },
+    {
+      "name": "Business",
+      "count": 2
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "topic": "Business",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Business",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Business",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Business",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Business",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 4
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Business",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Business",
+      "count": 1
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "실시간 음성 대화와 에이전트 상호작용을 겨냥한 Gemini Live 계열 공개",
+      "summary": "Google DeepMind가 Gemini Live 1과 Gemini Live Duplex 1을 공개하며, 자연스러운 실시간 음성·멀티턴 대화를 지원하는 에이전트형 인터페이스를 전면에 내세웠다. 통화 수준의 인터랙션과 복잡한 작업 조율을 목표로, 향후 모바일·웹 서비스 전반의 대화형 UX 변화를 예고한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
+      "status": "NEW",
+      "title": "NVIDIA Holoscan Finance로 초대규모 금융 시계열 실시간 스트리밍 파이프라인 제안",
+      "summary": "NVIDIA가 Holoscan Finance를 통해 초당 수많은 틱 데이터를 처리하는 금융 시계열 스트리밍 레퍼런스 아키텍처를 제시했다. GPU 가속 롤링 윈도우 분석과 지연·밀림 최소화를 통해, 알고리즘 트레이딩·리스크 관리 등 금융 AI 워크로드의 실시간 처리 인프라 고도화를 겨냥한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "NEW",
+      "title": "OCI 패키징 기반 검증 가능 스킬로 에이전트 아티팩트 배포 보안 강화",
+      "summary": "NVIDIA가 에이전트 스킬·아티팩트를 OCI 이미지를 통해 패키징하고 검증하는 방식을 제안해, LLM 에이전트 생태계의 서드파티 스킬 배포를 보다 안전하게 만드는 방안을 소개했다. 이를 통해 공급망 위협을 줄이고, 엔터프라이즈 환경에서 재현 가능하고 추적 가능한 AI 도구 체인을 구축하는 데 초점을 맞춘다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "status": "NEW",
+      "title": "Lyria 4로 생성형 음악을 ‘공동 제작’ 워크플로로 확장",
+      "summary": "Google DeepMind의 Lyria 4는 단순 음악 자동 생성에서 벗어나, 뮤지션이 스타일·구조·편곡을 세밀하게 제어하는 공동 제작(co‑production) 워크플로를 지향한다. 이는 AI가 창작 도구로서 음악 산업의 제작 파이프라인에 깊이 통합되는 흐름을 가속한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "ONGOING",
+      "title": "NeurIPS 2026에서 드러난 마이크로소프트의 차세대 AI 연구 로드맵",
+      "summary": "마이크로소프트는 NeurIPS 2026에서 기초 모델, 효율적 학습, 안전성, 실세계 응용을 아우르는 연구 결과를 대거 공개했다. 이는 기업·정부·커뮤니티를 겨냥한 대규모 AI 시스템의 신뢰성과 비용 효율, 정책 연계를 강화하는 장기 로드맵의 일부로, 향후 제품·플랫폼 업데이트로 이어질 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Microsoft Research Blog",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+        }
+      ]
+    }
+  ]
+}

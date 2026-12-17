@@ -1,54 +1,54 @@
 {
   "range": {
-    "from": "2026-11-17",
-    "to": "2026-12-16"
+    "from": "2026-11-18",
+    "to": "2026-12-17"
   },
   "kpis": {
-    "collected": 102,
-    "deduped": 102,
+    "collected": 105,
+    "deduped": 105,
     "uniqueTopics": 10,
     "marketShare": {
-      "Market": 29,
+      "Market": 30,
       "Supply": 23,
-      "Policy": 18,
-      "Construction": 17,
+      "Policy": 19,
+      "Construction": 16,
       "Regulation": 13,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/17-11/23)",
+      "week": "Week 1 (11/18-11/24)",
       "topicCounts": {
-        "Market": 16,
-        "Supply": 16,
+        "Market": 15,
+        "Supply": 15,
         "Policy": 6,
-        "Construction": 12,
-        "Regulation": 12
+        "Construction": 10,
+        "Regulation": 11
       }
     },
     {
-      "week": "Week 2 (11/24-11/30)",
+      "week": "Week 2 (11/25-12/01)",
       "topicCounts": {
-        "Market": 18,
-        "Supply": 11,
-        "Policy": 10,
+        "Market": 17,
+        "Supply": 10,
+        "Policy": 9,
         "Construction": 9,
         "Regulation": 5
       }
     },
     {
-      "week": "Week 3 (12/01-12/07)",
+      "week": "Week 3 (12/02-12/08)",
       "topicCounts": {
-        "Market": 17,
+        "Market": 18,
         "Supply": 9,
-        "Policy": 8,
-        "Construction": 8,
+        "Policy": 9,
+        "Construction": 9,
         "Regulation": 5
       }
     },
     {
-      "week": "Week 4 (12/08-12/14)",
+      "week": "Week 4 (12/09-12/15)",
       "topicCounts": {
         "Market": 12,
         "Supply": 11,
@@ -58,50 +58,69 @@
       }
     },
     {
-      "week": "Week 5 (12/15-12/16)",
+      "week": "Week 5 (12/16-12/17)",
       "topicCounts": {
-        "Market": 1,
-        "Supply": 2,
-        "Policy": 5,
+        "Market": 4,
+        "Supply": 4,
+        "Policy": 7,
         "Construction": 0,
-        "Regulation": 1
+        "Regulation": 2
       }
     }
   ],
   "topIssues": [
     {
-      "id": "RE-1",
-      "status": "NEW",
-      "title": "전통시장 정비사업을 활용한 도심 내 주택공급 확대 움직임",
-      "summary": "전통시장 정비를 단순 환경 개선이 아니라 주거·상업 복합개발로 전환해 노후 도심 내 신규 주택공급 기반으로 삼으려는 정책 논의가 이어지고 있다. 상인 생계 보호와 임대료 상승 관리 등 부작용을 최소화하면서 공급 물량을 얼마나 확보할 수 있을지가 핵심 이슈로 부상했다.",
+      "id": "realestate-1",
+      "status": "ONGOING",
+      "title": "정부 주택공급 목표 미달 우려와 정비사업 규제(재초환) 유지 기조",
+      "summary": "수도권 주택 착공 실적이 정부 목표에 못 미칠 것으로 예상되는 가운데, 국토교통부는 내년 민간 공급 확대를 위해 총동원을 강조하면서도 재건축초과이익환수제 폐지에는 선을 긋고 있다. 공급 확대 필요성과 정비사업 규제 유지 사이의 긴장이 이어지며, 정비업계 요구와 정책 방향 간 갈등이 심화되는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "전통시장 정비사업, 주택공급 단비 될까",
-          "url": "https://www.hankyung.com/article/2026121645091"
+          "source": "매일경제(부동산)",
+          "title": "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
+          "url": "https://www.mk.co.kr/news/realestate/12236475"
         }
       ]
     },
     {
-      "id": "RE-2",
+      "id": "realestate-2",
       "status": "NEW",
-      "title": "주택 착공 급감과 공급 정상화를 위한 규제·세제 완화 논쟁",
-      "summary": "최근 10년 새 주택 착공 물량이 85% 급감한 가운데, 개발업계와 연구기관을 중심으로 주택 수 제외 특례 확대, 세제·금융 규제 완화 등 공급 정상화 방안이 제기되고 있다. 단기 수요 자극이 아닌 중장기 공급 기반 복원에 초점을 맞춘 규제 재조정 필요성이 정책 현안으로 부각됐다.",
+      "title": "서울 도심·동북권 정비·복합개발을 통한 신규 주택·업무 공급 확대",
+      "summary": "서울시는 강동구 고덕강일1역세권과 강북구 쌍문동 5구역에 총 1286가구 규모의 주택 공급을 추진하고, 도봉구 창동역 환승주차장 부지에는 복합개발사업을 본격화하고 있다. 역세권과 노후 주거지 정비, 교통 결절점 복합개발을 통해 동북권 주거여건 개선과 상권·일자리 활성화를 동시에 노리는 정책 흐름이 강화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
-          "title": "주택 착공 10년 새 85% 급감…“주택 수 제외 특례 확대, 대출 규제 풀어야”",
-          "url": "https://biz.heraldcorp.com/article/10971675"
+          "title": "“쌍문동에 35층 아파트 들어선다” 서울 동북권 1286가구 공급 추진 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10972159"
         }
       ]
     },
     {
-      "id": "RE-3",
-      "status": "NEW",
-      "title": "대형 건설사의 도시정비 사업 수주 확대와 정비시장 경쟁 격화",
-      "summary": "두산건설이 올해 도시정비 수주액 6조원을 돌파하고, 현대건설이 잠실 장미아파트 재건축에 출사표를 던지는 등 대형사들이 재개발·재건축 중심의 정비사업 수주전에 적극 나서고 있다. 도심 내 공급 확대 기대와 함께 과열 경쟁, 사업성 확보, 조합·시공사 간 갈등 관리가 시장 변수로 떠오르고 있다.",
+      "id": "realestate-3",
+      "status": "ONGOING",
+      "title": "전·월세 시장 불안 속 월세 인상 전망과 서민 주거비 부담 고착",
+      "summary": "임차인 다수가 내년 월세 인상을 예상하면서도, 이사 예정 가구의 상당수는 주거비를 더 늘리기 어렵다고 응답했다. 금리 고착과 전세 수급 불균형, 경기 불확실성이 겹치며 월세화 추세와 서민 주거비 부담이 구조적으로 심화되는 방향으로 전개되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\"",
+          "url": "https://www.hankyung.com/article/2026121753296"
+        },
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    },
+    {
+      "id": "realestate-4",
+      "status": "ONGOING",
+      "title": "정비·재개발 시장의 대형 수주 경쟁과 건설사 수익원 재편",
+      "summary": "두산건설이 천호8구역 재개발 시공권을 확보하며 올해 도시정비사업 수주액 6조원을 돌파했고, 현대건설은 잠실 장미아파트 재건축 수주전에 본격 뛰어들었다. 분양시장 둔화 속에서 주요 건설사들이 도시정비·재건축 사업을 핵심 성장 동력으로 삼으면서, 강남·한강변 등 주요 입지에서 수주 경쟁이 격화되는 양상이다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -117,30 +136,16 @@
       ]
     },
     {
-      "id": "RE-4",
+      "id": "realestate-5",
       "status": "NEW",
-      "title": "LH의 공공주택 100만 가구 공급 계획과 시장 안정 전략",
-      "summary": "LH가 향후 5년간 100만 가구 공급 계획을 내놓으며 ‘과도한 레버리지 매입’보다 공공 중심의 안정적 물량 공급에 방점을 찍고 있다. 가계부채 부담이 커진 상황에서 공공분양·임대·도심복합 등 어떤 방식으로 공급 포트폴리오를 구성할지가 향후 주거 안정성과 민간 시장에 미칠 영향의 관전 포인트다.",
+      "title": "LH의 5년간 100만 가구 공급 계획과 무리한 레버리지 억제 기조",
+      "summary": "LH는 향후 5년간 100만 가구 공급 계획을 제시하면서도, 실수요자들에게 \"더 빚내 집을 살 때가 아니다\"라는 메시지를 내놓고 있다. 공공주도 대량 공급과 동시에 가계부채 안정, 시장 과열 방지를 병행하려는 방향으로 정책 스탠스가 정리되는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
           "url": "https://www.hankyung.com/article/202612148643i"
-        }
-      ]
-    },
-    {
-      "id": "RE-5",
-      "status": "NEW",
-      "title": "전세임대 계약에 AI 도입…공공 임대관리 디지털 전환",
-      "summary": "LH가 전세임대 계약서류 수십 장을 AI로 자동 검토하는 시스템을 도입하며, 공공임대 업무의 효율화와 오류·부정 방지 체계를 강화하고 있다. 서류 심사 기간 단축과 인력 재배치가 가능해지는 만큼, 향후 분양·청약·주거급여 등 다른 공공주거 서비스로 AI 활용이 확대될지에 관심이 모이고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "LH, 전세임대 계약서류 60장 AI가 검토한다",
-          "url": "https://www.hankyung.com/article/202612148601i"
         }
       ]
     }

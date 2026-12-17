@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "highlights": {
     "bullets": [
-      "핵심: 광전지 기반 배터리-프리 엣지 비전 카메라는 실험실 환경에서는 저전력 MCU와 NPU 조합으로 충분히 동작 가능한 것으로 제시됩니다.",
-      "핵심: Dutch Photonic Memory Startup Raises Pre-Seed",
+      "핵심: 광발전(태양광) 기반 배터리 없는 엣지 비전 카메라는 실험실 환경에서는 계산 성능과 전력 효율 측면에서 유망하게 보인다.",
+      "핵심: 고속 PCB 설계를 위한 차동 페어 라우팅 실무 가이드로, 두 도체를 드라이버부터 리시버까지 전기적으로 동일하게 유지하는 방법을 제시한다.",
       "트렌드: 오늘은 Earnings 관련 흐름이 두드러집니다."
     ],
     "topTopics": [
-      "Earnings",
-      "Demand",
+      "Roadmap",
       "Manufacturing",
-      "Roadmap"
+      "Earnings",
+      "Investment"
     ],
     "stats": {
-      "collected": 13,
-      "deduped": 13
+      "collected": 10,
+      "deduped": 10
     }
   },
   "cards": [
@@ -25,15 +25,15 @@
       "source": "EE Times",
       "title": "Where Battery-Free Edge Vision Works and Where the Physics Fails",
       "summary": [
-        "광전지 기반 배터리-프리 엣지 비전 카메라는 실험실 환경에서는 저전력 MCU와 NPU 조합으로 충분히 동작 가능한 것으로 제시됩니다.",
-        "그러나 실제 건물 환경에서는 연산 자체보다 조명 조건, 에너지 수집 편차 등 물리적 제약으로 인해 안정적인 무배터리 동작이 어려운 한계가 드러납니다.",
-        "기사에서는 배터리-프리 엣지 비전이 현실적으로 적용 가능한 사용 사례와, 물리 법칙과 환경 제약 때문에 실패하거나 제한되는 영역을 구분해 설명합니다."
+        "광발전(태양광) 기반 배터리 없는 엣지 비전 카메라는 실험실 환경에서는 계산 성능과 전력 효율 측면에서 유망하게 보인다.",
+        "그러나 실제 건물·현장에 설치하면 조도 변화와 전원 가용성 제약으로 인해 연속적인 추론과 통신에 필요한 에너지가 안정적으로 공급되지 않는다.",
+        "결국 특정 조명·사용 패턴에 한정된 니치(niche) 용도에는 적합하지만, 범용 배터리 프리 엣지 비전 적용에는 물리적 한계가 존재한다."
       ],
-      "whyItMatters": "엣지 AI 카메라의 에너지 구조와 배터리 의존도에 대한 현실적 한계를 짚어, 향후 저전력 AI·센서 설계 및 제품 로드맵 수립에 중요한 기술적 기준점을 제공하기 때문입니다.",
+      "whyItMatters": "배터리 없는 엣지 비전은 전력 자립형 AI 센서 네트워크의 상용 가능성과 한계를 동시에 보여주며, 차세대 저전력 AI 하드웨어·시스템 로드맵과 투자 우선순위에 직접적인 시사점을 주기 때문이다.",
       "topics": [
-        "Manufacturing",
         "Roadmap",
-        "Investment"
+        "Investment",
+        "Manufacturing"
       ],
       "status": "NEW",
       "hash": "f566078ac1f1a758201dd5dbbcd0d124c477341f432aaa011dccc714cc9ac40e",
@@ -42,12 +42,33 @@
     {
       "id": "semiconductor_0002",
       "tab": "semiconductor",
-      "publishedAt": "2026-12-16T18:00:00+09:00",
+      "publishedAt": "2026-12-17T00:00:00+09:00",
       "source": "EE Times",
-      "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
+      "title": "Differential Pair Routing for Signal Integrity and EMI: A Practical Field Guide for High-Speed PCB Layout",
       "summary": [
-        "Dutch Photonic Memory Startup Raises Pre-Seed",
-        "<p>The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI.</p> <p>",
+        "고속 PCB 설계를 위한 차동 페어 라우팅 실무 가이드로, 두 도체를 드라이버부터 리시버까지 전기적으로 동일하게 유지하는 방법을 제시한다.",
+        "불균형한 차동 페어가 신호 눈 다이어그램 폐쇄, EMC 시험 실패, 보드 재설계 등 고비용 문제로 이어지는 메커니즘을 설명한다.",
+        "신호 무결성과 EMI 성능을 동시에 확보하기 위한 차동 페어 레이아웃 기준과 실무 체크리스트를 제공한다."
+      ],
+      "whyItMatters": "고속 인터페이스 설계에서 차동 페어 라우팅 품질은 제품의 신뢰성, 인증 통과 여부, 재설계 비용에 직결되기 때문에 설계·검증팀 모두에게 영향도가 크다.",
+      "topics": [
+        "Manufacturing",
+        "Roadmap",
+        "Demand"
+      ],
+      "status": "NEW",
+      "hash": "d98fd350a615e0aaeea2deb69fac3e47ad7f6de38ffb998ebe4a7fa7bd26ecd5",
+      "url": "https://www.eetimes.com/differential-pair-routing-for-signal-integrity-and-emi-a-practical-field-guide-for-high-speed-pcb-layout/"
+    },
+    {
+      "id": "semiconductor_0003",
+      "tab": "semiconductor",
+      "publishedAt": "2026-12-16T23:00:00+09:00",
+      "source": "Samsung Newsroom",
+      "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+      "summary": [
+        "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+        "Samsung Electronics today announced a strategic partnership agreement with KDDI to continue modernizing its network acro",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
@@ -55,11 +76,11 @@
         "Earnings"
       ],
       "status": "NEW",
-      "hash": "afcba2b56576979e9884fc0283b82364440b4c8ae441a8a81fc0685ff532ce9a",
-      "url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/"
+      "hash": "b72a55d102e262491ea01c42af521151de808cdb4657ac6e6d3a245d3faf4c62",
+      "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
     },
     {
-      "id": "semiconductor_0003",
+      "id": "semiconductor_0004",
       "tab": "semiconductor",
       "publishedAt": "2026-12-16T17:00:00+09:00",
       "source": "Samsung Newsroom",
@@ -76,25 +97,6 @@
       "status": "NEW",
       "hash": "7d61ce7fe89b526cb666b86afb307433bfa9ae4013ff9f7089d8c7057ee3aa5c",
       "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies"
-    },
-    {
-      "id": "semiconductor_0004",
-      "tab": "semiconductor",
-      "publishedAt": "2026-12-16T17:00:00+09:00",
-      "source": "Samsung Newsroom",
-      "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-      "summary": [
-        "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-        "Samsung Electronics today announced that it has entered into a strategic partnership with Meritage Homes Corporation, on",
-        "관련 업데이트가 이어지고 있음"
-      ],
-      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
-      "topics": [
-        "Earnings"
-      ],
-      "status": "NEW",
-      "hash": "aa26414fe258778cbcf5521d2f976e6d140e9e0a08355fb9cd273c1336dfdae6",
-      "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets"
     }
   ]
 }

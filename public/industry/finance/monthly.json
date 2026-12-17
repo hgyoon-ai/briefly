@@ -1,44 +1,44 @@
 {
   "range": {
-    "from": "2026-11-17",
-    "to": "2026-12-16"
+    "from": "2026-11-18",
+    "to": "2026-12-17"
   },
   "kpis": {
     "collected": 46,
     "deduped": 46,
     "uniqueTopics": 10,
     "marketShare": {
-      "MarketInfra": 37,
+      "MarketInfra": 35,
       "Policy": 26,
-      "Regulation": 17,
+      "Regulation": 19,
       "Compliance": 11,
-      "Security": 10,
-      "Other": 0
+      "Security": 8,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/17-11/23)",
+      "week": "Week 1 (11/18-11/24)",
       "topicCounts": {
-        "MarketInfra": 11,
+        "MarketInfra": 9,
         "Policy": 8,
         "Regulation": 4,
         "Compliance": 4,
-        "Security": 5
-      }
-    },
-    {
-      "week": "Week 2 (11/24-11/30)",
-      "topicCounts": {
-        "MarketInfra": 9,
-        "Policy": 5,
-        "Regulation": 2,
-        "Compliance": 3,
         "Security": 3
       }
     },
     {
-      "week": "Week 3 (12/01-12/07)",
+      "week": "Week 2 (11/25-12/01)",
+      "topicCounts": {
+        "MarketInfra": 9,
+        "Policy": 4,
+        "Regulation": 1,
+        "Compliance": 2,
+        "Security": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/02-12/08)",
       "topicCounts": {
         "MarketInfra": 8,
         "Policy": 6,
@@ -48,7 +48,7 @@
       }
     },
     {
-      "week": "Week 4 (12/08-12/14)",
+      "week": "Week 4 (12/09-12/15)",
       "topicCounts": {
         "MarketInfra": 5,
         "Policy": 4,
@@ -58,11 +58,11 @@
       }
     },
     {
-      "week": "Week 5 (12/15-12/16)",
+      "week": "Week 5 (12/16-12/17)",
       "topicCounts": {
         "MarketInfra": 0,
         "Policy": 0,
-        "Regulation": 2,
+        "Regulation": 4,
         "Compliance": 0,
         "Security": 0
       }
@@ -72,50 +72,41 @@
     {
       "id": 1,
       "status": "ONGOING",
-      "title": "레버리지 ETP 개인투자자 대규모 손실과 파생상품 리스크 부각",
-      "summary": "국내 증시 변동성이 커진 가운데 개별 종목 레버리지 ETN·ETF에서 개인투자자의 전원 손실 사례가 드러나며, 구조적 손실(음의 복리), 괴리율 확대, 거래량 급감 등 레버리지·인버스 상품 전반의 리스크 관리와 규제 필요성이 핵심 이슈로 부상했다.",
-      "articleCount": 1,
+      "title": "비트코인 급락과 가상자산 시장 구조 리스크 재부각",
+      "summary": "비트코인이 약 50% 급락하면서 시가총액 증발, 레버리지 청산, 거래소 유동성·신뢰도 문제가 동시에 부각되고 있다. 당국의 규제 강화 가능성과 함께, 가상자산이 다시 한 번 고위험 투기자산으로 인식되며 투자심리 위축이 이어지고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“200만닉스 와도 본전 택도 없습니다”…레버리지 개미 ‘전원손실’",
-          "url": "https://www.mk.co.kr/news/stock/12235953"
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+          "url": "https://www.mk.co.kr/news/economy/12220665"
         }
       ]
     },
     {
       "id": 2,
-      "status": "NEW",
-      "title": "힐튼의 나스닥100 편입과 자산 경량화 호텔 비즈니스 모델 부각",
-      "summary": "힐튼 월드와이드가 NYSE에서 나스닥으로 이전한 데 이어 나스닥100에 편입되면서, 부동산을 직접 소유하지 않고 브랜드·운영·수수료에 기반한 ‘자산 경량화(Asset-light)’ 호텔 체인 비즈니스 모델이 안정적인 현금창출 구조로 재평가되고 있다.",
+      "status": "ONGOING",
+      "title": "M&A 미공개정보 활용한 내부자 거래·사모펀드 결탁 수사",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 이용해 200억 원대 부당이득을 챙긴 사건이 적발되며, 자본시장 내부통제·컴플라이언스 실효성에 대한 논란이 커지고 있다. 향후 형사 제재와 추가 관련자 적발 여부에 시장의 관심이 쏠린다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-          "url": "https://www.mk.co.kr/news/stock/12233945"
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
         }
       ]
     },
     {
       "id": 3,
-      "status": "NEW",
-      "title": "해킹·디지털 자산 리스크 확대 속 실물 금 선호 심화",
-      "summary": "AI 기반 해킹·사이버 공격 우려가 커지면서 은행권을 중심으로 실물 금 관련 문의와 수요가 늘고 있다. 영국 귀금속 재고가 10년 내 최고치를 기록하고, 실물 금이 금융시스템 리스크와 디지털 자산 해킹 위험을 헤지하는 ‘꼬리위험 분산’ 수단으로 재조명되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
-          "url": "https://www.mk.co.kr/news/world/12232593"
-        }
-      ]
-    },
-    {
-      "id": 4,
       "status": "SHIFTING",
-      "title": "카카오 인적분할 재연기와 플랫폼 규제·상장 심사 불확실성",
-      "summary": "카카오의 인적분할 기일과 카카오AI 재상장·변경상장 심사가 내년 3월로 추가 연기되며, 플랫폼·AI 계열사 분할 상장에 대한 시장 신뢰와 공모가 산정, 규제·심사 기준 불확실성이 확대되고 있다. 빅테크 지배구조와 상장 로드맵 전반 재조정 가능성이 주목된다.",
+      "title": "카카오 인적분할 및 카카오AI 재상장 일정 추가 연기",
+      "summary": "카카오의 인적분할 기준일이 내년 3월 1일로 다시 미뤄지고, 카카오AI 재상장·변경상장 심사 완료 시점도 3월 23일로 연기됐다. 플랫폼 규제 환경, AI 사업 가치평가, 소액주주 반발 등 복합 요인이 반영되며 그룹 지배구조·밸류에이션 불확실성이 장기화되는 양상이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,16 +117,30 @@
       ]
     },
     {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "비트코인 급락과 암호화폐 시장 유동성·신뢰 위기",
-      "summary": "비트코인 가격이 약 50% 급락하면서 시총 증발, 레버리지 청산, 거래소 유동성 위축 등이 동시에 발생해 디지털 자산 시장 전반의 신뢰와 규제 방향에 대한 논쟁이 계속되고 있다. 자금이 어디로 이동했는지, 스테이블코인·디파이로의 전이 여부 등이 주요 관전 포인트다.",
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "내년 금리·자금조달 비용 부담 확대에 따른 기업 방어적 재무전략 전환",
+      "summary": "국내 주요 대기업들이 내년 최대 리스크로 높은 금리 수준과 자금조달 비용을 지목하며, 투자 확대보다 비용 절감·현금 보존에 초점을 맞춘 방어적 재무·경영전략으로 선회하고 있다. 이는 설비투자·M&A·채용 축소 등으로 이어질 수 있어 실물·금융시장 전반에 부담 요인으로 작용할 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
-          "url": "https://www.mk.co.kr/news/stock/12226212"
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "AI 시대 사이버 리스크 확대로 실물 금(金) 선호도 급증",
+      "summary": "AI 고도화에 따른 해킹·데이터 유출 위험이 커지면서 은행 등 금융권에서 실물 금 문의가 증가하고, 국제 귀금속 재고도 10년 내 최고 수준에 근접하고 있다. 투자자들은 실물 금을 디지털 금융시스템 리스크에 대한 헤지 수단이자 ‘꼬리위험’ 대비 자산으로 다시 주목하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
         }
       ]
     }

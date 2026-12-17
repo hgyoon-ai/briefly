@@ -1,71 +1,91 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "highlights": {
     "bullets": [
-      "핵심: 마이크로소프트 DirectX Agility SDK 1.621과 함께 셰이더 모델 6.10 등 게임용 그래픽·신경 렌더링 기능이 업데이트되었다.",
-      "핵심: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "핵심: NVIDIA Holoscan Finance는 대규모 실시간 금융 시계열 데이터를 스트리밍·처리하기 위한 고성능 파이프라인을 제안합니다.",
+      "핵심: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "트렌드: 오늘은 Models 관련 흐름이 두드러집니다."
     ],
     "topTopics": [
       "Models",
       "Product",
-      "Research",
-      "Infra"
+      "Infra",
+      "Business"
     ],
     "stats": {
-      "collected": 10,
-      "deduped": 10
+      "collected": 6,
+      "deduped": 6
     }
   },
   "cards": [
     {
       "id": "ai_0001",
       "tab": "ai",
-      "publishedAt": "2026-12-16T03:00:00+09:00",
+      "publishedAt": "2026-12-17T02:00:00+09:00",
       "source": "NVIDIA Developer Blog",
-      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
       "summary": [
-        "마이크로소프트 DirectX Agility SDK 1.621과 함께 셰이더 모델 6.10 등 게임용 그래픽·신경 렌더링 기능이 업데이트되었다.",
-        "엔비디아는 RTX Mega Geometry를 통해 매우 세밀한 환경을 효율적으로 렌더링할 수 있는 새로운 지오메트리 처리 방식을 소개했다.",
-        "이번 라운드업은 신경 렌더링과 고세밀도 환경 제작에 초점을 맞춘 최신 개발 워크플로 개선 내용을 다룬다."
+        "NVIDIA Holoscan Finance는 대규모 실시간 금융 시계열 데이터를 스트리밍·처리하기 위한 고성능 파이프라인을 제안합니다.",
+        "연속적으로 도착하는 시세 데이터에 대해 롤링 윈도우 분석이 지연·밀림 없이 일관된 히스토리를 유지하도록 설계된 아키텍처를 다룹니다.",
+        "GPU 가속과 최적화된 스트리밍 인프라를 활용해 지연 시간과 큐 적체를 줄이고, 초저지연 분석·트레이딩 환경을 지원하는 것이 핵심입니다."
       ],
-      "whyItMatters": "고급 셰이더 모델과 RTX Mega Geometry는 차세대 게임 그래픽 품질과 성능, 그리고 신경 렌더링 기반 워크플로의 확산에 직접적인 영향을 주기 때문이다.",
+      "whyItMatters": "대규모 실시간 금융 데이터 스트림을 안정적으로 처리·분석하는 역량은 퀀트 리서치, 자동화 트레이딩, 리스크 관리 등 금융 AI 전반의 성능과 경쟁력을 좌우하기 때문입니다.",
       "topics": [
-        "Product",
         "Infra",
-        "Research"
+        "Product",
+        "Business"
       ],
       "status": "NEW",
-      "hash": "4e42e9c4c7b8c106a7afa2cb9799c1a4470bdab94650afce65d1a4680b9300c6",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+      "hash": "4db74329501f76d86e59933f09bc761b6300b9cf2378839f78dfbcd8959b0b82",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
     },
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-16T03:01:30+09:00",
+      "publishedAt": "2026-12-17T05:03:38+09:00",
       "source": "Google DeepMind Blog",
-      "title": "Lyria 4: Evolving music generation into co-production",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "summary": [
-        "Lyria 4: Evolving music generation into co-production",
+        "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
         "관련 업데이트가 이어지고 있음",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
       "topics": [
-        "Product"
+        "Models"
       ],
       "status": "NEW",
-      "hash": "6b2e7b3a5c370fec9ac52ac45c6243a68cdb5fe98edd2202a1b4e3822d364a21",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+      "hash": "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
     },
     {
       "id": "ai_0003",
       "tab": "ai",
-      "publishedAt": "2026-12-16T03:00:53+09:00",
-      "source": "Hugging Face Blog",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "publishedAt": "2026-12-17T02:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
       "summary": [
-        "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+        "<img alt=\"A decorative image.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nv",
+        "관련 업데이트가 이어지고 있음"
+      ],
+      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "topics": [
+        "Tooling",
+        "Product"
+      ],
+      "status": "NEW",
+      "hash": "72803fcbe3840937a7cec576679f1052d3ac156cf4ac228f07476768457bb16c",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+    },
+    {
+      "id": "ai_0004",
+      "tab": "ai",
+      "publishedAt": "2026-12-17T01:00:35+09:00",
+      "source": "Google DeepMind Blog",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": [
+        "Advancing frontier cyber defense with Gemini Titanium",
         "관련 업데이트가 이어지고 있음",
         "관련 업데이트가 이어지고 있음"
       ],
@@ -74,37 +94,18 @@
         "Models"
       ],
       "status": "NEW",
-      "hash": "470c3da240f30e89a18916ad8aa08d9780053c990b7302239b26ece0f26c5584",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-    },
-    {
-      "id": "ai_0004",
-      "tab": "ai",
-      "publishedAt": "2026-12-16T03:00:00+09:00",
-      "source": "OpenAI Blog",
-      "title": "The judgement bubble",
-      "summary": [
-        "The judgement bubble",
-        "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with s",
-        "관련 업데이트가 이어지고 있음"
-      ],
-      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
-      "topics": [
-        "Models"
-      ],
-      "status": "NEW",
-      "hash": "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
-      "url": "https://openai.com/index/the-judgement-bubble"
+      "hash": "ec20092f3711ddfada3f3af4b7b42702c3b663911c471d80186411865eeff42f",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
     },
     {
       "id": "ai_0005",
       "tab": "ai",
-      "publishedAt": "2026-12-16T03:00:00+09:00",
-      "source": "OpenAI Blog",
-      "title": "Dynamic Weird Machine Programming",
+      "publishedAt": "2026-12-16T21:20:44+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Hugging Face Memo Series",
       "summary": [
-        "Dynamic Weird Machine Programming",
-        "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be",
+        "Hugging Face Memo Series",
+        "관련 업데이트가 이어지고 있음",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
@@ -112,8 +113,8 @@
         "Models"
       ],
       "status": "NEW",
-      "hash": "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      "hash": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
     }
   ]
 }
