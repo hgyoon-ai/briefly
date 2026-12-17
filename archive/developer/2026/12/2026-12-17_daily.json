@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-17",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 14
+  },
+  "clusters": [
+    {
+      "id": "d4446665ce3469c3ac37829710ca4f37a023ed99",
+      "name": "The end of Anna's Archive",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 2100.6,
+      "oneLiner": "The end of Anna's Archive에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "2369p · 566c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50924202"
+        },
+        {
+          "label": "Source",
+          "url": "https://annas-archive.gl/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c76828d5d7bafc9fce03a80b95c306728210641a",
+      "name": "I figured out how to handle cell phones in my classroom",
+      "section": "discussions",
+      "status": "ONGOING",
+      "score": 968.4,
+      "oneLiner": "I figured out how to handle cell phones in my classroom에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "628p · 493c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50915069"
+        },
+        {
+          "label": "Source",
+          "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "571799a4a05cd1c2c36fd7e06ca58d40fbe2e5d4",
+      "name": "walidboulanouar/freefall",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 845.1,
+      "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "18,934"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "3,387"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.2.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/walidboulanouar/freefall"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "fe30b4cdf8d28febdae4d607b7c9a82eecbdb090",
+      "name": "Gemini Titanium",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 745.8,
+      "oneLiner": "Gemini Titanium에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "639p · 302c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50921547"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6ef82dab0c054f05e8ea43dee025591bd82313aa",
+      "name": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 739.2,
+      "oneLiner": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "560p · 336c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50917761"
+        },
+        {
+          "label": "Source",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "64d5772c096ffb5157b4e64dc9f822bf138e9dae",
+      "name": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 729.0,
+      "oneLiner": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "405p · 405c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50918608"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "10d72982ca7df39821d4010fc2ce61f883040d6f",
+      "name": "Own Your Phone Initiative",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 688.2,
+      "oneLiner": "Own Your Phone Initiative에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "697p · 225c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50925154"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.ownyourphone.org/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "76b1f8df975181e8fa3222cb456b28e8c34055d6",
+      "name": "AI attack tools are making margin calls on tech debt",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 645.6,
+      "oneLiner": "AI attack tools are making margin calls on tech debt에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "500p · 288c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50914441"
+        },
+        {
+          "label": "Source",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "08479d3265361dc1f5cf1a9743ac85f6e25d4599",
+      "name": "Allstate has been attacked almost continuously by AI tools",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 645.0,
+      "oneLiner": "Allstate has been attacked almost continuously by AI tools에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "421p · 327c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50921788"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.allstate.com/serviceupdate"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "39337ad01218fa8cf5bb0047b278c2a949f6537c",
+      "name": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 604.2,
+      "oneLiner": "Google to pay $1B, let schools opt out of AI mode in FTC settlement에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "559p · 224c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50921426"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "06f9b2fc7d9cc0e2eaa691cd06a36608dddc74a6",
+      "name": "saadkamal/opensky",
+      "section": "releases",
+      "status": "NEW",
+      "score": 546.58,
+      "oneLiner": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,031"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "437"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.8.0"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "433p · 114c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saadkamal/opensky"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/saadkamal/opensky/releases/tag/v0.8.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50920909"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "9727367be7c9260439e3f41cee73c7d7e0313f10",
+      "name": "Micron and Apple expand partnership with American-made memory",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 495.0,
+      "oneLiner": "Micron and Apple expand partnership with American-made memory에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "433p · 196c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50920167"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "7c094869a5f6eb0e78a51b368706467d5cefb562",
+      "name": "AI undermines decades of research on effective problem solving",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 424.8,
+      "oneLiner": "AI undermines decades of research on effective problem solving에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "376p · 166c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50921804"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6bbe6df9f62a441ebd51fe5c1e2819d36dc69da2",
+      "name": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "section": "trending",
+      "status": "NEW",
+      "score": 369.6,
+      "oneLiner": "Volumetric clouds in WebGL 2, rendered in real time in the browser에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 운영/비용 관점 해석이 갈리며 논의가 이어지고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "444p · 86c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50917360"
+        },
+        {
+          "label": "Source",
+          "url": "https://cloud-lab-lovis.vercel.app"
+        }
+      ],
+      "tags": [
+        "infra"
+      ]
+    },
+    {
+      "id": "6acb687e3ec5aff9985aa659702f5879c576e8e7",
+      "name": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "section": "trending",
+      "status": "NEW",
+      "score": 310.8,
+      "oneLiner": "Tapping Don't Allow did not stop an app from accessing camera in iOS에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "330p · 94c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50924548"
+        },
+        {
+          "label": "Source",
+          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0dd4a5e021eb770ae287c932a30c7c94ac0c6f68",
+      "name": "51bodila/all-uncensored-ai",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 301.54,
+      "oneLiner": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "7,167"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "743"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/51bodila/all-uncensored-ai"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6da0277491a1c62bfddadd2760d4a879567378ff",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 143.02,
+      "oneLiner": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,954"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "243"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "895c5d6b0f8240079206e281aa2c680dbcfdb882",
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 129.06,
+      "oneLiner": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "whyNow": "스타 증가와 업데이트 흐름이 동시에 관측되는 상승 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,044"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "365"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "7477168f750dd8e308fa659944995519571493ae",
+      "name": "petergpt/cpp-3d-styles",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 109.88,
+      "oneLiner": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,111"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "272"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.0.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/petergpt/cpp-3d-styles"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/petergpt/cpp-3d-styles/releases/tag/v1.0.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "314b3e8e1a4fd118c4662e702a3fd800c1aebcc1",
+      "name": "anomalyco/tear",
+      "section": "releases",
+      "status": "NEW",
+      "score": 99.78,
+      "oneLiner": "Deterministic simulation and model-based testing. Verify your code.",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다. 회귀/테스트 자동화 관점에서 주목이 이어지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,965"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "59"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-17"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.4.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anomalyco/tear"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/anomalyco/tear/releases/tag/v0.4.0"
+        }
+      ],
+      "tags": [
+        "testing"
+      ]
+    }
+  ]
+}
