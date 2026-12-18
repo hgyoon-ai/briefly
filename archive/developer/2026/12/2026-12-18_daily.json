@@ -1,0 +1,639 @@
+{
+  "date": "2026-12-18",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 16
+  },
+  "clusters": [
+    {
+      "id": "5e5ba4a9d05a7487c8ada053977957198bfdc2b8",
+      "name": "Bill C-22's passage is a generational mistake",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1161.0,
+      "oneLiner": "Bill C-22's passage is a generational mistake에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1239p · 348c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50936183"
+        },
+        {
+          "label": "Source",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "571799a4a05cd1c2c36fd7e06ca58d40fbe2e5d4",
+      "name": "walidboulanouar/freefall",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 1149.72,
+      "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "25,955"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "4,576"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/walidboulanouar/freefall"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "2e54f8d990cd105bf71daa021f7b5b190a97a915",
+      "name": "Goodbye Electron: Native desktop and web on Rune",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1035.6,
+      "oneLiner": "Goodbye Electron: Native desktop and web on Rune에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "798p · 464c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50936753"
+        },
+        {
+          "label": "Source",
+          "url": "https://opencode.ai/changelog/v2.6.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d428eb5f51825411b0db1de862242c19408d00bf",
+      "name": "Mistral 5 Nano and Flash",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 851.4,
+      "oneLiner": "Mistral 5 Nano and Flash에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "919p · 250c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50940325"
+        },
+        {
+          "label": "Source",
+          "url": "https://mistral.ai/news/mistral-5/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "16f7fe7a76ecd744d5cd064407f613df61be2771",
+      "name": "Claude Conjectures",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 619.8,
+      "oneLiner": "Claude Conjectures에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "475p · 279c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50938868"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "314ecb6a3c9a906e35fb6396fe9ff41dc69d40d4",
+      "name": "Reflections on xkcd's “Internet Friends”",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 609.6,
+      "oneLiner": "Reflections on xkcd's “Internet Friends”에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "422p · 297c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50931374"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "541fc5dd0909e64c4f268563cef39a55ba649701",
+      "name": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 588.0,
+      "oneLiner": "Condemn Alpöge and Anthropic's anti-scientific behavior에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "312p · 334c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50930674"
+        },
+        {
+          "label": "Source",
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c2316b065f0e5c46a04e0bd71ace9840fa30c894",
+      "name": "UK House of Lords to be replaced with elected Senate",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 475.2,
+      "oneLiner": "UK House of Lords to be replaced with elected Senate에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "262p · 265c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50934614"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6beaa244e1578104035d30289a773632cac19b50",
+      "name": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 456.0,
+      "oneLiner": "Google suspended our whole GCP project on a suspected Gemini terms violation에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "392p · 184c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50938539"
+        },
+        {
+          "label": "Source",
+          "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5da2c687aaa69d6c604d7183a57c00a9fe35a966",
+      "name": "Unshredding the Epstein Files",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 400.2,
+      "oneLiner": "Unshredding the Epstein Files에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "399p · 134c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50930817"
+        },
+        {
+          "label": "Source",
+          "url": "https://thijs.net/posts/epstein-files-unshredded"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "a61b903cb823232a6962f58c55cb6892a4425d3f",
+      "name": "1Password autofill leaked name, email and partial card numbers",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 363.0,
+      "oneLiner": "1Password autofill leaked name, email and partial card numbers에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "307p · 149c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50939439"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0cbac5d87ec69c5d21660156442d6021a9d5386c",
+      "name": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 310.2,
+      "oneLiner": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "257p · 130c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50937717"
+        },
+        {
+          "label": "Source",
+          "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ff674ad6ef25495339bd203d643edd402ac1381a",
+      "name": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "section": "trending",
+      "status": "NEW",
+      "score": 285.6,
+      "oneLiner": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "290p · 93c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50928992"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "06f9b2fc7d9cc0e2eaa691cd06a36608dddc74a6",
+      "name": "saadkamal/opensky",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 226.62,
+      "oneLiner": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "4,827"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "677"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.9.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saadkamal/opensky"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "32e9e508153163fe56d77c24bc1f4a0b2b2a43e1",
+      "name": "Mistral 5 Flash and Nano",
+      "section": "trending",
+      "status": "NEW",
+      "score": 195.0,
+      "oneLiner": "Mistral 5 Flash and Nano에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "307p · 9c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50937919"
+        },
+        {
+          "label": "Source",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6da0277491a1c62bfddadd2760d4a879567378ff",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 178.76,
+      "oneLiner": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,834"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "270"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "df871d5946852578b58751bf5ead528cb2ec9457",
+      "name": "lymvista/DeskDive",
+      "section": "releases",
+      "status": "NEW",
+      "score": 116.66,
+      "oneLiner": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,285"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "263"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lymvista/DeskDive"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/lymvista/DeskDive/releases/tag/v0.3.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "7477168f750dd8e308fa659944995519571493ae",
+      "name": "petergpt/cpp-3d-styles",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 113.68,
+      "oneLiner": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,199"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "286"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.0.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/petergpt/cpp-3d-styles"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/petergpt/cpp-3d-styles/releases/tag/v1.0.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "7f9dfb3ddfa3a77845887bfe3305ba66a10d5486",
+      "name": "lostfnm/hotd0g",
+      "section": "trending",
+      "status": "NEW",
+      "score": 100.82,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,309"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "423"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lostfnm/hotd0g"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f2eb90bb20d473a2d35de199ac622018b9144349",
+      "name": "anomalyco/blood",
+      "section": "trending",
+      "status": "NEW",
+      "score": 96.22,
+      "oneLiner": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,389"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "33"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-18"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anomalyco/blood"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}
