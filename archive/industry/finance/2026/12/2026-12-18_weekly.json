@@ -1,0 +1,230 @@
+{
+  "range": {
+    "from": "2026-12-12",
+    "to": "2026-12-18"
+  },
+  "kpis": {
+    "collected": 12,
+    "deduped": 12,
+    "uniqueTopics": 3
+  },
+  "topTopics": [
+    {
+      "name": "Regulation",
+      "count": 10
+    },
+    {
+      "name": "MarketInfra",
+      "count": 1
+    },
+    {
+      "name": "Security",
+      "count": 1
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Regulation",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Security",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Regulation",
+      "count": 1
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "MarketInfra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Regulation",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Security",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "MarketInfra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Security",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "개인 투자자 레버리지·단일종목 ETF 투자 손실 심화",
+      "summary": "삼성전자·SK하이닉스 단일종목 레버리지 ETF와 유사 레버리지 상품에 투자한 개인들이 사실상 전원 손실 상태에 진입했다. 기초자산 주가 부진에 레버리지 구조 특유의 ‘음의 복리’ 효과가 겹치며 최근 6개월 사이 가격이 80% 가까이 급락했고, 거래량 감소로 괴리율도 확대되고 있다. 금리·경기 불확실성이 이어지는 가운데 고위험 파생형 ETF에 대한 경고와 규제·투자자 보호 논의가 재부각되는 흐름이다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "트럼프 “中에 더 많은 반도체 수출 용의”ㅣ국내 첫 무인택시, 서울에서 운행ㅣ홍성용의 매일, 경제읽기",
+          "url": "https://www.mk.co.kr/news/economy/12236480"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“200만닉스 와도 본전 택도 없습니다”…레버리지 개미 ‘전원손실’",
+          "url": "https://www.mk.co.kr/news/stock/12235953"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "코스피 임원 자사주 매입 후 대규모 평가손실",
+      "summary": "올해 코스피 상장사 임원들이 자사주를 대거 매입했음에도 10명 중 7명이 평가손실을 보고 있는 것으로 조사됐다. 총 2195억 원을 사들여 약 387억 원의 평가손실이 난 상황으로, 내부자 매수조차 주가 반등을 이끌지 못할 정도로 투자심리와 실적·수급 여건이 악화돼 있음을 시사한다. 자사주 매입의 신뢰성과 주가부양 수단으로서의 한계에 대한 시장의 재평가가 진행 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내부자도 물렸다…자사주 산 코스피 임원들 10명 중 7명 손실",
+          "url": "https://www.mk.co.kr/news/stock/12236470"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "SK하이닉스 자사주 매입 효과 약화와 일본 금리 인상 우려",
+      "summary": "SK하이닉스의 자사주 매입에도 불구하고 코스피가 5000선 아래로 밀리는 등 반도체주 중심의 시장 조정이 이어지고 있다. 인공지능(AI) 산업을 둘러싼 자금 조달 부담과 경기 침체 우려 속에서 자사주 매입의 단기 부양 효과가 소진된 가운데, 18일 예정된 일본의 추가 금리 인상 가능성이 외국인 자금 이탈과 밸류에이션 조정 요인으로 거론된다. 반도체 업종 및 코스피 전반에 대한 변동성 확대가 이어지는 양상이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]",
+          "url": "https://www.mk.co.kr/news/stock/12235951"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "서울 강남4구 아파트 가격 조정과 주택시장 하락 전환 가능성",
+      "summary": "서울 강남4구 아파트값이 올해 누적 상승분을 사실상 모두 반납하며 보합 수준까지 떨어졌다. 한 주 만에 상승분이 소멸될 정도로 하락 폭이 커지면서, 금리 수준과 대출 규제, 입주 물량 부담 등이 복합적으로 작용한 구조적 조정인지 여부에 시장의 관심이 집중되고 있다. 강남권 조정이 서울 전역 및 수도권으로 확산될 경우, 주택 관련 대출·건설사 재무와 전반적인 가계자산 건전성에 미칠 영향이 주요 관전 포인트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "강남4구 올해 상승분 ‘전부 반납’ … 서울 집값 하락폭 더 커질까",
+          "url": "https://www.mk.co.kr/news/stock/12237501"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "실물 금 투자 수요 급증과 디지털 금융 리스크 회피 움직임",
+      "summary": "AI 기반 해킹 기술 고도화와 사이버 보안 위협이 커지면서 은행 계좌, 디지털 자산에 대한 불안이 확산되고 있다. 이에 따라 국내외에서 실물 금에 대한 문의·매수가 증가하고, 영국 귀금속협회 재고량이 10년 만에 최고 수준을 기록하는 등 ‘꼬리 위험’ 분산 수단으로서 금의 역할이 강화되는 추세다. 투자자들은 금융 시스템 리스크와 디지털 보안 리스크에 대비한 안전자산 비중 확대를 모색하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    }
+  ]
+}

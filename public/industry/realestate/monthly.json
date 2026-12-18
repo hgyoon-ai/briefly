@@ -1,93 +1,93 @@
 {
   "range": {
-    "from": "2026-11-18",
-    "to": "2026-12-17"
+    "from": "2026-11-19",
+    "to": "2026-12-18"
   },
   "kpis": {
-    "collected": 105,
-    "deduped": 105,
+    "collected": 107,
+    "deduped": 107,
     "uniqueTopics": 10,
     "marketShare": {
-      "Market": 30,
+      "Market": 29,
       "Supply": 23,
       "Policy": 19,
       "Construction": 16,
-      "Regulation": 13,
-      "Other": 0
+      "Regulation": 12,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/18-11/24)",
+      "week": "Week 1 (11/19-11/25)",
       "topicCounts": {
-        "Market": 15,
-        "Supply": 15,
-        "Policy": 6,
-        "Construction": 10,
-        "Regulation": 11
-      }
-    },
-    {
-      "week": "Week 2 (11/25-12/01)",
-      "topicCounts": {
-        "Market": 17,
-        "Supply": 10,
-        "Policy": 9,
+        "Market": 14,
+        "Supply": 14,
+        "Policy": 5,
         "Construction": 9,
-        "Regulation": 5
+        "Regulation": 10
       }
     },
     {
-      "week": "Week 3 (12/02-12/08)",
+      "week": "Week 2 (11/26-12/02)",
+      "topicCounts": {
+        "Market": 20,
+        "Supply": 12,
+        "Policy": 10,
+        "Construction": 8,
+        "Regulation": 7
+      }
+    },
+    {
+      "week": "Week 3 (12/03-12/09)",
       "topicCounts": {
         "Market": 18,
         "Supply": 9,
-        "Policy": 9,
+        "Policy": 7,
         "Construction": 9,
         "Regulation": 5
       }
     },
     {
-      "week": "Week 4 (12/09-12/15)",
+      "week": "Week 4 (12/10-12/16)",
       "topicCounts": {
-        "Market": 12,
-        "Supply": 11,
-        "Policy": 11,
-        "Construction": 8,
+        "Market": 10,
+        "Supply": 8,
+        "Policy": 8,
+        "Construction": 7,
         "Regulation": 4
       }
     },
     {
-      "week": "Week 5 (12/16-12/17)",
+      "week": "Week 5 (12/17-12/18)",
       "topicCounts": {
-        "Market": 4,
+        "Market": 2,
         "Supply": 4,
-        "Policy": 7,
-        "Construction": 0,
-        "Regulation": 2
+        "Policy": 4,
+        "Construction": 2,
+        "Regulation": 1
       }
     }
   ],
   "topIssues": [
     {
-      "id": "realestate-1",
+      "id": 1,
       "status": "ONGOING",
-      "title": "정부 주택공급 목표 미달 우려와 정비사업 규제(재초환) 유지 기조",
-      "summary": "수도권 주택 착공 실적이 정부 목표에 못 미칠 것으로 예상되는 가운데, 국토교통부는 내년 민간 공급 확대를 위해 총동원을 강조하면서도 재건축초과이익환수제 폐지에는 선을 긋고 있다. 공급 확대 필요성과 정비사업 규제 유지 사이의 긴장이 이어지며, 정비업계 요구와 정책 방향 간 갈등이 심화되는 흐름이다.",
+      "title": "평택 전·월세 급등과 임대시장 불안",
+      "summary": "평택에서 투룸 월세가 1년 새 70만원에서 100만원 수준으로 치솟는 등 전·월세 급등 현상이 이어지고 있다. 배후 수요 증가, 역세권·신축 선호, 일부 지역 공급 부족이 겹치며 임차인 부담이 빠르게 커지고 있어 향후 전세·월세 시장 안정화 대책 필요성이 커지는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
-          "url": "https://www.mk.co.kr/news/realestate/12236475"
+          "source": "한국경제(부동산)",
+          "title": "\"월세 70만원짜리 투룸이 100만원됐다\"…평택의 '눈물'",
+          "url": "https://www.hankyung.com/article/2026121770211"
         }
       ]
     },
     {
-      "id": "realestate-2",
-      "status": "NEW",
-      "title": "서울 도심·동북권 정비·복합개발을 통한 신규 주택·업무 공급 확대",
-      "summary": "서울시는 강동구 고덕강일1역세권과 강북구 쌍문동 5구역에 총 1286가구 규모의 주택 공급을 추진하고, 도봉구 창동역 환승주차장 부지에는 복합개발사업을 본격화하고 있다. 역세권과 노후 주거지 정비, 교통 결절점 복합개발을 통해 동북권 주거여건 개선과 상권·일자리 활성화를 동시에 노리는 정책 흐름이 강화되고 있다.",
+      "id": 2,
+      "status": "ONGOING",
+      "title": "서울 북·동북권 신규 주택공급 및 역세권 복합개발 추진",
+      "summary": "서울시가 강동구 고덕강일1역세권, 강북구 쌍문5구역 등에 총 1286가구 규모의 주택을 공급하고, 도봉구 창동역 환승주차장 부지 복합개발을 본격화하는 등 북·동북권 주택공급과 역세권 고밀 개발을 가속하고 있다. 이는 도심 내 공급 확대와 생활 인프라 개선을 동시에 노리는 중장기 도시계획의 일환으로, 향후 인근 집값·전세가격 및 상권 구조 변화에 영향을 줄 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,54 +98,44 @@
       ]
     },
     {
-      "id": "realestate-3",
-      "status": "ONGOING",
-      "title": "전·월세 시장 불안 속 월세 인상 전망과 서민 주거비 부담 고착",
-      "summary": "임차인 다수가 내년 월세 인상을 예상하면서도, 이사 예정 가구의 상당수는 주거비를 더 늘리기 어렵다고 응답했다. 금리 고착과 전세 수급 불균형, 경기 불확실성이 겹치며 월세화 추세와 서민 주거비 부담이 구조적으로 심화되는 방향으로 전개되고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "\"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\"",
-          "url": "https://www.hankyung.com/article/2026121753296"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
-          "url": "https://biz.heraldcorp.com/article/10962412"
-        }
-      ]
-    },
-    {
-      "id": "realestate-4",
-      "status": "ONGOING",
-      "title": "정비·재개발 시장의 대형 수주 경쟁과 건설사 수익원 재편",
-      "summary": "두산건설이 천호8구역 재개발 시공권을 확보하며 올해 도시정비사업 수주액 6조원을 돌파했고, 현대건설은 잠실 장미아파트 재건축 수주전에 본격 뛰어들었다. 분양시장 둔화 속에서 주요 건설사들이 도시정비·재건축 사업을 핵심 성장 동력으로 삼으면서, 강남·한강변 등 주요 입지에서 수주 경쟁이 격화되는 양상이다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "두산건설 정비사업 올해 6조 돌파",
-          "url": "https://www.mk.co.kr/news/realestate/12233800"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
-          "url": "https://biz.heraldcorp.com/article/10967201"
-        }
-      ]
-    },
-    {
-      "id": "realestate-5",
+      "id": 3,
       "status": "NEW",
-      "title": "LH의 5년간 100만 가구 공급 계획과 무리한 레버리지 억제 기조",
-      "summary": "LH는 향후 5년간 100만 가구 공급 계획을 제시하면서도, 실수요자들에게 \"더 빚내 집을 살 때가 아니다\"라는 메시지를 내놓고 있다. 공공주도 대량 공급과 동시에 가계부채 안정, 시장 과열 방지를 병행하려는 방향으로 정책 스탠스가 정리되는 흐름이다.",
+      "title": "지방 택지 분양·민간공원 특례사업을 통한 신규 공급 확대",
+      "summary": "경북 구미 도량동 일대에서 진행되는 ‘구미 파크원 데시앙’이 민간공원 특례사업 방식으로 공급되며, 선착순 동·호지정 계약이 예고되는 등 지방 중소도시에서도 공원 일체형 주거단지 공급이 확대되고 있다. 이는 도심 내 공원 확보와 주거 공급을 동시에 추진하는 모델로, 지방 주거상품 고급화와 분양시장 다변화 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘구미 파크원 데시앙’, 19일 선착순 동·호지정 계약 진행",
+          "url": "https://biz.heraldcorp.com/article/10973508"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "수도권 신규 단지 분양 일정 본격화",
+      "summary": "수도권에서 역세권을 중심으로 새 아파트 분양 일정이 가시화되고 있다. ‘의정부역 센트럴아이파크’ 2단지 334가구가 내달 분양을 앞두고 있으며, 향후 경기 북부 지역의 노후 단지 갈아타기 수요와 역세권 선호 현상을 흡수할 것으로 예상된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
-          "title": "이성훈 LH 사장 \"더 빚내 집 사라 할 때 아냐…5년간 100만 가구 공급\"",
-          "url": "https://www.hankyung.com/article/202612148643i"
+          "title": "'의정부역 센트럴아이파크' 2단지 334가구 내달 분양",
+          "url": "https://www.hankyung.com/article/2026121770261"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "서울 불법·위반건축물 한시적 양성화와 전월세 시장 영향",
+      "summary": "서울시가 근린생활시설을 주거용으로 사용해온 근생주택과 ‘방 쪼개기’로 세대수를 늘린 소규모 위반건축물에 대해 12년 만에 한시적 양성화를 추진한다. 일정 안전기준을 충족하면 사용승인을 허용해 전세·월세 공급을 제도권으로 편입시키려는 것으로, 전세난 완화 효과와 함께 임대료·관리·안전 기준 정비에 따른 시장 재편이 예상된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
         }
       ]
     }

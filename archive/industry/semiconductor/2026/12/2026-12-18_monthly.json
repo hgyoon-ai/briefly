@@ -1,0 +1,129 @@
+{
+  "range": {
+    "from": "2026-11-19",
+    "to": "2026-12-18"
+  },
+  "kpis": {
+    "collected": 51,
+    "deduped": 51,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Manufacturing": 23,
+      "Investment": 19,
+      "Competition": 18,
+      "Demand": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/19-11/25)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Manufacturing": 5,
+        "Investment": 7,
+        "Competition": 7,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 2 (11/26-12/02)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Manufacturing": 7,
+        "Investment": 2,
+        "Competition": 5,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/03-12/09)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Manufacturing": 5,
+        "Investment": 5,
+        "Competition": 3,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/10-12/16)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Manufacturing": 4,
+        "Investment": 2,
+        "Competition": 2,
+        "Demand": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/17-12/18)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Manufacturing": 1,
+        "Investment": 2,
+        "Competition": 1,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "2.6조 달러를 향하는 반도체 시장과 수요 센싱·오더북 신뢰도 이슈",
+      "summary": "글로벌 반도체 시장이 장기적으로 2.6조 달러 규모까지 성장할 수 있다는 전망 속에서, 공급망 전반의 오더북 품질과 수요 예측 정확도가 핵심 관리 포인트로 부각되고 있다. 단순 매출 예측을 넘어, 재고·캐퍼·공급망 회복력을 좌우하는 수요 센싱 역량이 투자와 생산 전략의 중심 이슈로 재정렬되는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "전자재료 특성 분석을 통한 반도체·전자 설계 리스크 관리 고도화",
+      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자·반도체용 재료의 물성 및 신뢰성 특성을 사전에 정밀 분석해 설계 단계에서부터 열·기계 스트레스, 접합 신뢰성, 공정 윈도우 등을 검증하려는 움직임이 지속 확대되고 있다. 이는 첨단 패키징과 고집적화에 따른 고장 모드 복잡화에 대응하기 위한 핵심 수단으로, 생산 수율과 수명 예측 정밀도 향상에 기여한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "De-Risk Electronics Design with Material Characterization",
+          "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "BIWIN, AI 컴퓨팅용 메모리·고밀도 스토리지로 CES 2027 공략",
+      "summary": "BIWIN이 CES 2027에서 AI 워크로드를 겨냥한 고대역폭 메모리와 엔터프라이즈급 고밀도 스토리지 포트폴리오를 전면에 내세우며 데이터센터·AI 인프라 시장 공략에 나서고 있다. 이는 HBM·SSD 등 메모리/스토리지 집약형 AI 인프라 수요 확산 속에서 신규·중국계 업체들의 경쟁 심화를 보여주는 사례로, 전통 반도체 메모리 강자들과의 경쟁 구도가 점차 뚜렷해지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "인텔의 유럽 ‘언빌트 테크’ 발굴: 반도체·딥테크 스타트업 투자 기회 확대",
+      "summary": "인텔 CEO 패트 겔싱어가 플레이그라운드 글로벌과 함께 유럽 CEA 등 연구소의 상용화 전 단계 기술을 발굴하며, 반도체·컴퓨팅·AI 관련 딥테크를 글로벌 자본과 연결하려는 시도가 강화되고 있다. 이는 미국·유럽 내 반도체 기술 자립과 공급망 재편 전략 속에서 초기 연구 성과를 빠르게 시장으로 끌어올리려는 투자·정책·경쟁 구도의 변화를 반영한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    }
+  ]
+}

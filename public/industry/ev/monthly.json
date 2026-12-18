@@ -1,70 +1,70 @@
 {
   "range": {
-    "from": "2026-11-18",
-    "to": "2026-12-17"
+    "from": "2026-11-19",
+    "to": "2026-12-18"
   },
   "kpis": {
-    "collected": 44,
-    "deduped": 44,
+    "collected": 45,
+    "deduped": 45,
     "uniqueTopics": 7,
     "marketShare": {
+      "Competition": 24,
       "Roadmap": 23,
-      "Competition": 23,
       "Investment": 22,
       "Demand": 18,
-      "Policy": 13,
-      "Other": 1
+      "Policy": 14,
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/18-11/24)",
+      "week": "Week 1 (11/19-11/25)",
       "topicCounts": {
-        "Roadmap": 10,
-        "Competition": 7,
-        "Investment": 6,
-        "Demand": 7,
-        "Policy": 4
-      }
-    },
-    {
-      "week": "Week 2 (11/25-12/01)",
-      "topicCounts": {
-        "Roadmap": 8,
-        "Competition": 7,
-        "Investment": 9,
-        "Demand": 7,
-        "Policy": 4
-      }
-    },
-    {
-      "week": "Week 3 (12/02-12/08)",
-      "topicCounts": {
-        "Roadmap": 4,
-        "Competition": 6,
-        "Investment": 5,
-        "Demand": 4,
-        "Policy": 6
-      }
-    },
-    {
-      "week": "Week 4 (12/09-12/15)",
-      "topicCounts": {
-        "Roadmap": 3,
-        "Competition": 4,
-        "Investment": 6,
+        "Competition": 9,
+        "Roadmap": 11,
+        "Investment": 7,
         "Demand": 6,
-        "Policy": 2
+        "Policy": 5
       }
     },
     {
-      "week": "Week 5 (12/16-12/17)",
+      "week": "Week 2 (11/26-12/02)",
       "topicCounts": {
-        "Roadmap": 2,
+        "Competition": 8,
+        "Roadmap": 9,
+        "Investment": 10,
+        "Demand": 7,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 3 (12/03-12/09)",
+      "topicCounts": {
+        "Competition": 8,
+        "Roadmap": 6,
+        "Investment": 7,
+        "Demand": 4,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/10-12/16)",
+      "topicCounts": {
+        "Competition": 6,
+        "Roadmap": 5,
+        "Investment": 7,
+        "Demand": 7,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/17-12/18)",
+      "topicCounts": {
         "Competition": 2,
+        "Roadmap": 1,
         "Investment": 1,
         "Demand": 1,
-        "Policy": 1
+        "Policy": 2
       }
     }
   ],
@@ -72,22 +72,41 @@
     {
       "id": "ev-1",
       "status": "NEW",
-      "title": "테슬라 라운드록 로보택시 충돌 사고로 서비스 전면 중단",
-      "summary": "텍사스 라운드록에서 서비스 시작 2주 만에 테슬라 로보택시(사이버캡)가 고속도로 가드레일과 충돌하는 사고가 발생하며 운영이 중단됐다. 과거 첫 치명적 오토파일럿 사고와 유사한 양상으로, 완전자율주행 상용화 일정과 안전 규제 강화 논의에 영향을 줄 가능성이 크다.",
+      "title": "미 의회, 중국산 전기차 전면 금지 법안 통과로 EV 가격·경쟁 구도 변동",
+      "summary": "미 의회가 향후 15년간 중국산 자동차(특히 저가 전기차)의 미국 반입을 사실상 전면 차단하는 법안을 통과시키면서, 단기적으로는 미국 내 차량 가격 상승과 선택지 축소, 장기적으로는 미국 완성차·배터리 업체의 내수 보호와 동시에 글로벌 경쟁력 약화 우려가 동시에 제기되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+          "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
+          "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
         }
       ]
     },
     {
       "id": "ev-2",
       "status": "ONGOING",
-      "title": "BYD 전기 GT·보급형 세단 신차 공세로 글로벌 EV 점유율 확대",
-      "summary": "BYD의 전기 GT 모델 Denza Z9 GT가 중국 럭셔리 NEV GT 시장에서 7개월 연속 1위를 기록하고, 유럽·영국·인도·호주 등으로 판매국을 확대하고 있다. 동시에 1만5000달러부터 시작하는 3세대 Qin Plus EV를 출시해 공간·주행거리·기술을 개선하면서 가격 경쟁력을 유지, 프리미엄부터 보급형까지 전 라인업에서 글로벌 EV 시장 지배력을 강화하고 있다.",
+      "title": "테슬라 로보택시 안전성 논란: 라운드록 사고와 사이버캡 보행 구역 진입",
+      "summary": "텍사스 라운드록에서 사이버캡 로보택시가 서비스 2주 만에 가드레일과 충돌해 운영이 중단된 데 이어, 마이애미 비치에서는 무인 사이버캡이 보행·자전거 전용 산책로로 진입하는 사건까지 발생하면서, 완전 자율주행 기반 로보택시 상용화 일정과 규제 강화, 안전성 검증에 대한 불확실성이 커지고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+          "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "ONGOING",
+      "title": "BYD의 글로벌 전기차 공세: 프리미엄 Denza Z9 GT와 보급형 Qin Plus EV 동시 확대",
+      "summary": "BYD는 중국에서 7개월 연속 NEV 럭셔리 GT 최상위권을 기록한 Denza Z9 GT의 유럽·영국·인도·호주 출시로 프리미엄 시장을 공략하는 동시에, 1만5천달러 수준의 3세대 Qin Plus EV를 통해 더 넓어진 실내 공간과 증대된 주행거리, 개선된 서스펜션을 앞세워 글로벌 보급형 시장 점유 확대에 나서며 가격·제품 스펙 양면에서 기존 완성차 업체를 압박하고 있다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -103,38 +122,24 @@
       ]
     },
     {
-      "id": "ev-3",
-      "status": "ONGOING",
-      "title": "테슬라 자율주행 사망 사고와 오토파일럿/FSD 안전성 논란 심화",
-      "summary": "플로리다 고속도로에서 테슬라 모델 Y가 반대 차선 픽업트럭과 충돌해 12세 소년이 사망한 사고에서, 테슬라가 NHTSA에 제출한 보고서에 따르면 당시 오토파일럿/FSD가 작동 중이었던 것으로 드러났다. 지역 언론은 운전자의 과대 조향과 차선 이탈만 언급해 시스템 사용 여부가 축소 보도됐으며, 테슬라 자율주행 기능의 안전성과 규제·책임 소재를 둘러싼 논란이 계속되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
-        }
-      ]
-    },
-    {
       "id": "ev-4",
       "status": "ONGOING",
-      "title": "테슬라 4680 배터리 책임자 퇴사로 핵심 생산 로드맵 차질 우려",
-      "summary": "테슬라 차량 생산 확대의 핵심으로 꼽혀온 4680 배터리 셀을 총괄하던 부사장 본 에글스턴이 약 한 달 전 조용히 회사를 떠난 것으로 확인됐다. 4680 셀 생산이 이미 병목으로 지적되는 상황에서 핵심 인력 이탈은 테슬라의 차세대 EV·에너지 제품 로드맵과 원가 경쟁력, 내부 조직 안정성에 추가 리스크로 작용하고 있다.",
+      "title": "미국 전력 부족 대응으로 부상하는 태양광+배터리 프로젝트",
+      "summary": "아이다호 전력사가 2028년 예상 전력 부족을 완화하기 위해 200MW 태양광과 100MW 배터리 저장을 결합한 블루버드 에너지 센터를 추진하면서, 화석연료 발전 대신 재생에너지·에너지 저장 결합 프로젝트가 향후 전기차 보급에 필요한 청정 전력 인프라 확충의 핵심 축으로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
         }
       ]
     },
     {
       "id": "ev-5",
       "status": "NEW",
-      "title": "라이브와이어 파산, 전기 모터사이클 시장 성장성·수익성에 의문 제기",
-      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청했다. 미국에서 가장 인지도 높은 전기 모터사이클 브랜드 중 하나였던 만큼, 이번 사태는 고가 전기 이륜차 수요 부족, 충전 인프라 한계, 스케일 확보 실패 등 EV 이륜차 비즈니스 모델 전반의 수익성과 성장성에 대한 시장 우려를 키우고 있다.",
+      "title": "라이브와이어 파산이 드러낸 전기 이륜차 시장의 수익성 한계",
+      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청하면서, 브랜드 인지도와 기존 내연기관 업체의 지원만으로는 고가 전기 이륜차의 수요 확보와 수익성 개선이 어렵다는 점이 부각되고, 도심형 저가 전동 이륜차 중심으로 시장 재편 가능성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {

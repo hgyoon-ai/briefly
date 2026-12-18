@@ -1,70 +1,70 @@
 {
   "range": {
-    "from": "2026-11-18",
-    "to": "2026-12-17"
+    "from": "2026-11-19",
+    "to": "2026-12-18"
   },
   "kpis": {
     "collected": 58,
     "deduped": 58,
     "uniqueTopics": 10,
     "marketShare": {
-      "Models": 27,
+      "Models": 28,
       "Tooling": 23,
-      "Research": 19,
+      "Research": 17,
+      "Product": 16,
       "Infra": 16,
-      "Product": 15,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/18-11/24)",
+      "week": "Week 1 (11/19-11/25)",
       "topicCounts": {
         "Models": 4,
-        "Tooling": 7,
+        "Tooling": 8,
         "Research": 5,
-        "Infra": 5,
-        "Product": 1
+        "Product": 1,
+        "Infra": 5
       }
     },
     {
-      "week": "Week 2 (11/25-12/01)",
+      "week": "Week 2 (11/26-12/02)",
       "topicCounts": {
         "Models": 5,
-        "Tooling": 4,
-        "Research": 2,
-        "Infra": 2,
-        "Product": 3
+        "Tooling": 5,
+        "Research": 3,
+        "Product": 3,
+        "Infra": 3
       }
     },
     {
-      "week": "Week 3 (12/02-12/08)",
+      "week": "Week 3 (12/03-12/09)",
       "topicCounts": {
-        "Models": 7,
-        "Tooling": 8,
-        "Research": 7,
-        "Infra": 6,
-        "Product": 6
+        "Models": 9,
+        "Tooling": 9,
+        "Research": 6,
+        "Product": 8,
+        "Infra": 7
       }
     },
     {
-      "week": "Week 4 (12/09-12/15)",
+      "week": "Week 4 (12/10-12/16)",
       "topicCounts": {
-        "Models": 6,
+        "Models": 9,
         "Tooling": 2,
-        "Research": 4,
-        "Infra": 1,
-        "Product": 2
+        "Research": 5,
+        "Product": 4,
+        "Infra": 2
       }
     },
     {
-      "week": "Week 5 (12/16-12/17)",
+      "week": "Week 5 (12/17-12/18)",
       "topicCounts": {
-        "Models": 3,
-        "Tooling": 1,
+        "Models": 4,
+        "Tooling": 2,
         "Research": 0,
-        "Infra": 1,
-        "Product": 2
+        "Product": 2,
+        "Infra": 1
       }
     }
   ],
@@ -72,22 +72,36 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "Gemini Live 1 & Duplex 1: 자연스러운 실시간 대화형 AI 고도화",
-      "summary": "Google DeepMind가 Gemini Live 1과 Gemini Live Duplex 1을 통해 음성·멀티모달 기반의 실시간 대화 경험을 대폭 강화했다. 기존 챗봇을 넘어 전화·대화 에이전트 등 실제 인터랙션 환경에서 인간과 유사한 자연스러운 응답과 상호작용을 목표로 한 업데이트다.",
+      "title": "NVIDIA Nemotron 3.5 기반 에이전트 핸드오프 의사결정 미세조정",
+      "summary": "에이전트가 여러 모델 사이에서 작업을 넘길 때 어떤 모델을 선택할지 결정하는 컴포넌트로 NVIDIA Nemotron 3.5를 활용하고, 이를 미세조정해 핸드오프 품질과 에이전트 오케스트레이션 효율을 높이려는 시도가 이어지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Google DeepMind Blog",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+          "source": "Hugging Face Blog",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
         }
       ]
     },
     {
       "id": 2,
       "status": "NEW",
-      "title": "NVIDIA Holoscan Finance: 금융 시장 데이터 실시간 스트리밍 인프라",
-      "summary": "NVIDIA Holoscan Finance는 대규모 실시간 금융 시계열 데이터를 지연 없이 처리하기 위한 GPU 기반 스트리밍 파이프라인을 제안한다. 롤링 윈도우 분석과 일관된 히스토리 유지에 최적화된 아키텍처로, 초저지연 알고리즘 트레이딩·리스크 관리 등 금융 AI 인프라에 초점을 맞춘 업데이트다.",
+      "title": "Torch-TensorRT-RTX로 RTX GPU 상 Diffusion 추론 지연 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성형 AI용 확산 모델의 추론 지연을 크게 줄이는 최적화 기법을 소개하며, 소비자·프로슈머급 워크스테이션에서도 고성능 생성형 AI를 구현할 수 있는 기반을 강화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "NVIDIA Holoscan Finance로 대규모 실시간 금융 시계열 처리 가속",
+      "summary": "NVIDIA Holoscan Finance가 롤링 윈도우 분석과 일관된 히스토리 유지를 지원하는 고성능 파이프라인을 제안하며, 초저지연·대용량 금융 시계열 데이터 스트리밍·분석을 위한 AI 인프라 레퍼런스로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +112,10 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "status": "NEW",
-      "title": "OCI 패키지 기반 에이전트 스킬 배포 보안 강화",
-      "summary": "NVIDIA는 에이전트가 사용하는 코드·모델 아티팩트를 OCI(컨테이너 이미지) 형태로 서명·검증 가능하게 패키징해 배포하는 방식을 제안한다. 이를 통해 LLM 에이전트가 호출하는 스킬 체인의 무결성과 출처를 검증함으로써, 공급망 공격과 악성 스킬 삽입 위험을 줄이는 보안 프레임워크를 구축하는 데 초점을 맞춘 업데이트다.",
+      "title": "OCI 패키징을 통한 에이전트 스킬·아티팩트 배포 보안 강화",
+      "summary": "에이전트가 사용하는 스킬과 아티팩트를 OCI 포맷으로 패키징하고 검증 가능한 형태로 배포함으로써, 스킬 공급망을 보호하고 악성·변조된 에이전트 구성 요소 유입을 줄이려는 보안 아키텍처가 제안되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,30 +126,16 @@
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "status": "NEW",
-      "title": "Lyria 4: 음악 생성 AI를 공동 제작 도구로 진화",
-      "summary": "Google DeepMind의 Lyria 4는 단순 자동 작곡을 넘어, 아티스트와 함께 편집·리믹스·보컬 스타일링을 수행하는 협업형 음악 생성 모델로 진화하고 있다. 사용자 피드백을 반영한 반복 편집과 세밀한 컨트롤을 지원해, 창작 워크플로에 자연스럽게 통합되는 코프로덕션 도구를 지향하는 업데이트다.",
+      "title": "Lyria 4로 음악 생성에서 인간-AI 공동 제작으로의 전환",
+      "summary": "Google DeepMind의 Lyria 4 업데이트는 단순 자동 생성에서 벗어나 창작자가 세밀하게 제어·편집하며 AI와 함께 음악을 공동 제작(co-production)하는 워크플로를 지향하며, 창작 도구로서의 생성형 음악 모델 진화를 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Google DeepMind Blog",
           "title": "Lyria 4: Evolving music generation into co-production",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "NeurIPS 2026에서 드러난 차세대 AI 연구 방향",
-      "summary": "마이크로소프트는 NeurIPS 2026에서 대규모 모델 효율화, 안전성, 멀티모달·에이전트 연구, 실제 비즈니스·공공 분야 적용 사례 등을 포괄하는 연구 성과를 공개했다. 이는 기초 연구와 제품·서비스 사이의 간극을 줄이고, 대형 AI 기업이 차세대 모델 아키텍처와 응용 분야에서 어떤 방향으로 투자하는지 보여주는 지표로 이어지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Microsoft Research Blog",
-          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
         }
       ]
     }

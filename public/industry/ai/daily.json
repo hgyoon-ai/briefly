@@ -1,91 +1,95 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "highlights": {
     "bullets": [
-      "핵심: NVIDIA Holoscan Finance는 대규모 실시간 금융 시계열 데이터를 스트리밍·처리하기 위한 고성능 파이프라인을 제안합니다.",
-      "핵심: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "핵심: NVIDIA가 RTX GPU에서 확산(디퓨전) 모델 추론 지연 시간을 줄이기 위해 Torch-TensorRT-RTX 통합 방식을 소개했습니다.",
+      "핵심: NVIDIA가 의사결정 특화 LLM인 Nemotron 3.5 Decision을 PyTorch로 파인튜닝하는 방법을 소개합니다.",
       "트렌드: 오늘은 Models 관련 흐름이 두드러집니다."
     ],
     "topTopics": [
-      "Models",
       "Product",
-      "Infra",
-      "Business"
+      "Models",
+      "Tooling",
+      "Training"
     ],
     "stats": {
-      "collected": 6,
-      "deduped": 6
+      "collected": 9,
+      "deduped": 9
     }
   },
   "cards": [
     {
       "id": "ai_0001",
       "tab": "ai",
-      "publishedAt": "2026-12-17T02:00:00+09:00",
+      "publishedAt": "2026-12-18T01:00:00+09:00",
       "source": "NVIDIA Developer Blog",
-      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
       "summary": [
-        "NVIDIA Holoscan Finance는 대규모 실시간 금융 시계열 데이터를 스트리밍·처리하기 위한 고성능 파이프라인을 제안합니다.",
-        "연속적으로 도착하는 시세 데이터에 대해 롤링 윈도우 분석이 지연·밀림 없이 일관된 히스토리를 유지하도록 설계된 아키텍처를 다룹니다.",
-        "GPU 가속과 최적화된 스트리밍 인프라를 활용해 지연 시간과 큐 적체를 줄이고, 초저지연 분석·트레이딩 환경을 지원하는 것이 핵심입니다."
+        "NVIDIA가 RTX GPU에서 확산(디퓨전) 모델 추론 지연 시간을 줄이기 위해 Torch-TensorRT-RTX 통합 방식을 소개했습니다.",
+        "해당 최적화는 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성형 AI 워크로드의 성능 향상에 초점을 둡니다.",
+        "개발자는 Torch-TensorRT-RTX를 활용해 기존 PyTorch 확산 모델을 보다 효율적으로 가속할 수 있습니다."
       ],
-      "whyItMatters": "대규모 실시간 금융 데이터 스트림을 안정적으로 처리·분석하는 역량은 퀀트 리서치, 자동화 트레이딩, 리스크 관리 등 금융 AI 전반의 성능과 경쟁력을 좌우하기 때문입니다.",
+      "whyItMatters": "생성형 비전 모델의 추론 지연 감소는 실제 서비스 품질과 비용 구조에 직접적인 영향을 주기 때문에 중요합니다.",
       "topics": [
+        "Inference",
+        "Tooling",
         "Infra",
-        "Product",
-        "Business"
+        "Product"
       ],
       "status": "NEW",
-      "hash": "4db74329501f76d86e59933f09bc761b6300b9cf2378839f78dfbcd8959b0b82",
-      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+      "hash": "85036cfe373b9faf2c7ee2de14a8019a967abf7c3e7371c6c1af4d9b6b90aa93",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
     },
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-17T05:03:38+09:00",
-      "source": "Google DeepMind Blog",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "publishedAt": "2026-12-18T03:00:00+09:00",
+      "source": "NVIDIA Developer Blog",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
       "summary": [
-        "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "관련 업데이트가 이어지고 있음",
-        "관련 업데이트가 이어지고 있음"
+        "NVIDIA가 의사결정 특화 LLM인 Nemotron 3.5 Decision을 PyTorch로 파인튜닝하는 방법을 소개합니다.",
+        "금융 뉴스 등 도메인별 카테고리·기준에 맞춘 맞춤형 의사결정 워크플로 구축을 목표로 합니다.",
+        "예제와 코드 기반으로 도메인 특화 분류·평가·판단 작업에 모델을 적응시키는 실무 가이드를 제공합니다."
       ],
-      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
+      "whyItMatters": "도메인 맞춤 의사결정 모델을 손쉽게 파인튜닝할 수 있어 산업별 AI 에이전트와 워크플로 자동화의 실질적 도입 장벽을 낮춥니다.",
       "topics": [
-        "Models"
+        "Models",
+        "Training",
+        "Product"
       ],
       "status": "NEW",
-      "hash": "f2fa605e58ec3ccf4577111fe6f58e72ac63f00b4819f11839e1d461a52ee9d9",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      "hash": "53ac09fdf54f9e72a289a27c03eb6d2f9c8bdc7eb57e84eec89410b7f148d6a6",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
     },
     {
       "id": "ai_0003",
       "tab": "ai",
-      "publishedAt": "2026-12-17T02:00:00+09:00",
-      "source": "NVIDIA Developer Blog",
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "publishedAt": "2026-12-18T07:51:03+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "summary": [
-        "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-        "<img alt=\"A decorative image.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nv",
+        "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "관련 업데이트가 이어지고 있음",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
       "topics": [
-        "Tooling",
-        "Product"
+        "Models",
+        "Training",
+        "Tooling"
       ],
       "status": "NEW",
-      "hash": "72803fcbe3840937a7cec576679f1052d3ac156cf4ac228f07476768457bb16c",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+      "hash": "2a314de7e8671607f3d5be0ae4418ca2e1d033b17d517c15f89d06cdae4e250a",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
     },
     {
       "id": "ai_0004",
       "tab": "ai",
-      "publishedAt": "2026-12-17T01:00:35+09:00",
-      "source": "Google DeepMind Blog",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "publishedAt": "2026-12-18T04:24:18+09:00",
+      "source": "Hugging Face Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "summary": [
-        "Advancing frontier cyber defense with Gemini Titanium",
+        "Adding segmentation and text-free pointing to vLLM for Molmo 3",
         "관련 업데이트가 이어지고 있음",
         "관련 업데이트가 이어지고 있음"
       ],
@@ -94,18 +98,18 @@
         "Models"
       ],
       "status": "NEW",
-      "hash": "ec20092f3711ddfada3f3af4b7b42702c3b663911c471d80186411865eeff42f",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      "hash": "26040c66e29ca444920fb7a5c04f7a22c0c15d76e4eb6c75eb5519b7b2482ba2",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     {
       "id": "ai_0005",
       "tab": "ai",
-      "publishedAt": "2026-12-16T21:20:44+09:00",
-      "source": "Hugging Face Blog",
-      "title": "Hugging Face Memo Series",
+      "publishedAt": "2026-12-18T02:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "Global post-election report",
       "summary": [
-        "Hugging Face Memo Series",
-        "관련 업데이트가 이어지고 있음",
+        "Global post-election report",
+        "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misu",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
@@ -113,8 +117,8 @@
         "Models"
       ],
       "status": "NEW",
-      "hash": "b274f631b75044d1dbb70e3427f1616c52486d86c86a46c8c014d10eb264a4e0",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+      "hash": "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
+      "url": "https://openai.com/index/global-post-election-report"
     }
   ]
 }

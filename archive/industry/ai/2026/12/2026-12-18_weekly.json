@@ -1,0 +1,276 @@
+{
+  "range": {
+    "from": "2026-12-12",
+    "to": "2026-12-18"
+  },
+  "kpis": {
+    "collected": 15,
+    "deduped": 15,
+    "uniqueTopics": 8
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 10
+    },
+    {
+      "name": "Product",
+      "count": 6
+    },
+    {
+      "name": "Tooling",
+      "count": 3
+    },
+    {
+      "name": "Infra",
+      "count": 3
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 4
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Infra",
+      "count": 1
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "결정 특화 LLM ‘Nemotron 3.5 Decision’의 파인튜닝 활용 확대",
+      "summary": "NVIDIA Nemotron 3.5 Decision을 에이전트 환경에서의 모델 핸드오프와 PyTorch 기반 커스텀 파인튜닝에 적용하는 업데이트가 이어지고 있습니다. 금융 뉴스 등 도메인별 기준에 맞춘 의사결정 자동화와 에이전트 오케스트레이션 품질 개선이 주요 초점입니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+          "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
+      "status": "NEW",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 확산 모델 추론 지연 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX를 통해 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성형 AI 확산 모델의 RTX GPU 추론 지연을 줄이는 통합·최적화 방법을 공개했습니다. 생성형 AI 워크로드를 실시간·대화형 수준으로 끌어올리는 데 초점을 둔 인프라·툴링 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "NEW",
+      "title": "Holoscan Finance로 대규모 실시간 금융 시계열 처리 가속",
+      "summary": "NVIDIA Holoscan Finance는 대규모 실시간 시세 데이터를 대상으로 롤링 윈도우 분석을 지연과 데이터 밀림 없이 수행하는 스트리밍 파이프라인 아키텍처를 제안합니다. 초저지연 인프라와 이벤트 스트림 처리 기반의 금융 AI·알고리즘 트레이딩 활용을 겨냥한 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "status": "NEW",
+      "title": "에이전트 스킬 배포 보안을 위한 검증 가능한 OCI 패키지",
+      "summary": "NVIDIA가 에이전트가 사용하는 아티팩트·스킬을 OCI 형식으로 패키징하고, 검증 가능한 방식으로 배포·서명하는 보안 모델을 제안했습니다. 이를 통해 에이전트 생태계에서 스킬 위변조를 방지하고, 신뢰 가능한 서드파티 기능 확장을 지원하는 방향으로 툴링이 강화되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "NEW",
+      "title": "Lyria 4로 본 음악 생성 AI의 ‘공동 제작’ 패러다임 전환",
+      "summary": "Google DeepMind의 Lyria 4는 단순 자동 작곡을 넘어서 아티스트와 모델이 함께 결과물을 만들어가는 공동 제작(co-production) 흐름에 초점을 둔 업데이트입니다. 창작자가 제어 가능한 파라미터와 인터랙티브한 편집 기능을 제공해, 음악 생성 AI를 프로덕션 워크플로에 더 깊이 통합하려는 움직임입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    }
+  ]
+}

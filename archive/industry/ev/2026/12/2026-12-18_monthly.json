@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-19",
+    "to": "2026-12-18"
+  },
+  "kpis": {
+    "collected": 45,
+    "deduped": 45,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Competition": 24,
+      "Roadmap": 23,
+      "Investment": 22,
+      "Demand": 18,
+      "Policy": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/19-11/25)",
+      "topicCounts": {
+        "Competition": 9,
+        "Roadmap": 11,
+        "Investment": 7,
+        "Demand": 6,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 2 (11/26-12/02)",
+      "topicCounts": {
+        "Competition": 8,
+        "Roadmap": 9,
+        "Investment": 10,
+        "Demand": 7,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 3 (12/03-12/09)",
+      "topicCounts": {
+        "Competition": 8,
+        "Roadmap": 6,
+        "Investment": 7,
+        "Demand": 4,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/10-12/16)",
+      "topicCounts": {
+        "Competition": 6,
+        "Roadmap": 5,
+        "Investment": 7,
+        "Demand": 7,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/17-12/18)",
+      "topicCounts": {
+        "Competition": 2,
+        "Roadmap": 1,
+        "Investment": 1,
+        "Demand": 1,
+        "Policy": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "NEW",
+      "title": "미 의회, 중국산 전기차 전면 금지 법안 통과로 EV 가격·경쟁 구도 변동",
+      "summary": "미 의회가 향후 15년간 중국산 자동차(특히 저가 전기차)의 미국 반입을 사실상 전면 차단하는 법안을 통과시키면서, 단기적으로는 미국 내 차량 가격 상승과 선택지 축소, 장기적으로는 미국 완성차·배터리 업체의 내수 보호와 동시에 글로벌 경쟁력 약화 우려가 동시에 제기되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
+          "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "ONGOING",
+      "title": "테슬라 로보택시 안전성 논란: 라운드록 사고와 사이버캡 보행 구역 진입",
+      "summary": "텍사스 라운드록에서 사이버캡 로보택시가 서비스 2주 만에 가드레일과 충돌해 운영이 중단된 데 이어, 마이애미 비치에서는 무인 사이버캡이 보행·자전거 전용 산책로로 진입하는 사건까지 발생하면서, 완전 자율주행 기반 로보택시 상용화 일정과 규제 강화, 안전성 검증에 대한 불확실성이 커지고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+        },
+        {
+          "source": "Electrek",
+          "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+          "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "ONGOING",
+      "title": "BYD의 글로벌 전기차 공세: 프리미엄 Denza Z9 GT와 보급형 Qin Plus EV 동시 확대",
+      "summary": "BYD는 중국에서 7개월 연속 NEV 럭셔리 GT 최상위권을 기록한 Denza Z9 GT의 유럽·영국·인도·호주 출시로 프리미엄 시장을 공략하는 동시에, 1만5천달러 수준의 3세대 Qin Plus EV를 통해 더 넓어진 실내 공간과 증대된 주행거리, 개선된 서스펜션을 앞세워 글로벌 보급형 시장 점유 확대에 나서며 가격·제품 스펙 양면에서 기존 완성차 업체를 압박하고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
+          "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/"
+        },
+        {
+          "source": "Electrek",
+          "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
+          "url": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "ONGOING",
+      "title": "미국 전력 부족 대응으로 부상하는 태양광+배터리 프로젝트",
+      "summary": "아이다호 전력사가 2028년 예상 전력 부족을 완화하기 위해 200MW 태양광과 100MW 배터리 저장을 결합한 블루버드 에너지 센터를 추진하면서, 화석연료 발전 대신 재생에너지·에너지 저장 결합 프로젝트가 향후 전기차 보급에 필요한 청정 전력 인프라 확충의 핵심 축으로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "라이브와이어 파산이 드러낸 전기 이륜차 시장의 수익성 한계",
+      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청하면서, 브랜드 인지도와 기존 내연기관 업체의 지원만으로는 고가 전기 이륜차의 수요 확보와 수익성 개선이 어렵다는 점이 부각되고, 도심형 저가 전동 이륜차 중심으로 시장 재편 가능성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+        }
+      ]
+    }
+  ]
+}

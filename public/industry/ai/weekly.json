@@ -1,78 +1,54 @@
 {
   "range": {
-    "from": "2026-12-11",
-    "to": "2026-12-17"
+    "from": "2026-12-12",
+    "to": "2026-12-18"
   },
   "kpis": {
-    "collected": 14,
-    "deduped": 14,
-    "uniqueTopics": 6
+    "collected": 15,
+    "deduped": 15,
+    "uniqueTopics": 8
   },
   "topTopics": [
     {
       "name": "Models",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Product",
       "count": 6
     },
     {
-      "name": "Infra",
-      "count": 2
+      "name": "Tooling",
+      "count": 3
     },
     {
-      "name": "Business",
-      "count": 2
+      "name": "Infra",
+      "count": 3
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-11",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 2
-    },
-    {
-      "date": "2026-12-11",
-      "dayOfWeek": "Fri",
-      "topic": "Product",
-      "count": 1
-    },
-    {
-      "date": "2026-12-11",
-      "dayOfWeek": "Fri",
-      "topic": "Infra",
-      "count": 0
-    },
-    {
-      "date": "2026-12-11",
-      "dayOfWeek": "Fri",
-      "topic": "Business",
-      "count": 1
-    },
-    {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
       "topic": "Models",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
-      "topic": "Product",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
-      "topic": "Infra",
       "count": 0
     },
     {
       "date": "2026-12-12",
       "dayOfWeek": "Sat",
-      "topic": "Business",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "topic": "Infra",
       "count": 0
     },
     {
@@ -90,13 +66,13 @@
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
-      "topic": "Infra",
+      "topic": "Tooling",
       "count": 0
     },
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
-      "topic": "Business",
+      "topic": "Infra",
       "count": 0
     },
     {
@@ -114,13 +90,13 @@
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Infra",
+      "topic": "Tooling",
       "count": 0
     },
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Business",
+      "topic": "Infra",
       "count": 0
     },
     {
@@ -138,13 +114,13 @@
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Infra",
+      "topic": "Tooling",
       "count": 0
     },
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Business",
+      "topic": "Infra",
       "count": 0
     },
     {
@@ -162,14 +138,14 @@
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
-      "topic": "Infra",
-      "count": 1
+      "topic": "Tooling",
+      "count": 0
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
-      "topic": "Business",
-      "count": 0
+      "topic": "Infra",
+      "count": 1
     },
     {
       "date": "2026-12-17",
@@ -186,13 +162,37 @@
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
-      "topic": "Infra",
+      "topic": "Tooling",
       "count": 1
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
-      "topic": "Business",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Infra",
       "count": 1
     }
   ],
@@ -200,22 +200,41 @@
     {
       "id": "ai-1",
       "status": "NEW",
-      "title": "실시간 음성 대화와 에이전트 상호작용을 겨냥한 Gemini Live 계열 공개",
-      "summary": "Google DeepMind가 Gemini Live 1과 Gemini Live Duplex 1을 공개하며, 자연스러운 실시간 음성·멀티턴 대화를 지원하는 에이전트형 인터페이스를 전면에 내세웠다. 통화 수준의 인터랙션과 복잡한 작업 조율을 목표로, 향후 모바일·웹 서비스 전반의 대화형 UX 변화를 예고한다.",
-      "articleCount": 1,
+      "title": "결정 특화 LLM ‘Nemotron 3.5 Decision’의 파인튜닝 활용 확대",
+      "summary": "NVIDIA Nemotron 3.5 Decision을 에이전트 환경에서의 모델 핸드오프와 PyTorch 기반 커스텀 파인튜닝에 적용하는 업데이트가 이어지고 있습니다. 금융 뉴스 등 도메인별 기준에 맞춘 의사결정 자동화와 에이전트 오케스트레이션 품질 개선이 주요 초점입니다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
-          "source": "Google DeepMind Blog",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+          "source": "Hugging Face Blog",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+          "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
         }
       ]
     },
     {
       "id": "ai-2",
       "status": "NEW",
-      "title": "NVIDIA Holoscan Finance로 초대규모 금융 시계열 실시간 스트리밍 파이프라인 제안",
-      "summary": "NVIDIA가 Holoscan Finance를 통해 초당 수많은 틱 데이터를 처리하는 금융 시계열 스트리밍 레퍼런스 아키텍처를 제시했다. GPU 가속 롤링 윈도우 분석과 지연·밀림 최소화를 통해, 알고리즘 트레이딩·리스크 관리 등 금융 AI 워크로드의 실시간 처리 인프라 고도화를 겨냥한다.",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 확산 모델 추론 지연 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX를 통해 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성형 AI 확산 모델의 RTX GPU 추론 지연을 줄이는 통합·최적화 방법을 공개했습니다. 생성형 AI 워크로드를 실시간·대화형 수준으로 끌어올리는 데 초점을 둔 인프라·툴링 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "NEW",
+      "title": "Holoscan Finance로 대규모 실시간 금융 시계열 처리 가속",
+      "summary": "NVIDIA Holoscan Finance는 대규모 실시간 시세 데이터를 대상으로 롤링 윈도우 분석을 지연과 데이터 밀림 없이 수행하는 스트리밍 파이프라인 아키텍처를 제안합니다. 초저지연 인프라와 이벤트 스트림 처리 기반의 금융 AI·알고리즘 트레이딩 활용을 겨냥한 업데이트입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,10 +245,10 @@
       ]
     },
     {
-      "id": "ai-3",
+      "id": "ai-4",
       "status": "NEW",
-      "title": "OCI 패키징 기반 검증 가능 스킬로 에이전트 아티팩트 배포 보안 강화",
-      "summary": "NVIDIA가 에이전트 스킬·아티팩트를 OCI 이미지를 통해 패키징하고 검증하는 방식을 제안해, LLM 에이전트 생태계의 서드파티 스킬 배포를 보다 안전하게 만드는 방안을 소개했다. 이를 통해 공급망 위협을 줄이고, 엔터프라이즈 환경에서 재현 가능하고 추적 가능한 AI 도구 체인을 구축하는 데 초점을 맞춘다.",
+      "title": "에이전트 스킬 배포 보안을 위한 검증 가능한 OCI 패키지",
+      "summary": "NVIDIA가 에이전트가 사용하는 아티팩트·스킬을 OCI 형식으로 패키징하고, 검증 가능한 방식으로 배포·서명하는 보안 모델을 제안했습니다. 이를 통해 에이전트 생태계에서 스킬 위변조를 방지하고, 신뢰 가능한 서드파티 기능 확장을 지원하는 방향으로 툴링이 강화되고 있습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -240,30 +259,16 @@
       ]
     },
     {
-      "id": "ai-4",
+      "id": "ai-5",
       "status": "NEW",
-      "title": "Lyria 4로 생성형 음악을 ‘공동 제작’ 워크플로로 확장",
-      "summary": "Google DeepMind의 Lyria 4는 단순 음악 자동 생성에서 벗어나, 뮤지션이 스타일·구조·편곡을 세밀하게 제어하는 공동 제작(co‑production) 워크플로를 지향한다. 이는 AI가 창작 도구로서 음악 산업의 제작 파이프라인에 깊이 통합되는 흐름을 가속한다.",
+      "title": "Lyria 4로 본 음악 생성 AI의 ‘공동 제작’ 패러다임 전환",
+      "summary": "Google DeepMind의 Lyria 4는 단순 자동 작곡을 넘어서 아티스트와 모델이 함께 결과물을 만들어가는 공동 제작(co-production) 흐름에 초점을 둔 업데이트입니다. 창작자가 제어 가능한 파라미터와 인터랙티브한 편집 기능을 제공해, 음악 생성 AI를 프로덕션 워크플로에 더 깊이 통합하려는 움직임입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Google DeepMind Blog",
           "title": "Lyria 4: Evolving music generation into co-production",
           "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
-        }
-      ]
-    },
-    {
-      "id": "ai-5",
-      "status": "ONGOING",
-      "title": "NeurIPS 2026에서 드러난 마이크로소프트의 차세대 AI 연구 로드맵",
-      "summary": "마이크로소프트는 NeurIPS 2026에서 기초 모델, 효율적 학습, 안전성, 실세계 응용을 아우르는 연구 결과를 대거 공개했다. 이는 기업·정부·커뮤니티를 겨냥한 대규모 AI 시스템의 신뢰성과 비용 효율, 정책 연계를 강화하는 장기 로드맵의 일부로, 향후 제품·플랫폼 업데이트로 이어질 가능성이 크다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Microsoft Research Blog",
-          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
         }
       ]
     }

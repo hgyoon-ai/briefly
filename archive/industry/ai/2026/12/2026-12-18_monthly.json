@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-19",
+    "to": "2026-12-18"
+  },
+  "kpis": {
+    "collected": 58,
+    "deduped": 58,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 28,
+      "Tooling": 23,
+      "Research": 17,
+      "Product": 16,
+      "Infra": 16,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/19-11/25)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 8,
+        "Research": 5,
+        "Product": 1,
+        "Infra": 5
+      }
+    },
+    {
+      "week": "Week 2 (11/26-12/02)",
+      "topicCounts": {
+        "Models": 5,
+        "Tooling": 5,
+        "Research": 3,
+        "Product": 3,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/03-12/09)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 9,
+        "Research": 6,
+        "Product": 8,
+        "Infra": 7
+      }
+    },
+    {
+      "week": "Week 4 (12/10-12/16)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 2,
+        "Research": 5,
+        "Product": 4,
+        "Infra": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/17-12/18)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 2,
+        "Research": 0,
+        "Product": 2,
+        "Infra": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "NVIDIA Nemotron 3.5 기반 에이전트 핸드오프 의사결정 미세조정",
+      "summary": "에이전트가 여러 모델 사이에서 작업을 넘길 때 어떤 모델을 선택할지 결정하는 컴포넌트로 NVIDIA Nemotron 3.5를 활용하고, 이를 미세조정해 핸드오프 품질과 에이전트 오케스트레이션 효율을 높이려는 시도가 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "Torch-TensorRT-RTX로 RTX GPU 상 Diffusion 추론 지연 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성형 AI용 확산 모델의 추론 지연을 크게 줄이는 최적화 기법을 소개하며, 소비자·프로슈머급 워크스테이션에서도 고성능 생성형 AI를 구현할 수 있는 기반을 강화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "NVIDIA Holoscan Finance로 대규모 실시간 금융 시계열 처리 가속",
+      "summary": "NVIDIA Holoscan Finance가 롤링 윈도우 분석과 일관된 히스토리 유지를 지원하는 고성능 파이프라인을 제안하며, 초저지연·대용량 금융 시계열 데이터 스트리밍·분석을 위한 AI 인프라 레퍼런스로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "OCI 패키징을 통한 에이전트 스킬·아티팩트 배포 보안 강화",
+      "summary": "에이전트가 사용하는 스킬과 아티팩트를 OCI 포맷으로 패키징하고 검증 가능한 형태로 배포함으로써, 스킬 공급망을 보호하고 악성·변조된 에이전트 구성 요소 유입을 줄이려는 보안 아키텍처가 제안되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "Lyria 4로 음악 생성에서 인간-AI 공동 제작으로의 전환",
+      "summary": "Google DeepMind의 Lyria 4 업데이트는 단순 자동 생성에서 벗어나 창작자가 세밀하게 제어·편집하며 AI와 함께 음악을 공동 제작(co-production)하는 워크플로를 지향하며, 창작 도구로서의 생성형 음악 모델 진화를 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    }
+  ]
+}

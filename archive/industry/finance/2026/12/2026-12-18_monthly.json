@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-19",
+    "to": "2026-12-18"
+  },
+  "kpis": {
+    "collected": 46,
+    "deduped": 46,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "MarketInfra": 34,
+      "Policy": 26,
+      "Regulation": 22,
+      "Compliance": 10,
+      "Security": 7,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/19-11/25)",
+      "topicCounts": {
+        "MarketInfra": 7,
+        "Policy": 8,
+        "Regulation": 5,
+        "Compliance": 4,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/26-12/02)",
+      "topicCounts": {
+        "MarketInfra": 10,
+        "Policy": 6,
+        "Regulation": 1,
+        "Compliance": 2,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/03-12/09)",
+      "topicCounts": {
+        "MarketInfra": 8,
+        "Policy": 6,
+        "Regulation": 3,
+        "Compliance": 2,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/10-12/16)",
+      "topicCounts": {
+        "MarketInfra": 3,
+        "Policy": 2,
+        "Regulation": 4,
+        "Compliance": 0,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/17-12/18)",
+      "topicCounts": {
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Regulation": 4,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "finance-1",
+      "status": "NEW",
+      "title": "골든크로스 기술신호 활용한 국내 개별주 단기 매매 관심 확대",
+      "summary": "테스와 제너셈 등 국내 중소형주에서 이동평균선 골든크로스가 나타난 종목을 중심으로 단기 매매 수요가 유입되고 있다. AI 기반 리포트·퀀트 스크리닝을 통해 기술적 신호를 활용하는 개인·기관투자가가 늘면서, 실적·수급과 별개로 기술지표에 따른 단기 변동성이 커지는 양상이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[MK 골든크로스 돌파종목 : 테스(095610) & 제너셈(217190)]",
+          "url": "https://www.mk.co.kr/news/stock/12237508"
+        }
+      ]
+    },
+    {
+      "id": "finance-2",
+      "status": "NEW",
+      "title": "힐튼의 나스닥100 편입이 보여주는 자산 경량화·수수료 중심 호텔 비즈니스 모델",
+      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되며, 부동산 보유 대신 브랜드·운영·프랜차이즈 수수료에 기반한 자산 경량화 비즈니스 모델이 재조명되고 있다. 고정자산 부담을 줄이고 현금흐름 안정성을 높이는 구조가 금리·경기 변동기에 방어적 투자처로 부각되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        }
+      ]
+    },
+    {
+      "id": "finance-3",
+      "status": "NEW",
+      "title": "디지털 해킹 리스크 심화 속 실물 금이 tail-risk 헤지 수단으로 재부상",
+      "summary": "AI·디지털 기술 발전으로 사이버 해킹과 시스템 마비 우려가 커지면서 실물 금 수요가 늘고 있다. 은행 창구의 실물 금 문의 증가, 국제 귀금속 재고 확대, 블룸버그가 지적한 꼬리위험 분산 수단으로서의 역할 등으로, 금융자산과 분리된 오프라인 안전자산에 대한 관심이 커지는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": "finance-4",
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 지연으로 국내 빅테크 지배구조·상장 규제 이슈 장기화",
+      "summary": "카카오의 인적분할 기일과 카카오AI 재상장·변경상장 심사가 다시 연기되면서, 플랫폼 빅테크의 사업부 분할 상장, 기업가치 재산정, 소액주주 보호를 둘러싼 규제·시장 불확실성이 이어지고 있다. 기술주 재편 과정에서 인허가·심사 기간이 길어지는 추세가 확인되며 국내 테크·인터넷 섹터 밸류에이션에도 영향을 주고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": "finance-5",
+      "status": "ONGOING",
+      "title": "비트코인 가격 급락으로 유동성·거래소 신뢰·자금흐름 리스크 부각",
+      "summary": "비트코인이 약 50% 폭락하면서 시가총액 증발, 레버리지 청산, 거래소 유동성 악화 우려가 동반되고 있다. 가격 변동성 확대는 파생상품, 대출 담보, 디파이(DeFi) 등 연계 시장 전반에 스트레스를 주며, 투자자 보호·시장 인프라 안정성에 대한 규제당국의 대응 필요성을 키우고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    }
+  ]
+}
