@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-18T09:58:29.234393+09:00",
-  "ts": "2026-12-18T09:58:29.234393+09:00",
+  "id": "2026-12-19T09:58:33.243658+09:00",
+  "ts": "2026-12-19T09:58:33.243658+09:00",
   "timezone": "Asia/Seoul",
   "dataset": "securities-updates",
   "range": {
     "mode": "lookback",
     "lookbackDays": 3,
     "month": null,
-    "start": "2026-12-15T09:58:29.234393+09:00",
-    "end": "2026-12-18T09:58:29.234393+09:00"
+    "start": "2026-12-16T09:58:33.243658+09:00",
+    "end": "2026-12-19T09:58:33.243658+09:00"
   },
   "sources": {
     "app_store": {
@@ -28,28 +28,28 @@
         ],
         "last_reprt_at": "Y"
       },
-      "disclosuresFetched": 4
+      "disclosuresFetched": 3
     },
     "news": {
       "rssLimit": 50,
-      "entriesFetched": 164,
+      "entriesFetched": 153,
       "bySource": {
         "한국경제(증권)": 50,
         "매일경제(증권)": 50,
-        "파이낸셜뉴스(증권)": 38,
-        "파이낸셜뉴스(IT)": 26
+        "파이낸셜뉴스(증권)": 32,
+        "파이낸셜뉴스(IT)": 21
       }
     }
   },
   "filters": {
-    "rawItems": 17,
-    "deduped": 17,
-    "keywordPassed": 13,
-    "candidates": 13
+    "rawItems": 22,
+    "deduped": 22,
+    "keywordPassed": 15,
+    "candidates": 15
   },
   "llm": {
     "cacheHit": 0,
-    "sent": 13
+    "sent": 15
   },
   "output": {
     "kept": 0,

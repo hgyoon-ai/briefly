@@ -1,14 +1,14 @@
 {
-  "id": "2026-12-18T09:58:29.234393+09:00",
-  "ts": "2026-12-18T09:58:29.234393+09:00",
+  "id": "2026-12-19T09:58:33.243658+09:00",
+  "ts": "2026-12-19T09:58:33.243658+09:00",
   "timezone": "Asia/Seoul",
   "dataset": "securities-ai",
   "range": {
     "mode": "lookback",
     "lookbackDays": 3,
     "month": null,
-    "start": "2026-12-15T09:58:29.234393+09:00",
-    "end": "2026-12-18T09:58:29.234393+09:00"
+    "start": "2026-12-16T09:58:33.243658+09:00",
+    "end": "2026-12-19T09:58:33.243658+09:00"
   },
   "sources": {
     "app_store": {
@@ -28,32 +28,37 @@
         ],
         "last_reprt_at": "Y"
       },
-      "disclosuresFetched": 4
+      "disclosuresFetched": 3
     },
     "news": {
       "rssLimit": 50,
-      "entriesFetched": 166,
+      "entriesFetched": 153,
       "bySource": {
         "한국경제(증권)": 50,
         "매일경제(증권)": 50,
-        "파이낸셜뉴스(증권)": 39,
-        "파이낸셜뉴스(IT)": 27
+        "파이낸셜뉴스(증권)": 32,
+        "파이낸셜뉴스(IT)": 21
       }
     }
   },
   "filters": {
-    "rawItems": 17,
-    "deduped": 17,
-    "keywordPassed": 0,
-    "candidates": 0
+    "rawItems": 22,
+    "deduped": 22,
+    "keywordPassed": 3,
+    "candidates": 3
   },
   "llm": {
     "cacheHit": 0,
-    "sent": 0
+    "sent": 3
   },
   "output": {
     "kept": 0,
     "monthsUpdated": []
   },
-  "errors": []
+  "errors": [
+    {
+      "source": "llm",
+      "message": "NotFoundError(\"Error code: 404 - {'error': {'message': 'The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}\")"
+    }
+  ]
 }
