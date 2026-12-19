@@ -1,67 +1,37 @@
 {
   "range": {
-    "from": "2026-12-12",
-    "to": "2026-12-18"
+    "from": "2026-12-13",
+    "to": "2026-12-19"
   },
   "kpis": {
-    "collected": 27,
-    "deduped": 27,
-    "uniqueTopics": 7
+    "collected": 29,
+    "deduped": 29,
+    "uniqueTopics": 8
   },
   "topTopics": [
     {
       "name": "Policy",
-      "count": 15
-    },
-    {
-      "name": "Supply",
-      "count": 11
+      "count": 16
     },
     {
       "name": "Market",
-      "count": 11
+      "count": 13
     },
     {
-      "name": "Regulation",
+      "name": "Supply",
+      "count": 9
+    },
+    {
+      "name": "Rental",
       "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
-      "topic": "Supply",
-      "count": 2
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
-      "topic": "Market",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12",
-      "dayOfWeek": "Sat",
-      "topic": "Regulation",
-      "count": 2
-    },
-    {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
       "topic": "Policy",
       "count": 2
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Supply",
-      "count": 1
     },
     {
       "date": "2026-12-13",
@@ -72,8 +42,14 @@
     {
       "date": "2026-12-13",
       "dayOfWeek": "Sun",
-      "topic": "Regulation",
-      "count": 0
+      "topic": "Supply",
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "topic": "Rental",
+      "count": 2
     },
     {
       "date": "2026-12-14",
@@ -84,19 +60,19 @@
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Supply",
-      "count": 2
-    },
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
       "topic": "Market",
       "count": 1
     },
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Regulation",
+      "topic": "Supply",
+      "count": 2
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Rental",
       "count": 1
     },
     {
@@ -108,19 +84,19 @@
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
       "topic": "Market",
       "count": 0
     },
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Regulation",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Rental",
       "count": 0
     },
     {
@@ -132,31 +108,25 @@
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
-      "topic": "Supply",
-      "count": 2
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
       "topic": "Market",
       "count": 1
     },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
-      "topic": "Regulation",
-      "count": 1
+      "topic": "Supply",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Rental",
+      "count": 0
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
       "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Supply",
       "count": 3
     },
     {
@@ -168,14 +138,26 @@
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
-      "topic": "Regulation",
-      "count": 1
+      "topic": "Supply",
+      "count": 3
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Rental",
+      "count": 2
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Policy",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Market",
+      "count": 2
     },
     {
       "date": "2026-12-18",
@@ -186,24 +168,47 @@
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
-      "topic": "Market",
+      "topic": "Rental",
       "count": 0
     },
     {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Regulation",
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Market",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Rental",
       "count": 1
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "수도권 전월세 급등: 평택 월세 70만→100만원 상승",
-      "summary": "평택을 포함한 수도권 외곽 지역에서 전월세가 단기간에 크게 오르며 서민 주거비 부담이 급증하고 있다. 특히 외국인 근로자·산업단지 수요가 많은 평택에서는 월세 70만원 투룸이 100만원 수준으로 뛰는 등 임대료 인상 관련 민원이 이어지고 있어, 향후 전월세 시장 안정 대책 필요성이 커지고 있다.",
-      "articleCount": 1,
+      "status": "ONGOING",
+      "title": "서울·수도권 외곽까지 번지는 전세·월세 급등 부담",
+      "summary": "서울 금천구 등 외곽 중저가 아파트 전셋값이 크게 오르고, 평택에서는 투룸 월세가 짧은 기간에 70만원에서 100만원 수준까지 뛰는 등 수도권 전월세 시장의 임대료 상승 압력이 외곽·배후도시로 확산되고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "“6억 아파트 전세가 4.9억” 노도강·동탄서도 몰려온다는 서울 ‘이 동네’ [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10974323"
+        },
         {
           "source": "한국경제(부동산)",
           "title": "\"월세 70만원짜리 투룸이 100만원됐다\"…평택의 '눈물'",
@@ -214,15 +219,38 @@
     {
       "id": 2,
       "status": "NEW",
-      "title": "서울 동북권·수도권 신규 주택공급 속도: 역세권·도심 공급 확대",
-      "summary": "서울 동북권과 수도권에서 역세권·도심 입지를 중심으로 신규 주택공급이 이어지고 있다. 서울 강동구 고덕강일1역세권, 강북구 쌍문5구역 등에서 총 1286가구 공급이 추진되는 가운데, 의정부역 인근 334가구 분양, 구미 도량동 ‘구미 파크원 데시앙’ 선착순 동·호 지정 계약 등이 진행되며 주간·월간 단위로 공급 관련 이슈가 지속 업데이트되고 있다.",
-      "articleCount": 3,
+      "title": "GTX-C 및 광역철도 개발에 따른 평택역세권 부동산 이슈",
+      "summary": "평택시는 GTX-C 노선과 연계해 평택지제역 정차는 기존 계획대로 추진하면서 서정리·평택역 추가 정차 여부는 별도 타당성 조사를 진행하는 투트랙 전략을 채택해, 향후 평택 역세권 개발과 주택시장에 대한 기대와 변동성이 동시에 커지고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "“쌍문동에 35층 아파트 들어선다” 서울 동북권 1286가구 공급 추진 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10972159"
-        },
+          "source": "매일경제(부동산)",
+          "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
+          "url": "https://www.mk.co.kr/news/society/12238022"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "토지거래허가구역 6개월 연장에 따른 수도권 매매·투자 규제 지속",
+      "summary": "서울 아파트값이 3주 연속 하락세를 보이는 가운데, 정부가 서울 전역과 분당·과천 등 12개 지역 토지거래허가구역을 내년 6월 말까지 연장하면서 수도권 핵심지역의 토지·주택 매매와 신규 개발에 대한 규제가 당분간 유지된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울·분당·과천 등 12곳 … 토허제 내년6월까지 연장",
+          "url": "https://www.mk.co.kr/news/realestate/12238037"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "수도권·지방 신규 분양 및 민간공원 특례사업 흐름",
+      "summary": "의정부역 센트럴아이파크 2단지 분양, 구미 파크원 데시앙의 선착순 동·호지정 계약 등 수도권·지방에서 신규 분양이 이어지는 가운데, 구미 첫 민간공원 특례사업 등 다양한 방식의 주거 공급이 시도되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "'의정부역 센트럴아이파크' 2단지 334가구 내달 분양",
@@ -236,10 +264,10 @@
       ]
     },
     {
-      "id": 3,
+      "id": 5,
       "status": "NEW",
-      "title": "정비·재건축 시장 회복 조짐: 대형 시공 수주와 공공재건축 첫 인가",
-      "summary": "도시정비·재건축 시장에서 민간·공공 부문 모두에서 구조적 변화가 진행 중이다. 두산건설은 천호8구역 수주로 올해 정비사업 수주액 6조원을 돌파하며 정비시장 경쟁이 치열해지고 있고, LH는 공공재건축 선도사업지인 광진 중곡아파트에 대해 첫 사업시행계획 인가를 받으며 공공재건축이 본격화되는 계기를 마련했다.",
+      "title": "건설·정비시장 호황 속 대형사의 실적·수주 경쟁",
+      "summary": "두산건설이 천호8구역 재개발 시공권 확보로 연간 도시정비 수주액 6조원을 돌파하는 등 정비사업 수주 경쟁이 치열해지고, GS건설은 공정거래 자율준수 프로그램 평가에서 4년 연속 우수 등급을 받으며 대형사의 거버넌스·사업경쟁력 이슈가 부각되고 있다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -247,34 +275,6 @@
           "title": "두산건설 정비사업 올해 6조 돌파",
           "url": "https://www.mk.co.kr/news/realestate/12233800"
         },
-        {
-          "source": "매일경제(부동산)",
-          "title": "LH 공공재건축 첫 사업인가 … 광진 중곡아파트 348가구로",
-          "url": "https://www.mk.co.kr/news/society/12236831"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "정부 주택착공 목표 미달 우려 속 공급·규제정책 기조 유지",
-      "summary": "국토부의 올해 수도권 주택 착공 실적이 목표에 크게 못 미칠 것으로 예상되는 가운데, 정부는 내년 민간 공급 총동원을 강조하면서도 재건축초과이익환수제(재초환) 폐지에는 선을 긋는 등 규제 완화에는 신중한 태도를 유지하고 있다. 공급 확대 필요성과 정비이익 환수라는 정책 기조 간의 조율이 향후 부동산 시장의 핵심 이슈로 부상하고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
-          "url": "https://www.mk.co.kr/news/realestate/12236475"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "건설사 준법·리스크 관리 강화: 공정거래 자율준수 우수 등급 확대",
-      "summary": "대형 건설사들이 공정거래 자율준수 프로그램(CP)을 강화하며 준법경영과 리스크 관리에 힘을 싣고 있다. GS건설은 공정거래 자율준수 프로그램 등급평가에서 4년 연속 우수(AA) 등급을 획득해, 입찰·분양·하도급 등 부동산 개발·시공 전반에서 투명성을 높이려는 업계 흐름을 보여주고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
           "title": "GS건설, 공정거래 자율준수 프로그램 4년 연속 ‘우수’",

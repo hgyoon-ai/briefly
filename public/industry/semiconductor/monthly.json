@@ -1,93 +1,93 @@
 {
   "range": {
-    "from": "2026-11-19",
-    "to": "2026-12-18"
+    "from": "2026-11-20",
+    "to": "2026-12-19"
   },
   "kpis": {
-    "collected": 51,
-    "deduped": 51,
+    "collected": 49,
+    "deduped": 49,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
-      "Manufacturing": 23,
-      "Investment": 19,
-      "Competition": 18,
-      "Demand": 14,
-      "Other": 0
+      "Manufacturing": 24,
+      "Investment": 18,
+      "Competition": 17,
+      "Earnings": 13,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/19-11/25)",
+      "week": "Week 1 (11/20-11/26)",
       "topicCounts": {
-        "Roadmap": 8,
-        "Manufacturing": 5,
-        "Investment": 7,
-        "Competition": 7,
-        "Demand": 5
-      }
-    },
-    {
-      "week": "Week 2 (11/26-12/02)",
-      "topicCounts": {
-        "Roadmap": 4,
-        "Manufacturing": 7,
-        "Investment": 2,
-        "Competition": 5,
-        "Demand": 2
-      }
-    },
-    {
-      "week": "Week 3 (12/03-12/09)",
-      "topicCounts": {
-        "Roadmap": 7,
-        "Manufacturing": 5,
-        "Investment": 5,
-        "Competition": 3,
-        "Demand": 4
-      }
-    },
-    {
-      "week": "Week 4 (12/10-12/16)",
-      "topicCounts": {
-        "Roadmap": 4,
+        "Roadmap": 6,
         "Manufacturing": 4,
-        "Investment": 2,
-        "Competition": 2,
-        "Demand": 3
+        "Investment": 5,
+        "Competition": 5,
+        "Earnings": 0
       }
     },
     {
-      "week": "Week 5 (12/17-12/18)",
+      "week": "Week 2 (11/27-12/03)",
       "topicCounts": {
-        "Roadmap": 2,
-        "Manufacturing": 1,
-        "Investment": 2,
-        "Competition": 1,
-        "Demand": 1
+        "Roadmap": 5,
+        "Manufacturing": 6,
+        "Investment": 1,
+        "Competition": 7,
+        "Earnings": 0
+      }
+    },
+    {
+      "week": "Week 3 (12/04-12/10)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Competition": 3,
+        "Earnings": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/11-12/17)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 6,
+        "Investment": 3,
+        "Competition": 0,
+        "Earnings": 9
+      }
+    },
+    {
+      "week": "Week 5 (12/18-12/19)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Competition": 0,
+        "Earnings": 2
       }
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "SHIFTING",
-      "title": "2.6조 달러를 향하는 반도체 시장과 수요 센싱·오더북 신뢰도 이슈",
-      "summary": "글로벌 반도체 시장이 장기적으로 2.6조 달러 규모까지 성장할 수 있다는 전망 속에서, 공급망 전반의 오더북 품질과 수요 예측 정확도가 핵심 관리 포인트로 부각되고 있다. 단순 매출 예측을 넘어, 재고·캐퍼·공급망 회복력을 좌우하는 수요 센싱 역량이 투자와 생산 전략의 중심 이슈로 재정렬되는 추세다.",
+      "status": "NEW",
+      "title": "스페인, 반도체 스타트업 급증으로 설계·제조 생태계 확대",
+      "summary": "스페인이 매달 1개 꼴로 신규 반도체 회사를 설립하며 유럽 내 반도체 설계·제조 허브로 부상하고 있다. 지난 4년간 급격한 생태계 확장과 함께 스케일업, 인력·자본 확보가 핵심 과제로 떠오르고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
-          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
         }
       ]
     },
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "전자재료 특성 분석을 통한 반도체·전자 설계 리스크 관리 고도화",
-      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자·반도체용 재료의 물성 및 신뢰성 특성을 사전에 정밀 분석해 설계 단계에서부터 열·기계 스트레스, 접합 신뢰성, 공정 윈도우 등을 검증하려는 움직임이 지속 확대되고 있다. 이는 첨단 패키징과 고집적화에 따른 고장 모드 복잡화에 대응하기 위한 핵심 수단으로, 생산 수율과 수명 예측 정밀도 향상에 기여한다.",
+      "title": "재료 특성 분석을 통한 전자·반도체 설계 리스크 사전 제거",
+      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자재료의 물성을 정밀 분석해 설계 단계에서 신뢰성과 공정·조립 조건을 최적화하는 접근이 확산되고 있다. 고집적·고출력 반도체 패키징에서 열·기계 스트레스 관리가 중요해지며 소재 기반 설계 검증이 핵심 경쟁력으로 부각된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -100,8 +100,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "BIWIN, AI 컴퓨팅용 메모리·고밀도 스토리지로 CES 2027 공략",
-      "summary": "BIWIN이 CES 2027에서 AI 워크로드를 겨냥한 고대역폭 메모리와 엔터프라이즈급 고밀도 스토리지 포트폴리오를 전면에 내세우며 데이터센터·AI 인프라 시장 공략에 나서고 있다. 이는 HBM·SSD 등 메모리/스토리지 집약형 AI 인프라 수요 확산 속에서 신규·중국계 업체들의 경쟁 심화를 보여주는 사례로, 전통 반도체 메모리 강자들과의 경쟁 구도가 점차 뚜렷해지고 있다.",
+      "title": "AI 컴퓨팅용 고대역폭 메모리·고밀도 스토리지 경쟁 가속",
+      "summary": "BIWIN이 CES 2027에서 AI 연산과 엔터프라이즈 워크로드에 최적화된 고대역폭 메모리와 고밀도 스토리지를 선보일 예정으로, AI 서버·데이터센터용 메모리/스토리지 시장 경쟁이 한층 치열해지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -114,8 +114,22 @@
     {
       "id": 4,
       "status": "SHIFTING",
-      "title": "인텔의 유럽 ‘언빌트 테크’ 발굴: 반도체·딥테크 스타트업 투자 기회 확대",
-      "summary": "인텔 CEO 패트 겔싱어가 플레이그라운드 글로벌과 함께 유럽 CEA 등 연구소의 상용화 전 단계 기술을 발굴하며, 반도체·컴퓨팅·AI 관련 딥테크를 글로벌 자본과 연결하려는 시도가 강화되고 있다. 이는 미국·유럽 내 반도체 기술 자립과 공급망 재편 전략 속에서 초기 연구 성과를 빠르게 시장으로 끌어올리려는 투자·정책·경쟁 구도의 변화를 반영한다.",
+      "title": "2.6조 달러를 향하는 반도체 시장, 수요 예측·수주 관리가 전략 과제로 부상",
+      "summary": "반도체 시장이 2.6조 달러 규모까지 성장할 수 있다는 전망 속에서, 단순 영업 도구를 넘어 공급망 회복력을 좌우하는 수요 센싱 및 주문서 신뢰도 관리가 중요 전략 축으로 부상하고 있다. 고객 주문과 실제 수요 간 괴리를 줄이기 위한 데이터 기반 수요 관리 체계 구축이 요구된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "인텔, 유럽 미상용 기술 발굴로 차세대 반도체·딥테크 투자 확대 모색",
+      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 미상용 기술을 발굴하며 차세대 컴퓨팅·반도체·딥테크 스타트업 창출을 꾀하고 있다. 기술 상용화 지원과 글로벌 자본 유입이 관건으로, 유럽 반도체·하이테크 산업 정책 및 투자 지형에도 변화를 예고한다.",
       "articleCount": 1,
       "relatedArticles": [
         {

@@ -1,79 +1,93 @@
 {
   "range": {
-    "from": "2026-11-19",
-    "to": "2026-12-18"
+    "from": "2026-11-20",
+    "to": "2026-12-19"
   },
   "kpis": {
-    "collected": 45,
-    "deduped": 45,
+    "collected": 44,
+    "deduped": 44,
     "uniqueTopics": 7,
     "marketShare": {
       "Competition": 24,
-      "Roadmap": 23,
       "Investment": 22,
+      "Roadmap": 22,
       "Demand": 18,
-      "Policy": 14,
-      "Other": 0
+      "Policy": 13,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/19-11/25)",
+      "week": "Week 1 (11/20-11/26)",
       "topicCounts": {
-        "Competition": 9,
-        "Roadmap": 11,
-        "Investment": 7,
+        "Competition": 7,
+        "Investment": 5,
+        "Roadmap": 8,
+        "Demand": 4,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/27-12/03)",
+      "topicCounts": {
+        "Competition": 7,
+        "Investment": 8,
+        "Roadmap": 8,
         "Demand": 6,
         "Policy": 5
       }
     },
     {
-      "week": "Week 2 (11/26-12/02)",
+      "week": "Week 3 (12/04-12/10)",
       "topicCounts": {
-        "Competition": 8,
-        "Roadmap": 9,
-        "Investment": 10,
-        "Demand": 7,
+        "Competition": 6,
+        "Investment": 5,
+        "Roadmap": 5,
+        "Demand": 3,
         "Policy": 4
       }
     },
     {
-      "week": "Week 3 (12/03-12/09)",
-      "topicCounts": {
-        "Competition": 8,
-        "Roadmap": 6,
-        "Investment": 7,
-        "Demand": 4,
-        "Policy": 5
-      }
-    },
-    {
-      "week": "Week 4 (12/10-12/16)",
+      "week": "Week 4 (12/11-12/17)",
       "topicCounts": {
         "Competition": 6,
-        "Roadmap": 5,
-        "Investment": 7,
-        "Demand": 7,
+        "Investment": 6,
+        "Roadmap": 7,
+        "Demand": 6,
         "Policy": 3
       }
     },
     {
-      "week": "Week 5 (12/17-12/18)",
+      "week": "Week 5 (12/18-12/19)",
       "topicCounts": {
-        "Competition": 2,
-        "Roadmap": 1,
-        "Investment": 1,
-        "Demand": 1,
-        "Policy": 2
+        "Competition": 1,
+        "Investment": 2,
+        "Roadmap": 2,
+        "Demand": 2,
+        "Policy": 0
       }
     }
   ],
   "topIssues": [
     {
-      "id": "ev-1",
+      "id": "ev-cost-parity-2026-12",
+      "status": "ONGOING",
+      "title": "향후 10년 내, 보조금 없이도 전기차가 내연기관차보다 더 저렴해지는 전환 가속",
+      "summary": "새 연구에 따르면 향후 10년 안에 전기차의 순수 구매가격이 동급 내연기관차보다 최대 2,900달러 낮아질 수 있어, 세액공제와 보조금 없이도 가격 경쟁 우위를 확보할 전망이다. 이는 연료·정비비까지 고려하면 전체 소유비용 격차가 더 커질 가능성을 시사하며, EV 전환 속도를 좌우하는 핵심 구조 변화로 해석된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+          "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
+        }
+      ]
+    },
+    {
+      "id": "us-auto-china-ban-2026-12",
       "status": "NEW",
-      "title": "미 의회, 중국산 전기차 전면 금지 법안 통과로 EV 가격·경쟁 구도 변동",
-      "summary": "미 의회가 향후 15년간 중국산 자동차(특히 저가 전기차)의 미국 반입을 사실상 전면 차단하는 법안을 통과시키면서, 단기적으로는 미국 내 차량 가격 상승과 선택지 축소, 장기적으로는 미국 완성차·배터리 업체의 내수 보호와 동시에 글로벌 경쟁력 약화 우려가 동시에 제기되고 있다.",
+      "title": "미 의회, 중국산 자동차 15년 전면 수입 금지 법안 통과로 EV·자동차 시장 구조 충격",
+      "summary": "미 의회가 향후 15년간 중국산 자동차의 미국 내 반입을 전면 금지하는 법안을 통과시키며, 단기적으로는 차량 가격 상승과 모델 선택권 축소, 중장기적으로는 글로벌 공급망 재편과 미국 완성차 업체의 경쟁 압박 심화를 초래할 전망이다. 특히 저가·중저가 중국산 전기차의 미국 진입이 차단되면서 현지 EV 보급 속도, 가격 경쟁, 기술 도입 경로에 큰 변수가 생겼다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +98,10 @@
       ]
     },
     {
-      "id": "ev-2",
+      "id": "tesla-robotaxi-safety-2026-12",
       "status": "ONGOING",
-      "title": "테슬라 로보택시 안전성 논란: 라운드록 사고와 사이버캡 보행 구역 진입",
-      "summary": "텍사스 라운드록에서 사이버캡 로보택시가 서비스 2주 만에 가드레일과 충돌해 운영이 중단된 데 이어, 마이애미 비치에서는 무인 사이버캡이 보행·자전거 전용 산책로로 진입하는 사건까지 발생하면서, 완전 자율주행 기반 로보택시 상용화 일정과 규제 강화, 안전성 검증에 대한 불확실성이 커지고 있다.",
+      "title": "테슬라 로보택시(사이버캡) 안전성 논란 재점화: 사고·운영 중단 사례 확산",
+      "summary": "텍사스 라운드록에서의 가드레일 충돌 사고로 테슬라가 로보택시 서비스를 출시 2주 만에 중단한 데 이어, 마이애미 비치에서는 무인 사이버캡이 보행자·자전거 전용 구역으로 진입하는 사건이 발생해 물리적 개입으로 정차됐다. 연이은 사건은 완전자율주행 상용화의 안전 기준과 규제, 책임 소재에 대한 논쟁을 심화시키며, 테슬라의 로보택시 로드맵과 도시 단위 도입 속도에 제동을 걸고 있다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -103,49 +117,30 @@
       ]
     },
     {
-      "id": "ev-3",
+      "id": "tesla-4680-battery-ops-2026-12",
       "status": "ONGOING",
-      "title": "BYD의 글로벌 전기차 공세: 프리미엄 Denza Z9 GT와 보급형 Qin Plus EV 동시 확대",
-      "summary": "BYD는 중국에서 7개월 연속 NEV 럭셔리 GT 최상위권을 기록한 Denza Z9 GT의 유럽·영국·인도·호주 출시로 프리미엄 시장을 공략하는 동시에, 1만5천달러 수준의 3세대 Qin Plus EV를 통해 더 넓어진 실내 공간과 증대된 주행거리, 개선된 서스펜션을 앞세워 글로벌 보급형 시장 점유 확대에 나서며 가격·제품 스펙 양면에서 기존 완성차 업체를 압박하고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
-          "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/"
-        },
-        {
-          "source": "Electrek",
-          "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
-          "url": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
-      "status": "ONGOING",
-      "title": "미국 전력 부족 대응으로 부상하는 태양광+배터리 프로젝트",
-      "summary": "아이다호 전력사가 2028년 예상 전력 부족을 완화하기 위해 200MW 태양광과 100MW 배터리 저장을 결합한 블루버드 에너지 센터를 추진하면서, 화석연료 발전 대신 재생에너지·에너지 저장 결합 프로젝트가 향후 전기차 보급에 필요한 청정 전력 인프라 확충의 핵심 축으로 부상하고 있다.",
+      "title": "테슬라 4680 배터리 책임자 퇴사로 핵심 셀 생산 차질 우려 확대",
+      "summary": "테슬라의 4680 배터리 담당 부사장이 조용히 퇴사한 사실이 알려지며, 이미 생산 병목 요인으로 지적돼 온 4680 셀이 향후 차량 증산과 신차 로드맵에 더 큰 제약을 줄 수 있다는 우려가 커지고 있다. 저비용·고효율을 내세운 자체 셀 전략의 실행력에 의문이 제기되며, 외부 조달 확대나 기술·공정 전환 등 전략 조정 가능성이 주목된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Idaho turns to solar + storage to ease a looming power shortfall",
-          "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/"
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
         }
       ]
     },
     {
-      "id": "ev-5",
+      "id": "ev-hd-truck-greenlane-2026-12",
       "status": "NEW",
-      "title": "라이브와이어 파산이 드러낸 전기 이륜차 시장의 수익성 한계",
-      "summary": "할리데이비슨에서 분사한 전기 모터사이클 브랜드 라이브와이어가 챕터11 파산보호를 신청하면서, 브랜드 인지도와 기존 내연기관 업체의 지원만으로는 고가 전기 이륜차의 수요 확보와 수익성 개선이 어렵다는 점이 부각되고, 도심형 저가 전동 이륜차 중심으로 시장 재편 가능성이 커지고 있다.",
+      "title": "전기 중·대형 트럭 보급 가속: 테슬라 세미 2,500대 도입 자금과 고출력 충전망 확대",
+      "summary": "ZET Scale이 테슬라 전기 세미 트럭 2,500대 도입을 위한 자금 지원 계획을 발표하고, 그린레인과의 고출력(HD) 충전 인프라 확대 구상이 병행되면서 전기 중·대형 상용차 전환이 본격 궤도에 오를 조짐을 보이고 있다. 이는 물류·화물 부문의 탄소 감축과 TCO(총소유비용) 절감에 직접적인 영향을 미치며, 상용 EV 시장의 성장 모멘텀을 강화하는 신호로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
-          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+          "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
+          "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
         }
       ]
     }

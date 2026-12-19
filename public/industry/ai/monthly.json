@@ -1,69 +1,69 @@
 {
   "range": {
-    "from": "2026-11-19",
-    "to": "2026-12-18"
+    "from": "2026-11-20",
+    "to": "2026-12-19"
   },
   "kpis": {
-    "collected": 58,
-    "deduped": 58,
+    "collected": 59,
+    "deduped": 59,
     "uniqueTopics": 10,
     "marketShare": {
-      "Models": 28,
-      "Tooling": 23,
+      "Models": 30,
+      "Tooling": 22,
+      "Product": 17,
       "Research": 17,
-      "Product": 16,
-      "Infra": 16,
+      "Infra": 14,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/19-11/25)",
+      "week": "Week 1 (11/20-11/26)",
       "topicCounts": {
         "Models": 4,
-        "Tooling": 8,
-        "Research": 5,
-        "Product": 1,
-        "Infra": 5
-      }
-    },
-    {
-      "week": "Week 2 (11/26-12/02)",
-      "topicCounts": {
-        "Models": 5,
         "Tooling": 5,
+        "Product": 1,
         "Research": 3,
-        "Product": 3,
-        "Infra": 3
-      }
-    },
-    {
-      "week": "Week 3 (12/03-12/09)",
-      "topicCounts": {
-        "Models": 9,
-        "Tooling": 9,
-        "Research": 6,
-        "Product": 8,
-        "Infra": 7
-      }
-    },
-    {
-      "week": "Week 4 (12/10-12/16)",
-      "topicCounts": {
-        "Models": 9,
-        "Tooling": 2,
-        "Research": 5,
-        "Product": 4,
         "Infra": 2
       }
     },
     {
-      "week": "Week 5 (12/17-12/18)",
+      "week": "Week 2 (11/27-12/03)",
       "topicCounts": {
-        "Models": 4,
-        "Tooling": 2,
-        "Research": 0,
+        "Models": 6,
+        "Tooling": 5,
         "Product": 2,
+        "Research": 6,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/04-12/10)",
+      "topicCounts": {
+        "Models": 6,
+        "Tooling": 5,
+        "Product": 5,
+        "Research": 3,
+        "Infra": 6
+      }
+    },
+    {
+      "week": "Week 4 (12/11-12/17)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 2,
+        "Product": 6,
+        "Research": 2,
+        "Infra": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/18-12/19)",
+      "topicCounts": {
+        "Models": 2,
+        "Tooling": 2,
+        "Product": 1,
+        "Research": 1,
         "Infra": 1
       }
     }
@@ -72,22 +72,36 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "NVIDIA Nemotron 3.5 기반 에이전트 핸드오프 의사결정 미세조정",
-      "summary": "에이전트가 여러 모델 사이에서 작업을 넘길 때 어떤 모델을 선택할지 결정하는 컴포넌트로 NVIDIA Nemotron 3.5를 활용하고, 이를 미세조정해 핸드오프 품질과 에이전트 오케스트레이션 효율을 높이려는 시도가 이어지고 있다.",
+      "title": "모듈형 인퍼런스 컨테이너화로 AI 추론 인프라 유연성 확대",
+      "summary": "NVIDIA의 더 모듈형 Dynamo 아키텍처는 다양한 인퍼런스 엔진을 각각 독립 컨테이너로 실행할 수 있게 해 AI 서비스 배포와 운영을 표준화·모듈화한다. 이를 통해 서로 다른 프레임워크·엔진을 한 플랫폼에서 관리하며, 업그레이드·롤백·실험을 분리해 대규모 AI 인프라의 유지보수성과 확장성이 크게 향상된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "Hugging Face Blog",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+          "source": "NVIDIA Developer Blog",
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
         }
       ]
     },
     {
       "id": 2,
       "status": "NEW",
-      "title": "Torch-TensorRT-RTX로 RTX GPU 상 Diffusion 추론 지연 단축",
-      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성형 AI용 확산 모델의 추론 지연을 크게 줄이는 최적화 기법을 소개하며, 소비자·프로슈머급 워크스테이션에서도 고성능 생성형 AI를 구현할 수 있는 기반을 강화하고 있다.",
+      "title": "에이전트 기반 AI 연구에서 인간 감독 수준 정량 측정",
+      "summary": "OpenAI는 에이전트가 연구 실험을 설계·수행하는 과정에서 인간이 어느 단계까지, 얼마나 자주 개입하는지를 정량적으로 측정하는 프레임워크를 제시했다. Codex가 생성한 연구 설계·코드·결과 해석에 대한 승인·수정 패턴을 추적해, 고위험 연구에서 필요한 인간 개입 강도와 효과적인 감독 설계를 평가하는 것이 핵심이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "Torch-TensorRT-RTX로 RTX GPU 확산 모델 지연 대폭 단축",
+      "summary": "NVIDIA는 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 확산 모델 추론 지연을 줄이는 방법을 소개했다. 커스텀 연산자와 메모리 최적화, FP8/저정밀 활용을 통해 생성형 AI 워크로드 처리량과 응답 속도를 동시에 개선해 실시간·인터랙티브 애플리케이션 구현을 뒷받침한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +112,10 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "status": "NEW",
-      "title": "NVIDIA Holoscan Finance로 대규모 실시간 금융 시계열 처리 가속",
-      "summary": "NVIDIA Holoscan Finance가 롤링 윈도우 분석과 일관된 히스토리 유지를 지원하는 고성능 파이프라인을 제안하며, 초저지연·대용량 금융 시계열 데이터 스트리밍·분석을 위한 AI 인프라 레퍼런스로 부상하고 있다.",
+      "title": "금융 시계열을 위한 Holoscan Finance 실시간 AI 데이터 파이프라인",
+      "summary": "NVIDIA Holoscan Finance는 대규모 금융 시세열 데이터를 밀림 없이 처리하기 위한 스트리밍 파이프라인을 제안한다. GPU 가속 롤링 윈도우 분석과 일관된 히스토리 유지 구조를 통해 초저지연 리스크 관리, 알고리즘 트레이딩, 이상 탐지 등 금융 AI 애플리케이션의 실시간 분석 기반을 제공한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,24 +126,10 @@
       ]
     },
     {
-      "id": 4,
-      "status": "NEW",
-      "title": "OCI 패키징을 통한 에이전트 스킬·아티팩트 배포 보안 강화",
-      "summary": "에이전트가 사용하는 스킬과 아티팩트를 OCI 포맷으로 패키징하고 검증 가능한 형태로 배포함으로써, 스킬 공급망을 보호하고 악성·변조된 에이전트 구성 요소 유입을 줄이려는 보안 아키텍처가 제안되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "NVIDIA Developer Blog",
-          "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-          "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
-        }
-      ]
-    },
-    {
       "id": 5,
       "status": "NEW",
-      "title": "Lyria 4로 음악 생성에서 인간-AI 공동 제작으로의 전환",
-      "summary": "Google DeepMind의 Lyria 4 업데이트는 단순 자동 생성에서 벗어나 창작자가 세밀하게 제어·편집하며 AI와 함께 음악을 공동 제작(co-production)하는 워크플로를 지향하며, 창작 도구로서의 생성형 음악 모델 진화를 보여준다.",
+      "title": "Lyria 4로 음악 생성형 AI를 인간과의 공동 제작 도구로 진화",
+      "summary": "Google DeepMind의 Lyria 4는 단순 자동 작곡을 넘어 뮤지션과 함께 작업하는 공동 제작(co-production) 워크플로에 초점을 맞춘 음악 생성 모델이다. 사용자의 스타일·구조·악기 지시를 세밀하게 반영하고 반복 피드백을 수용하도록 설계되어, 창작 주도권을 인간에게 유지하면서도 AI가 편곡·아이디어 제안 역할을 수행하도록 한다.",
       "articleCount": 1,
       "relatedArticles": [
         {

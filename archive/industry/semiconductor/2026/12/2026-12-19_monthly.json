@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-20",
+    "to": "2026-12-19"
+  },
+  "kpis": {
+    "collected": 49,
+    "deduped": 49,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Manufacturing": 24,
+      "Investment": 18,
+      "Competition": 17,
+      "Earnings": 13,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/20-11/26)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 4,
+        "Investment": 5,
+        "Competition": 5,
+        "Earnings": 0
+      }
+    },
+    {
+      "week": "Week 2 (11/27-12/03)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Manufacturing": 6,
+        "Investment": 1,
+        "Competition": 7,
+        "Earnings": 0
+      }
+    },
+    {
+      "week": "Week 3 (12/04-12/10)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Competition": 3,
+        "Earnings": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/11-12/17)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 6,
+        "Investment": 3,
+        "Competition": 0,
+        "Earnings": 9
+      }
+    },
+    {
+      "week": "Week 5 (12/18-12/19)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Competition": 0,
+        "Earnings": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "스페인, 반도체 스타트업 급증으로 설계·제조 생태계 확대",
+      "summary": "스페인이 매달 1개 꼴로 신규 반도체 회사를 설립하며 유럽 내 반도체 설계·제조 허브로 부상하고 있다. 지난 4년간 급격한 생태계 확장과 함께 스케일업, 인력·자본 확보가 핵심 과제로 떠오르고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "재료 특성 분석을 통한 전자·반도체 설계 리스크 사전 제거",
+      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자재료의 물성을 정밀 분석해 설계 단계에서 신뢰성과 공정·조립 조건을 최적화하는 접근이 확산되고 있다. 고집적·고출력 반도체 패키징에서 열·기계 스트레스 관리가 중요해지며 소재 기반 설계 검증이 핵심 경쟁력으로 부각된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "De-Risk Electronics Design with Material Characterization",
+          "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "AI 컴퓨팅용 고대역폭 메모리·고밀도 스토리지 경쟁 가속",
+      "summary": "BIWIN이 CES 2027에서 AI 연산과 엔터프라이즈 워크로드에 최적화된 고대역폭 메모리와 고밀도 스토리지를 선보일 예정으로, AI 서버·데이터센터용 메모리/스토리지 시장 경쟁이 한층 치열해지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "2.6조 달러를 향하는 반도체 시장, 수요 예측·수주 관리가 전략 과제로 부상",
+      "summary": "반도체 시장이 2.6조 달러 규모까지 성장할 수 있다는 전망 속에서, 단순 영업 도구를 넘어 공급망 회복력을 좌우하는 수요 센싱 및 주문서 신뢰도 관리가 중요 전략 축으로 부상하고 있다. 고객 주문과 실제 수요 간 괴리를 줄이기 위한 데이터 기반 수요 관리 체계 구축이 요구된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "SHIFTING",
+      "title": "인텔, 유럽 미상용 기술 발굴로 차세대 반도체·딥테크 투자 확대 모색",
+      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 미상용 기술을 발굴하며 차세대 컴퓨팅·반도체·딥테크 스타트업 창출을 꾀하고 있다. 기술 상용화 지원과 글로벌 자본 유입이 관건으로, 유럽 반도체·하이테크 산업 정책 및 투자 지형에도 변화를 예고한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
+          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+        }
+      ]
+    }
+  ]
+}

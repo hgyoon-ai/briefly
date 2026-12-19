@@ -1,68 +1,68 @@
 {
   "range": {
-    "from": "2026-11-19",
-    "to": "2026-12-18"
+    "from": "2026-11-20",
+    "to": "2026-12-19"
   },
   "kpis": {
-    "collected": 46,
-    "deduped": 46,
+    "collected": 49,
+    "deduped": 49,
     "uniqueTopics": 10,
     "marketShare": {
-      "MarketInfra": 34,
-      "Policy": 26,
-      "Regulation": 22,
+      "MarketInfra": 33,
+      "Regulation": 25,
+      "Policy": 25,
       "Compliance": 10,
       "Security": 7,
-      "Other": 1
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/19-11/25)",
+      "week": "Week 1 (11/20-11/26)",
       "topicCounts": {
         "MarketInfra": 7,
-        "Policy": 8,
-        "Regulation": 5,
+        "Regulation": 4,
+        "Policy": 7,
         "Compliance": 4,
+        "Security": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/27-12/03)",
+      "topicCounts": {
+        "MarketInfra": 12,
+        "Regulation": 2,
+        "Policy": 7,
+        "Compliance": 3,
         "Security": 2
       }
     },
     {
-      "week": "Week 2 (11/26-12/02)",
+      "week": "Week 3 (12/04-12/10)",
       "topicCounts": {
         "MarketInfra": 10,
-        "Policy": 6,
-        "Regulation": 1,
-        "Compliance": 2,
-        "Security": 2
+        "Regulation": 4,
+        "Policy": 8,
+        "Compliance": 3,
+        "Security": 1
       }
     },
     {
-      "week": "Week 3 (12/03-12/09)",
-      "topicCounts": {
-        "MarketInfra": 8,
-        "Policy": 6,
-        "Regulation": 3,
-        "Compliance": 2,
-        "Security": 0
-      }
-    },
-    {
-      "week": "Week 4 (12/10-12/16)",
+      "week": "Week 4 (12/11-12/17)",
       "topicCounts": {
         "MarketInfra": 3,
+        "Regulation": 6,
         "Policy": 2,
-        "Regulation": 4,
         "Compliance": 0,
         "Security": 1
       }
     },
     {
-      "week": "Week 5 (12/17-12/18)",
+      "week": "Week 5 (12/18-12/19)",
       "topicCounts": {
         "MarketInfra": 0,
-        "Policy": 0,
         "Regulation": 4,
+        "Policy": 0,
         "Compliance": 0,
         "Security": 0
       }
@@ -70,52 +70,52 @@
   ],
   "topIssues": [
     {
-      "id": "finance-1",
-      "status": "NEW",
-      "title": "골든크로스 기술신호 활용한 국내 개별주 단기 매매 관심 확대",
-      "summary": "테스와 제너셈 등 국내 중소형주에서 이동평균선 골든크로스가 나타난 종목을 중심으로 단기 매매 수요가 유입되고 있다. AI 기반 리포트·퀀트 스크리닝을 통해 기술적 신호를 활용하는 개인·기관투자가가 늘면서, 실적·수급과 별개로 기술지표에 따른 단기 변동성이 커지는 양상이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "[MK 골든크로스 돌파종목 : 테스(095610) & 제너셈(217190)]",
-          "url": "https://www.mk.co.kr/news/stock/12237508"
-        }
-      ]
-    },
-    {
-      "id": "finance-2",
-      "status": "NEW",
-      "title": "힐튼의 나스닥100 편입이 보여주는 자산 경량화·수수료 중심 호텔 비즈니스 모델",
-      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되며, 부동산 보유 대신 브랜드·운영·프랜차이즈 수수료에 기반한 자산 경량화 비즈니스 모델이 재조명되고 있다. 고정자산 부담을 줄이고 현금흐름 안정성을 높이는 구조가 금리·경기 변동기에 방어적 투자처로 부각되는 흐름이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-          "url": "https://www.mk.co.kr/news/stock/12233945"
-        }
-      ]
-    },
-    {
-      "id": "finance-3",
-      "status": "NEW",
-      "title": "디지털 해킹 리스크 심화 속 실물 금이 tail-risk 헤지 수단으로 재부상",
-      "summary": "AI·디지털 기술 발전으로 사이버 해킹과 시스템 마비 우려가 커지면서 실물 금 수요가 늘고 있다. 은행 창구의 실물 금 문의 증가, 국제 귀금속 재고 확대, 블룸버그가 지적한 꼬리위험 분산 수단으로서의 역할 등으로, 금융자산과 분리된 오프라인 안전자산에 대한 관심이 커지는 추세다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
-          "url": "https://www.mk.co.kr/news/world/12232593"
-        }
-      ]
-    },
-    {
-      "id": "finance-4",
+      "id": 1,
       "status": "SHIFTING",
-      "title": "카카오 인적분할·카카오AI 재상장 심사 지연으로 국내 빅테크 지배구조·상장 규제 이슈 장기화",
-      "summary": "카카오의 인적분할 기일과 카카오AI 재상장·변경상장 심사가 다시 연기되면서, 플랫폼 빅테크의 사업부 분할 상장, 기업가치 재산정, 소액주주 보호를 둘러싼 규제·시장 불확실성이 이어지고 있다. 기술주 재편 과정에서 인허가·심사 기간이 길어지는 추세가 확인되며 국내 테크·인터넷 섹터 밸류에이션에도 영향을 주고 있다.",
+      "title": "내년 금리 리스크 확대에 따른 기업 재무전략 방어적 전환",
+      "summary": "내년 금리가 최대 경영 리스크로 부각되면서 국내 대기업들이 투자·차입을 보수적으로 조정하고 현금 유동성 확보, 비용 절감 등 방어적 재무전략으로 선회하고 있다. 이는 기업 실적 회복 기대에도 불구하고 글로벌 통화정책 불확실성과 금융시장 변동성이 여전하다는 판단에 따른 것으로, 투자·채용·M&A 속도 조절 등 실물·금융시장 전반에 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "비트코인 급락과 유동성 우려로 재부각된 가상자산 시장 구조 리스크",
+      "summary": "비트코인 가격이 약 50% 급락하면서 시가총액 증발, 레버리지 청산, 거래소 유동성 부족 가능성 등 가상자산 시장 구조 리스크가 다시 부각되고 있다. 투자자 손실 확대와 함께 규제 강화 논의, 스테이블코인·디파이 연계 위험 등 연쇄 불안 요인이 제기되며, 크립토를 포함한 고위험 자산 전반의 변동성 확대가 단기 금융시장 불안요인으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "스테이블코인 기반 해외결제 실증으로 가속되는 전통 금융–크립토 결합",
+      "summary": "BC카드가 코인베이스·웨이브릿지와 함께 달러 스테이블코인을 활용해 해외 관광객 결제를 처리하고 국내 가맹점에는 원화로 정산하는 구조를 검증하면서, 카드 네트워크와 블록체인 인프라를 결합한 크립토 결제 모델이 현실화 단계에 진입했다. 이는 외환·송금 비용 절감과 결제 효율성 제고 가능성을 보여주는 동시에, 규제 체계 정비와 자금세탁·환위험 관리 등 새로운 감독 과제를 부각시키고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(경제)",
+          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+          "url": "https://www.mk.co.kr/news/economy/12220665"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 지연에 따른 대형 빅테크 지배구조·상장 이슈",
+      "summary": "카카오의 인적분할 기일이 내년 3월 1일로, 카카오AI의 재상장·변경상장 심사 완료 예정일이 3월 23일로 연기되면서 대형 빅테크 기업의 지배구조 개편과 신사업 상장 전략에 대한 시장 불확실성이 커지고 있다. 금융당국·거래소 심사 강화 기조와 맞물려 향후 대기업 분할·재상장 관행, 소액주주 보호, 기업가치 재평가 등 자본시장 규율 체계에 변화를 촉발할 가능성이 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,16 +126,16 @@
       ]
     },
     {
-      "id": "finance-5",
+      "id": 5,
       "status": "ONGOING",
-      "title": "비트코인 가격 급락으로 유동성·거래소 신뢰·자금흐름 리스크 부각",
-      "summary": "비트코인이 약 50% 폭락하면서 시가총액 증발, 레버리지 청산, 거래소 유동성 악화 우려가 동반되고 있다. 가격 변동성 확대는 파생상품, 대출 담보, 디파이(DeFi) 등 연계 시장 전반에 스트레스를 주며, 투자자 보호·시장 인프라 안정성에 대한 규제당국의 대응 필요성을 키우고 있다.",
+      "title": "M&A 미공개 정보 악용 사건으로 강화되는 내부자거래·사모펀드 규제",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 관련 미공개 정보를 이용해 200억 원대 부당이득을 취한 사건이 적발되면서, 상장사·사모펀드 간 정보 차단 장치와 내부자거래 제재 강화 논의가 재점화되고 있다. 금융당국과 검찰의 공조 수사가 확대되며, 향후 사모·공모 시장 전반의 정보공시, 이해상충 관리, 컴플라이언스 비용 증가로 이어질 가능성이 크다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
-          "url": "https://www.mk.co.kr/news/stock/12226212"
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
         }
       ]
     }
