@@ -1,0 +1,653 @@
+{
+  "date": "2026-12-19",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 16
+  },
+  "clusters": [
+    {
+      "id": "571799a4a05cd1c2c36fd7e06ca58d40fbe2e5d4",
+      "name": "walidboulanouar/freefall",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 1353.8,
+      "oneLiner": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "30,685"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "5,320"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/walidboulanouar/freefall"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "2b6e3b9b5b8473f78346c33bd16b7640ea3023b0",
+      "name": "anthropics/rattle",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1124.7,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "8,777"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "431"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "565p · 355c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/rattle"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50953345"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6eccecaf8583bc81ae0aef833f76598752a35803",
+      "name": "Everything Is Shit Now",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1048.2,
+      "oneLiner": "Everything Is Shit Now에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "801p · 473c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50950460"
+        },
+        {
+          "label": "Source",
+          "url": "https://enshittification.peng.ly/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0935fe232aa9f1dfc4a3beac70b674214ad519c3",
+      "name": "Long Live Anna's Archive",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1044.6,
+      "oneLiner": "Long Live Anna's Archive에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1129p · 306c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50951237"
+        },
+        {
+          "label": "Source",
+          "url": "https://murugappan.com/long-live-annas-archive/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "4f35b45bb413dd5ef70ca655c546d360b46957f1",
+      "name": "Gemini Helium",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 934.8,
+      "oneLiner": "Gemini Helium에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 블로그 해석과 후기가 빠르게 붙는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "598p · 480c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50953587"
+        },
+        {
+          "label": "Source",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "79db2941f50dbfb1758c3b98dfe2a28d9dfb7ac9",
+      "name": "Anna's Archive Torrent Swarm Triage",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 834.0,
+      "oneLiner": "Anna's Archive Torrent Swarm Triage에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "846p · 272c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50955002"
+        },
+        {
+          "label": "Source",
+          "url": "https://project-elyx.github.io/ATor/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "08730d0c269b01819a0b9d3b060c1b52f56e3819",
+      "name": "The Hacker News community in your city",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 831.6,
+      "oneLiner": "The Hacker News community in your city에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "820p · 283c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50947153"
+        },
+        {
+          "label": "Source",
+          "url": "https://meet.hn"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "851f17875a31c7ffb852d255379918d6f2199e3d",
+      "name": "jonathanmuller/NoModem",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 710.42,
+      "oneLiner": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,432"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "207"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "659p · 178c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jonathanmuller/NoModem"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50947421"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "991a7ee0c40b9b41c714e0670bb61de5d08bfc01",
+      "name": "IP address retention by ISPs approved in Germany",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 695.4,
+      "oneLiner": "IP address retention by ISPs approved in Germany에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "453p · 353c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50950000"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "4b073b10560e2edd7e7bfc7c5ea50b1d6ad3dd21",
+      "name": "Lies, Damned Lies, and AI Benchmarks",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 495.6,
+      "oneLiner": "Lies, Damned Lies, and AI Benchmarks에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 평가/재현성 이슈가 다시 부각되고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "478p · 174c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50948647"
+        },
+        {
+          "label": "Source",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        }
+      ],
+      "tags": [
+        "eval"
+      ]
+    },
+    {
+      "id": "70087071d1e75026ce54c3e4a7cd97e8c6537381",
+      "name": "GPT‑Live‑1.2 with full-duplex video",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 438.6,
+      "oneLiner": "GPT‑Live‑1.2 with full-duplex video에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "393p · 169c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50953208"
+        },
+        {
+          "label": "Source",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "fbb9834bb58048810bbdc1628429506c6762ee96",
+      "name": "My first hardware project in Shenzhen",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 349.2,
+      "oneLiner": "My first hardware project in Shenzhen에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "322p · 130c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50946561"
+        },
+        {
+          "label": "Source",
+          "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "cb8283fe584df88fc6a9539a80a813b30384b966",
+      "name": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "section": "trending",
+      "status": "NEW",
+      "score": 288.6,
+      "oneLiner": "British tax agency was hacked and never told 8.5M people their data was stolen에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "345p · 68c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50955223"
+        },
+        {
+          "label": "Source",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+        }
+      ],
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "14da02723e90e76af0f7ea99ed1520584f8b0e3d",
+      "name": "The irony behind Anna's Archive shutdown",
+      "section": "trending",
+      "status": "NEW",
+      "score": 280.8,
+      "oneLiner": "The irony behind Anna's Archive shutdown에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "290p · 89c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50950493"
+        },
+        {
+          "label": "Source",
+          "url": "https://carette.xyz/posts/money_vs_justice/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "9a72068c41d1317dd60167176770d6136738060f",
+      "name": "Contabo got pwned. How bad is it? They'd like to know too",
+      "section": "trending",
+      "status": "NEW",
+      "score": 277.2,
+      "oneLiner": "Contabo got pwned. How bad is it? They'd like to know too에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "306p · 78c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=50951711"
+        },
+        {
+          "label": "Source",
+          "url": "https://chalmovsky.com/posts/contabo"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "06f9b2fc7d9cc0e2eaa691cd06a36608dddc74a6",
+      "name": "saadkamal/opensky",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 263.62,
+      "oneLiner": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "5,690"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "801"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.9.2"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saadkamal/opensky"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.2"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "df871d5946852578b58751bf5ead528cb2ec9457",
+      "name": "lymvista/DeskDive",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 160.32,
+      "oneLiner": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,324"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "368"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.4.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lymvista/DeskDive"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/lymvista/DeskDive/releases/tag/v0.4.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f2eb90bb20d473a2d35de199ac622018b9144349",
+      "name": "anomalyco/blood",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 100.3,
+      "oneLiner": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,491"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "33"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anomalyco/blood"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "75655bca9bbee5c06b2a1d0254efd15ea881a362",
+      "name": "azakhary/humanoit",
+      "section": "trending",
+      "status": "NEW",
+      "score": 94.22,
+      "oneLiner": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,201"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "309"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/azakhary/humanoit"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "65f456cf2e3cc3df60c1f6b49cc52fd2b491f475",
+      "name": "SirilLM/siri-llm",
+      "section": "trending",
+      "status": "NEW",
+      "score": 86.54,
+      "oneLiner": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "whyNow": "스타 증가와 업데이트 흐름이 동시에 관측되는 상승 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,037"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "253"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-19"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SirilLM/siri-llm"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}
