@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-21",
+    "to": "2026-12-20"
+  },
+  "kpis": {
+    "collected": 45,
+    "deduped": 45,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Manufacturing": 24,
+      "Investment": 18,
+      "Earnings": 17,
+      "Competition": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/21-11/27)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 3,
+        "Investment": 4,
+        "Earnings": 0,
+        "Competition": 0
+      }
+    },
+    {
+      "week": "Week 2 (11/28-12/04)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 6,
+        "Investment": 2,
+        "Earnings": 0,
+        "Competition": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/05-12/11)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Manufacturing": 3,
+        "Investment": 4,
+        "Earnings": 0,
+        "Competition": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/12-12/18)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 5,
+        "Investment": 5,
+        "Earnings": 11,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/19-12/20)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Earnings": 1,
+        "Competition": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "포스트양자암호 시대 가속화와 반도체 보안 아키텍처 재점검",
+      "summary": "양자컴퓨팅 위협이 예상보다 빨리 현실화되면서 반도체 설계 단계에서 PQC(포스트양자암호)를 지원하는 실리콘 준비가 시급해졌다. 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 가능성(크립토 애질리티) 등을 하드웨어 차원에서 재설계해 장기 제품의 보안 수명을 보장하는 것이 핵심 이슈로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "재료 특성 분석을 통한 전자·반도체 설계 리스크 선제 관리",
+      "summary": "PSA, TIM, 플렉서블 기판 등 전자재료의 물성·열특성을 정밀 계측해 초기 설계 단계에서 신뢰성 문제와 생산 리스크를 줄이려는 움직임이 이어지고 있다. 공정 및 조립 조건까지 함께 최적화해 고집적 패키지, 전력반도체, 자동차·산업용 전자기기의 장기 신뢰성을 확보하는 전략이 제조사 로드맵의 핵심 축으로 자리잡는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "De-Risk Electronics Design with Material Characterization",
+          "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "AI 컴퓨팅용 메모리·스토리지 고대역폭·고밀도 경쟁 심화",
+      "summary": "CES 2027을 겨냥해 BIWIN이 AI 연산 특화 고대역폭 메모리와 고밀도 스토리지를 전면에 내세우면서, 데이터센터·엔터프라이즈 시장에서 메모리 대역폭·용량·전력효율을 둘러싼 경쟁이 한층 치열해지고 있다. AI 서버·엣지 인프라 확산에 맞춰 모듈·컨트롤러·패키징 수준의 차별화 전략이 반도체 업체의 핵심 과제로 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "2.6조달러 전망 속 반도체 수요 예측·주문잔고 신뢰도 재평가",
+      "summary": "글로벌 반도체 시장이 2.6조달러 규모까지 성장할 수 있다는 기대가 커지는 가운데, 실제 수요를 얼마나 정확히 감지하고 주문잔고를 어떻게 해석할 것인지가 공급망 전략의 최대 변수로 떠오르고 있다. 단순 판매 예측을 넘어 재고·리드타임·고객 세그먼트까지 통합 분석하는 수요 센싱 역량이 투자·증설·가격 전략을 좌우하는 국면이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "스페인, 매월 신규 팹리스 설립으로 유럽 반도체 생태계 부상",
+      "summary": "CHIPNATION 2026 행사에 1,000명 이상이 모일 만큼 스페인 내 반도체 생태계가 빠르게 성장하고 있으며, 최근 4년간 매월 1개 수준으로 신규 반도체 기업이 탄생하고 있다. 유럽 내 인력·자본·인프라 제약을 안고도 팹리스 중심 스타트업이 늘어나면서 설계·IP·서비스 분야에서 스페인의 존재감이 확대되는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+        }
+      ]
+    }
+  ]
+}

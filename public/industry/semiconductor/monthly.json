@@ -1,70 +1,70 @@
 {
   "range": {
-    "from": "2026-11-20",
-    "to": "2026-12-19"
+    "from": "2026-11-21",
+    "to": "2026-12-20"
   },
   "kpis": {
-    "collected": 49,
-    "deduped": 49,
+    "collected": 45,
+    "deduped": 45,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 27,
       "Manufacturing": 24,
       "Investment": 18,
-      "Competition": 17,
-      "Earnings": 13,
-      "Other": 1
+      "Earnings": 17,
+      "Competition": 14,
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/20-11/26)",
+      "week": "Week 1 (11/21-11/27)",
       "topicCounts": {
-        "Roadmap": 6,
-        "Manufacturing": 4,
-        "Investment": 5,
-        "Competition": 5,
-        "Earnings": 0
-      }
-    },
-    {
-      "week": "Week 2 (11/27-12/03)",
-      "topicCounts": {
-        "Roadmap": 5,
-        "Manufacturing": 6,
-        "Investment": 1,
-        "Competition": 7,
-        "Earnings": 0
-      }
-    },
-    {
-      "week": "Week 3 (12/04-12/10)",
-      "topicCounts": {
-        "Roadmap": 6,
-        "Manufacturing": 4,
+        "Roadmap": 3,
+        "Manufacturing": 3,
         "Investment": 4,
-        "Competition": 3,
-        "Earnings": 0
+        "Earnings": 0,
+        "Competition": 0
       }
     },
     {
-      "week": "Week 4 (12/11-12/17)",
+      "week": "Week 2 (11/28-12/04)",
       "topicCounts": {
         "Roadmap": 6,
         "Manufacturing": 6,
-        "Investment": 3,
-        "Competition": 0,
-        "Earnings": 9
+        "Investment": 2,
+        "Earnings": 0,
+        "Competition": 6
       }
     },
     {
-      "week": "Week 5 (12/18-12/19)",
+      "week": "Week 3 (12/05-12/11)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Manufacturing": 3,
+        "Investment": 4,
+        "Earnings": 0,
+        "Competition": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/12-12/18)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 5,
+        "Investment": 5,
+        "Earnings": 11,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/19-12/20)",
       "topicCounts": {
         "Roadmap": 0,
         "Manufacturing": 0,
         "Investment": 0,
-        "Competition": 0,
-        "Earnings": 2
+        "Earnings": 1,
+        "Competition": 0
       }
     }
   ],
@@ -72,22 +72,22 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "스페인, 반도체 스타트업 급증으로 설계·제조 생태계 확대",
-      "summary": "스페인이 매달 1개 꼴로 신규 반도체 회사를 설립하며 유럽 내 반도체 설계·제조 허브로 부상하고 있다. 지난 4년간 급격한 생태계 확장과 함께 스케일업, 인력·자본 확보가 핵심 과제로 떠오르고 있다.",
+      "title": "포스트양자암호 시대 가속화와 반도체 보안 아키텍처 재점검",
+      "summary": "양자컴퓨팅 위협이 예상보다 빨리 현실화되면서 반도체 설계 단계에서 PQC(포스트양자암호)를 지원하는 실리콘 준비가 시급해졌다. 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 가능성(크립토 애질리티) 등을 하드웨어 차원에서 재설계해 장기 제품의 보안 수명을 보장하는 것이 핵심 이슈로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Spain Creates One Semiconductor Company Every Month",
-          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
         }
       ]
     },
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "재료 특성 분석을 통한 전자·반도체 설계 리스크 사전 제거",
-      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자재료의 물성을 정밀 분석해 설계 단계에서 신뢰성과 공정·조립 조건을 최적화하는 접근이 확산되고 있다. 고집적·고출력 반도체 패키징에서 열·기계 스트레스 관리가 중요해지며 소재 기반 설계 검증이 핵심 경쟁력으로 부각된다.",
+      "title": "재료 특성 분석을 통한 전자·반도체 설계 리스크 선제 관리",
+      "summary": "PSA, TIM, 플렉서블 기판 등 전자재료의 물성·열특성을 정밀 계측해 초기 설계 단계에서 신뢰성 문제와 생산 리스크를 줄이려는 움직임이 이어지고 있다. 공정 및 조립 조건까지 함께 최적화해 고집적 패키지, 전력반도체, 자동차·산업용 전자기기의 장기 신뢰성을 확보하는 전략이 제조사 로드맵의 핵심 축으로 자리잡는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -100,8 +100,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "AI 컴퓨팅용 고대역폭 메모리·고밀도 스토리지 경쟁 가속",
-      "summary": "BIWIN이 CES 2027에서 AI 연산과 엔터프라이즈 워크로드에 최적화된 고대역폭 메모리와 고밀도 스토리지를 선보일 예정으로, AI 서버·데이터센터용 메모리/스토리지 시장 경쟁이 한층 치열해지고 있다.",
+      "title": "AI 컴퓨팅용 메모리·스토리지 고대역폭·고밀도 경쟁 심화",
+      "summary": "CES 2027을 겨냥해 BIWIN이 AI 연산 특화 고대역폭 메모리와 고밀도 스토리지를 전면에 내세우면서, 데이터센터·엔터프라이즈 시장에서 메모리 대역폭·용량·전력효율을 둘러싼 경쟁이 한층 치열해지고 있다. AI 서버·엣지 인프라 확산에 맞춰 모듈·컨트롤러·패키징 수준의 차별화 전략이 반도체 업체의 핵심 과제로 부각되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -114,8 +114,8 @@
     {
       "id": 4,
       "status": "SHIFTING",
-      "title": "2.6조 달러를 향하는 반도체 시장, 수요 예측·수주 관리가 전략 과제로 부상",
-      "summary": "반도체 시장이 2.6조 달러 규모까지 성장할 수 있다는 전망 속에서, 단순 영업 도구를 넘어 공급망 회복력을 좌우하는 수요 센싱 및 주문서 신뢰도 관리가 중요 전략 축으로 부상하고 있다. 고객 주문과 실제 수요 간 괴리를 줄이기 위한 데이터 기반 수요 관리 체계 구축이 요구된다.",
+      "title": "2.6조달러 전망 속 반도체 수요 예측·주문잔고 신뢰도 재평가",
+      "summary": "글로벌 반도체 시장이 2.6조달러 규모까지 성장할 수 있다는 기대가 커지는 가운데, 실제 수요를 얼마나 정확히 감지하고 주문잔고를 어떻게 해석할 것인지가 공급망 전략의 최대 변수로 떠오르고 있다. 단순 판매 예측을 넘어 재고·리드타임·고객 세그먼트까지 통합 분석하는 수요 센싱 역량이 투자·증설·가격 전략을 좌우하는 국면이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -127,15 +127,15 @@
     },
     {
       "id": 5,
-      "status": "SHIFTING",
-      "title": "인텔, 유럽 미상용 기술 발굴로 차세대 반도체·딥테크 투자 확대 모색",
-      "summary": "패트 겔싱어와 Playground Global이 유럽 CEA 연구소의 미상용 기술을 발굴하며 차세대 컴퓨팅·반도체·딥테크 스타트업 창출을 꾀하고 있다. 기술 상용화 지원과 글로벌 자본 유입이 관건으로, 유럽 반도체·하이테크 산업 정책 및 투자 지형에도 변화를 예고한다.",
+      "status": "NEW",
+      "title": "스페인, 매월 신규 팹리스 설립으로 유럽 반도체 생태계 부상",
+      "summary": "CHIPNATION 2026 행사에 1,000명 이상이 모일 만큼 스페인 내 반도체 생태계가 빠르게 성장하고 있으며, 최근 4년간 매월 1개 수준으로 신규 반도체 기업이 탄생하고 있다. 유럽 내 인력·자본·인프라 제약을 안고도 팹리스 중심 스타트업이 늘어나면서 설계·IP·서비스 분야에서 스페인의 존재감이 확대되는 추세다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Pat Gelsinger Goes Hunting for Europe’s Unbuilt Tech Companies",
-          "url": "https://www.eetimes.com/pat-gelsinger-goes-hunting-for-europes-unbuilt-tech-companies/"
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
         }
       ]
     }

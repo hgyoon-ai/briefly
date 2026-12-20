@@ -1,17 +1,17 @@
 {
   "range": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "kpis": {
-    "collected": 17,
-    "deduped": 17,
+    "collected": 18,
+    "deduped": 18,
     "uniqueTopics": 6
   },
   "topTopics": [
     {
       "name": "Earnings",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Roadmap",
@@ -28,30 +28,6 @@
   ],
   "topicTrend": [
     {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Earnings",
-      "count": 0
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Manufacturing",
-      "count": 0
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
       "topic": "Earnings",
@@ -175,7 +151,7 @@
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Earnings",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-12-19",
@@ -194,28 +170,52 @@
       "dayOfWeek": "Sat",
       "topic": "Investment",
       "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": 1,
       "status": "NEW",
-      "title": "스페인, 반도체 스타트업 급증으로 칩 생태계 확장",
-      "summary": "스페인에서 매달 1개 꼴로 신규 반도체 기업이 설립되며 현지 칩 생태계가 빠르게 성장하고 있다. CHIPNATION 2026에 1,000명 이상이 참가할 정도로 관심이 높지만, 이에 비례해 스케일업 및 인력·자본 조달, 생산 인프라 확충 등 성장 단계의 난제가 부각되고 있다.",
+      "title": "양자내성암호(Post-Quantum Cryptography) 대비를 위한 반도체·루트오브트러스트 점검 이슈",
+      "summary": "양자 컴퓨팅 위협이 예상보다 빨리 현실화되면서 보안 칩, 루트오브트러스트(RoT), 시큐어 부트, 암호 알고리즘 교체 유연성(crypto agility)을 갖춘 SoC/ASIC 재설계 요구가 부각되고 있다. 기존 RSA·ECC 기반 하드웨어 보안 구조가 장기적으로 취약해질 수 있어, 자동차·데이터센터·IoT용 보안 실리콘 업체들의 PQC 지원 로드맵과 인증·표준 대응이 단기 핵심 과제로 떠오르고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Spain Creates One Semiconductor Company Every Month",
-          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
         }
       ]
     },
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "전자·반도체 설계 단계에서의 재료 특성 분석 중요성 부각",
-      "summary": "고속·고신뢰성이 요구되는 전자 및 반도체 제품에서 PSA, TIM, 플렉서블 회로용 소재 등 전자재료의 특성 데이터를 설계 단계에서 정밀 분석하는 것이 리스크 저감의 핵심으로 떠오르고 있다. 재료 특성 기반의 시뮬레이션과 공정·조립 조건 최적화가 제품 신뢰성과 개발 비용에 직접적인 영향을 미치며, 소재 선택 역량이 팹리스·OSAT·완제품 업체 경쟁력의 중요한 축이 되고 있다.",
+      "title": "전자 재료 특성 분석을 통한 반도체·전자 설계 단계 리스크 선제 관리",
+      "summary": "PSA, TIM, 플렉서블 기판 등 전자 재료의 물성·열 특성·신뢰성을 초기에 정밀 측정해, 패키징·조립 공정 조건을 최적화하고 필드 고장을 줄이려는 움직임이 확산되고 있다. 고속·고전력 AI 반도체, 전장용 전력반도체에서 소재 선택과 열관리 설계가 수율과 수명에 직결되면서, 소재·공정 통합 설계(DFM/DFR)와 연계된 재료 특성 분석 툴 및 서비스 수요가 꾸준히 증가하는 추세다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,8 +228,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "AI 컴퓨팅 수요에 대응하는 차세대 메모리·스토리지 경쟁",
-      "summary": "AI 워크로드 확산으로 고대역폭 메모리(HBM)와 고밀도 스토리지에 대한 수요가 급증하면서, BIWIN 등 업체들이 엔터프라이즈용 메모리·스토리지 포트폴리오를 CES 등 글로벌 전시회에서 전면에 내세우고 있다. 이는 데이터센터·AI 가속기 시장을 겨냥한 메모리 아키텍처와 인터페이스 혁신 경쟁이 본격화되고 있음을 보여준다.",
+      "title": "AI 메모리·고밀도 스토리지 경쟁 심화와 CES 2027을 향한 제품 로드맵",
+      "summary": "BIWIN이 CES 2027에서 AI 워크로드용 고대역폭 메모리와 고밀도 스토리지 솔루션을 공개할 예정인 가운데, 엔터프라이즈·데이터센터를 타깃으로 한 SSD·DRAM·NAND 기반 제품 포트폴리오 경쟁이 심화되고 있다. 고대역폭·저지연·저전력을 동시에 요구하는 AI 추론·훈련 시장을 선점하기 위해, 모듈 단위뿐 아니라 컨트롤러·펌웨어 최적화와 인터페이스(PCIe, CXL 등) 차별화 전략이 주요 이슈로 부상한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -242,22 +242,22 @@
     {
       "id": 4,
       "status": "NEW",
-      "title": "AI 서비스별 최적 메모리를 지향하는 SK하이닉스 HBM STCO 플랫폼",
-      "summary": "SK하이닉스가 IEDM 2026에서 장치와 AI 시스템을 수직·수평 통합하는 차세대 HBM STCO 플랫폼을 공개하며, AI 서비스 특성에 따라 다른 ‘최적 메모리’ 구성이 필요하다는 전략을 제시했다. 산업·학계 공동 연구를 기반으로 패키징·인터커넥트·시스템 수준까지 아우르는 설계가 강조되며, AI 반도체 메모리에서의 구조적 차별화 경쟁이 심화되는 양상이다.",
+      "title": "스페인 반도체 스타트업 생태계의 급성장과 스케일업 과제",
+      "summary": "스페인에서 매달 한 개꼴로 신규 반도체 기업이 설립될 정도로 팹리스·설계 서비스·IP 스타트업 생태계가 빠르게 확대되고 있다. 대규모 행사 CHIPNATION 2026에는 1,000명 이상이 참석해 인력 부족, 자금 조달, 양산 인프라 연계 등 스케일업 단계의 병목을 공유했으며, 유럽 내 반도체 공급망 자립과 지역별 특화 설계 클러스터 조성 논의가 본격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "SK hynix Newsroom",
-          "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-          "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/"
+          "source": "EE Times",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
         }
       ]
     },
     {
       "id": 5,
       "status": "NEW",
-      "title": "양자 컴퓨팅 하드웨어에서 유휴 큐비트 오류 비용 재조명",
-      "summary": "양자 칩에서 사용하지 않는 유휴 큐비트와 느린 측정 속도가 게이트 정확도 향상 효과를 상쇄하며 전체 오류율을 높이는 문제가 지적되고 있다. 이는 양자 프로세서 설계 시 오류 보정 전반을 고려한 아키텍처, 읽기·쓰기 회로 최적화, 큐비트 자원 활용 전략이 중요하다는 점을 부각시키며, 차세대 양자 반도체 설계 방향에 영향을 준다.",
+      "title": "양자 하드웨어에서 유휴 큐비트 관리와 오류 정정 아키텍처의 중요성",
+      "summary": "게이트 충실도를 높이는 것만으로는 충분하지 않으며, 동작하지 않는 동안 발생하는 유휴 큐비트 오류와 느린 측정 속도가 전체 시스템 성능을 크게 저하시킬 수 있다는 지적이 제기되고 있다. 에러 정정 코드를 염두에 둔 칩 아키텍처 설계, 큐비트 간 결합 구조, 측정·리셋 회로 최적화 등 양자 프로세서와 주변 제어 전자 장치를 통합적으로 고려한 반도체 설계가 중요한 연구·투자 축으로 부상 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {

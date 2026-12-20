@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-21",
+    "to": "2026-12-20"
+  },
+  "kpis": {
+    "collected": 44,
+    "deduped": 44,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Investment": 24,
+      "Competition": 23,
+      "Roadmap": 22,
+      "Demand": 18,
+      "Policy": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/21-11/27)",
+      "topicCounts": {
+        "Investment": 7,
+        "Competition": 7,
+        "Roadmap": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/28-12/04)",
+      "topicCounts": {
+        "Investment": 9,
+        "Competition": 7,
+        "Roadmap": 7,
+        "Demand": 7,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/05-12/11)",
+      "topicCounts": {
+        "Investment": 6,
+        "Competition": 7,
+        "Roadmap": 4,
+        "Demand": 4,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/12-12/18)",
+      "topicCounts": {
+        "Investment": 5,
+        "Competition": 7,
+        "Roadmap": 7,
+        "Demand": 5,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/19-12/20)",
+      "topicCounts": {
+        "Investment": 2,
+        "Competition": 1,
+        "Roadmap": 2,
+        "Demand": 1,
+        "Policy": 2
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "미국 지방 대중교통에 배터리 전기버스 첫 본격 도입",
+      "summary": "오하이오주 신시내티가 최초의 배터리 전기 시내버스를 투입하며 지방 대중교통에서도 전기버스 전환이 본격화되고 있다. 이는 조용하고 무공해인 대중교통 인프라 확산의 신호탄으로, 향후 다른 도시들의 전환 속도와 충전 인프라 구축 동향이 핵심 관전 포인트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+          "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "테슬라 로보택시 첫 사고 여파로 자율주행 안전·규제 리스크 부각",
+      "summary": "텍사스 라운드록에서 테슬라 로보택시(사이버캡)가 서비스 시작 2주 만에 가드레일과 충돌해 운행이 중단되며, 완전 자율주행 기반 로보택시 상용화의 안전성·책임소재·규제 리스크가 다시 전면에 떠올랐다. 과거 치명적 오토파일럿 사고와 유사하다는 점에서 향후 규제 강화와 로드맵 지연 가능성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "할리데이비슨 분사사 라이브와이어 파산으로 전기 이륜차 시장 구조조정 가속",
+      "summary": "미국 대표 전기 모터사이클 브랜드 중 하나인 라이브와이어가 챕터11 파산보호를 신청하면서, 전기 이륜차 시장의 수익성 한계와 수요 부진, 자본 조달 난관이 드러났다. 대형 오토바이 OEM의 EV 전략 재조정과 함께, 니치·플릿·공유용 이륜 전기화로 시장이 재편될 가능성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "테슬라 4680 배터리 수율·리더십 불안으로 EV 생산 확대 차질",
+      "summary": "테슬라 4680 배터리 담당 부사장의 퇴사와 함께 핵심 셀의 생산성이 여전히 차량 생산 확대의 병목으로 남아 있다. 차세대 원통형 셀 기반 원가 절감·주행거리 향상 로드맵이 지연될 수 있어, 동종 업계의 LFP·차세대 화학계 경쟁과 배터리 공급망 재편에 영향을 줄 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "새 연구: 세제 혜택 없이도 EV가 내연기관보다 평균 2,900달러 저렴해지는 전환점 도래",
+      "summary": "연구 결과 향후 10년 이내 전기차가 보조금 없이도 동급 내연기관 차량보다 최대 2,900달러 저렴해질 수 있는 것으로 제시되며, TCO가 아닌 단순 구매가격 차원에서도 EV가 경제적 선택이 되는 시점이 다가오고 있다. 이는 보조금 의존도가 낮은 구조로의 수요 전환과 가격 기반 경쟁 심화를 의미한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+          "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
+        }
+      ]
+    }
+  ]
+}

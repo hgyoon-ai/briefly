@@ -1,21 +1,21 @@
 {
   "range": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "kpis": {
-    "collected": 29,
-    "deduped": 29,
-    "uniqueTopics": 8
+    "collected": 28,
+    "deduped": 28,
+    "uniqueTopics": 10
   },
   "topTopics": [
     {
       "name": "Policy",
-      "count": 16
+      "count": 15
     },
     {
       "name": "Market",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Supply",
@@ -27,30 +27,6 @@
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Market",
-      "count": 4
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Supply",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Rental",
-      "count": 2
-    },
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
@@ -175,52 +151,85 @@
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Policy",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Market",
-      "count": 1
+      "count": 4
     },
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Supply",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Rental",
-      "count": 1
+      "count": 3
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Market",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Rental",
+      "count": 0
     }
   ],
   "topIssues": [
     {
-      "id": 1,
-      "status": "ONGOING",
-      "title": "서울·수도권 외곽까지 번지는 전세·월세 급등 부담",
-      "summary": "서울 금천구 등 외곽 중저가 아파트 전셋값이 크게 오르고, 평택에서는 투룸 월세가 짧은 기간에 70만원에서 100만원 수준까지 뛰는 등 수도권 전월세 시장의 임대료 상승 압력이 외곽·배후도시로 확산되고 있다.",
-      "articleCount": 2,
+      "id": "realestate-1",
+      "status": "NEW",
+      "title": "재건축·도시정비 수주전 본격화: 압구정·여의도 대형 사업에 현대·삼성 경쟁",
+      "summary": "서울 압구정·여의도·목동 등 핵심 재건축 사업이 본격화되면서 도시정비 시장에 연간 12조~15조원 규모의 대형 일감이 쏟아지고 있다. 현대건설과 삼성물산이 재건축·공공정비 수주를 놓고 양강 구도를 형성하면서 조합의 브랜드 선호, 공사비, 안전성 이슈가 재건축 추진 속도와 분담금 수준에 직접적인 영향을 줄 전망이다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "“6억 아파트 전세가 4.9억” 노도강·동탄서도 몰려온다는 서울 ‘이 동네’ [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10974323"
-        },
-        {
-          "source": "한국경제(부동산)",
-          "title": "\"월세 70만원짜리 투룸이 100만원됐다\"…평택의 '눈물'",
-          "url": "https://www.hankyung.com/article/2026121770211"
+          "source": "매일경제(부동산)",
+          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
+          "url": "https://www.mk.co.kr/news/realestate/12238442"
         }
       ]
     },
     {
-      "id": 2,
+      "id": "realestate-2",
       "status": "NEW",
-      "title": "GTX-C 및 광역철도 개발에 따른 평택역세권 부동산 이슈",
-      "summary": "평택시는 GTX-C 노선과 연계해 평택지제역 정차는 기존 계획대로 추진하면서 서정리·평택역 추가 정차 여부는 별도 타당성 조사를 진행하는 투트랙 전략을 채택해, 향후 평택 역세권 개발과 주택시장에 대한 기대와 변동성이 동시에 커지고 있다.",
+      "title": "장기보유 아파트 양도세 혜택 축소 논란",
+      "summary": "20년 이상 장기 보유한 아파트에 대한 양도소득세 감면 기준과 공제 범위가 축소·조정되면서 장기보유자들의 절세 전략이 흔들리고 있다. 보유·거주기간 요건, 일시적 2주택 특례 적용 여부에 따라 세 부담이 크게 달라질 수 있어, 매도 시점과 보유 구조 재점검이 필요한 상황이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "20년 보유한 아파트, 이제는 양도세 혜택이 없다고? [고인선의 택스인사이트]",
+          "url": "https://www.hankyung.com/article/202612188211i"
+        }
+      ]
+    },
+    {
+      "id": "realestate-3",
+      "status": "NEW",
+      "title": "GTX-C 평택 구간 검토로 역세권 가치·토지이용 변화 주목",
+      "summary": "평택시가 GTX-C 노선에서 평택지제역 정차는 기존 계획대로 추진하면서 서정리·평택역 추가 정차는 별도 타당성 조사를 진행하는 투트랙 전략을 택했다. 경부선 3복선화 계획과 맞물려 역세권 재편, 상업·주거용지 가치 상승, 신규 개발 수요 등 중장기적인 부동산 시장 변동이 예상된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -231,54 +240,30 @@
       ]
     },
     {
-      "id": 3,
+      "id": "realestate-4",
       "status": "NEW",
-      "title": "토지거래허가구역 6개월 연장에 따른 수도권 매매·투자 규제 지속",
-      "summary": "서울 아파트값이 3주 연속 하락세를 보이는 가운데, 정부가 서울 전역과 분당·과천 등 12개 지역 토지거래허가구역을 내년 6월 말까지 연장하면서 수도권 핵심지역의 토지·주택 매매와 신규 개발에 대한 규제가 당분간 유지된다.",
+      "title": "건설사 공정거래·컴플라이언스 강화 기조 지속",
+      "summary": "GS건설이 공정거래위원회의 공정거래 자율준수 프로그램 평가에서 4년 연속 우수 등급을 받는 등 대형 건설사 중심으로 내부통제와 준법경영을 강화하는 흐름이 이어지고 있다. 불공정 하도급, 입찰 담합 등에 대한 규제가 강화되면서 공사 원가 구조, 협력업체 선정, 분양사업 리스크 관리에 영향이 커지는 추세다.",
       "articleCount": 1,
       "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "서울·분당·과천 등 12곳 … 토허제 내년6월까지 연장",
-          "url": "https://www.mk.co.kr/news/realestate/12238037"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "ONGOING",
-      "title": "수도권·지방 신규 분양 및 민간공원 특례사업 흐름",
-      "summary": "의정부역 센트럴아이파크 2단지 분양, 구미 파크원 데시앙의 선착순 동·호지정 계약 등 수도권·지방에서 신규 분양이 이어지는 가운데, 구미 첫 민간공원 특례사업 등 다양한 방식의 주거 공급이 시도되고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "한국경제(부동산)",
-          "title": "'의정부역 센트럴아이파크' 2단지 334가구 내달 분양",
-          "url": "https://www.hankyung.com/article/2026121770261"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "‘구미 파크원 데시앙’, 19일 선착순 동·호지정 계약 진행",
-          "url": "https://biz.heraldcorp.com/article/10973508"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "건설·정비시장 호황 속 대형사의 실적·수주 경쟁",
-      "summary": "두산건설이 천호8구역 재개발 시공권 확보로 연간 도시정비 수주액 6조원을 돌파하는 등 정비사업 수주 경쟁이 치열해지고, GS건설은 공정거래 자율준수 프로그램 평가에서 4년 연속 우수 등급을 받으며 대형사의 거버넌스·사업경쟁력 이슈가 부각되고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "두산건설 정비사업 올해 6조 돌파",
-          "url": "https://www.mk.co.kr/news/realestate/12233800"
-        },
         {
           "source": "헤럴드경제(부동산)",
           "title": "GS건설, 공정거래 자율준수 프로그램 4년 연속 ‘우수’",
           "url": "https://biz.heraldcorp.com/article/10973553"
+        }
+      ]
+    },
+    {
+      "id": "realestate-5",
+      "status": "NEW",
+      "title": "민간공원 특례 활용한 지방 신규 분양 및 토지 활용 확대",
+      "summary": "경북 구미 도량동 ‘구미 파크원 데시앙’이 민간공원 특례사업 방식으로 공급되며 선착순 동·호지정 계약을 진행한다. 청약통장 없이 계약이 가능한 구조와 공원 일체형 주거단지라는 점이 투자·실거주 수요를 동시에 자극하고 있어, 지방 중소도시에서도 공원 특례를 활용한 복합 개발과 토지 가치 제고가 확산될 가능성이 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘구미 파크원 데시앙’, 19일 선착순 동·호지정 계약 진행",
+          "url": "https://biz.heraldcorp.com/article/10973508"
         }
       ]
     }

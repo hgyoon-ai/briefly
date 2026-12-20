@@ -1,54 +1,36 @@
 {
   "range": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-14",
+    "to": "2026-12-20"
   },
   "kpis": {
-    "collected": 8,
-    "deduped": 8,
+    "collected": 10,
+    "deduped": 10,
     "uniqueTopics": 5
   },
   "topTopics": [
     {
-      "name": "Competition",
-      "count": 7
+      "name": "Roadmap",
+      "count": 9
     },
     {
-      "name": "Roadmap",
+      "name": "Competition",
+      "count": 8
+    },
+    {
+      "name": "Investment",
       "count": 7
     },
     {
       "name": "Demand",
-      "count": 5
-    },
-    {
-      "name": "Investment",
-      "count": 5
+      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
       "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-13",
-      "dayOfWeek": "Sun",
-      "topic": "Investment",
       "count": 0
     },
     {
@@ -60,7 +42,7 @@
     {
       "date": "2026-12-14",
       "dayOfWeek": "Mon",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 0
     },
     {
@@ -70,18 +52,6 @@
       "count": 0
     },
     {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
       "topic": "Roadmap",
@@ -90,7 +60,7 @@
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
@@ -100,10 +70,10 @@
       "count": 0
     },
     {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Competition",
-      "count": 2
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Demand",
+      "count": 0
     },
     {
       "date": "2026-12-16",
@@ -114,8 +84,8 @@
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
-      "topic": "Demand",
-      "count": 1
+      "topic": "Competition",
+      "count": 2
     },
     {
       "date": "2026-12-16",
@@ -124,10 +94,10 @@
       "count": 1
     },
     {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Competition",
-      "count": 2
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 1
     },
     {
       "date": "2026-12-17",
@@ -138,13 +108,25 @@
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
-      "topic": "Demand",
-      "count": 1
+      "topic": "Competition",
+      "count": 2
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
       "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
       "count": 1
     },
     {
@@ -156,25 +138,13 @@
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
-      "topic": "Roadmap",
+      "topic": "Investment",
       "count": 1
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Demand",
-      "count": 1
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Competition",
       "count": 1
     },
     {
@@ -186,99 +156,114 @@
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Demand",
-      "count": 2
+      "topic": "Competition",
+      "count": 1
     },
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Investment",
       "count": 2
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 2
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Demand",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
-      "status": "ONGOING",
-      "title": "EV 구매 가격, 10년 내 내연기관차보다 최대 2,900달러 저렴해질 전망",
-      "summary": "새 연구에 따르면 향후 10년 안에 전기차는 세액공제나 보조금 없이도 동급 내연기관차보다 최대 2,900달러 더 저렴한 구매가격을 형성할 것으로 예상된다. 이는 연료·정비비 절감을 제외한 순수 차량 가격 기준으로, EV 보급 가속과 수요 확대의 핵심 전환점이 될 수 있다.",
+      "status": "NEW",
+      "title": "미국 지방 대중교통 전기버스 첫 도입 확대 조짐",
+      "summary": "오하이오주 신시내티가 첫 배터리 전기 시내버스를 투입하며 지방 도시 대중교통 전동화 흐름에 합류했다. 디젤 대비 소음과 배출을 줄이는 효과가 확인되면서, 유사 규모 도시들의 후속 도입·보조금 논의 확산이 예상된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "EVs could cost $2,900 less than gas cars – without tax credits",
-          "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
+          "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+          "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/"
         }
       ]
     },
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "미 의회, 중국산 차량 15년 전면 수입금지 법안 통과로 EV 시장 구조 변화 가속",
-      "summary": "미 의회가 향후 15년간 중국산 자동차의 미국 내 반입을 전면 금지하는 법안을 최종 통과시키면서, 단기적으로는 차량 가격 인상과 선택지 축소, 장기적으로는 미국 내 완성차·배터리·부품 공급망 재편과 경쟁 구도 변화가 불가피해졌다. 전기차 분야에서 중국 OEM 의존도가 높은 만큼, 현지 생산과 북미 우회 생산 전략이 핵심 이슈로 부상할 전망이다.",
+      "title": "AI 기반 물리 시스템 안전 인증, 자율주행·로보틱스 상용화 분수령",
+      "summary": "Oxa의 물리 AI 시스템 NexSys가 TÜV SÜD의 신규 기계 규정 하 안전 기능 인증을 최초로 획득하면서, AI가 실제 물리 작업의 안전 책임을 공식적으로 부담하는 선례가 생겼다. 향후 자율주행·물류·공장 자동화 등에서 안전 인증 요구 수준이 재정의될 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
-          "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+          "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+          "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/"
         }
       ]
     },
     {
       "id": "ev-3",
       "status": "NEW",
-      "title": "BYD, 보급형부터 럭셔리까지 글로벌 EV 제품군 확대·수출 드라이브",
-      "summary": "BYD는 보급형 패밀리 세단 Qin Plus EV 3세대를 출시해 공간·주행거리·기술 사양을 개선하면서도 약 1만5,000달러의 저가를 유지했다. 동시에 전기 GT Denza Z9 GT는 중국 럭셔리 NEV GT 시장에서 7개월 연속 1위를 기록하며, 유럽·영국·인도·호주 등으로 롤아웃을 확대 중이다. BYD는 가격 경쟁력과 고급 브랜드를 동시에 강화하며 글로벌 EV 시장 점유율 확대에 속도를 내고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
-          "url": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/"
-        },
-        {
-          "source": "Electrek",
-          "title": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
-          "url": "https://electrek.co/2026/12/15/byds-electric-gt-nearly-outsold-luxury-rivals-2026-sales-targets-in-one-day/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
-      "status": "NEW",
-      "title": "테슬라 자율주행·로보택시 사고 잇따라, 안전성·규제 리스크 부각",
-      "summary": "플로리다에서 오토파일럿/FSD 작동 중이던 모델 Y 사고로 12세 소년이 사망한 데 이어, 텍사스 라운드록에서는 로보택시(사이버캡) 충돌 사고 후 서비스가 개시 2주 만에 중단됐다. 마이애미 비치에서는 무인 사이버캡이 보행자·자전거 전용 산책로로 진입했다가 자전거 이용자가 물리적으로 막아 세워 정지하는 사건도 발생했다. 연쇄적인 안전 사고로 테슬라의 자율주행 기술 신뢰도와 로보택시 상용화 일정, 규제 당국의 대응이 핵심 관전 포인트가 되고 있다.",
-      "articleCount": 3,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
-        },
-        {
-          "source": "Electrek",
-          "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
-          "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
-        },
-        {
-          "source": "Electrek",
-          "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
-          "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
-      "status": "NEW",
-      "title": "전기 세미·HD 충전 인프라 투자 확대, 상용 EV 전환 가속 신호",
-      "summary": "ZET Scale이 테슬라 전기 세미 트럭 2,500대 도입을 위한 자금 지원 계획을 밝히고, Greenlane 등과의 협력을 통해 고용량 HD 충전 인프라 투자를 확대하면서 북미 상용 물류 부문의 전기트럭 전환이 본격화되고 있다. 이는 승용차 중심 EV 보급을 넘어 중·대형 상용차 부문의 탈탄소화가 차세대 성장 축으로 부상하고 있음을 시사한다.",
+      "title": "전기 대형트럭 보급 가속: 고성능 모델 출시와 대규모 구매 자금 지원",
+      "summary": "메르세데스-벤츠가 800마력급 신형 전기 트럭을 공개하고, ZET Scale이 테슬라 전기 세미 2,500대 도입 자금 지원을 발표하며 상용차 부문의 전동화 투자가 본격 단계에 진입했다. 대형 물류·화물 시장에서 전기트럭 운행 사례와 전용 충전 인프라 수요가 빠르게 늘어날 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
           "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "NEW",
+      "title": "테슬라 로보택시 안전성 논란 재점화 및 서비스 중단",
+      "summary": "텍사스 라운드록에서 테슬라 로보택시(사이버캡)가 서비스 2주 만에 가드레일과 충돌해 운행이 중단되며, 과거 오토파일럿 사망 사고와 유사하다는 보도가 나왔다. 규제 당국 조사와 안전 기준 재검토 가능성이 커지며 완전자율주행 상용화 일정이 흔들릴 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "ONGOING",
+      "title": "전기차 TCO 우위 심화: 보조금 없이도 내연기관보다 가격 경쟁력 확보 전망",
+      "summary": "연구 결과 향후 10년 내 전기차가 세액공제 없이도 동급 내연기관차보다 최대 2,900달러 저렴해질 수 있다는 분석이 나오며, 연료·정비비 절감을 감안하면 총소유비용(TCO) 격차는 더 벌어질 것으로 예상된다. 이는 EV 수요 확대와 OEM의 제품·가격 전략 변화에 직접적인 압박 요인이 된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+          "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
         }
       ]
     }

@@ -1,126 +1,121 @@
 {
   "range": {
-    "from": "2026-11-20",
-    "to": "2026-12-19"
+    "from": "2026-11-21",
+    "to": "2026-12-20"
   },
   "kpis": {
     "collected": 44,
     "deduped": 44,
     "uniqueTopics": 7,
     "marketShare": {
-      "Competition": 24,
-      "Investment": 22,
+      "Investment": 24,
+      "Competition": 23,
       "Roadmap": 22,
       "Demand": 18,
-      "Policy": 13,
-      "Other": 1
+      "Policy": 14,
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/20-11/26)",
+      "week": "Week 1 (11/21-11/27)",
       "topicCounts": {
+        "Investment": 7,
         "Competition": 7,
-        "Investment": 5,
-        "Roadmap": 8,
+        "Roadmap": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/28-12/04)",
+      "topicCounts": {
+        "Investment": 9,
+        "Competition": 7,
+        "Roadmap": 7,
+        "Demand": 7,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/05-12/11)",
+      "topicCounts": {
+        "Investment": 6,
+        "Competition": 7,
+        "Roadmap": 4,
         "Demand": 4,
         "Policy": 3
       }
     },
     {
-      "week": "Week 2 (11/27-12/03)",
+      "week": "Week 4 (12/12-12/18)",
       "topicCounts": {
-        "Competition": 7,
-        "Investment": 8,
-        "Roadmap": 8,
-        "Demand": 6,
-        "Policy": 5
-      }
-    },
-    {
-      "week": "Week 3 (12/04-12/10)",
-      "topicCounts": {
-        "Competition": 6,
         "Investment": 5,
-        "Roadmap": 5,
-        "Demand": 3,
+        "Competition": 7,
+        "Roadmap": 7,
+        "Demand": 5,
         "Policy": 4
       }
     },
     {
-      "week": "Week 4 (12/11-12/17)",
+      "week": "Week 5 (12/19-12/20)",
       "topicCounts": {
-        "Competition": 6,
-        "Investment": 6,
-        "Roadmap": 7,
-        "Demand": 6,
-        "Policy": 3
-      }
-    },
-    {
-      "week": "Week 5 (12/18-12/19)",
-      "topicCounts": {
-        "Competition": 1,
         "Investment": 2,
+        "Competition": 1,
         "Roadmap": 2,
-        "Demand": 2,
-        "Policy": 0
+        "Demand": 1,
+        "Policy": 2
       }
     }
   ],
   "topIssues": [
     {
-      "id": "ev-cost-parity-2026-12",
-      "status": "ONGOING",
-      "title": "향후 10년 내, 보조금 없이도 전기차가 내연기관차보다 더 저렴해지는 전환 가속",
-      "summary": "새 연구에 따르면 향후 10년 안에 전기차의 순수 구매가격이 동급 내연기관차보다 최대 2,900달러 낮아질 수 있어, 세액공제와 보조금 없이도 가격 경쟁 우위를 확보할 전망이다. 이는 연료·정비비까지 고려하면 전체 소유비용 격차가 더 커질 가능성을 시사하며, EV 전환 속도를 좌우하는 핵심 구조 변화로 해석된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "EVs could cost $2,900 less than gas cars – without tax credits",
-          "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
-        }
-      ]
-    },
-    {
-      "id": "us-auto-china-ban-2026-12",
+      "id": 1,
       "status": "NEW",
-      "title": "미 의회, 중국산 자동차 15년 전면 수입 금지 법안 통과로 EV·자동차 시장 구조 충격",
-      "summary": "미 의회가 향후 15년간 중국산 자동차의 미국 내 반입을 전면 금지하는 법안을 통과시키며, 단기적으로는 차량 가격 상승과 모델 선택권 축소, 중장기적으로는 글로벌 공급망 재편과 미국 완성차 업체의 경쟁 압박 심화를 초래할 전망이다. 특히 저가·중저가 중국산 전기차의 미국 진입이 차단되면서 현지 EV 보급 속도, 가격 경쟁, 기술 도입 경로에 큰 변수가 생겼다.",
+      "title": "미국 지방 대중교통에 배터리 전기버스 첫 본격 도입",
+      "summary": "오하이오주 신시내티가 최초의 배터리 전기 시내버스를 투입하며 지방 대중교통에서도 전기버스 전환이 본격화되고 있다. 이는 조용하고 무공해인 대중교통 인프라 확산의 신호탄으로, 향후 다른 도시들의 전환 속도와 충전 인프라 구축 동향이 핵심 관전 포인트다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Congress passes bill that will make cars more expensive, kill US auto industry",
-          "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/"
+          "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+          "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/"
         }
       ]
     },
     {
-      "id": "tesla-robotaxi-safety-2026-12",
-      "status": "ONGOING",
-      "title": "테슬라 로보택시(사이버캡) 안전성 논란 재점화: 사고·운영 중단 사례 확산",
-      "summary": "텍사스 라운드록에서의 가드레일 충돌 사고로 테슬라가 로보택시 서비스를 출시 2주 만에 중단한 데 이어, 마이애미 비치에서는 무인 사이버캡이 보행자·자전거 전용 구역으로 진입하는 사건이 발생해 물리적 개입으로 정차됐다. 연이은 사건은 완전자율주행 상용화의 안전 기준과 규제, 책임 소재에 대한 논쟁을 심화시키며, 테슬라의 로보택시 로드맵과 도시 단위 도입 속도에 제동을 걸고 있다.",
-      "articleCount": 2,
+      "id": 2,
+      "status": "NEW",
+      "title": "테슬라 로보택시 첫 사고 여파로 자율주행 안전·규제 리스크 부각",
+      "summary": "텍사스 라운드록에서 테슬라 로보택시(사이버캡)가 서비스 시작 2주 만에 가드레일과 충돌해 운행이 중단되며, 완전 자율주행 기반 로보택시 상용화의 안전성·책임소재·규제 리스크가 다시 전면에 떠올랐다. 과거 치명적 오토파일럿 사고와 유사하다는 점에서 향후 규제 강화와 로드맵 지연 가능성이 커지고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
-        },
-        {
-          "source": "Electrek",
-          "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
-          "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/"
         }
       ]
     },
     {
-      "id": "tesla-4680-battery-ops-2026-12",
+      "id": 3,
+      "status": "NEW",
+      "title": "할리데이비슨 분사사 라이브와이어 파산으로 전기 이륜차 시장 구조조정 가속",
+      "summary": "미국 대표 전기 모터사이클 브랜드 중 하나인 라이브와이어가 챕터11 파산보호를 신청하면서, 전기 이륜차 시장의 수익성 한계와 수요 부진, 자본 조달 난관이 드러났다. 대형 오토바이 OEM의 EV 전략 재조정과 함께, 니치·플릿·공유용 이륜 전기화로 시장이 재편될 가능성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/"
+        }
+      ]
+    },
+    {
+      "id": 4,
       "status": "ONGOING",
-      "title": "테슬라 4680 배터리 책임자 퇴사로 핵심 셀 생산 차질 우려 확대",
-      "summary": "테슬라의 4680 배터리 담당 부사장이 조용히 퇴사한 사실이 알려지며, 이미 생산 병목 요인으로 지적돼 온 4680 셀이 향후 차량 증산과 신차 로드맵에 더 큰 제약을 줄 수 있다는 우려가 커지고 있다. 저비용·고효율을 내세운 자체 셀 전략의 실행력에 의문이 제기되며, 외부 조달 확대나 기술·공정 전환 등 전략 조정 가능성이 주목된다.",
+      "title": "테슬라 4680 배터리 수율·리더십 불안으로 EV 생산 확대 차질",
+      "summary": "테슬라 4680 배터리 담당 부사장의 퇴사와 함께 핵심 셀의 생산성이 여전히 차량 생산 확대의 병목으로 남아 있다. 차세대 원통형 셀 기반 원가 절감·주행거리 향상 로드맵이 지연될 수 있어, 동종 업계의 LFP·차세대 화학계 경쟁과 배터리 공급망 재편에 영향을 줄 수 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -131,16 +126,16 @@
       ]
     },
     {
-      "id": "ev-hd-truck-greenlane-2026-12",
-      "status": "NEW",
-      "title": "전기 중·대형 트럭 보급 가속: 테슬라 세미 2,500대 도입 자금과 고출력 충전망 확대",
-      "summary": "ZET Scale이 테슬라 전기 세미 트럭 2,500대 도입을 위한 자금 지원 계획을 발표하고, 그린레인과의 고출력(HD) 충전 인프라 확대 구상이 병행되면서 전기 중·대형 상용차 전환이 본격 궤도에 오를 조짐을 보이고 있다. 이는 물류·화물 부문의 탄소 감축과 TCO(총소유비용) 절감에 직접적인 영향을 미치며, 상용 EV 시장의 성장 모멘텀을 강화하는 신호로 해석된다.",
+      "id": 5,
+      "status": "ONGOING",
+      "title": "새 연구: 세제 혜택 없이도 EV가 내연기관보다 평균 2,900달러 저렴해지는 전환점 도래",
+      "summary": "연구 결과 향후 10년 이내 전기차가 보조금 없이도 동급 내연기관 차량보다 최대 2,900달러 저렴해질 수 있는 것으로 제시되며, TCO가 아닌 단순 구매가격 차원에서도 EV가 경제적 선택이 되는 시점이 다가오고 있다. 이는 보조금 의존도가 낮은 구조로의 수요 전환과 가격 기반 경쟁 심화를 의미한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-          "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
+          "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+          "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/"
         }
       ]
     }

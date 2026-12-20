@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-14",
+    "to": "2026-12-20"
+  },
+  "kpis": {
+    "collected": 18,
+    "deduped": 18,
+    "uniqueTopics": 6
+  },
+  "topTopics": [
+    {
+      "name": "Earnings",
+      "count": 13
+    },
+    {
+      "name": "Roadmap",
+      "count": 5
+    },
+    {
+      "name": "Manufacturing",
+      "count": 4
+    },
+    {
+      "name": "Investment",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Earnings",
+      "count": 2
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Earnings",
+      "count": 5
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Manufacturing",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Earnings",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Earnings",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Manufacturing",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Earnings",
+      "count": 3
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "양자내성암호(Post-Quantum Cryptography) 대비를 위한 반도체·루트오브트러스트 점검 이슈",
+      "summary": "양자 컴퓨팅 위협이 예상보다 빨리 현실화되면서 보안 칩, 루트오브트러스트(RoT), 시큐어 부트, 암호 알고리즘 교체 유연성(crypto agility)을 갖춘 SoC/ASIC 재설계 요구가 부각되고 있다. 기존 RSA·ECC 기반 하드웨어 보안 구조가 장기적으로 취약해질 수 있어, 자동차·데이터센터·IoT용 보안 실리콘 업체들의 PQC 지원 로드맵과 인증·표준 대응이 단기 핵심 과제로 떠오르고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "전자 재료 특성 분석을 통한 반도체·전자 설계 단계 리스크 선제 관리",
+      "summary": "PSA, TIM, 플렉서블 기판 등 전자 재료의 물성·열 특성·신뢰성을 초기에 정밀 측정해, 패키징·조립 공정 조건을 최적화하고 필드 고장을 줄이려는 움직임이 확산되고 있다. 고속·고전력 AI 반도체, 전장용 전력반도체에서 소재 선택과 열관리 설계가 수율과 수명에 직결되면서, 소재·공정 통합 설계(DFM/DFR)와 연계된 재료 특성 분석 툴 및 서비스 수요가 꾸준히 증가하는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "De-Risk Electronics Design with Material Characterization",
+          "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "AI 메모리·고밀도 스토리지 경쟁 심화와 CES 2027을 향한 제품 로드맵",
+      "summary": "BIWIN이 CES 2027에서 AI 워크로드용 고대역폭 메모리와 고밀도 스토리지 솔루션을 공개할 예정인 가운데, 엔터프라이즈·데이터센터를 타깃으로 한 SSD·DRAM·NAND 기반 제품 포트폴리오 경쟁이 심화되고 있다. 고대역폭·저지연·저전력을 동시에 요구하는 AI 추론·훈련 시장을 선점하기 위해, 모듈 단위뿐 아니라 컨트롤러·펌웨어 최적화와 인터페이스(PCIe, CXL 등) 차별화 전략이 주요 이슈로 부상한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "스페인 반도체 스타트업 생태계의 급성장과 스케일업 과제",
+      "summary": "스페인에서 매달 한 개꼴로 신규 반도체 기업이 설립될 정도로 팹리스·설계 서비스·IP 스타트업 생태계가 빠르게 확대되고 있다. 대규모 행사 CHIPNATION 2026에는 1,000명 이상이 참석해 인력 부족, 자금 조달, 양산 인프라 연계 등 스케일업 단계의 병목을 공유했으며, 유럽 내 반도체 공급망 자립과 지역별 특화 설계 클러스터 조성 논의가 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "양자 하드웨어에서 유휴 큐비트 관리와 오류 정정 아키텍처의 중요성",
+      "summary": "게이트 충실도를 높이는 것만으로는 충분하지 않으며, 동작하지 않는 동안 발생하는 유휴 큐비트 오류와 느린 측정 속도가 전체 시스템 성능을 크게 저하시킬 수 있다는 지적이 제기되고 있다. 에러 정정 코드를 염두에 둔 칩 아키텍처 설계, 큐비트 간 결합 구조, 측정·리셋 회로 최적화 등 양자 프로세서와 주변 제어 전자 장치를 통합적으로 고려한 반도체 설계가 중요한 연구·투자 축으로 부상 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Hidden Cost of Idle Qubits",
+          "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/"
+        }
+      ]
+    }
+  ]
+}
