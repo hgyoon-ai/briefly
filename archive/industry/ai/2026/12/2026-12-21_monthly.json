@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-22",
+    "to": "2026-12-21"
+  },
+  "kpis": {
+    "collected": 58,
+    "deduped": 58,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 30,
+      "Tooling": 22,
+      "Product": 17,
+      "Research": 17,
+      "Infra": 15,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/22-11/28)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 6,
+        "Product": 2,
+        "Research": 3,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/29-12/05)",
+      "topicCounts": {
+        "Models": 11,
+        "Tooling": 11,
+        "Product": 8,
+        "Research": 9,
+        "Infra": 7
+      }
+    },
+    {
+      "week": "Week 3 (12/06-12/12)",
+      "topicCounts": {
+        "Models": 10,
+        "Tooling": 5,
+        "Product": 4,
+        "Research": 6,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/13-12/19)",
+      "topicCounts": {
+        "Models": 12,
+        "Tooling": 5,
+        "Product": 7,
+        "Research": 2,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/20-12/21)",
+      "topicCounts": {
+        "Models": 0,
+        "Tooling": 0,
+        "Product": 0,
+        "Research": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "모듈형 컨테이너 기반 추론 인프라로 AI 모델 운용 유연성 확대",
+      "summary": "NVIDIA의 모듈형 Dynamo 아키텍처를 통해 서로 다른 추론 엔진을 각기 독립 컨테이너에서 실행할 수 있게 되면서, 모델 교체·업그레이드·A/B 테스트가 쉬워지고 인프라 종속성이 줄어들고 있습니다. 이는 다양한 프레임워크와 가속기 조합을 사용하는 AI 서비스 환경에서 운영 유연성과 유지보수성을 크게 높이는 방향의 주간 인프라 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 생성형 AI 추론 지연 대폭 단축",
+      "summary": "RTX GPU와 Torch-TensorRT-RTX 통합을 통해 확산(디퓨전) 기반 텍스트·이미지·비디오 생성 모델의 추론 지연을 줄이고 처리량을 높이는 최적화가 소개되었습니다. 이는 데스크톱 및 워크스테이션 환경에서 고품질 생성형 AI를 실시간 또는 준실시간으로 제공하기 위한 핵심 성능 업데이트로, 모델 구조 변경 없이 소프트웨어 스택 개선만으로도 상당한 속도 향상을 달성하는 데 초점을 둡니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "실시간 금융 시계열 스트리밍을 위한 Holoscan Finance 아키텍처 제안",
+      "summary": "NVIDIA Holoscan Finance는 초저지연 실시간 시세 데이터 스트림을 처리하면서 롤링 윈도우 분석과 일관된 히스토리 관리를 동시에 달성하는 데이터 파이프라인 설계를 제시합니다. 이는 고빈도 거래, 리스크 관리, 실시간 이상 탐지 등 금융 AI 애플리케이션에서 방대한 시계열 데이터를 안정적으로 처리하기 위한 인프라·플랫폼 측 주요 이슈로 부상하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "Lyria 4로 음악 생성 AI를 공동 제작(co-production) 도구로 진화",
+      "summary": "Google DeepMind의 Lyria 4는 단순 자동 작곡을 넘어, 아티스트와 AI가 함께 편곡·변주·사운드 디자인을 수행하는 공동 제작 워크플로에 초점을 맞춘 업데이트입니다. 세밀한 컨트롤과 피드백 루프를 강화해, 창작자가 스타일·구조·악기별 요소를 주도적으로 조정하면서도 모델의 제안·보완을 활용할 수 있는 방향으로 음악 생성 AI 제품군이 재설계되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "에이전트 기반 AI 연구에서 인간 감독 정도 계량화",
+      "summary": "OpenAI는 코드·에이전트가 실험 설계를 수행하는 AI 연구 환경에서, 인간이 실제로 얼마나 개입·검토·승인하고 있는지를 정량적으로 측정하는 방법을 제안했습니다. Codex가 내린 설계 결정을 어느 수준까지 사람이 검토했는지 추적해, 자동화된 연구 에이전트가 확산되는 상황에서도 안전성과 책임성을 유지하기 위한 감독 지표·프로토콜을 마련하는 작업이 진행 중입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    }
+  ]
+}

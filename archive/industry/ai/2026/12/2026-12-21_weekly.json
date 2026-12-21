@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-15",
+    "to": "2026-12-21"
+  },
+  "kpis": {
+    "collected": 19,
+    "deduped": 19,
+    "uniqueTopics": 8
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 12
+    },
+    {
+      "name": "Product",
+      "count": 7
+    },
+    {
+      "name": "Tooling",
+      "count": 5
+    },
+    {
+      "name": "Infra",
+      "count": 4
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 4
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 5
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Infra",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "다양한 추론 엔진을 컨테이너로 분리하는 모듈형 AI 추론 인프라",
+      "summary": "NVIDIA가 Dynamo 아키텍처를 개편해 어떤 추론 엔진이든 독립 컨테이너로 구동할 수 있게 하면서, 모델·프레임워크별로 느슨하게 결합된 모듈형 추론 인프라 구성을 제안했습니다. 이를 통해 동일한 서비스 내에서 서로 다른 엔진을 병행 운용하고, 배포·업데이트·롤백을 각 엔진 단위로 관리해 운영 복잡도를 줄이고 이식성을 높이는 방향의 인프라 전환이 주요 이슈로 떠오르고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+          "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+        }
+      ]
+    },
+    {
+      "id": "ai-2",
+      "status": "NEW",
+      "title": "AI 에이전트 기반 연구에서 인간 감독 수준 계량화",
+      "summary": "OpenAI가 코드·에이전트가 실험을 설계하고 실행하는 연구 파이프라인에서 사람이 어느 지점에서, 얼마나 자주, 어떤 영향력을 행사하는지를 계량화하는 프레임워크를 제시했습니다. Codex 기반 에이전트의 의사결정 로그와 연구자의 개입 패턴을 분석해 \"에이전트 주도 vs 인간 감독\"의 경계를 수치로 측정하려는 시도가 본격화되면서, 안전한 AI 연구 자동화와 책임소재 정의가 핵심 논점으로 부상하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "ai-3",
+      "status": "NEW",
+      "title": "RTX GPU에서 디퓨전 기반 생성형 AI 추론 지연 시간 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 디퓨전 기반 시각 생성형 AI의 RTX GPU 추론 지연 시간을 크게 줄이는 최적화 기법을 공개했습니다. PyTorch 워크로드를 TensorRT로 자동 변환·튜닝해 레이턴시와 처리량을 동시에 개선하는 것이 초점이며, 데스크톱·워크스테이션급 RTX 환경에서도 실시간·준실시간 생성 경험을 제공하려는 움직임이 가속화되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": "ai-4",
+      "status": "NEW",
+      "title": "실시간 금융 데이터 스트리밍을 위한 AI·GPU 파이프라인 부상",
+      "summary": "NVIDIA Holoscan Finance가 고빈도 금융 시세 데이터를 지연과 데이터 밀림 없이 처리하기 위한 GPU 가속 파이프라인을 제안하면서, 시계열 금융 분석에 특화된 실시간 AI 인프라가 주요 화두가 되고 있습니다. 롤링 윈도우 기반의 연속 분석과 일관된 히스토리 유지에 초점을 두어, 리스크 관리·알고리즘 트레이딩·이상 탐지 등 금융 AI 워크로드의 인프라 표준화 논의가 활발해지는 양상입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    },
+    {
+      "id": "ai-5",
+      "status": "NEW",
+      "title": "음악 생성형 AI를 인간과의 공동 제작 도구로 진화시키는 시도",
+      "summary": "Google DeepMind의 Lyria 4는 음악을 완전히 자동 생성하는 모델을 넘어, 작곡가·프로듀서와 상호작용하며 공동 제작하는 워크플로를 지향하는 업데이트를 이어가고 있습니다. 멜로디·편곡·스타일 제어 등에서 사용자의 의도를 세밀하게 반영하고 반복 피드백을 받는 인터랙티브한 인터페이스가 강조되며, 창작 보조 도구로서 생성형 AI의 역할과 저작권·크레딧 배분에 대한 논의가 함께 진전되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+        }
+      ]
+    }
+  ]
+}

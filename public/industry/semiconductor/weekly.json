@@ -1,17 +1,17 @@
 {
   "range": {
-    "from": "2026-12-14",
-    "to": "2026-12-20"
+    "from": "2026-12-15",
+    "to": "2026-12-21"
   },
   "kpis": {
-    "collected": 18,
-    "deduped": 18,
+    "collected": 16,
+    "deduped": 16,
     "uniqueTopics": 6
   },
   "topTopics": [
     {
       "name": "Earnings",
-      "count": 13
+      "count": 11
     },
     {
       "name": "Roadmap",
@@ -27,30 +27,6 @@
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
-      "topic": "Earnings",
-      "count": 2
-    },
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
-      "topic": "Manufacturing",
-      "count": 0
-    },
-    {
-      "date": "2026-12-14",
-      "dayOfWeek": "Mon",
-      "topic": "Investment",
-      "count": 0
-    },
     {
       "date": "2026-12-15",
       "dayOfWeek": "Tue",
@@ -194,14 +170,38 @@
       "dayOfWeek": "Sun",
       "topic": "Investment",
       "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": 1,
       "status": "NEW",
-      "title": "양자내성암호(Post-Quantum Cryptography) 대비를 위한 반도체·루트오브트러스트 점검 이슈",
-      "summary": "양자 컴퓨팅 위협이 예상보다 빨리 현실화되면서 보안 칩, 루트오브트러스트(RoT), 시큐어 부트, 암호 알고리즘 교체 유연성(crypto agility)을 갖춘 SoC/ASIC 재설계 요구가 부각되고 있다. 기존 RSA·ECC 기반 하드웨어 보안 구조가 장기적으로 취약해질 수 있어, 자동차·데이터센터·IoT용 보안 실리콘 업체들의 PQC 지원 로드맵과 인증·표준 대응이 단기 핵심 과제로 떠오르고 있다.",
+      "title": "양자 이후(Post-Quantum) 시대 대비용 보안 반도체 설계 압박 확대",
+      "summary": "양자컴퓨팅 위협이 예상보다 빠르게 가시화되면서, 실리콘 레벨에서 PQC(양자내성암호)를 지원하는 하드웨어 설계가 시급해지고 있다. 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 가능성(크립토 애질리티) 등을 재점검해 향후 양자 공격에도 견딜 수 있는 보안 반도체 플랫폼을 서둘러 구축해야 한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -214,8 +214,8 @@
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "전자 재료 특성 분석을 통한 반도체·전자 설계 단계 리스크 선제 관리",
-      "summary": "PSA, TIM, 플렉서블 기판 등 전자 재료의 물성·열 특성·신뢰성을 초기에 정밀 측정해, 패키징·조립 공정 조건을 최적화하고 필드 고장을 줄이려는 움직임이 확산되고 있다. 고속·고전력 AI 반도체, 전장용 전력반도체에서 소재 선택과 열관리 설계가 수율과 수명에 직결되면서, 소재·공정 통합 설계(DFM/DFR)와 연계된 재료 특성 분석 툴 및 서비스 수요가 꾸준히 증가하는 추세다.",
+      "title": "재료 특성 분석을 통한 반도체·전자 설계 리스크 사전 차단",
+      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자재료의 물성·공정 조건을 정밀 분석해, 패키징·조립 단계에서 발생할 수 있는 신뢰성 문제와 설계 리스크를 초기 단계에서 줄이려는 시도가 이어지고 있다. 특히 고집적·고전력 반도체 패키지 수요 확대와 맞물려, 소재 선택과 공정 최적화가 반도체 제조 경쟁력의 핵심 축으로 부각되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,22 +228,27 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "AI 메모리·고밀도 스토리지 경쟁 심화와 CES 2027을 향한 제품 로드맵",
-      "summary": "BIWIN이 CES 2027에서 AI 워크로드용 고대역폭 메모리와 고밀도 스토리지 솔루션을 공개할 예정인 가운데, 엔터프라이즈·데이터센터를 타깃으로 한 SSD·DRAM·NAND 기반 제품 포트폴리오 경쟁이 심화되고 있다. 고대역폭·저지연·저전력을 동시에 요구하는 AI 추론·훈련 시장을 선점하기 위해, 모듈 단위뿐 아니라 컨트롤러·펌웨어 최적화와 인터페이스(PCIe, CXL 등) 차별화 전략이 주요 이슈로 부상한다.",
-      "articleCount": 1,
+      "title": "AI 컴퓨팅 수요 대응을 위한 차세대 메모리·스토리지 경쟁 심화",
+      "summary": "BIWIN이 CES 2027에서 고대역폭 메모리와 고밀도 스토리지를 선보이고, SK하이닉스가 IEDM 2026에서 AI 서비스별로 최적화된 HBM STCO 플랫폼을 공개하는 등, AI 워크로드 특성에 맞춘 메모리 아키텍처 경쟁이 가속화되고 있다. 엔터프라이즈용 포트폴리오 강화와 시스템·디바이스 통합 설계(STCO)를 통해, AI 인프라 시장 주도권 확보 전쟁이 본격화되는 흐름이다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "EE Times",
           "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
           "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        },
+        {
+          "source": "SK hynix Newsroom",
+          "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+          "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/"
         }
       ]
     },
     {
       "id": 4,
       "status": "NEW",
-      "title": "스페인 반도체 스타트업 생태계의 급성장과 스케일업 과제",
-      "summary": "스페인에서 매달 한 개꼴로 신규 반도체 기업이 설립될 정도로 팹리스·설계 서비스·IP 스타트업 생태계가 빠르게 확대되고 있다. 대규모 행사 CHIPNATION 2026에는 1,000명 이상이 참석해 인력 부족, 자금 조달, 양산 인프라 연계 등 스케일업 단계의 병목을 공유했으며, 유럽 내 반도체 공급망 자립과 지역별 특화 설계 클러스터 조성 논의가 본격화되고 있다.",
+      "title": "스페인, 반도체 스타트업 생태계 급성장과 스케일업 과제 부상",
+      "summary": "스페인이 최근 4년간 매달 1개꼴로 신규 반도체 회사를 배출하며 시장 진입은 활발하지만, 생산 인프라·인력·자본 측면에서 스케일업 난제가 부각되고 있다. CHIPNATION 2026에 1,000명 이상이 모이는 등 생태계 관심은 높지만, 설계 중심 스타트업을 실제 양산·글로벌 밸류체인으로 연결할 지원 전략이 핵심 이슈로 떠오르고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -256,8 +261,8 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "양자 하드웨어에서 유휴 큐비트 관리와 오류 정정 아키텍처의 중요성",
-      "summary": "게이트 충실도를 높이는 것만으로는 충분하지 않으며, 동작하지 않는 동안 발생하는 유휴 큐비트 오류와 느린 측정 속도가 전체 시스템 성능을 크게 저하시킬 수 있다는 지적이 제기되고 있다. 에러 정정 코드를 염두에 둔 칩 아키텍처 설계, 큐비트 간 결합 구조, 측정·리셋 회로 최적화 등 양자 프로세서와 주변 제어 전자 장치를 통합적으로 고려한 반도체 설계가 중요한 연구·투자 축으로 부상 중이다.",
+      "title": "양자 하드웨어 설계, 큐비트 오류·측정 병목까지 고려한 시스템 최적화 필요",
+      "summary": "게이트 정밀도 향상에만 초점을 맞출 경우, 유휴 큐비트 오류와 느린 측정 단계에서 성능 이득이 상쇄될 수 있다는 지적이 나오고 있다. 완전한 오류 정정 관점에서 양자 칩 아키텍처를 설계하고, 제어·측정 회로까지 포함한 통합 최적화를 통해 실질적인 양자 컴퓨팅 성능을 끌어올리는 방향으로 반도체 설계 패러다임이 이동하는 것이 핵심 이슈다.",
       "articleCount": 1,
       "relatedArticles": [
         {

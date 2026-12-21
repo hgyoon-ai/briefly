@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-22",
+    "to": "2026-12-21"
+  },
+  "kpis": {
+    "collected": 45,
+    "deduped": 45,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Manufacturing": 24,
+      "Investment": 18,
+      "Earnings": 17,
+      "Competition": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/22-11/28)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Earnings": 0,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 2 (11/29-12/05)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Manufacturing": 7,
+        "Investment": 3,
+        "Earnings": 0,
+        "Competition": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/06-12/12)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Earnings": 1,
+        "Competition": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/13-12/19)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Earnings": 12,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/20-12/21)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Earnings": 0,
+        "Competition": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "포스트양자 시대 가속에 따른 PQC 대응형 반도체 보안 재점검",
+      "summary": "양자컴퓨팅 위협과 AI 기반 암호 분석이 빨라지면서, SoC·보안칩 설계 단계에서 양자내성암호(PQC) 지원 여부, 루트 오브 트러스트·Secure Boot 구조, 암호 알고리즘 교체 가능성(크립토 애질리티)을 조기에 검증해야 한다는 경고가 강화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "재료 특성 분석을 통한 반도체·전자 패키징 설계 리스크 선제 관리",
+      "summary": "PSA, TIM, 플렉서블 회로 소재 등 전자재료의 열·기계·전기 특성을 정밀 분석해 공정 조건과 조립 구조를 최적화함으로써, 고성능 반도체 패키지 및 전자 모듈의 신뢰성 문제를 설계 단계에서 사전에 줄이려는 움직임이 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "De-Risk Electronics Design with Material Characterization",
+          "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "AI 컴퓨팅용 고대역폭 메모리·고밀도 스토리지 경쟁 본격화",
+      "summary": "BIWIN이 CES 2027에서 AI 워크로드 전용 고대역폭 메모리와 엔터프라이즈급 고밀도 스토리지 포트폴리오를 선보일 계획으로, 데이터센터·AI 가속기용 메모리/스토리지 시장에서 신규·후발 업체들의 경쟁이 더욱 치열해질 조짐을 보이고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "2.6조달러 규모로 확대되는 글로벌 반도체 시장과 수요 센싱 전략 전환",
+      "summary": "향후 반도체 시장이 2.6조달러까지 성장할 수 있다는 전망 속에서, 고객 주문 데이터에만 의존하지 않고 공급망 전반의 실수요를 정밀하게 파악하는 수요 센싱 역량이 수익성·재고·캐파 투자 의사결정의 핵심 지표로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+          "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "스페인, 반도체 스타트업 생태계 급성장과 스케일업 과제",
+      "summary": "CHIPNATION 2026을 통해 최근 4년간 매달 한 개꼴로 새로운 반도체 회사가 설립될 정도로 스페인 내 팹리스·IP·디자인하우스 중심 스타트업 생태계가 확대되고 있으나, 인력·자본·제조 파트너 부족 등 스케일업 단계의 구조적 한계도 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+        }
+      ]
+    }
+  ]
+}
