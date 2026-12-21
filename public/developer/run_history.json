@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-12-21T09:49:27.636246+09:00",
+    "ts": "2026-12-21T09:49:27.636246+09:00",
+    "timezone": "Asia/Seoul",
+    "sources": {
+      "hn": {
+        "items": 12
+      },
+      "github_search": {
+        "items": 60,
+        "since": "2026-12-14",
+        "minStars": 50
+      }
+    },
+    "filters": {},
+    "output": {
+      "clusters": 20,
+      "new": 12
+    },
+    "errors": []
+  },
+  {
     "id": "2026-12-20T09:12:02.234977+09:00",
     "ts": "2026-12-20T09:12:02.234977+09:00",
     "timezone": "Asia/Seoul",
@@ -122,27 +143,6 @@
     "output": {
       "clusters": 20,
       "new": 20
-    },
-    "errors": []
-  },
-  {
-    "id": "2026-12-14T18:48:47.029613+09:00",
-    "ts": "2026-12-14T18:48:47.029613+09:00",
-    "timezone": "Asia/Seoul",
-    "sources": {
-      "hn": {
-        "items": 13
-      },
-      "github_search": {
-        "items": 60,
-        "since": "2026-12-07",
-        "minStars": 50
-      }
-    },
-    "filters": {},
-    "output": {
-      "clusters": 20,
-      "new": 16
     },
     "errors": []
   }
