@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-12-22"
+  },
+  "kpis": {
+    "collected": 44,
+    "deduped": 44,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Investment": 24,
+      "Roadmap": 22,
+      "Competition": 21,
+      "Demand": 18,
+      "Policy": 14,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/23-11/29)",
+      "topicCounts": {
+        "Investment": 7,
+        "Roadmap": 7,
+        "Competition": 7,
+        "Demand": 4,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/30-12/06)",
+      "topicCounts": {
+        "Investment": 7,
+        "Roadmap": 7,
+        "Competition": 7,
+        "Demand": 5,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 3 (12/07-12/13)",
+      "topicCounts": {
+        "Investment": 9,
+        "Roadmap": 5,
+        "Competition": 8,
+        "Demand": 7,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/14-12/20)",
+      "topicCounts": {
+        "Investment": 7,
+        "Roadmap": 9,
+        "Competition": 8,
+        "Demand": 6,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 5 (12/21-12/22)",
+      "topicCounts": {
+        "Investment": 2,
+        "Roadmap": 2,
+        "Competition": 0,
+        "Demand": 2,
+        "Policy": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "NEW",
+      "title": "도요타, 미국 인디애나에 1억 달러 규모 전기 지게차 공장 가동 시작",
+      "summary": "도요타 머티리얼 핸들링이 인디애나주에서 1억 달러를 투자한 전기 지게차 전용 공장의 양산을 개시했다. 첫 미국산 전기 지게차가 이미 고객 인도 단계에 들어가면서 북미 물류·산업용 전동화 수요에 본격 대응하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Made in America: Toyota’s $100 million electric forklift factory",
+          "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "ONGOING",
+      "title": "덴마크, 신규 휘발유 승용차 판매 사실상 0…두 번째 완전 EV 국가 부상",
+      "summary": "덴마크 도로 전기차 수가 77만7천 대에 이르며 신규 휘발유 승용차 판매가 사실상 중단된 두 번째 국가가 됐다. 2030년 EV 보급 목표를 예상보다 앞서 달성함으로써 향후 더 강화된 탄소 감축·전동화 정책도 실현 가능함을 보여주고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+          "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "ONGOING",
+      "title": "프랑스, 전철·비전철 구간 연속 운행 가능한 하이브리드 전기 수면열차 도입",
+      "summary": "프랑스가 전기 카테너리와 디젤 모두를 사용하는 듀얼 모드 유로듀얼 기관차 27대를 도입해 야간 수면열차 네트워크의 전동화를 추진한다. 최대 시속 100마일급 성능과 강력한 전기 모터를 통해 비전철 구간에서도 친환경 운행을 확대할 수 있는 기반을 마련했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+          "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "NEW",
+      "title": "대형 상용 EV 확대: 메르세데스 신형 전기 트럭·테슬라 세미 대규모 도입 지원",
+      "summary": "메르세데스-벤츠가 약 800마력급 신규 전기 상용 차량을 공개하고, ZET Scale은 테슬라 전기 세미 트럭 2,500대 도입을 위한 재정 지원 계획을 내놨다. 북미 화물·물류 부문에서 대형 전기 트럭 보급 가속을 예고하는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
+          "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "테슬라, 텍사스 라운드록 로보택시 서비스 사고 후 2주 만에 중단",
+      "summary": "테슬라가 텍사스 라운드록에서 운영하던 로보택시(사이버캡)를 고속도로 가드레일 충돌 사고 발생 후 서비스 개시 2주 만에 중단했다. 과거 첫 치명적 오토파일럿 사고와 유사한 양상으로 보도되며 자율주행 안전성과 규제 리스크에 대한 우려가 재부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+        }
+      ]
+    }
+  ]
+}

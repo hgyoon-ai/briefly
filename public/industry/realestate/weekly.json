@@ -1,62 +1,32 @@
 {
   "range": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
   "kpis": {
-    "collected": 26,
-    "deduped": 26,
+    "collected": 31,
+    "deduped": 31,
     "uniqueTopics": 10
   },
   "topTopics": [
     {
-      "name": "Market",
-      "count": 13
+      "name": "Policy",
+      "count": 15
     },
     {
-      "name": "Policy",
-      "count": 13
+      "name": "Market",
+      "count": 15
     },
     {
       "name": "Supply",
-      "count": 8
+      "count": 10
     },
     {
       "name": "Rental",
-      "count": 6
+      "count": 9
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Market",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Rental",
-      "count": 0
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Market",
-      "count": 1
-    },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
@@ -66,6 +36,12 @@
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
+      "topic": "Market",
+      "count": 1
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
       "topic": "Supply",
       "count": 2
     },
@@ -78,18 +54,18 @@
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
+      "topic": "Policy",
+      "count": 3
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
       "topic": "Market",
       "count": 4
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
-      "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
       "topic": "Supply",
       "count": 3
     },
@@ -102,13 +78,13 @@
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
-      "topic": "Market",
+      "topic": "Policy",
       "count": 2
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
+      "topic": "Market",
       "count": 2
     },
     {
@@ -122,6 +98,12 @@
       "dayOfWeek": "Fri",
       "topic": "Rental",
       "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 2
     },
     {
       "date": "2026-12-19",
@@ -132,12 +114,6 @@
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 2
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
       "topic": "Supply",
       "count": 1
     },
@@ -150,14 +126,14 @@
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Market",
-      "count": 1
+      "topic": "Policy",
+      "count": 0
     },
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 0
+      "topic": "Market",
+      "count": 1
     },
     {
       "date": "2026-12-20",
@@ -174,13 +150,13 @@
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Market",
+      "topic": "Policy",
       "count": 1
     },
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Policy",
+      "topic": "Market",
       "count": 1
     },
     {
@@ -194,42 +170,85 @@
       "dayOfWeek": "Mon",
       "topic": "Rental",
       "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Market",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Supply",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Rental",
+      "count": 3
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "realestate-1",
       "status": "NEW",
-      "title": "서울 아파트 실거래가 상위권 재편과 고가 단지 강세",
-      "summary": "서울 강남구 압구정동 현대2차 아파트가 97억원에 거래되는 등 고가 단지 중심으로 실거래가가 높게 형성되며, 시장 상단 가격대가 견조하게 유지되고 있다. 이는 금리·규제 환경에도 불구하고 핵심 입지·재건축 기대 단지에 자금이 집중되는 흐름을 보여준다.",
+      "title": "2027 경제정책방향: 청년·신혼부부 주거지원·공공임대 대폭 완화",
+      "summary": "정부가 2027 경제정책방향을 통해 만 39세까지 청년 전월세 대출 대상을 확대하고, 수도권 전세보증금 4억원 수준 주택까지 정책 전세대출을 허용하는 등 전월세 금융지원을 강화했다. 동시에 월소득 1000만원이 넘는 맞벌이 신혼부부도 공공임대에 입주할 수 있도록 소득·입주 기준을 완화하고, 자녀 양육 가구에는 시세 75% 임대료로 최장 20년 거주를 허용해 중산층까지 포괄하는 주거 안전망 확충에 나선 것이 핵심이다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "39세도 청년 전월세대출…지산·공실임대까지 동원 [2027 경제정책방향]",
+          "url": "https://biz.heraldcorp.com/article/10977157"
+        },
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "월소득 1026만원 맞벌이도 공공임대 입주할 수 있다 [2027 경제정책방향]",
+          "url": "https://biz.heraldcorp.com/article/10977149"
+        }
+      ]
+    },
+    {
+      "id": "realestate-2",
+      "status": "NEW",
+      "title": "서울 오피스텔 월세 100만원 육박…청년·자취생 주거비 압박 심화",
+      "summary": "서울 오피스텔 평균 월세가 관리비를 제외하고도 100만원에 근접하면서, 월세 선호 확대와 전세 물량 부족이 맞물려 청년·자취생의 월세 부담이 크게 높아지고 있다. 단기간에 임대료 조정 여지가 크지 않아 고임대료 구조와 주거비 스트레스가 상당 기간 지속될 것으로 전망된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "압구정동 현대2차 97억원 거래… 서울 아파트 실거래가 [MAI부동산]",
-          "url": "https://www.mk.co.kr/news/realestate/12238969"
+          "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…100만원 육박한 서울 오피스텔 월세에 자취생들 ‘비명’",
+          "url": "https://www.mk.co.kr/news/realestate/12240135"
         }
       ]
     },
     {
-      "id": 2,
+      "id": "realestate-3",
       "status": "NEW",
-      "title": "3기 신도시 도시조명 설계기준 마련으로 야간경관 관리 본격화",
-      "summary": "LH가 3기 신도시에 도시별 특성을 반영한 조명 설계기준을 마련하고, 개발 전 과정에 도시조명계획 절차를 신설하기로 하면서 신도시 야간경관·보행안전·경관 품질을 체계적으로 관리하는 정책 기반이 구축되고 있다.",
+      "title": "아파트 단지 규모별 관리비·난방비 격차 부각",
+      "summary": "분석 결과 대단지 아파트일수록 경비·청소 등 공용 관리비는 세대당 부담이 줄어드는 반면, 지역난방 비중이 큰 대단지에서는 난방비 등 개별사용료까지 합친 총 관리비 고지액이 상대적으로 높게 나타났다. 단지 규모와 난방 방식, 관리 방식에 따라 실질 주거비가 달라지는 구조적 차이가 재확인됐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "LH, 3기 신도시 도시조명 설계기준 마련…야간경관 품질 높인다",
-          "url": "https://biz.heraldcorp.com/article/10975484"
+          "source": "매일경제(부동산)",
+          "title": "경비·청소비는 작은 단지가 더 냈다…난방비는 대단지가 비싸",
+          "url": "https://www.mk.co.kr/news/realestate/12240105"
         }
       ]
     },
     {
-      "id": 3,
+      "id": "realestate-4",
       "status": "NEW",
-      "title": "대형 건설사, 압구정·여의도 등 수도권 재건축 수주 경쟁 심화",
-      "summary": "서울 압구정·여의도·목동 등 핵심 재건축 단지를 중심으로 현대·삼성 등 대형 건설사가 역대 최대 규모의 도시정비 일감을 확보하며, 민간 재건축 시장에서 브랜드·사업조건 경쟁이 한층 치열해지고 있다.",
+      "title": "압구정·여의도 등 재건축 대형 사업 본격화…현대·삼성 건설 수주 경쟁",
+      "summary": "올해 도시정비 시장에서 서울 압구정과 여의도, 목동 등 대어급 재건축 사업이 본궤도에 오르며 현대건설과 삼성물산이 각각 12조원대 일감을 확보하는 수주 호황을 기록했다. 삼성은 민간 재건축 중심, 현대는 공공부문까지 포괄하는 전략으로 접근하며, 향후 대규모 재건축·재개발이 건설사의 실적과 주요 주거지 구조 재편을 동시에 이끌 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -240,30 +259,16 @@
       ]
     },
     {
-      "id": 4,
+      "id": "realestate-5",
       "status": "NEW",
-      "title": "GTX-C 평택 구간 정차역 조정 논의와 교통·개발 구도 변화",
-      "summary": "평택시가 GTX-C 노선의 평택지제역 정차는 기존 계획대로 추진하되, 서정리·평택역 추가 정차는 별도 타당성 조사를 진행하는 투트랙 전략을 택하면서, 향후 평택 도심 내 역세권 가치와 주변 부동산 개발 구도에 변수가 생기고 있다.",
+      "title": "GTX-C 평택 구간, 지제역 고정·추가역 별도 검토 ‘투트랙’ 전략",
+      "summary": "경기 평택시가 GTX-C 노선의 평택지제역 정차는 기존 계획대로 유지하되, 서정리·평택역 등 추가 정차역은 경부선 3복선화 사업과 연계해 별도 타당성 조사를 진행하는 투트랙 대응에 나섰다. 행정절차 지연을 피하면서도 추가 역 신설 가능성을 열어 두는 전략으로, 향후 역세권 개발과 인근 부동산 시장에 단계적 영향을 줄 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
           "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
           "url": "https://www.mk.co.kr/news/society/12238022"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "대형 건설사의 공정거래 자율준수 체계 강화",
-      "summary": "GS건설이 공정거래 자율준수 프로그램(CP) 평가에서 4년 연속 우수 등급(AA)을 받으며, 건설업계 전반에서 입찰·하도급 등 거래 관행에 대한 내부 통제와 준법 경영을 강화하는 흐름이 이어지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "GS건설, 공정거래 자율준수 프로그램 4년 연속 ‘우수’",
-          "url": "https://biz.heraldcorp.com/article/10973553"
         }
       ]
     }

@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-12-22"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Regulation": 33,
+      "MarketInfra": 31,
+      "Policy": 22,
+      "Compliance": 8,
+      "Security": 6,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/23-11/29)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 7,
+        "Policy": 4,
+        "Compliance": 2,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/30-12/06)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Compliance": 1,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 3 (12/07-12/13)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 6,
+        "Policy": 5,
+        "Compliance": 3,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/14-12/20)",
+      "topicCounts": {
+        "Regulation": 13,
+        "MarketInfra": 1,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/21-12/22)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "금리 고착화·고금리 장기화 우려 속 기업 재무전략 방어 기조 강화",
+      "summary": "내년에도 높은 금리가 이어질 것이란 전망 속에 국내 대기업들이 투자 확대보다 차입 축소·비용 절감 등 방어적 재무전략에 무게를 두고 있다. 이는 기업 실적이 일부 개선되더라도 설비투자와 고용 확대가 제한될 수 있음을 시사해, 주식·회사채 등 자본시장 전반에 보수적 분위기를 강화하는 요인으로 작용하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "비트코인 급락과 가상자산 시장 구조 리스크 재부각",
+      "summary": "비트코인 가격이 절반 수준으로 급락하면서 시가총액 증발, 거래소 유동성 위축, 레버리지 청산 등 구조적 리스크에 대한 우려가 커지고 있다. 가격 변동성이 실물 경제로 전이될 가능성과 함께, 투자자 보호 장치·거래소 규제·준법감시 체계 강화 필요성이 재조명되며 글로벌·국내 규제 환경 변화 논의가 이어지고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+          "url": "https://www.mk.co.kr/news/economy/12220665"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "M&A 미공개 정보 악용한 내부자 거래·사모펀드 규제 이슈",
+      "summary": "코스닥 상장사와 PEF(사모펀드) 운용사 임원 등이 M&A 미공개 정보를 활용해 200억 원대 부당이득을 취한 사건이 적발되면서 자본시장 내부자 거래 통제, 정보벽(Chinese Wall) 실효성, 사모 운용사에 대한 감독·제재 체계 강화 필요성이 부각되고 있다. 이는 향후 공시 의무, 임직원 개인계좌거래 모니터링, PEF 규제 정비 등 정책 논의로 이어질 가능성이 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 상장 일정 지연과 빅테크 지배구조·상장 규제",
+      "summary": "카카오의 인적분할 기일과 카카오AI 재상장·변경상장 심사가 잇따라 연기되면서, 빅테크 기업의 분할 상장 구조, 소액주주 보호, 상장 심사 기준 강화 등과 관련한 규제·정책 환경이 유동적으로 변하고 있다. 시장에서는 플랫폼·AI 자회사 상장에 대한 심사 엄격화가 향후 유사 거래의 일정과 기업가치 산정에도 영향을 줄 수 있다는 전망이 나온다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "고금리·해킹 위협 속 실물 금 등 안전자산 재부상",
+      "summary": "디지털 자산과 예금계좌를 겨냥한 해킹 위험 인식이 커지고, 거시 불확실성이 장기화되면서 실물 금에 대한 수요가 다시 늘고 있다. 은행권의 실물 금 관련 문의 증가와 해외 귀금속 재고 확대는 투자자들이 금융시스템 리스크와尾리스크(꼬리위험)에 대비해 실물·안전자산 비중을 늘리는 흐름이 지속되고 있음을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    }
+  ]
+}

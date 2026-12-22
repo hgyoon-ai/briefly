@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-12-22"
+  },
+  "kpis": {
+    "collected": 62,
+    "deduped": 62,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 30,
+      "Tooling": 22,
+      "Research": 17,
+      "Product": 16,
+      "Infra": 14,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/23-11/29)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 6,
+        "Research": 3,
+        "Product": 2,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 2 (11/30-12/06)",
+      "topicCounts": {
+        "Models": 11,
+        "Tooling": 11,
+        "Research": 10,
+        "Product": 8,
+        "Infra": 8
+      }
+    },
+    {
+      "week": "Week 3 (12/07-12/13)",
+      "topicCounts": {
+        "Models": 10,
+        "Tooling": 5,
+        "Research": 6,
+        "Product": 4,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/14-12/20)",
+      "topicCounts": {
+        "Models": 12,
+        "Tooling": 5,
+        "Research": 2,
+        "Product": 7,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/21-12/22)",
+      "topicCounts": {
+        "Models": 2,
+        "Tooling": 1,
+        "Research": 1,
+        "Product": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "엣지 디바이스용 초고속 LFM3 추론: DFlash2 드래프터 도입",
+      "summary": "Hugging Face가 DFlash2 드래프터를 통해 노트북·스마트폰 등 엣지 환경에서 LFM3 모델 추론 속도를 최대 4.5배까지 높이는 최적화 기법을 발표했습니다. 경량 드래프터를 이용해 응답 지연을 크게 줄이고, 고성능 GPU가 없는 클라이언트에서도 대형 모델을 실용적으로 활용할 수 있게 하는 것이 핵심입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "로보틱스용 에이전트형 AI: Microduck·Isaac Sim·Jetson Orin 연동",
+      "summary": "NVIDIA와 Hugging Face가 프롬프트 기반 에이전트가 Isaac Sim에서 Microduck 로봇을 제어하고 Jetson Orin Nano 하드웨어와 연계되는 워크플로를 공개했습니다. 시뮬레이션-실기 일관 제어, 자연어 지시를 통한 행동 계획 등 로보틱스·엣지 AI 개발을 위한 에이전트형 제어 패턴이 정리되어 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "OpenAI Voyager: 차세대 AI 역량 조기 액세스 프로그램",
+      "summary": "OpenAI가 기업·연구기관을 대상으로 차세대 AI 모델과 기능을 조기 체험·공동 연구할 수 있는 Voyager 프로그램을 도입했습니다. 향후 출시될 대형 모델, 에이전트 기능, 도구 통합 등을 실험하고 피드백을 제공하는 파트너십 성격의 프로그램으로, 상용 제품 출시 전 고급 기능에 접근할 수 있는 통로가 됩니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 디퓨전 모델 지연 대폭 단축",
+      "summary": "NVIDIA가 RTX GPU에 최적화된 Torch-TensorRT-RTX 통합을 공개해 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 디퓨전 기반 생성 모델의 추론 지연을 크게 줄였습니다. PyTorch 워크플로에 비교적 적은 수정으로 적용 가능하며, 소비자용 RTX 카드에서도 서버급에 가까운 실시간 생성 성능을 목표로 합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "NVIDIA Holoscan Finance로 대규모 실시간 금융 데이터 스트리밍 처리",
+      "summary": "NVIDIA가 Holoscan Finance를 통해 대규모 금융 시계열 데이터를 실시간 스트리밍·분석하기 위한 GPU 가속 파이프라인을 제안했습니다. 밀리초 단위로 유입되는 시세에 대해 롤링 윈도우 분석과 일관된 히스토리 유지를 지원해, 고빈도 트레이딩·리스크 관리·알고리즘 투자 시스템의 인프라로 활용될 수 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    }
+  ]
+}

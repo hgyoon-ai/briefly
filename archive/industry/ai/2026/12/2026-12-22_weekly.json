@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-16",
+    "to": "2026-12-22"
+  },
+  "kpis": {
+    "collected": 18,
+    "deduped": 18,
+    "uniqueTopics": 8
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 11
+    },
+    {
+      "name": "Tooling",
+      "count": 6
+    },
+    {
+      "name": "Product",
+      "count": 5
+    },
+    {
+      "name": "Infra",
+      "count": 3
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 5
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Infra",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Infra",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Infra",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "소형 기기용 LFM3 추론 속도 대폭 향상",
+      "summary": "Hugging Face가 DFlash2 드래프터를 통해 LFM3 모델의 추론을 최적화해 노트북·모바일 환경에서 최대 4.5배까지 속도를 높이는 기법을 소개했습니다. 경량 디바이스에서의 고성능 언어·멀티모달 모델 운용이 현실화되면서, 온디바이스 AI와 엣지 추론 활용 폭이 확대되는 흐름입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "시뮬레이션·로보틱스를 위한 프롬프트 기반 에이전트 제어",
+      "summary": "NVIDIA와 Hugging Face는 Isaac Sim과 Jetson Orin Nano 상의 Microduck 로봇을 자연어 프롬프트로 제어하는 에이전트형 워크플로우를 공개했습니다. 시뮬레이터와 임베디드 GPU를 결합해 프롬프트에서 실제 로봇 행동까지 이어지는 파이프라인을 제시하며, 산업·연구용 로보틱스 자동화에 활용될 기반을 마련합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "OpenAI Voyager: 차세대 AI 역량 조기 접근 프로그램",
+      "summary": "OpenAI는 기업과 연구자가 차세대 AI 기능을 조기에 활용할 수 있도록 하는 Voyager 프로그램을 발표했습니다. 향후 출시될 고성능 모델과 에이전트, 도구 체인에 대한 선행 접근을 제공해, 실제 제품·연구 환경에서의 검증과 피드백 루프를 강화하려는 움직임입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 디퓨전 모델 지연 시간 단축",
+      "summary": "NVIDIA는 Torch-TensorRT-RTX 통합을 통해 RTX GPU 상에서 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 확산(디퓨전) 기반 생성 모델의 추론 지연을 크게 줄이는 방법을 소개했습니다. 커스텀 커널과 그래프 최적화를 활용해 생성형 AI 워크로드의 실시간·대량 서비스화를 가속하는 데 초점을 둡니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "NVIDIA Holoscan Finance로 대규모 금융 시계열 스트리밍 처리",
+      "summary": "NVIDIA Holoscan Finance는 초당 방대한 주문·체결 데이터를 처리할 수 있는 실시간 스트리밍 파이프라인을 제시합니다. 롤링 윈도우 분석과 지연 최소화를 중심으로 금융 시계열 히스토리를 안정적으로 관리하도록 설계되어, 알고리즘 트레이딩·리스크 관리 등 금융 분야 AI 인프라 고도화에 기여합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-23",
+    "to": "2026-12-22"
+  },
+  "kpis": {
+    "collected": 48,
+    "deduped": 48,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 27,
+      "Manufacturing": 25,
+      "Investment": 18,
+      "Earnings": 17,
+      "Competition": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/23-11/29)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Earnings": 0,
+        "Competition": 2
+      }
+    },
+    {
+      "week": "Week 2 (11/30-12/06)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Manufacturing": 7,
+        "Investment": 3,
+        "Earnings": 0,
+        "Competition": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/07-12/13)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Manufacturing": 6,
+        "Investment": 5,
+        "Earnings": 2,
+        "Competition": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/14-12/20)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Earnings": 13,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/21-12/22)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Manufacturing": 2,
+        "Investment": 1,
+        "Earnings": 1,
+        "Competition": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "미·캐나다 반도체 코리도 확장과 관세 리스크 속 북미 공급망 재편",
+      "summary": "미국·캐나다 동북부 반도체 제조 코리도가 12개 신규 기관 합류로 27개 조직 규모로 확대되며, 양국 정부·지자체가 제조·인력 양성·공급망 협력을 강화하는 동시에 관세·무역 마찰이라는 구조적 리스크 관리가 핵심 이슈로 부상하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "심천 IIC 2026, AI 중심 글로벌 반도체·전자 공급망 재편 논의",
+      "summary": "IIC Shenzhen 2026 컨퍼런스에서 주요 전시업체와 업계 관계자들이 모여 AI가 반도체 및 전자 부품 산업 수요 구조와 제조 전략, 글로벌 공급망 연계를 어떻게 재편하는지 논의하며, 중국·글로벌 공급망의 상호 의존성과 리스크 분산이 지속 이슈로 다뤄지고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Link the Supply Chain for Shared Resilience",
+          "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "CES 2027을 겨냥한 AI 메모리·고밀도 스토리지 경쟁 본격화",
+      "summary": "BIWIN이 CES 2027에서 AI 컴퓨팅용 고대역폭 메모리와 고밀도 스토리지, 특히 엔터프라이즈 포트폴리오 중심의 신규 솔루션을 선보일 예정으로, 데이터센터·AI 워크로드 대응을 위한 메모리·스토리지 기술·투자 경쟁이 심화되는 흐름을 보여줍니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "포스트 양자 암호 시대 조기 도래에 따른 보안 반도체 아키텍처 전환",
+      "summary": "AI 기반 암호 해킹 경고와 함께 포스트 양자 암호(PQC)의 조기 도입 필요성이 부각되면서, 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 유연성을 반도체 설계 단계에서 재점검·재구성해야 하는 하드웨어 보안 전환 이슈가 커지고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "스페인 반도체 스타트업 붐: 월 1개 신설이 촉발하는 유럽 팹리스·디자인 허브 경쟁",
+      "summary": "스페인이 최근 4년간 월 1개꼴로 반도체 회사를 설립하며 빠르게 생태계를 확장하고 있어, 인력·자본·인프라 스케일업 과제와 함께 유럽 내 팹리스·설계 중심국으로 부상할 수 있을지에 대한 경쟁 구도가 부각되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+        }
+      ]
+    }
+  ]
+}

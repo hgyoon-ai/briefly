@@ -1,56 +1,32 @@
 {
   "range": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
   "kpis": {
-    "collected": 16,
-    "deduped": 16,
-    "uniqueTopics": 6
+    "collected": 19,
+    "deduped": 19,
+    "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "Earnings",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Roadmap",
-      "count": 5
+      "count": 7
     },
     {
       "name": "Manufacturing",
-      "count": 4
+      "count": 6
     },
     {
       "name": "Investment",
-      "count": 4
+      "count": 5
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Earnings",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Manufacturing",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "dayOfWeek": "Tue",
-      "topic": "Investment",
-      "count": 0
-    },
     {
       "date": "2026-12-16",
       "dayOfWeek": "Wed",
@@ -175,7 +151,7 @@
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
       "topic": "Earnings",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-12-21",
@@ -194,14 +170,80 @@
       "dayOfWeek": "Mon",
       "topic": "Investment",
       "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Manufacturing",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "ONGOING",
+      "title": "미·캐나다 반도체 코리도 확장과 관세 리스크",
+      "summary": "미국-캐나다 동북부 반도체 제조 코리도에 12개 신규 기관이 합류하며 총 27개 조직으로 확장됐다. 양국은 반도체 제조, 인력 양성, 공급망 협력을 심화하고 있으나, 동시에 관세와 무역 규제로 인한 교차 국경 투자·공급망 리스크 관리가 핵심 이슈로 떠오르고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "글로벌 공급망 재편과 AI 중심 반도체 수요 구조 변화",
+      "summary": "심천 IIC Shenzhen 2026 콘퍼런스에서는 AI가 반도체 및 전자부품 산업 트렌드를 재편하는 핵심 동인으로 부상하고 있음을 공유했다. 전 세계 전시업체와 업계 리더들이 공급망 연계, 리질리언스 확보, AI 서버·엣지 단의 고성능 반도체 수요 증가에 대응하는 전략을 논의했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Link the Supply Chain for Shared Resilience",
+          "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "양자 이후(Post-Quantum) 시대 대비용 보안 반도체 설계 압박 확대",
-      "summary": "양자컴퓨팅 위협이 예상보다 빠르게 가시화되면서, 실리콘 레벨에서 PQC(양자내성암호)를 지원하는 하드웨어 설계가 시급해지고 있다. 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 가능성(크립토 애질리티) 등을 재점검해 향후 양자 공격에도 견딜 수 있는 보안 반도체 플랫폼을 서둘러 구축해야 한다.",
+      "title": "CES 2027을 겨냥한 AI 메모리·고밀도 스토리지 경쟁 심화",
+      "summary": "BIWIN은 CES 2027에서 AI 컴퓨팅용 고대역폭 메모리와 고밀도 스토리지 솔루션을 선보일 계획이다. 엔터프라이즈 서버·데이터센터를 겨냥한 메모리·스토리지 포트폴리오를 강화하며, AI 워크로드 대응 메모리 대역폭 및 저장 밀도 경쟁이 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "포스트 양자암호 시대 대비를 위한 반도체·보안 IP 재점검",
+      "summary": "양자컴퓨팅 발전과 AI 기반 암호 공격 가능성 확대로 포스트 양자암호(PQC)를 지원하는 하드웨어가 시급해지고 있다. 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 용이성 등 보안 아키텍처 전반을 반도체 설계 단계에서 재검토해야 한다는 요구가 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,63 +254,16 @@
       ]
     },
     {
-      "id": 2,
-      "status": "ONGOING",
-      "title": "재료 특성 분석을 통한 반도체·전자 설계 리스크 사전 차단",
-      "summary": "PSA, TIM, 플렉서블 회로용 소재 등 전자재료의 물성·공정 조건을 정밀 분석해, 패키징·조립 단계에서 발생할 수 있는 신뢰성 문제와 설계 리스크를 초기 단계에서 줄이려는 시도가 이어지고 있다. 특히 고집적·고전력 반도체 패키지 수요 확대와 맞물려, 소재 선택과 공정 최적화가 반도체 제조 경쟁력의 핵심 축으로 부각되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "De-Risk Electronics Design with Material Characterization",
-          "url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/"
-        }
-      ]
-    },
-    {
-      "id": 3,
+      "id": 5,
       "status": "NEW",
-      "title": "AI 컴퓨팅 수요 대응을 위한 차세대 메모리·스토리지 경쟁 심화",
-      "summary": "BIWIN이 CES 2027에서 고대역폭 메모리와 고밀도 스토리지를 선보이고, SK하이닉스가 IEDM 2026에서 AI 서비스별로 최적화된 HBM STCO 플랫폼을 공개하는 등, AI 워크로드 특성에 맞춘 메모리 아키텍처 경쟁이 가속화되고 있다. 엔터프라이즈용 포트폴리오 강화와 시스템·디바이스 통합 설계(STCO)를 통해, AI 인프라 시장 주도권 확보 전쟁이 본격화되는 흐름이다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
-          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
-        },
-        {
-          "source": "SK hynix Newsroom",
-          "title": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
-          "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "스페인, 반도체 스타트업 생태계 급성장과 스케일업 과제 부상",
-      "summary": "스페인이 최근 4년간 매달 1개꼴로 신규 반도체 회사를 배출하며 시장 진입은 활발하지만, 생산 인프라·인력·자본 측면에서 스케일업 난제가 부각되고 있다. CHIPNATION 2026에 1,000명 이상이 모이는 등 생태계 관심은 높지만, 설계 중심 스타트업을 실제 양산·글로벌 밸류체인으로 연결할 지원 전략이 핵심 이슈로 떠오르고 있다.",
+      "title": "스페인 반도체 스타트업 생태계의 급성장",
+      "summary": "스페인은 최근 4년간 매달 1개의 반도체 회사를 새로 설립할 정도로 창업이 급증하고 있다. CHIPNATION 2026 행사에는 1,000명 이상이 참석해 설계·제조·인력·자금 조달 등 스케일업 단계에서의 병목과 성장 전략을 집중 논의했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
           "title": "Spain Creates One Semiconductor Company Every Month",
           "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "양자 하드웨어 설계, 큐비트 오류·측정 병목까지 고려한 시스템 최적화 필요",
-      "summary": "게이트 정밀도 향상에만 초점을 맞출 경우, 유휴 큐비트 오류와 느린 측정 단계에서 성능 이득이 상쇄될 수 있다는 지적이 나오고 있다. 완전한 오류 정정 관점에서 양자 칩 아키텍처를 설계하고, 제어·측정 회로까지 포함한 통합 최적화를 통해 실질적인 양자 컴퓨팅 성능을 끌어올리는 방향으로 반도체 설계 패러다임이 이동하는 것이 핵심 이슈다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "The Hidden Cost of Idle Qubits",
-          "url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/"
         }
       ]
     }
