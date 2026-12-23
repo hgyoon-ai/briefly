@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-23",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 17
+  },
+  "clusters": [
+    {
+      "id": "bcd03631e26944b83868e6ad139fd605aa455601",
+      "name": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1621.8,
+      "oneLiner": "Claude won't finish an XSS audit on my own website without “Defense Access”에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1681p · 511c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51002442"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "54f592529ed0ff551e47c2ad5afc1df926a1f713",
+      "name": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1462.8,
+      "oneLiner": "DeepSeek prices may be causing Anthropic to influence government regulations에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1184p · 627c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51000839"
+        },
+        {
+          "label": "Source",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "2b6e3b9b5b8473f78346c33bd16b7640ea3023b0",
+      "name": "anthropics/rattle",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 1314.34,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "31,557"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "2,603"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/rattle"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "62175df9eccf2e75667d8e196dc064c098f0c353",
+      "name": "Starship Caught",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1276.8,
+      "oneLiner": "Starship Caught에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1000p · 564c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51012156"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f847f1cb04e31ee4648923b718d5c8028b0e2b43",
+      "name": "Linux on Apple Silicon M1-M6",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1213.2,
+      "oneLiner": "Linux on Apple Silicon M1-M6에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "756p · 633c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51006486"
+        },
+        {
+          "label": "Source",
+          "url": "https://aurorasilicon.org/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "b517115f71dfd1594fd49699230e0b21ded50770",
+      "name": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1090.8,
+      "oneLiner": "Mistral Discovery: Frontier AI in the hands of scientists에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1296p · 261c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51008586"
+        },
+        {
+          "label": "Source",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e62b12d2593f5d7bef0bb2ef0c2087adb0908862",
+      "name": "the-shop/mitnc",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 895.26,
+      "oneLiner": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "22,076"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "611"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/the-shop/mitnc"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "a741f18213764a4b5dd7ff11f2f5f06e85f5d4ee",
+      "name": "Kimi K3.2 Flash",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 742.8,
+      "oneLiner": "Kimi K3.2 Flash에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "890p · 174c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51000756"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "3167f9119eca655ce19c87dc1e8d0bf203a837a0",
+      "name": "Claude Opus 5.6 requires data retention by default",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 693.0,
+      "oneLiner": "Claude Opus 5.6 requires data retention by default에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "623p · 266c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51009951"
+        },
+        {
+          "label": "Source",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+        }
+      ],
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "4f3bb0ae4aaca48389ec6d6f15b47158f6aabc40",
+      "name": "Bosch launches official heat pump APIs for local and remote access",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 576.0,
+      "oneLiner": "Bosch launches official heat pump APIs for local and remote access에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "470p · 245c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51005157"
+        },
+        {
+          "label": "Source",
+          "url": "https://developer.bosch-homecomfortgroup.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "74e0ad02c3ce39bbdbd990c0ad1a10f9702d9805",
+      "name": "Endometriosis: A cancer-like phenomenon",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 490.8,
+      "oneLiner": "Endometriosis: A cancer-like phenomenon에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "490p · 164c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51006911"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.intechopen.com/chapters/1241764"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "851f17875a31c7ffb852d255379918d6f2199e3d",
+      "name": "jonathanmuller/NoModem",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 451.74,
+      "oneLiner": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "10,612"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,363"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jonathanmuller/NoModem"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5d1877980ae218e1cf7f35ec781349148fe47233",
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "section": "releases",
+      "status": "NEW",
+      "score": 162.4,
+      "oneLiner": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,310"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "500"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.5.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release/releases/tag/v0.5.1"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "478da7066b3bd9717986867d1775ede192d12619",
+      "name": "Bndrwe/bob",
+      "section": "releases",
+      "status": "NEW",
+      "score": 148.1,
+      "oneLiner": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,066"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "273"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.1.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Bndrwe/bob"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Bndrwe/bob/releases/tag/v1.1.1"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "78aec72f41f421d0bbe430185f2e938d7d3a7413",
+      "name": "21ar/open-ui",
+      "section": "trending",
+      "status": "NEW",
+      "score": 115.64,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,737"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "308"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/21ar/open-ui"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "65f456cf2e3cc3df60c1f6b49cc52fd2b491f475",
+      "name": "SirilLM/siri-llm",
+      "section": "trending",
+      "status": "NEW",
+      "score": 111.46,
+      "oneLiner": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,632"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "309"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SirilLM/siri-llm"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "fe857ed44bacf55ecfff0b7ff93edc1827ed44b1",
+      "name": "emberian/swarmholler",
+      "section": "trending",
+      "status": "NEW",
+      "score": 103.32,
+      "oneLiner": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,446"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "274"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/emberian/swarmholler"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "85f2f98459d43eaec98f73d4bb320b4427c34c5b",
+      "name": "Sudhendra/pretrain-index",
+      "section": "releases",
+      "status": "NEW",
+      "score": 98.54,
+      "oneLiner": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,734"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "459"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.5.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sudhendra/pretrain-index"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Sudhendra/pretrain-index/releases/tag/v0.5.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6465beba0bb2a293e681b5f5b6cd3d424331fa39",
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "section": "trending",
+      "status": "NEW",
+      "score": 89.46,
+      "oneLiner": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,234"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "5"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-22"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "879031a9fdc2c392538b527bd6ccf64dc9e8db0c",
+      "name": "khanhduytran0/3uFPSync",
+      "section": "trending",
+      "status": "NEW",
+      "score": 88.66,
+      "oneLiner": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,041"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "351"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-23"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/khanhduytran0/3uFPSync"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}
