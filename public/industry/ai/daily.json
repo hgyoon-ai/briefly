@@ -1,97 +1,82 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "highlights": {
     "bullets": [
-      "핵심: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "핵심: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "트렌드: 오늘은 Models 관련 흐름이 두드러집니다."
+      "핵심: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "핵심: An update on OpenAI’s approach to safety cases",
+      "트렌드: 오늘은 Tooling 관련 흐름이 두드러집니다."
     ],
     "topTopics": [
-      "Models",
       "Tooling",
-      "Research"
+      "Safety",
+      "Data",
+      "Training"
     ],
     "stats": {
-      "collected": 5,
-      "deduped": 5
+      "collected": 3,
+      "deduped": 3
     }
   },
   "cards": [
     {
       "id": "ai_0001",
       "tab": "ai",
-      "publishedAt": "2026-12-22T03:12:39+09:00",
-      "source": "Hugging Face Blog",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "publishedAt": "2026-12-23T04:00:00+09:00",
+      "source": "OpenAI Blog",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": [
-        "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-        "관련 업데이트가 이어지고 있음",
+        "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial s",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
       "topics": [
-        "Models"
+        "Tooling",
+        "Data"
       ],
       "status": "NEW",
-      "hash": "67626c11204e8ab4f9dea6b14845afa606a4e6a87b259e3358b0e833a76e48a5",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      "hash": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
       "id": "ai_0002",
       "tab": "ai",
-      "publishedAt": "2026-12-22T02:08:49+09:00",
-      "source": "Hugging Face Blog",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "publishedAt": "2026-12-22T23:02:46+09:00",
+      "source": "Google DeepMind Blog",
+      "title": "Bringing real-time security oversight to AI agents",
       "summary": [
-        "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-        "관련 업데이트가 이어지고 있음",
+        "Bringing real-time security oversight to AI agents",
+        "An early assessment of Google DeepMind’s built-in security oversight agent.",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
       "topics": [
-        "Tooling"
+        "Tooling",
+        "Safety"
       ],
       "status": "NEW",
-      "hash": "52890464b930b8e67fe19c59a1fa2cc44da6553cc815283b74f3861ec4517c8c",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      "hash": "3df0162a4f68cdb9525d10c6f44e0cb78eb187f9bb46e9d008f0861d39c41842",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
     },
     {
       "id": "ai_0003",
       "tab": "ai",
-      "publishedAt": "2026-12-21T23:00:00+09:00",
+      "publishedAt": "2026-12-22T21:00:00+09:00",
       "source": "OpenAI Blog",
-      "title": "Introducing OpenAI Voyager",
+      "title": "An update on OpenAI’s approach to safety cases",
       "summary": [
-        "Introducing OpenAI Voyager",
-        "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to",
+        "An update on OpenAI’s approach to safety cases",
+        "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, cont",
         "관련 업데이트가 이어지고 있음"
       ],
       "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
       "topics": [
-        "Research"
+        "Training",
+        "Safety"
       ],
       "status": "NEW",
-      "hash": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
-      "url": "https://openai.com/index/voyager"
-    },
-    {
-      "id": "ai_0004",
-      "tab": "ai",
-      "publishedAt": "2026-12-21T15:00:00+09:00",
-      "source": "OpenAI Blog",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": [
-        "GPT-Ada helps physicists make progress on decades-old problems",
-        "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simul",
-        "관련 업데이트가 이어지고 있음"
-      ],
-      "whyItMatters": "개발 현황 파악에 직접적인 영향을 주는 업데이트",
-      "topics": [
-        "Models"
-      ],
-      "status": "NEW",
-      "hash": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
-      "url": "https://openai.com/index/gpt-ada-physics"
+      "hash": "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+      "url": "https://openai.com/index/openai-safety-cases-update"
     }
   ]
 }

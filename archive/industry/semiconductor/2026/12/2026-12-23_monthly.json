@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-24",
+    "to": "2026-12-23"
+  },
+  "kpis": {
+    "collected": 53,
+    "deduped": 53,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 26,
+      "Manufacturing": 24,
+      "Earnings": 20,
+      "Investment": 18,
+      "Demand": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/24-11/30)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 5,
+        "Earnings": 0,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 2 (12/01-12/07)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Manufacturing": 6,
+        "Earnings": 0,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/08-12/14)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Manufacturing": 4,
+        "Earnings": 2,
+        "Investment": 4,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/15-12/21)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Manufacturing": 4,
+        "Earnings": 11,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/22-12/23)",
+      "topicCounts": {
+        "Roadmap": 1,
+        "Manufacturing": 0,
+        "Earnings": 4,
+        "Investment": 1,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "semic-1",
+      "status": "NEW",
+      "title": "AI-EDA 대형사 부상과 팹리스·설계 생태계 경쟁 구도 변화",
+      "summary": "OpenAI, Anthropic 등 빅테크와 Synopsys, Cadence 같은 전통 EDA 강자가 AI 기반 설계자동화(EDA)에 빠르게 진입·확대하면서 스타트업과 중소 설계툴 업체의 입지가 위축되고 있습니다. 향후 반도체 설계 경쟁력은 차별화된 설계·공정 데이터, 수학적 검증 능력, 공정 물리 모델링 역량을 얼마나 확보·내재화하느냐에 따라 갈릴 가능성이 커지고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Four Giants and a Wedding",
+          "url": "https://www.eetimes.com/four-giants-and-a-wedding/"
+        }
+      ]
+    },
+    {
+      "id": "semic-2",
+      "status": "NEW",
+      "title": "글로벌 반도체 소재 수요·CAPEX 중기 전망 상향",
+      "summary": "TechInsights 자료에 따르면 2027년까지 반도체 설비투자가 약 27% 증가하고, 메모리가 전체 반도체 매출의 약 62%를 차지할 것으로 예상됩니다. 250개 이상의 소재 공급사와 1,000개 이상의 팹 데이터를 바탕으로 노드·지역·디바이스별 수요를 추적하는 인텔리전스 플랫폼이 무료 계정 형태로 개방되면서, 소재·장비사와 칩 메이커의 중기 투자·공급망 전략에 활용도가 커질 전망입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "TechInsights",
+          "title": "Semiconductor Materials Market Intelligence",
+          "url": "https://www.techinsights.com/semiconductor-materials-market-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "semic-3",
+      "status": "ONGOING",
+      "title": "미·캐나다 동북부 반도체 제조 코리도 확장과 공급망 블록화",
+      "summary": "미국과 캐나다 동북부를 잇는 반도체 제조 코리도에 12개 신규 기관이 합류해 총 27개 조직으로 확대되면서, 양국 정부·지자체가 반도체 생산, 인력양성, 공급망 협력을 공식적으로 강화하고 있습니다. 동시에 양국 간 관세·통상 마찰이 여전해, 북미 내 공급망 재편이 기회와 정책 리스크를 동시에 안고 진행되는 국면입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
+        }
+      ]
+    },
+    {
+      "id": "semic-4",
+      "status": "NEW",
+      "title": "AI 컴퓨팅 특화 고대역폭 메모리·스토리지 제품 로드맵 가속",
+      "summary": "BIWIN이 CES 2027에서 AI 서버·데이터센터용 고대역폭 메모리와 고밀도 스토리지를 대거 공개할 예정입니다. 특히 엔터프라이즈 포트폴리오에 초점을 맞춘 제품군이 강화되고 있어, AI 워크로드 증가에 대응한 메모리·스토리지 반도체 수요 확대와 신규 경쟁 구도가 본격화되는 신호로 해석됩니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "BIWIN to Show AI Memory and High-Density Storage at CES 2027",
+          "url": "https://www.eetimes.com/biwin-to-show-ai-memory-and-high-density-storage-at-ces-2027/"
+        }
+      ]
+    },
+    {
+      "id": "semic-5",
+      "status": "NEW",
+      "title": "저전력·고신뢰 회로 보호 부품 수요 증가와 Vicfuse 전략",
+      "summary": "Vicfuse는 electronica 2026에서 인증된 회로 보호 솔루션을 앞세워 전력 효율과 신뢰성이 중요한 차세대 전자·반도체 응용을 공략하고 있습니다. 전기차, 산업용 IoT, 에지 컴퓨팅 기기 확산으로 퓨즈·보호 소자 수요가 늘어나는 가운데, 고신뢰·저전력 특성을 앞세운 부품 공급사가 시스템 설계 초기 단계부터 영향력을 키우는 추세입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
+          "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/"
+        }
+      ]
+    }
+  ]
+}

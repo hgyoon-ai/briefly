@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-17",
+    "to": "2026-12-23"
+  },
+  "kpis": {
+    "collected": 16,
+    "deduped": 16,
+    "uniqueTopics": 9
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 8
+    },
+    {
+      "name": "Tooling",
+      "count": 7
+    },
+    {
+      "name": "Training",
+      "count": 3
+    },
+    {
+      "name": "Product",
+      "count": 3
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Training",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 5
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Training",
+      "count": 2
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Product",
+      "count": 2
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Training",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Product",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Training",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Training",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Training",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Product",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Training",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Product",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "금융 특화 GPT-6.3 Astra 기반 ‘ChatGPT for Financial Services’ 고도화",
+      "summary": "금융 산업 전용 ChatGPT가 GPT-6.3 Astra 적용으로 재무 추론 능력과 업계 특화 응답 품질을 강화하며, 규제 환경을 고려한 데이터 활용과 워크플로우 자동화를 지원하는 방향으로 업데이트되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "대형 모델 훈련 단계에 ‘세이프티 케이스’ 제도화로 안전성 검증 강화",
+      "summary": "OpenAI가 대규모 모델 훈련을 시작·중단할지 결정할 때 ‘세이프티 케이스’를 핵심 도구로 사용하는 접근을 공개하며, 정렬·위험 평가·완화 조치 등을 사전에 구조화해 검증하는 정책과 프로세스를 구체화하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "소형 기기에서 최대 4.5배 속도 향상: LFM3·DFlash2로 경량 생성 모델 최적화",
+      "summary": "Hugging Face의 LFM3 모델이 DFlash2 드래프터를 통해 노트북·모바일 환경에서도 최대 4.5배 빠른 추론을 제공하도록 개선되며, 온디바이스 생성형 AI 실행을 현실화하는 경량·고속 모델 연구가 가속되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "기업·연구 파트너에 차세대 AI 능력을 미리 제공하는 ‘OpenAI Voyager’ 프로그램",
+      "summary": "OpenAI가 기업과 연구기관을 대상으로 새로운 프로그램 ‘Voyager’를 도입해, 차세대 모델과 기능을 조기 접속 형태로 제공하고 실제 산업·연구 현장에서의 활용 및 피드백을 통해 다음 단계 AI 역량을 공동으로 검증하려는 움직임이 나타나고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 생성형 비전 모델 추론 지연 대폭 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 확산(디퓨전) 기반 텍스트-투-이미지, 이미지 편집, 비디오 복원 등의 추론 지연을 줄이는 최적화 기법을 공개하며, 실시간 수준의 시각 생성형 AI 서비스 구현을 뒷받침하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

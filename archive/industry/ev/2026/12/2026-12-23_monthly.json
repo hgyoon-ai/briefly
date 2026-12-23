@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-24",
+    "to": "2026-12-23"
+  },
+  "kpis": {
+    "collected": 46,
+    "deduped": 46,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Investment": 24,
+      "Roadmap": 22,
+      "Competition": 22,
+      "Demand": 18,
+      "Policy": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/24-11/30)",
+      "topicCounts": {
+        "Investment": 9,
+        "Roadmap": 8,
+        "Competition": 8,
+        "Demand": 6,
+        "Policy": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/01-12/07)",
+      "topicCounts": {
+        "Investment": 5,
+        "Roadmap": 5,
+        "Competition": 6,
+        "Demand": 4,
+        "Policy": 5
+      }
+    },
+    {
+      "week": "Week 3 (12/08-12/14)",
+      "topicCounts": {
+        "Investment": 8,
+        "Roadmap": 5,
+        "Competition": 7,
+        "Demand": 7,
+        "Policy": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/15-12/21)",
+      "topicCounts": {
+        "Investment": 9,
+        "Roadmap": 11,
+        "Competition": 9,
+        "Demand": 7,
+        "Policy": 7
+      }
+    },
+    {
+      "week": "Week 5 (12/22-12/23)",
+      "topicCounts": {
+        "Investment": 2,
+        "Roadmap": 3,
+        "Competition": 2,
+        "Demand": 2,
+        "Policy": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ev-1",
+      "status": "ONGOING",
+      "title": "도요타 전고체 배터리 로드맵 가시화 (2027~2028년 상용화 목표)",
+      "summary": "도요타가 2027~2028년 전고체 배터리 기반 전기차 상용화를 예고하며 최대 1,200km 수준의 장거리 주행을 목표로 하고 있다. 이는 글로벌 완성차 간 차세대 배터리 경쟁이 본격화되고 있음을 보여주는 중장기 기술·경쟁 이슈다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+          "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "status": "SHIFTING",
+      "title": "미국 전기차 보급 둔화 vs EU·중국 고성장 간 글로벌 격차 확대",
+      "summary": "2026년 미국의 전기차 신차 비중이 6.4%로 후퇴한 반면 EU는 24.2%, 중국은 41%를 기록하며, 주요 시장 간 EV 전환 속도 차이가 뚜렷해지고 있다. 정책·수요 환경 변화에 따라 미국의 전기차 전략 수정 가능성이 부각되는 국면이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "2026 in EVs: the year the US gave up while the world went electric",
+          "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/"
+        }
+      ]
+    },
+    {
+      "id": "ev-3",
+      "status": "NEW",
+      "title": "도요타 인디애나 전기 지게차 공장 가동으로 북미 상업용 EV 생산 확대",
+      "summary": "도요타 머티리얼 핸들링이 인디애나에 1억 달러 규모 전기 지게차 공장을 가동하며 미국산 전기 지게차 출하를 시작했다. 물류·산업용 전동화 수요에 대응하는 북미 상업용 EV 제조 기반 확대 이슈다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Made in America: Toyota’s $100 million electric forklift factory",
+          "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "status": "ONGOING",
+      "title": "덴마크, 사실상 내연기관 승용 신차 퇴출로 EV 100%에 근접",
+      "summary": "덴마크가 도로 위 EV 77만7천 대를 돌파하며 신규 휘발유 승용차 판매가 거의 사라진 두 번째 국가가 됐다. 2030년 EV 보급 목표를 조기 달성하며 보다 공격적인 탈내연기관·전동화 정책 강화가 가능한 수준임을 입증했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+          "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "NEW",
+      "title": "전기 대형 트럭·충전 인프라에 대한 신규 투자와 프리미엄 EV 트럭 출시",
+      "summary": "메르세데스-벤츠의 800마력급 신형 차량 소개와 함께 ZET Scale이 테슬라 전기 세미 2,500대 도입 자금 지원 계획을 발표했다. 이는 화물·물류 부문의 대형 전기 트럭 전환과 고출력 충전 인프라 확대를 동시에 자극하는 투자 이슈다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
+          "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
+        }
+      ]
+    }
+  ]
+}

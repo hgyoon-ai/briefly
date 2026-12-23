@@ -1,79 +1,107 @@
 {
   "range": {
-    "from": "2026-11-23",
-    "to": "2026-12-22"
+    "from": "2026-11-24",
+    "to": "2026-12-23"
   },
   "kpis": {
-    "collected": 48,
-    "deduped": 48,
+    "collected": 53,
+    "deduped": 53,
     "uniqueTopics": 7,
     "marketShare": {
-      "Roadmap": 27,
-      "Manufacturing": 25,
+      "Roadmap": 26,
+      "Manufacturing": 24,
+      "Earnings": 20,
       "Investment": 18,
-      "Earnings": 17,
-      "Competition": 14,
+      "Demand": 13,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/23-11/29)",
+      "week": "Week 1 (11/24-11/30)",
       "topicCounts": {
         "Roadmap": 3,
         "Manufacturing": 5,
+        "Earnings": 0,
         "Investment": 4,
-        "Earnings": 0,
-        "Competition": 2
+        "Demand": 2
       }
     },
     {
-      "week": "Week 2 (11/30-12/06)",
+      "week": "Week 2 (12/01-12/07)",
       "topicCounts": {
-        "Roadmap": 9,
-        "Manufacturing": 7,
-        "Investment": 3,
-        "Earnings": 0,
-        "Competition": 6
-      }
-    },
-    {
-      "week": "Week 3 (12/07-12/13)",
-      "topicCounts": {
-        "Roadmap": 7,
+        "Roadmap": 8,
         "Manufacturing": 6,
-        "Investment": 5,
-        "Earnings": 2,
-        "Competition": 4
+        "Earnings": 0,
+        "Investment": 3,
+        "Demand": 2
       }
     },
     {
-      "week": "Week 4 (12/14-12/20)",
+      "week": "Week 3 (12/08-12/14)",
       "topicCounts": {
         "Roadmap": 5,
         "Manufacturing": 4,
+        "Earnings": 2,
         "Investment": 4,
-        "Earnings": 13,
-        "Competition": 1
+        "Demand": 4
       }
     },
     {
-      "week": "Week 5 (12/21-12/22)",
+      "week": "Week 4 (12/15-12/21)",
       "topicCounts": {
-        "Roadmap": 2,
-        "Manufacturing": 2,
+        "Roadmap": 5,
+        "Manufacturing": 4,
+        "Earnings": 11,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/22-12/23)",
+      "topicCounts": {
+        "Roadmap": 1,
+        "Manufacturing": 0,
+        "Earnings": 4,
         "Investment": 1,
-        "Earnings": 1,
-        "Competition": 0
+        "Demand": 1
       }
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "semic-1",
+      "status": "NEW",
+      "title": "AI-EDA 대형사 부상과 팹리스·설계 생태계 경쟁 구도 변화",
+      "summary": "OpenAI, Anthropic 등 빅테크와 Synopsys, Cadence 같은 전통 EDA 강자가 AI 기반 설계자동화(EDA)에 빠르게 진입·확대하면서 스타트업과 중소 설계툴 업체의 입지가 위축되고 있습니다. 향후 반도체 설계 경쟁력은 차별화된 설계·공정 데이터, 수학적 검증 능력, 공정 물리 모델링 역량을 얼마나 확보·내재화하느냐에 따라 갈릴 가능성이 커지고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Four Giants and a Wedding",
+          "url": "https://www.eetimes.com/four-giants-and-a-wedding/"
+        }
+      ]
+    },
+    {
+      "id": "semic-2",
+      "status": "NEW",
+      "title": "글로벌 반도체 소재 수요·CAPEX 중기 전망 상향",
+      "summary": "TechInsights 자료에 따르면 2027년까지 반도체 설비투자가 약 27% 증가하고, 메모리가 전체 반도체 매출의 약 62%를 차지할 것으로 예상됩니다. 250개 이상의 소재 공급사와 1,000개 이상의 팹 데이터를 바탕으로 노드·지역·디바이스별 수요를 추적하는 인텔리전스 플랫폼이 무료 계정 형태로 개방되면서, 소재·장비사와 칩 메이커의 중기 투자·공급망 전략에 활용도가 커질 전망입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "TechInsights",
+          "title": "Semiconductor Materials Market Intelligence",
+          "url": "https://www.techinsights.com/semiconductor-materials-market-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "semic-3",
       "status": "ONGOING",
-      "title": "미·캐나다 반도체 코리도 확장과 관세 리스크 속 북미 공급망 재편",
-      "summary": "미국·캐나다 동북부 반도체 제조 코리도가 12개 신규 기관 합류로 27개 조직 규모로 확대되며, 양국 정부·지자체가 제조·인력 양성·공급망 협력을 강화하는 동시에 관세·무역 마찰이라는 구조적 리스크 관리가 핵심 이슈로 부상하고 있습니다.",
+      "title": "미·캐나다 동북부 반도체 제조 코리도 확장과 공급망 블록화",
+      "summary": "미국과 캐나다 동북부를 잇는 반도체 제조 코리도에 12개 신규 기관이 합류해 총 27개 조직으로 확대되면서, 양국 정부·지자체가 반도체 생산, 인력양성, 공급망 협력을 공식적으로 강화하고 있습니다. 동시에 양국 간 관세·통상 마찰이 여전해, 북미 내 공급망 재편이 기회와 정책 리스크를 동시에 안고 진행되는 국면입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,24 +112,10 @@
       ]
     },
     {
-      "id": 2,
-      "status": "ONGOING",
-      "title": "심천 IIC 2026, AI 중심 글로벌 반도체·전자 공급망 재편 논의",
-      "summary": "IIC Shenzhen 2026 컨퍼런스에서 주요 전시업체와 업계 관계자들이 모여 AI가 반도체 및 전자 부품 산업 수요 구조와 제조 전략, 글로벌 공급망 연계를 어떻게 재편하는지 논의하며, 중국·글로벌 공급망의 상호 의존성과 리스크 분산이 지속 이슈로 다뤄지고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Link the Supply Chain for Shared Resilience",
-          "url": "https://www.eetimes.com/link-the-supply-chain-for-shared-resilience/"
-        }
-      ]
-    },
-    {
-      "id": 3,
+      "id": "semic-4",
       "status": "NEW",
-      "title": "CES 2027을 겨냥한 AI 메모리·고밀도 스토리지 경쟁 본격화",
-      "summary": "BIWIN이 CES 2027에서 AI 컴퓨팅용 고대역폭 메모리와 고밀도 스토리지, 특히 엔터프라이즈 포트폴리오 중심의 신규 솔루션을 선보일 예정으로, 데이터센터·AI 워크로드 대응을 위한 메모리·스토리지 기술·투자 경쟁이 심화되는 흐름을 보여줍니다.",
+      "title": "AI 컴퓨팅 특화 고대역폭 메모리·스토리지 제품 로드맵 가속",
+      "summary": "BIWIN이 CES 2027에서 AI 서버·데이터센터용 고대역폭 메모리와 고밀도 스토리지를 대거 공개할 예정입니다. 특히 엔터프라이즈 포트폴리오에 초점을 맞춘 제품군이 강화되고 있어, AI 워크로드 증가에 대응한 메모리·스토리지 반도체 수요 확대와 신규 경쟁 구도가 본격화되는 신호로 해석됩니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,30 +126,16 @@
       ]
     },
     {
-      "id": 4,
+      "id": "semic-5",
       "status": "NEW",
-      "title": "포스트 양자 암호 시대 조기 도래에 따른 보안 반도체 아키텍처 전환",
-      "summary": "AI 기반 암호 해킹 경고와 함께 포스트 양자 암호(PQC)의 조기 도입 필요성이 부각되면서, 루트 오브 트러스트, 시큐어 부트, 암호 알고리즘 교체 유연성을 반도체 설계 단계에서 재점검·재구성해야 하는 하드웨어 보안 전환 이슈가 커지고 있습니다.",
+      "title": "저전력·고신뢰 회로 보호 부품 수요 증가와 Vicfuse 전략",
+      "summary": "Vicfuse는 electronica 2026에서 인증된 회로 보호 솔루션을 앞세워 전력 효율과 신뢰성이 중요한 차세대 전자·반도체 응용을 공략하고 있습니다. 전기차, 산업용 IoT, 에지 컴퓨팅 기기 확산으로 퓨즈·보호 소자 수요가 늘어나는 가운데, 고신뢰·저전력 특성을 앞세운 부품 공급사가 시스템 설계 초기 단계부터 영향력을 키우는 추세입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "NEW",
-      "title": "스페인 반도체 스타트업 붐: 월 1개 신설이 촉발하는 유럽 팹리스·디자인 허브 경쟁",
-      "summary": "스페인이 최근 4년간 월 1개꼴로 반도체 회사를 설립하며 빠르게 생태계를 확장하고 있어, 인력·자본·인프라 스케일업 과제와 함께 유럽 내 팹리스·설계 중심국으로 부상할 수 있을지에 대한 경쟁 구도가 부각되고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Spain Creates One Semiconductor Company Every Month",
-          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/"
+          "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
+          "url": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/"
         }
       ]
     }

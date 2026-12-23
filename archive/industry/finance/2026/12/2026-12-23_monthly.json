@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-24",
+    "to": "2026-12-23"
+  },
+  "kpis": {
+    "collected": 50,
+    "deduped": 50,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Regulation": 34,
+      "MarketInfra": 31,
+      "Policy": 21,
+      "Compliance": 8,
+      "Security": 6,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/24-11/30)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 8,
+        "Policy": 4,
+        "Compliance": 3,
+        "Security": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/01-12/07)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Compliance": 1,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 3 (12/08-12/14)",
+      "topicCounts": {
+        "Regulation": 5,
+        "MarketInfra": 6,
+        "Policy": 5,
+        "Compliance": 3,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/15-12/21)",
+      "topicCounts": {
+        "Regulation": 14,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/22-12/23)",
+      "topicCounts": {
+        "Regulation": 4,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "개인 종목 퀀트 신호 활용한 미국 중소형주 매매 전략 부상",
+      "summary": "피델리티 D & D 뱅코프 사례처럼 국내 투자 정보 서비스가 퀀트 기반 매도·매수 신호를 제시하며 미국 중소형주 단기 매매 전략이 부각되고 있다. 개별 종목에 대한 신호 제공과 성과 검증 콘텐츠가 늘면서, 고금리·변동성 장세 속에서 알파 추구형 개인투자자 수요가 확대되는 흐름이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[MK시그널] 피델리티 D & D 뱅코프 매도신호 포착, 수익률 30.6% 달성",
+          "url": "https://www.mk.co.kr/news/stock/12241032"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "힐튼, 나스닥100 편입과 자산 경량화 모델로 재평가",
+      "summary": "힐튼이 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되며 글로벌 호텔 체인 비즈니스 모델이 재조명되고 있다. 건물을 직접 소유하지 않고 수수료 기반 관리·브랜드 수익에 집중하는 ‘자산 경량화(Asset-light)’ 전략이 안정적 캐시플로와 높은 수익성을 바탕으로 기관·지수 추종 자금 유입을 이끄는 구도다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "사이버 보안 리스크 확대로 실물 금 등 안전자산 선호 심화",
+      "summary": "AI 시대 해킹·사이버 공격 우려가 커지면서 디지털 자산과 예금만으로는 리스크를 감당하기 어렵다는 인식이 확산되고 있다. 은행권의 실물 금 문의 증가, 런던 귀금속협회 재고 확대, 블룸버그가 언급한 ‘꼬리위험 분산 수단’으로서 금의 역할 강화가 맞물리며 글로벌 포트폴리오에서 실물 금·현물 기반 상품 비중이 다시 늘어나는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 일정 재연기로 플랫폼 규제·밸류에이션 불확실성 확대",
+      "summary": "카카오의 인적분할 기준일이 내년 3월 1일로 다시 미뤄지고, 카카오AI 재상장 심사도 3월 23일로 연기되면서 플랫폼·AI 자회사 분할 상장 전략에 대한 규제 심사 강도와 시장 불확실성이 커지고 있다. 투자자 입장에서는 지배구조 재편과 가치 재평가 시점이 늦춰지며 할인 요인이 지속되는 한편, 빅테크 분할·상장에 대한 정책·규제 방향을 재점검할 필요가 커진 상황이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "비트코인 50% 급락 이후 자금 흐름·거래소 유동성 리스크 재부각",
+      "summary": "비트코인이 약 50% 급락하면서 투자자 손실뿐 아니라 시장 구조 리스크가 다시 논의되고 있다. 시가총액 축소로 유동성이 빠르게 위축되고, 거래소·대형 플레이어의 레버리지·담보 구조에 대한 우려가 커지는 가운데 규제 강화 논의와 디지털 자산 리스크 관리 체계 재정비 필요성이 동시에 제기되는 국면이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    }
+  ]
+}

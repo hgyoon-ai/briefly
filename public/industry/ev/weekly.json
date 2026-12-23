@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
+    "from": "2026-12-17",
+    "to": "2026-12-23"
   },
   "kpis": {
     "collected": 12,
@@ -22,58 +22,34 @@
       "count": 8
     },
     {
-      "name": "Policy",
+      "name": "Competition",
       "count": 7
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-16",
-      "dayOfWeek": "Wed",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
       "topic": "Roadmap",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
       "topic": "Investment",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
       "topic": "Demand",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-17",
       "dayOfWeek": "Thu",
-      "topic": "Policy",
-      "count": 1
+      "topic": "Competition",
+      "count": 0
     },
     {
       "date": "2026-12-18",
@@ -96,7 +72,7 @@
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
-      "topic": "Policy",
+      "topic": "Competition",
       "count": 2
     },
     {
@@ -120,8 +96,8 @@
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 0
+      "topic": "Competition",
+      "count": 1
     },
     {
       "date": "2026-12-20",
@@ -144,8 +120,8 @@
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Policy",
-      "count": 3
+      "topic": "Competition",
+      "count": 2
     },
     {
       "date": "2026-12-21",
@@ -168,7 +144,7 @@
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Policy",
+      "topic": "Competition",
       "count": 0
     },
     {
@@ -192,16 +168,68 @@
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Policy",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
       "count": 1
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Competition",
+      "count": 2
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "ONGOING",
+      "title": "도요타 전고체 배터리 EV 로드맵 가시화 (2027~2028 상용화 계획)",
+      "summary": "도요타가 2027~2028년 전고체 배터리 전기차 상용화를 예고하며 최대 약 1,200km 주행거리 목표를 제시했다. 이는 EV 주행거리·충전 경쟁 구도를 근본적으로 바꿀 수 있는 중장기 기술 이슈로, 글로벌 완성차·배터리 기업들의 투자·로드맵 조정에 영향을 줄 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+          "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "미국 EV 보급 정체 vs EU·중국 확산 가속화",
+      "summary": "2026년 미국 EV 신차 비중이 6.4%로 전년 대비 후퇴한 반면, EU는 24.2%, 중국은 41%를 기록하며 전기차 전환 격차가 확대되고 있다. 정책·인센티브 약화와 정치적 불확실성이 미국 수요 둔화를 이끄는 가운데, 유럽·중국은 규제와 보조금, 현지 생산 확대를 통해 EV 전환을 가속 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "2026 in EVs: the year the US gave up while the world went electric",
+          "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "도요타, 미국 인디애나에 1억 달러 규모 전기 지게차 공장 가동 시작",
-      "summary": "도요타 머티리얼 핸들링이 인디애나에서 1억 달러를 투입한 전기 지게차 전용 공장 생산을 공식 시작해 미국 내 상업·물류용 전동화 설비 공급이 본격 확대되고 있다. 첫 미국산 전기 지게차가 이미 고객 인도를 시작하며 북미 산업용 EV 전환이 가속화되는 신호로 해석된다.",
+      "title": "미국 내 전동화 물류·지게차 제조 허브 부상",
+      "summary": "도요타가 인디애나주에 1억 달러를 투입한 전기 지게차 공장 가동을 시작하며 미국산 전기 지게차 고객 인도가 본격화됐다. 물류·창고용 상업 EV 수요 확대에 대응해 미국 내 생산 거점을 구축하는 움직임이 강화되고 있으며, 산업용 전동화 시장이 새로운 성장 축으로 부상하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,10 +240,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "ONGOING",
-      "title": "덴마크, 신규 휘발유차 판매 사실상 종식…2030 EV 목표 조기 달성",
-      "summary": "덴마크 도로 위 전기차가 약 77만7천 대에 이르며 신규 휘발유 승용차 판매가 사실상 사라진 두 번째 국가가 됐다. 2020년에 세운 2030년 전기차 보급 목표를 예정보다 앞당겨 달성하면서, 더 강화된 탈내연 정책과 인프라 투자가 가능하다는 점을 입증하고 있다.",
+      "title": "덴마크, 내연기관 승용차 신규 판매 사실상 종식",
+      "summary": "덴마크가 도로 위 EV 77만7천 대를 달성하며 신규 휘발유 승용차 판매가 거의 사라진 두 번째 국가가 됐다. 2030년 EV 보급 목표를 예상보다 앞당겨 달성함으로써, 강력한 정책·인프라 조합이 조기 내연기관 퇴출과 야심찬 상향 목표 설정을 가능케 한다는 사례로 부각되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,38 +254,10 @@
       ]
     },
     {
-      "id": 3,
-      "status": "ONGOING",
-      "title": "프랑스, 비전철 구간도 운행 가능한 전기 하이브리드 수면열차 도입",
-      "summary": "프랑스가 전철 카테너리와 비전철 구간 디젤 운행을 모두 지원하는 듀얼 모드 유로듀얼 기관차 27대를 도입해 야간 수면열차를 전동화한다. 시속 100마일급 성능과 강력한 전기 모터로 비전철 구간에서도 운행 연속성을 확보하며, 장거리 철도 부문의 탄소 감축과 서비스 안정성을 동시에 노린다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
-          "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "테슬라, 텍사스 라운드록 로보택시 서비스 충돌 사고 후 중단",
-      "summary": "테슬라가 텍사스 라운드록에서 서비스 시작 2주 만에 로보택시(사이버캡) 운영을 멈췄다. 고속도로 가드레일과의 충돌 사고가 발생했으며, 첫 치명적 오토파일럿 사고와 유사한 양상이라는 보도가 나오면서 완전자율주행 상용화 일정과 규제 환경에 변동 가능성이 커지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
-        }
-      ]
-    },
-    {
       "id": 5,
       "status": "ONGOING",
-      "title": "볼보, 청두·겐트 공장 매각으로 유동성 확보…전동화 전환 속 구조조정",
-      "summary": "볼보 자동차가 재무 건전성 회복과 생존을 위해 중국 지리(Geely)에 청두·겐트 두 대형 공장을 약 5억8천만 달러에 매각·이전하기로 했다. 전동화 전환 경쟁이 심화되는 가운데, 생산 구조 슬림화와 자본 재배치를 통해 EV 중심 사업 체제로 재편하려는 움직임으로 풀이된다.",
+      "title": "전동화 위기 속 볼보의 생산기지 매각·재편",
+      "summary": "볼보 자동차가 청두·겐트 공장을 지리(Geely)에 매각·이전하며 재무 안정과 유동성 확보에 나섰다. EV 전환 투자와 수익성 압박이 커지는 가운데, 유럽·중국 생산 구조를 경량화하고 지리와 역할을 재조정하는 생존 전략으로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
