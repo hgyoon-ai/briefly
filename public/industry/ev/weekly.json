@@ -1,17 +1,17 @@
 {
   "range": {
-    "from": "2026-12-17",
-    "to": "2026-12-23"
+    "from": "2026-12-18",
+    "to": "2026-12-24"
   },
   "kpis": {
     "collected": 12,
     "deduped": 12,
-    "uniqueTopics": 6
+    "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "Roadmap",
-      "count": 11
+      "count": 12
     },
     {
       "name": "Investment",
@@ -23,57 +23,33 @@
     },
     {
       "name": "Competition",
-      "count": 7
+      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Roadmap",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Investment",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Demand",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Competition",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-12-19",
@@ -175,7 +151,7 @@
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
       "topic": "Roadmap",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-12-23",
@@ -187,21 +163,73 @@
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
       "topic": "Demand",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
       "topic": "Competition",
       "count": 2
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Competition",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "NEW",
+      "title": "BYD 5분 충전 기술 부상과 BMW 차세대 EV와의 기술 격차 이슈",
+      "summary": "BYD가 5분 완속 수준에 근접한 초고속 충전 기술을 선보이면서 내연기관 연료 주입 시간에 근접한 충전 속도를 제시했다. BMW를 포함한 글로벌 완성차사의 차세대 EV와 비교해 충전 기술 격차와 인프라 요구 수준이 핵심 이슈로 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
+          "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/"
+        }
+      ]
+    },
+    {
+      "id": 2,
       "status": "ONGOING",
-      "title": "도요타 전고체 배터리 EV 로드맵 가시화 (2027~2028 상용화 계획)",
-      "summary": "도요타가 2027~2028년 전고체 배터리 전기차 상용화를 예고하며 최대 약 1,200km 주행거리 목표를 제시했다. 이는 EV 주행거리·충전 경쟁 구도를 근본적으로 바꿀 수 있는 중장기 기술 이슈로, 글로벌 완성차·배터리 기업들의 투자·로드맵 조정에 영향을 줄 전망이다.",
+      "title": "기아 PV5 흥행으로 본 전기 밴 시장 성장과 라인업 확대",
+      "summary": "기아의 첫 전기 밴 PV5가 글로벌 판매 7만 대를 돌파하며 유럽 해당 차급 전기 밴 시장의 약 3분의 1을 차지했다. 상용·물류용 EV 수요가 예상보다 빠르게 확대되면서 기아의 전기 밴 라인업 확장 계획과 수익성, 플랫폼 전략이 중기 이슈로 지속되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
+          "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "도요타 전고체 배터리 2027~2028년 상용화 로드맵",
+      "summary": "도요타가 2027~2028년 전고체 배터리 기반 전기차 출시를 예고하며 최대 약 1,200km 주행거리 목표를 제시했다. 상용화 시점과 실제 성능, 원가 및 생산성 확보 여부가 향후 글로벌 EV 경쟁 구도와 배터리 투자 방향에 중요한 변수가 되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,24 +240,10 @@
       ]
     },
     {
-      "id": 2,
-      "status": "SHIFTING",
-      "title": "미국 EV 보급 정체 vs EU·중국 확산 가속화",
-      "summary": "2026년 미국 EV 신차 비중이 6.4%로 전년 대비 후퇴한 반면, EU는 24.2%, 중국은 41%를 기록하며 전기차 전환 격차가 확대되고 있다. 정책·인센티브 약화와 정치적 불확실성이 미국 수요 둔화를 이끄는 가운데, 유럽·중국은 규제와 보조금, 현지 생산 확대를 통해 EV 전환을 가속 중이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "2026 in EVs: the year the US gave up while the world went electric",
-          "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/"
-        }
-      ]
-    },
-    {
-      "id": 3,
+      "id": 4,
       "status": "NEW",
-      "title": "미국 내 전동화 물류·지게차 제조 허브 부상",
-      "summary": "도요타가 인디애나주에 1억 달러를 투입한 전기 지게차 공장 가동을 시작하며 미국산 전기 지게차 고객 인도가 본격화됐다. 물류·창고용 상업 EV 수요 확대에 대응해 미국 내 생산 거점을 구축하는 움직임이 강화되고 있으며, 산업용 전동화 시장이 새로운 성장 축으로 부상하고 있다.",
+      "title": "도요타 1억 달러 미국 전기 지게차 공장 가동과 비도로 EV 제조 확대",
+      "summary": "도요타 머티리얼 핸들링이 인디애나에서 1억 달러 규모 전기 지게차 공장 생산을 개시하고 첫 미국산 전기 지게차 인도를 시작했다. 상용·산업용 장비 전동화 투자가 확대되며 승용차 외 영역에서의 EV 제조 거점 구축이 새로운 성장 축으로 떠오르고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -240,30 +254,16 @@
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "status": "ONGOING",
-      "title": "덴마크, 내연기관 승용차 신규 판매 사실상 종식",
-      "summary": "덴마크가 도로 위 EV 77만7천 대를 달성하며 신규 휘발유 승용차 판매가 거의 사라진 두 번째 국가가 됐다. 2030년 EV 보급 목표를 예상보다 앞당겨 달성함으로써, 강력한 정책·인프라 조합이 조기 내연기관 퇴출과 야심찬 상향 목표 설정을 가능케 한다는 사례로 부각되고 있다.",
+      "title": "덴마크, 사실상 내연기관 승용 신규 판매 종식과 공격적 EV 보급 정책",
+      "summary": "덴마크가 도로 위 EV 77만7천 대를 달성하며 신규 휘발유 승용차 판매가 거의 사라진 두 번째 국가가 됐다. 2030년 EV 보급 목표를 예정보다 앞당겨 달성하면서 보조금·규제 등 정책 강화에도 시장이 이를 흡수할 수 있음을 입증해, 타 국가 정책 설계의 벤치마크로 주목된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Denmark is the second country where *nobody* buys gas cars anymore",
           "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "전동화 위기 속 볼보의 생산기지 매각·재편",
-      "summary": "볼보 자동차가 청두·겐트 공장을 지리(Geely)에 매각·이전하며 재무 안정과 유동성 확보에 나섰다. EV 전환 투자와 수익성 압박이 커지는 가운데, 유럽·중국 생산 구조를 경량화하고 지리와 역할을 재조정하는 생존 전략으로 해석된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-          "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/"
         }
       ]
     }

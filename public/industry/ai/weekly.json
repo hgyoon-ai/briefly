@@ -1,84 +1,54 @@
 {
   "range": {
-    "from": "2026-12-17",
-    "to": "2026-12-23"
+    "from": "2026-12-18",
+    "to": "2026-12-24"
   },
   "kpis": {
-    "collected": 16,
-    "deduped": 16,
+    "collected": 11,
+    "deduped": 11,
     "uniqueTopics": 9
   },
   "topTopics": [
     {
-      "name": "Models",
-      "count": 8
-    },
-    {
       "name": "Tooling",
-      "count": 7
+      "count": 5
     },
     {
-      "name": "Training",
-      "count": 3
+      "name": "Models",
+      "count": 4
     },
     {
-      "name": "Product",
-      "count": 3
+      "name": "Safety",
+      "count": 2
+    },
+    {
+      "name": "Research",
+      "count": 2
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Training",
-      "count": 0
-    },
-    {
-      "date": "2026-12-17",
-      "dayOfWeek": "Thu",
-      "topic": "Product",
-      "count": 0
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 5
-    },
-    {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
       "topic": "Tooling",
-      "count": 4
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Training",
       "count": 2
     },
     {
       "date": "2026-12-18",
       "dayOfWeek": "Fri",
-      "topic": "Product",
-      "count": 2
+      "topic": "Models",
+      "count": 1
     },
     {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Models",
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "topic": "Research",
       "count": 1
     },
     {
@@ -90,19 +60,19 @@
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Training",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Safety",
       "count": 0
     },
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Product",
-      "count": 1
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Models",
+      "topic": "Research",
       "count": 0
     },
     {
@@ -114,13 +84,25 @@
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Training",
+      "topic": "Models",
       "count": 0
     },
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Product",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
       "count": 0
     },
     {
@@ -132,25 +114,13 @@
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Tooling",
+      "topic": "Safety",
       "count": 0
     },
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Training",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Product",
-      "count": 0
-    },
-    {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Models",
+      "topic": "Research",
       "count": 1
     },
     {
@@ -162,19 +132,19 @@
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Training",
+      "topic": "Models",
       "count": 1
     },
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Product",
-      "count": 0
+      "topic": "Safety",
+      "count": 2
     },
     {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Models",
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Research",
       "count": 0
     },
     {
@@ -186,13 +156,43 @@
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Training",
+      "topic": "Models",
       "count": 0
     },
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Product",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Research",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Research",
       "count": 0
     }
   ],
@@ -200,8 +200,8 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "금융 특화 GPT-6.3 Astra 기반 ‘ChatGPT for Financial Services’ 고도화",
-      "summary": "금융 산업 전용 ChatGPT가 GPT-6.3 Astra 적용으로 재무 추론 능력과 업계 특화 응답 품질을 강화하며, 규제 환경을 고려한 데이터 활용과 워크플로우 자동화를 지원하는 방향으로 업데이트되고 있습니다.",
+      "title": "금융 서비스 특화 ChatGPT와 GPT-6.3 Astra의 고도화",
+      "summary": "금융 분야에 특화된 새로운 ChatGPT가 GPT-6.3 Astra를 통해 도입되며, 강화된 금융 추론 능력과 데이터 이해를 바탕으로 복잡한 재무 의사결정을 더 정교하게 지원하도록 업데이트되었다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -214,8 +214,8 @@
     {
       "id": 2,
       "status": "NEW",
-      "title": "대형 모델 훈련 단계에 ‘세이프티 케이스’ 제도화로 안전성 검증 강화",
-      "summary": "OpenAI가 대규모 모델 훈련을 시작·중단할지 결정할 때 ‘세이프티 케이스’를 핵심 도구로 사용하는 접근을 공개하며, 정렬·위험 평가·완화 조치 등을 사전에 구조화해 검증하는 정책과 프로세스를 구체화하고 있습니다.",
+      "title": "AI 모델 학습·배포를 위한 안전성 사례(safety cases) 프레임워크 정비",
+      "summary": "OpenAI가 대규모 모델의 학습 시작·중단 여부를 결정할 때 사용하는 ‘세이프티 케이스’ 접근 방식을 공개·정비하며, 정렬 평가와 리스크 관리 절차를 보다 체계적으로 운영하려는 방향을 제시했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,8 +228,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "소형 기기에서 최대 4.5배 속도 향상: LFM3·DFlash2로 경량 생성 모델 최적화",
-      "summary": "Hugging Face의 LFM3 모델이 DFlash2 드래프터를 통해 노트북·모바일 환경에서도 최대 4.5배 빠른 추론을 제공하도록 개선되며, 온디바이스 생성형 AI 실행을 현실화하는 경량·고속 모델 연구가 가속되고 있습니다.",
+      "title": "경량 디바이스에서의 LFM3 추론 가속: DFlash2 기반 최대 4.5배 성능 향상",
+      "summary": "Hugging Face 측은 DFlash2 드래프터를 활용해 노트북·모바일 환경에서 LFM3 모델 추론 속도를 최대 4.5배까지 끌어올렸다고 발표하며, 경량·온디바이스 LLM 활용 가능성을 넓히는 성능 최적화 성과를 공유했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -242,8 +242,8 @@
     {
       "id": 4,
       "status": "NEW",
-      "title": "기업·연구 파트너에 차세대 AI 능력을 미리 제공하는 ‘OpenAI Voyager’ 프로그램",
-      "summary": "OpenAI가 기업과 연구기관을 대상으로 새로운 프로그램 ‘Voyager’를 도입해, 차세대 모델과 기능을 조기 접속 형태로 제공하고 실제 산업·연구 현장에서의 활용 및 피드백을 통해 다음 단계 AI 역량을 공동으로 검증하려는 움직임이 나타나고 있습니다.",
+      "title": "차세대 AI 역량 조기 접점을 제공하는 OpenAI Voyager 프로그램",
+      "summary": "OpenAI는 기업과 연구자가 차세대 AI 기능을 조기 활용·피드백할 수 있는 ‘OpenAI Voyager’ 프로그램을 발표하며, 연구 협력과 실험적 활용을 통한 능력·안전성 동시 개선을 목표로 하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -256,14 +256,14 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "RTX GPU용 Torch-TensorRT-RTX로 생성형 비전 모델 추론 지연 대폭 단축",
-      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 확산(디퓨전) 기반 텍스트-투-이미지, 이미지 편집, 비디오 복원 등의 추론 지연을 줄이는 최적화 기법을 공개하며, 실시간 수준의 시각 생성형 AI 서비스 구현을 뒷받침하고 있습니다.",
+      "title": "AI 에이전트를 위한 실시간 보안 관제·감사 체계 도입",
+      "summary": "Google DeepMind는 AI 에이전트 내부에 보안 관제용 에이전트를 탑재해, 실행 중인 행동을 실시간으로 모니터링·감사하는 ‘실시간 보안 오버사이트’ 접근법을 시험하며 에이전트 기반 시스템의 안전성을 강화하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "NVIDIA Developer Blog",
-          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+          "source": "Google DeepMind Blog",
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         }
       ]
     }

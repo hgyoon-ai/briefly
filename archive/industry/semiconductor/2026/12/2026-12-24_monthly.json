@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-25",
+    "to": "2026-12-24"
+  },
+  "kpis": {
+    "collected": 54,
+    "deduped": 54,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 28,
+      "Manufacturing": 23,
+      "Earnings": 20,
+      "Investment": 16,
+      "Competition": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/25-12/01)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Manufacturing": 5,
+        "Earnings": 0,
+        "Investment": 2,
+        "Competition": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/02-12/08)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Manufacturing": 6,
+        "Earnings": 0,
+        "Investment": 4,
+        "Competition": 4
+      }
+    },
+    {
+      "week": "Week 3 (12/09-12/15)",
+      "topicCounts": {
+        "Roadmap": 4,
+        "Manufacturing": 4,
+        "Earnings": 4,
+        "Investment": 2,
+        "Competition": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/16-12/22)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Manufacturing": 6,
+        "Earnings": 12,
+        "Investment": 5,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/23-12/24)",
+      "topicCounts": {
+        "Roadmap": 3,
+        "Manufacturing": 0,
+        "Earnings": 0,
+        "Investment": 0,
+        "Competition": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "반도체 설계 검증용 EDA 경쟁 심화: Siemens의 Breker 인수",
+      "summary": "Siemens가 Breker 인수를 통해 복잡해지는 SoC 상호작용과 내부 자가 개발 검증 인프라 한계를 상업 솔루션으로 대체하려는 전략을 강화했습니다. 이는 AI·초대형 SoC 시대에 검증 자동화·생산성 향상을 둘러싼 EDA 경쟁 심화와 대형 벤더 중심 시장 재편을 시사합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "AI가 이끄는 EDA 판도 변화: 빅테크·대형 EDA와 스타트업 간 경쟁",
+      "summary": "OpenAI·Anthropic와 Synopsys·Cadence 등 대형 플레이어가 AI-EDA 영역에서 협력·경쟁 구도를 형성하며, 설계 자동화와 검증 효율 극대화를 둘러싼 스타트업의 입지가 압박받고 있습니다. 향후 차별화 요소로 공정·디바이스 물리, 검증 가능성, 독자 데이터셋이 부각될 전망입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Four Giants and a Wedding",
+          "url": "https://www.eetimes.com/four-giants-and-a-wedding/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "글로벌 반도체 소재 수요·설비투자 중기 전망",
+      "summary": "TechInsights는 250개 이상 소재 공급사, 1,000개 이상의 팹 데이터를 기반으로 2027년 반도체 설비투자가 27% 증가하고, 메모리 매출 비중이 62%에 달할 것이라는 전망을 제시했습니다. 노드·지역·디바이스별 세분화 수요 인텔리전스는 소재·장비사는 물론 팹 투자 전략 수립의 핵심 지표로 활용될 수 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "TechInsights",
+          "title": "Semiconductor Materials Market Intelligence",
+          "url": "https://www.techinsights.com/semiconductor-materials-market-intelligence"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "미·캐나다 동북부 반도체 제조 코리도 확장과 통상 마찰",
+      "summary": "미국·캐나다 동북부 반도체 제조 코리도에 12개 신규 기관이 합류해 총 27개 조직으로 확대되며, 제조·인력 양성·공급망 협력이 강화되고 있습니다. 동시에 관세·통상 갈등이 교차하며 북미 내 반도체 가치사슬 재편과 투자 리스크 관리가 중장기 이슈로 부상하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "차세대 무선 칩을 향한 블루투스 HDT·고속 전송 로드맵",
+      "summary": "Telink TL753X와 블루투스 HDT 기술로 기존 블루투스 LE 2M PHY의 2Mbps 한계를 사실상 돌파해, 무손실 공간 음향, 고해상 컬러 웨어러블, 엣지 디바이스 등 고대역폭 애플리케이션을 지원하는 새로운 무선 칩 수요가 열리고 있습니다. 이는 오디오·웨어러블·IoT 반도체의 기능·전력 설계 기준을 재정의할 수 있는 흐름입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+          "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/"
+        }
+      ]
+    }
+  ]
+}

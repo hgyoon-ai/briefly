@@ -1,79 +1,107 @@
 {
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-12-23"
+    "from": "2026-11-25",
+    "to": "2026-12-24"
   },
   "kpis": {
     "collected": 46,
     "deduped": 46,
     "uniqueTopics": 7,
     "marketShare": {
-      "Investment": 24,
-      "Roadmap": 22,
-      "Competition": 22,
-      "Demand": 18,
+      "Investment": 23,
+      "Roadmap": 23,
+      "Competition": 21,
+      "Demand": 19,
       "Policy": 14,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/24-11/30)",
+      "week": "Week 1 (11/25-12/01)",
       "topicCounts": {
         "Investment": 9,
         "Roadmap": 8,
-        "Competition": 8,
-        "Demand": 6,
-        "Policy": 3
-      }
-    },
-    {
-      "week": "Week 2 (12/01-12/07)",
-      "topicCounts": {
-        "Investment": 5,
-        "Roadmap": 5,
-        "Competition": 6,
-        "Demand": 4,
-        "Policy": 5
-      }
-    },
-    {
-      "week": "Week 3 (12/08-12/14)",
-      "topicCounts": {
-        "Investment": 8,
-        "Roadmap": 5,
         "Competition": 7,
         "Demand": 7,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 2 (12/02-12/08)",
+      "topicCounts": {
+        "Investment": 5,
+        "Roadmap": 4,
+        "Competition": 6,
+        "Demand": 4,
+        "Policy": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/09-12/15)",
+      "topicCounts": {
+        "Investment": 6,
+        "Roadmap": 3,
+        "Competition": 4,
+        "Demand": 6,
         "Policy": 2
       }
     },
     {
-      "week": "Week 4 (12/15-12/21)",
+      "week": "Week 4 (12/16-12/22)",
       "topicCounts": {
         "Investment": 9,
-        "Roadmap": 11,
-        "Competition": 9,
+        "Roadmap": 10,
+        "Competition": 7,
         "Demand": 7,
         "Policy": 7
       }
     },
     {
-      "week": "Week 5 (12/22-12/23)",
+      "week": "Week 5 (12/23-12/24)",
       "topicCounts": {
-        "Investment": 2,
-        "Roadmap": 3,
-        "Competition": 2,
-        "Demand": 2,
-        "Policy": 1
+        "Investment": 1,
+        "Roadmap": 2,
+        "Competition": 1,
+        "Demand": 1,
+        "Policy": 0
       }
     }
   ],
   "topIssues": [
     {
-      "id": "ev-1",
+      "id": 1,
+      "status": "NEW",
+      "title": "BYD 5분대 초고속 충전 기술 부상과 글로벌 완성차의 충전 성능 경쟁",
+      "summary": "BYD가 사실상 ‘5분 완속 수준’의 초고속 충전 기술을 앞세우며 내연기관 주유에 근접한 충전 시간을 제시함에 따라, BMW 등 글로벌 완성차 업체들이 차세대 전기차에서 충전 속도·효율 경쟁을 본격화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
+          "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/"
+        }
+      ]
+    },
+    {
+      "id": 2,
       "status": "ONGOING",
-      "title": "도요타 전고체 배터리 로드맵 가시화 (2027~2028년 상용화 목표)",
-      "summary": "도요타가 2027~2028년 전고체 배터리 기반 전기차 상용화를 예고하며 최대 1,200km 수준의 장거리 주행을 목표로 하고 있다. 이는 글로벌 완성차 간 차세대 배터리 경쟁이 본격화되고 있음을 보여주는 중장기 기술·경쟁 이슈다.",
+      "title": "기아 PV5 흥행과 전기 밴 시장 확대",
+      "summary": "기아의 첫 전기 밴 PV5가 글로벌 판매 7만 대를 돌파하며 유럽 전기 밴 시장 점유율 약 3분의 1을 차지하는 등 흥행에 성공했고, 이를 기반으로 기아의 전기 밴 라인업 확대와 상용 EV 시장 공략이 가속화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
+          "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "도요타 전고체 배터리 2027~2028 상용화 로드맵",
+      "summary": "도요타가 2027~2028년 전고체 배터리 탑재 전기차 양산을 예고하며, 1회 충전 최대 약 1,200km 주행을 목표로 하는 차세대 배터리 기술 개발에 속도를 내고 있어 글로벌 배터리·EV 경쟁 구도가 재편될 조짐을 보이고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,24 +112,10 @@
       ]
     },
     {
-      "id": "ev-2",
-      "status": "SHIFTING",
-      "title": "미국 전기차 보급 둔화 vs EU·중국 고성장 간 글로벌 격차 확대",
-      "summary": "2026년 미국의 전기차 신차 비중이 6.4%로 후퇴한 반면 EU는 24.2%, 중국은 41%를 기록하며, 주요 시장 간 EV 전환 속도 차이가 뚜렷해지고 있다. 정책·수요 환경 변화에 따라 미국의 전기차 전략 수정 가능성이 부각되는 국면이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "2026 in EVs: the year the US gave up while the world went electric",
-          "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/"
-        }
-      ]
-    },
-    {
-      "id": "ev-3",
+      "id": 4,
       "status": "NEW",
-      "title": "도요타 인디애나 전기 지게차 공장 가동으로 북미 상업용 EV 생산 확대",
-      "summary": "도요타 머티리얼 핸들링이 인디애나에 1억 달러 규모 전기 지게차 공장을 가동하며 미국산 전기 지게차 출하를 시작했다. 물류·산업용 전동화 수요에 대응하는 북미 상업용 EV 제조 기반 확대 이슈다.",
+      "title": "미국 인디애나 도요타 전기 지게차 공장 가동과 산업용 EV 전환",
+      "summary": "도요타 머티리얼 핸들링이 인디애나에 1억 달러를 투입한 전기 지게차 공장 가동을 시작하고, 첫 미국산 전기 지게차 출고를 개시하면서 물류·산업용 장비 분야에서도 전동화 투자가 본격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,30 +126,16 @@
       ]
     },
     {
-      "id": "ev-4",
+      "id": 5,
       "status": "ONGOING",
-      "title": "덴마크, 사실상 내연기관 승용 신차 퇴출로 EV 100%에 근접",
-      "summary": "덴마크가 도로 위 EV 77만7천 대를 돌파하며 신규 휘발유 승용차 판매가 거의 사라진 두 번째 국가가 됐다. 2030년 EV 보급 목표를 조기 달성하며 보다 공격적인 탈내연기관·전동화 정책 강화가 가능한 수준임을 입증했다.",
+      "title": "덴마크, 사실상 휘발유 승용차 신차 판매 ‘제로’ 국가로 전환",
+      "summary": "덴마크가 전기차 77만7천 대 보급을 달성하며 신규 휘발유 승용차 판매가 사실상 사라진 두 번째 국가가 되었고, 2030년 EV 보급 목표를 앞당겨 달성하면서 더 강한 전동화 정책 목표도 충분히 이행 가능함을 입증했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Denmark is the second country where *nobody* buys gas cars anymore",
           "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
-      "status": "NEW",
-      "title": "전기 대형 트럭·충전 인프라에 대한 신규 투자와 프리미엄 EV 트럭 출시",
-      "summary": "메르세데스-벤츠의 800마력급 신형 차량 소개와 함께 ZET Scale이 테슬라 전기 세미 2,500대 도입 자금 지원 계획을 발표했다. 이는 화물·물류 부문의 대형 전기 트럭 전환과 고출력 충전 인프라 확대를 동시에 자극하는 투자 이슈다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-          "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/"
         }
       ]
     }

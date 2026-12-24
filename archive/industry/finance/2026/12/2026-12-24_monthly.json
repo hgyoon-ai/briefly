@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-25",
+    "to": "2026-12-24"
+  },
+  "kpis": {
+    "collected": 51,
+    "deduped": 51,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Regulation": 36,
+      "MarketInfra": 31,
+      "Policy": 20,
+      "Compliance": 7,
+      "Security": 6,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/25-12/01)",
+      "topicCounts": {
+        "Regulation": 1,
+        "MarketInfra": 9,
+        "Policy": 4,
+        "Compliance": 2,
+        "Security": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/02-12/08)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 8,
+        "Policy": 6,
+        "Compliance": 1,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 3 (12/09-12/15)",
+      "topicCounts": {
+        "Regulation": 5,
+        "MarketInfra": 5,
+        "Policy": 4,
+        "Compliance": 1,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/16-12/22)",
+      "topicCounts": {
+        "Regulation": 14,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/23-12/24)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "미 반도체주 반등에 따른 코스피 반도체 랠리",
+      "summary": "미국 반도체주 반등 영향으로 코스피가 5300선에 근접하며 강세를 보였고, 삼성전자·SK하이닉스 등 국내 대표 반도체주가 동반 상승하며 지수 상승을 주도했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
+          "url": "https://www.mk.co.kr/news/stock/12241966"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "힐튼, 나스닥 이전 및 나스닥100 편입으로 드러난 자산경량 호텔 비즈니스 모델",
+      "summary": "글로벌 호텔 체인 힐튼이 나스닥으로 이전하고 나스닥100 지수에 편입되면서, 부동산 소유 대신 위탁운영·프랜차이즈 수수료에 기반한 자산경량화 모델이 안정적 수익원을 가진 성장 스토리로 재조명되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "디지털 해킹 리스크 확대로 실물 금 수요 급증",
+      "summary": "AI·해킹 위협이 금융계정과 국가기밀까지 확산되면서 전자·계좌 기반 자산의 보안 우려가 커지고 있다. 이에 따라 은행권에서 실물 금 관련 문의와 수요가 늘고, 실물 금을 tail-risk 분산 수단으로 활용하려는 움직임이 강화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할 및 카카오AI 재상장 일정 재차 연기",
+      "summary": "카카오의 인적분할 기준일이 내년 3월 1일로 다시 연기되고, 카카오AI 재상장·변경상장 심사 기한도 3월 23일로 지연되면서 지배구조 개편 일정과 플랫폼·AI 사업 가치 재평가 시점이 뒤로 밀리고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "비트코인 가격 반토막 이후 유동성·자금흐름 불안 가시화",
+      "summary": "비트코인 가격이 약 50% 급락하면서 시가총액 증발과 함께 거래소 유동성 및 자금흐름, 투자심리 위축 문제가 부각되고 있으며, 디지털 자산 시장 구조와 리스크 관리 체계에 대한 재점검 필요성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    }
+  ]
+}

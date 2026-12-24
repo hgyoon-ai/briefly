@@ -1,0 +1,153 @@
+{
+  "range": {
+    "from": "2026-11-25",
+    "to": "2026-12-24"
+  },
+  "kpis": {
+    "collected": 112,
+    "deduped": 112,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 31,
+      "Policy": 22,
+      "Supply": 21,
+      "Rental": 13,
+      "Construction": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/25-12/01)",
+      "topicCounts": {
+        "Market": 18,
+        "Policy": 10,
+        "Supply": 11,
+        "Rental": 6,
+        "Construction": 9
+      }
+    },
+    {
+      "week": "Week 2 (12/02-12/08)",
+      "topicCounts": {
+        "Market": 18,
+        "Policy": 9,
+        "Supply": 9,
+        "Rental": 8,
+        "Construction": 9
+      }
+    },
+    {
+      "week": "Week 3 (12/09-12/15)",
+      "topicCounts": {
+        "Market": 12,
+        "Policy": 11,
+        "Supply": 11,
+        "Rental": 5,
+        "Construction": 8
+      }
+    },
+    {
+      "week": "Week 4 (12/16-12/22)",
+      "topicCounts": {
+        "Market": 14,
+        "Policy": 13,
+        "Supply": 8,
+        "Rental": 6,
+        "Construction": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/23-12/24)",
+      "topicCounts": {
+        "Market": 3,
+        "Policy": 3,
+        "Supply": 3,
+        "Rental": 2,
+        "Construction": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "서울·수도권 신규 주택 분양과 도시정비를 통한 공급 확대",
+      "summary": "서울 서대문구 홍은동 가로주택정비(서대문포레스트힐 중앙하이츠), 서울 삼양사거리·왕십리역 일대 정비, 경기 남양주 진접2지구(남양주풍양역 대광로제비앙 퍼스티어) 등에서 신규 아파트 공급이 이어지며 역세권·정비사업 중심의 도심 공급 확대 흐름이 뚜렷하다.",
+      "articleCount": 3,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘서대문포레스트힐 중앙하이츠’ 24일 홍보관 개관…일반분양 77세대 공급",
+          "url": "https://biz.heraldcorp.com/article/10979421"
+        },
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "삼양사거리역·왕십리역 일대 719가구 공급…고속터미널역 인근엔 20층 업무시설 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10979257"
+        },
+        {
+          "source": "매일경제(부동산)",
+          "title": "“4·9호선 걸어서 이용”…‘남양주풍양역 대광로제비앙 퍼스티어’ 1월 공급",
+          "url": "https://www.mk.co.kr/news/realestate/12241951"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "서울 오피스텔 월세 급등과 전세난으로 인한 임대시장 부담 심화",
+      "summary": "서울 오피스텔 평균 월세가 100만원에 육박하는 등 월세 선호와 전세난이 겹치면서 1~2인 가구와 자취생의 주거비 부담이 크게 늘고 있으며, 단기간 내 개선 가능성이 낮다는 전망이 나온다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…100만원 육박한 서울 오피스텔 월세에 자취생들 ‘비명’",
+          "url": "https://www.mk.co.kr/news/realestate/12240135"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "근생주택·방쪼개기 등 소규모 위반건축물 ‘한시적 양성화’ 추진",
+      "summary": "서울시가 12년 만에 근린생활시설형 주택과 불법 세대수 증가(방 쪼개기) 건축물 등을 일정 안전기준 충족 시 사용승인하는 한시적 양성화를 추진해, 전세 물량 확대와 전세난 완화 효과가 기대되는 한편 안전·주거환경 관리가 과제로 남고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+          "url": "https://biz.heraldcorp.com/article/10962412"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "압구정·여의도·목동 등 대형 재건축 사업으로 도시정비 ‘슈퍼사이클’",
+      "summary": "서울 압구정·여의도·목동 등 핵심 재건축지에서 대형 사업이 본격화되며 건설사들이 역대급 도시정비 수주를 기록하고 있고, 현대와 삼성 등 대형 건설사의 브랜드 경쟁과 공공·민간 정비사업 확대가 향후 서울 주택시장 구조를 좌우할 가능성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
+          "url": "https://www.mk.co.kr/news/realestate/12238442"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "GTX-C 평택 구간 정차역 및 노선 대응 방향 확정 움직임",
+      "summary": "경기 평택시가 GTX-C 노선과 관련해 평택지제역 정차는 계획대로 유지하고 서정리·평택역 추가 정차는 별도 타당성 조사를 진행하는 투트랙 전략을 택하며, 향후 역세권 개발과 토지가격, 주거·업무 수요에 영향을 줄 교통 호재 규범이 구체화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
+          "url": "https://www.mk.co.kr/news/society/12238022"
+        }
+      ]
+    }
+  ]
+}
