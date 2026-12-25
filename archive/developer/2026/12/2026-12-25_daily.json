@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-25",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 15
+  },
+  "clusters": [
+    {
+      "id": "508d73dcd7702a3abd93adcbe42b605b445c3b30",
+      "name": "openai/codex",
+      "section": "releases",
+      "status": "NEW",
+      "score": 6559.98,
+      "oneLiner": "Coding agent that runs in your terminal",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "139,934"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "22,171"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "rust-v0.180.0"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "444p · 194c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/codex"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51042083"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "f95efaafad7d80c8796da7cc7e31461674386149",
+      "name": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1623.6,
+      "oneLiner": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "674p · 1016c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51036098"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "4e00d84f4ff5b566ec9373d4d4a841edba0d7950",
+      "name": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1441.2,
+      "oneLiner": "Jensen Huang says Nvidia will now be a frontier AI model company에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1078p · 662c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51036170"
+        },
+        {
+          "label": "Source",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e62b12d2593f5d7bef0bb2ef0c2087adb0908862",
+      "name": "the-shop/mitnc",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 999.12,
+      "oneLiner": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "24,138"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "680"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/the-shop/mitnc/releases/tag/v1.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ebb2873bd3e267a9c2da4221ab4372a001d0a374",
+      "name": "A sonnet for another machine",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 822.6,
+      "oneLiner": "A sonnet for another machine에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "443p · 464c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51032133"
+        },
+        {
+          "label": "Source",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5668426a6fb8177e8cf54a6cb48e705815245952",
+      "name": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 816.6,
+      "oneLiner": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "709p · 326c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51033885"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.fermionresearch.com/research/neutrino-2/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "eba98e73cda60d4e7eb970f2c1791eea4e9de9f8",
+      "name": "Judge bans Meta glasses in the Netherlands",
+      "section": "trending",
+      "status": "NEW",
+      "score": 723.6,
+      "oneLiner": "Judge bans Meta glasses in the Netherlands에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1194p · 6c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51036197"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+        }
+      ],
+      "tags": [
+        "eval"
+      ]
+    },
+    {
+      "id": "ab10552af1f3f87ef2314a056af050427d0323b4",
+      "name": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 481.2,
+      "oneLiner": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "410p · 196c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51039008"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0f1959583d0d37d63dc25bf940344bfc109432c9",
+      "name": "OpenAI has banned composing music in Codex",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 460.2,
+      "oneLiner": "OpenAI has banned composing music in Codex에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "343p · 212c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51036911"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5365333c2fdec7e14468345c03c0fca915262386",
+      "name": "Meta Glasses Banned in the Netherlands",
+      "section": "trending",
+      "status": "NEW",
+      "score": 350.4,
+      "oneLiner": "Meta Glasses Banned in the Netherlands에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "576p · 4c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51036267"
+        },
+        {
+          "label": "Source",
+          "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "3dfcdff64fdb3b038a89716073c4a16bef954bed",
+      "name": "Samsung moves SmartThings API access behind paywall",
+      "section": "trending",
+      "status": "NEW",
+      "score": 282.0,
+      "oneLiner": "Samsung moves SmartThings API access behind paywall에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "272p · 99c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51034783"
+        },
+        {
+          "label": "Source",
+          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ee39caa4e0e55ed896d4b9ee2d3a972285f18011",
+      "name": "Backdoor in upstream anacron since Dec 2025",
+      "section": "trending",
+      "status": "NEW",
+      "score": 268.8,
+      "oneLiner": "Backdoor in upstream anacron since Dec 2025에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "302p · 73c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51041924"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "656db320371f9a09ac09376cc38413929a841e5f",
+      "name": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "section": "trending",
+      "status": "NEW",
+      "score": 255.0,
+      "oneLiner": "New technology can diagnose four deadly diseases in an hour with little blood에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "225p · 100c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51035653"
+        },
+        {
+          "label": "Source",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "bd4a339fbfbca5ee17da8be8df69eb9ae70e8979",
+      "name": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "section": "trending",
+      "status": "NEW",
+      "score": 225.6,
+      "oneLiner": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "208p · 84c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51035998"
+        },
+        {
+          "label": "Source",
+          "url": "https://mackgrenfell.com/berlin-wall"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "478da7066b3bd9717986867d1775ede192d12619",
+      "name": "Bndrwe/bob",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 181.16,
+      "oneLiner": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,855"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "348"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.3"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Bndrwe/bob"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Bndrwe/bob/releases/tag/v1.3"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "78aec72f41f421d0bbe430185f2e938d7d3a7413",
+      "name": "21ar/open-ui",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 178.68,
+      "oneLiner": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "4,251"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "432"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/21ar/open-ui"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "912bcc8d10365d9a6f06739a9f512105c20c64b5",
+      "name": "Sale of Meta glasses banned in the Netherlands",
+      "section": "trending",
+      "status": "NEW",
+      "score": 132.6,
+      "oneLiner": "Sale of Meta glasses banned in the Netherlands에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "217p · 2c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51036136"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "24243e41685a420635bad664cbb185b36a397357",
+      "name": "PycKamil/skyfall",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 129.86,
+      "oneLiner": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,660"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "173"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.3"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PycKamil/skyfall"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/PycKamil/skyfall/releases/tag/v0.3.3"
+        }
+      ],
+      "tags": [
+        "agent tooling",
+        "infra"
+      ]
+    },
+    {
+      "id": "85f2f98459d43eaec98f73d4bb320b4427c34c5b",
+      "name": "Sudhendra/pretrain-index",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 101.26,
+      "oneLiner": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,796"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "471"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-24"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.7.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sudhendra/pretrain-index"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Sudhendra/pretrain-index/releases/tag/v0.7.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "7f9e9a85d3d8d3db55f0cb1f342229c539802f3d",
+      "name": "Taichu-AI/ZDTaichu5.1-4B",
+      "section": "trending",
+      "status": "NEW",
+      "score": 100.88,
+      "oneLiner": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,521"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "2"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}
