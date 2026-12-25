@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-26",
+    "to": "2026-12-25"
+  },
+  "kpis": {
+    "collected": 52,
+    "deduped": 52,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Regulation": 38,
+      "MarketInfra": 30,
+      "Policy": 20,
+      "Compliance": 7,
+      "Security": 5,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/26-12/02)",
+      "topicCounts": {
+        "Regulation": 1,
+        "MarketInfra": 10,
+        "Policy": 6,
+        "Compliance": 2,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 2 (12/03-12/09)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 8,
+        "Policy": 6,
+        "Compliance": 2,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 3 (12/10-12/16)",
+      "topicCounts": {
+        "Regulation": 4,
+        "MarketInfra": 3,
+        "Policy": 2,
+        "Compliance": 0,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 4 (12/17-12/23)",
+      "topicCounts": {
+        "Regulation": 15,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/24-12/25)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "외국계 증권사, 코스피 장기 랠리 전망 후퇴와 글로벌 수급 변화",
+      "summary": "JP모건·골드만삭스·씨티 등 글로벌 IB들이 코스피 목표치를 대폭 하향 조정하며, AI 기대에 기반한 낙관론에서 실적·수익성 검증 단계로 기조가 바뀌고 있다. 올해 외국인 투자자들이 코스피에서 대규모 순매도를 지속한 가운데 반도체 업황 개선 시점과 AI 투자 회수 가능성에 대한 불확실성이 커지며 국내 증시의 밸류에이션 리레이팅이 지연될 수 있다는 우려가 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+          "url": "https://www.mk.co.kr/news/stock/12242729"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "힐튼, 나스닥100 편입으로 드러난 자산 경량화·수수료 중심 호텔 비즈니스 모델",
+      "summary": "글로벌 호텔 체인 힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100지수에 편입되며, 건물을 소유하지 않고 브랜드·운영 노하우를 기반으로 수수료 수익을 올리는 ‘자산 경량화’ 모델이 시장에서 재평가받고 있다. 안정적인 현금흐름과 높은 수익성을 앞세운 프랜차이즈·관리(Asset-light) 구조가 금리 고착화 환경에서 대표 방어적 성장주 모델로 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "디지털 자산 해킹 리스크 확산 속 실물 금에 대한 안전자산 수요 급증",
+      "summary": "AI·디지털 기술 확산으로 계좌·지갑·데이터 해킹 위험이 커지자, 은행권에 실물 금 관련 상담·수요가 늘고 있다. 영국 귀금속협회 재고량이 10년 만에 최고치를 기록했고, 글로벌 금융시장에서는 블룸버그가 언급했듯 실물 금이 꼬리위험(테일 리스크)을 분산하는 수단으로 재조명되고 있다. 암호화폐·디지털 자산 변동성과 보안 우려가 커질수록 실물 기반 안전자산 선호 현상이 병행 확대되는 양상이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 상장 지연으로 본 빅테크 지배구조·상장 규제 이슈",
+      "summary": "카카오의 인적분할 기준일이 내년 3월로 재연기되고, 카카오AI 재상장 및 변경상장 심사 일정도 추가 지연되면서 빅테크의 사업 재편·상장 전략에 대한 규제와 시장의 시각이 더욱 까다로워지고 있다. 플랫폼·AI 핵심 자회사에 대한 가치 재평가, 소액주주 보호, 지배구조 투명성 요구가 커지는 가운데, 주요 빅테크의 분할·재상장 계획 전반에 대해 감독당국과 시장의 심사가 길어지는 추세다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "비트코인 급락과 함께 드러난 가상자산 시장 유동성·신뢰 리스크",
+      "summary": "비트코인 가격이 약 50% 급락하면서 시가총액 증발과 함께 ‘사라진 돈’에 대한 우려, 특정 거래소 유동성 부족 가능성이 부각되고 있다. 레버리지 청산, 디파이·거래소 간 자금 이동, 스테이블코인 환매 등 복합 요인이 겹치며 시장 신뢰가 흔들리는 가운데, 규제 강화 논의와 투자자 보호 장치 필요성이 다시 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    }
+  ]
+}

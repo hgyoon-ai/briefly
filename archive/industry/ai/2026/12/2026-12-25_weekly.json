@@ -1,0 +1,271 @@
+{
+  "range": {
+    "from": "2026-12-19",
+    "to": "2026-12-25"
+  },
+  "kpis": {
+    "collected": 7,
+    "deduped": 7,
+    "uniqueTopics": 6
+  },
+  "topTopics": [
+    {
+      "name": "Tooling",
+      "count": 3
+    },
+    {
+      "name": "Safety",
+      "count": 2
+    },
+    {
+      "name": "Models",
+      "count": 2
+    },
+    {
+      "name": "Data",
+      "count": 1
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Safety",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Tooling",
+      "count": 1
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Data",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Data",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "금융 서비스 특화 ChatGPT와 GPT-6.3 Astra 도입",
+      "summary": "OpenAI가 금융 서비스용 ChatGPT에 GPT-6.3 Astra를 적용해 금융 추론 능력과 데이터 활용을 강화했다. 규제·리스크 관리를 고려한 도메인 특화형 AI 도입이 가속화되는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "AI 모델 학습 전·중단 결정을 위한 안전 사례(safety cases) 체계 정비",
+      "summary": "OpenAI가 대규모 모델 학습을 시작하거나 중단할지 결정하는 데 사용하는 안전 사례 프레임워크를 공개하고 업데이트했다. 정렬, 통제 가능성, 위험 평가를 구조화해 사전 안전 검증을 강화하는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "소형 디바이스에서의 LFM3 추론 가속화",
+      "summary": "Hugging Face가 DFlash2 드래프터를 활용해 노트북과 모바일 환경에서 LFM3 모델을 최대 4.5배까지 빠르게 실행하는 방법을 공개했다. 에지·온디바이스 AI 모델 최적화 경쟁이 심화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "차세대 AI 역량 조기 제공 프로그램 ‘OpenAI Voyager’ 발표",
+      "summary": "OpenAI가 기업과 연구자에게 차세대 AI 능력을 조기 제공하는 Voyager 프로그램을 공개했다. 연구·제품 개발 단계에서 최신 모델과 기능에 선제적으로 접근할 수 있는 파트너십 채널을 확장하는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "에이전트용 실시간 보안 감독 기술 부상",
+      "summary": "Google DeepMind가 AI 에이전트에 내장되는 실시간 보안 감독 에이전트를 소개했다. 자율 에이전트가 실행하는 행동을 모니터링하고 위험한 작업을 탐지·차단하려는 보안 아키텍처가 구체화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+        }
+      ]
+    }
+  ]
+}

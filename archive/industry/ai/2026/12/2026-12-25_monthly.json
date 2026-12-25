@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-26",
+    "to": "2026-12-25"
+  },
+  "kpis": {
+    "collected": 60,
+    "deduped": 60,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 31,
+      "Tooling": 22,
+      "Product": 17,
+      "Research": 16,
+      "Infra": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/26-12/02)",
+      "topicCounts": {
+        "Models": 5,
+        "Tooling": 5,
+        "Product": 3,
+        "Research": 3,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/03-12/09)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 9,
+        "Product": 8,
+        "Research": 6,
+        "Infra": 7
+      }
+    },
+    {
+      "week": "Week 3 (12/10-12/16)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 2,
+        "Product": 4,
+        "Research": 5,
+        "Infra": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/17-12/23)",
+      "topicCounts": {
+        "Models": 8,
+        "Tooling": 7,
+        "Product": 3,
+        "Research": 2,
+        "Infra": 2
+      }
+    },
+    {
+      "week": "Week 5 (12/24-12/25)",
+      "topicCounts": {
+        "Models": 0,
+        "Tooling": 0,
+        "Product": 0,
+        "Research": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "금융 분야 특화 ChatGPT와 GPT-6.3 Astra로 강화되는 AI 금융 서비스",
+      "summary": "OpenAI가 금융 서비스 산업을 겨냥한 신규 ChatGPT 버전에 GPT-6.3 Astra를 적용해 금융 추론 능력과 도메인 특화 기능을 강화했습니다. 리스크 분석, 투자 리서치, 규제 준수 지원 등 고난도 금융 업무에 AI를 안정적으로 활용하기 위한 서비스로, 기관 고객 중심의 엔터프라이즈 금융 AI 경쟁이 가속화되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "OpenAI 안전 사례(safety cases) 업데이트: 대형 모델 학습 중단·재개 의사결정 체계 고도화",
+      "summary": "OpenAI는 거대 모델 학습을 시작·중단·재개하는 시점을 결정하기 위해 사용하는 ‘안전 사례’ 프레임워크를 공개적으로 업데이트했습니다. 정렬·오남용·시스템 위험을 사전에 평가해 훈련 단계에서 리스크를 통제하는 프로세스를 구체화함으로써, 차세대 모델 개발 시 안전 거버넌스를 강화하는 흐름을 보여줍니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "소형 디바이스용 LFM3·DFlash2로 경량 모델 추론 속도 최대 4.5배 향상",
+      "summary": "Hugging Face는 DFlash2 드래프터를 활용해 LFM3 모델의 추론을 최적화함으로써, 노트북과 스마트폰 등 엣지 환경에서 최대 4.5배 빠른 성능을 달성했다고 발표했습니다. 이는 경량·온디바이스 생성형 모델의 실용성을 높여, 클라우드 의존도를 줄이고 반응성이 중요한 애플리케이션에 새로운 활용 가능성을 엽니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "OpenAI Voyager: 차세대 AI 능력 조기 접근 프로그램",
+      "summary": "OpenAI는 기업과 연구 기관이 차세대 AI 기능에 조기 접근해 실험·공동연구를 진행할 수 있는 Voyager 프로그램을 소개했습니다. 향후 공개될 대규모 모델과 멀티모달·에이전트 기능 등을 한발 먼저 검증·통합하려는 파트너를 대상으로, 장기적인 AI R&D 협력과 상용화 실험의 허브 역할을 할 전망입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "Torch-TensorRT-RTX로 RTX GPU에서 디퓨전 모델 지연 시간 단축",
+      "summary": "NVIDIA는 Torch-TensorRT-RTX 통합을 통해 RTX GPU 상에서 확산(디퓨전) 기반 생성형 모델의 추론 지연 시간을 줄이는 방법을 제시했습니다. 텍스트-투-이미지 생성, 이미지 편집, 비디오 복원 등 시각 생성형 AI 워크로드의 처리 효율을 크게 높여, 실시간·인터랙티브 서비스 구현에 필요한 인프라 측 최적화가 진전되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

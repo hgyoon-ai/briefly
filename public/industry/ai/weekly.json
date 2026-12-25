@@ -1,67 +1,37 @@
 {
   "range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
   "kpis": {
-    "collected": 11,
-    "deduped": 11,
-    "uniqueTopics": 9
+    "collected": 7,
+    "deduped": 7,
+    "uniqueTopics": 6
   },
   "topTopics": [
     {
       "name": "Tooling",
-      "count": 5
-    },
-    {
-      "name": "Models",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Safety",
       "count": 2
     },
     {
-      "name": "Research",
+      "name": "Models",
       "count": 2
+    },
+    {
+      "name": "Data",
+      "count": 1
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Tooling",
-      "count": 2
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 1
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Safety",
-      "count": 0
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Research",
-      "count": 1
-    },
-    {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Tooling",
       "count": 0
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Models",
-      "count": 1
     },
     {
       "date": "2026-12-19",
@@ -72,7 +42,13 @@
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Research",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Data",
       "count": 0
     },
     {
@@ -84,19 +60,19 @@
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
       "topic": "Safety",
       "count": 0
     },
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Research",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Data",
       "count": 0
     },
     {
@@ -108,25 +84,31 @@
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Models",
-      "count": 1
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
       "topic": "Safety",
       "count": 0
     },
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Research",
+      "topic": "Models",
       "count": 1
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Data",
+      "count": 0
     },
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
       "topic": "Tooling",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Safety",
       "count": 2
     },
     {
@@ -138,13 +120,7 @@
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Safety",
-      "count": 2
-    },
-    {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Research",
+      "topic": "Data",
       "count": 0
     },
     {
@@ -156,20 +132,20 @@
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
       "topic": "Safety",
       "count": 0
     },
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Research",
+      "topic": "Models",
       "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Data",
+      "count": 1
     },
     {
       "date": "2026-12-24",
@@ -180,19 +156,43 @@
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
       "topic": "Safety",
       "count": 0
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
-      "topic": "Research",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Data",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Tooling",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Safety",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Data",
       "count": 0
     }
   ],
@@ -200,8 +200,8 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "금융 서비스 특화 ChatGPT와 GPT-6.3 Astra의 고도화",
-      "summary": "금융 분야에 특화된 새로운 ChatGPT가 GPT-6.3 Astra를 통해 도입되며, 강화된 금융 추론 능력과 데이터 이해를 바탕으로 복잡한 재무 의사결정을 더 정교하게 지원하도록 업데이트되었다.",
+      "title": "금융 서비스 특화 ChatGPT와 GPT-6.3 Astra 도입",
+      "summary": "OpenAI가 금융 서비스용 ChatGPT에 GPT-6.3 Astra를 적용해 금융 추론 능력과 데이터 활용을 강화했다. 규제·리스크 관리를 고려한 도메인 특화형 AI 도입이 가속화되는 흐름을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -214,8 +214,8 @@
     {
       "id": 2,
       "status": "NEW",
-      "title": "AI 모델 학습·배포를 위한 안전성 사례(safety cases) 프레임워크 정비",
-      "summary": "OpenAI가 대규모 모델의 학습 시작·중단 여부를 결정할 때 사용하는 ‘세이프티 케이스’ 접근 방식을 공개·정비하며, 정렬 평가와 리스크 관리 절차를 보다 체계적으로 운영하려는 방향을 제시했다.",
+      "title": "AI 모델 학습 전·중단 결정을 위한 안전 사례(safety cases) 체계 정비",
+      "summary": "OpenAI가 대규모 모델 학습을 시작하거나 중단할지 결정하는 데 사용하는 안전 사례 프레임워크를 공개하고 업데이트했다. 정렬, 통제 가능성, 위험 평가를 구조화해 사전 안전 검증을 강화하는 움직임이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,8 +228,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "경량 디바이스에서의 LFM3 추론 가속: DFlash2 기반 최대 4.5배 성능 향상",
-      "summary": "Hugging Face 측은 DFlash2 드래프터를 활용해 노트북·모바일 환경에서 LFM3 모델 추론 속도를 최대 4.5배까지 끌어올렸다고 발표하며, 경량·온디바이스 LLM 활용 가능성을 넓히는 성능 최적화 성과를 공유했다.",
+      "title": "소형 디바이스에서의 LFM3 추론 가속화",
+      "summary": "Hugging Face가 DFlash2 드래프터를 활용해 노트북과 모바일 환경에서 LFM3 모델을 최대 4.5배까지 빠르게 실행하는 방법을 공개했다. 에지·온디바이스 AI 모델 최적화 경쟁이 심화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -242,8 +242,8 @@
     {
       "id": 4,
       "status": "NEW",
-      "title": "차세대 AI 역량 조기 접점을 제공하는 OpenAI Voyager 프로그램",
-      "summary": "OpenAI는 기업과 연구자가 차세대 AI 기능을 조기 활용·피드백할 수 있는 ‘OpenAI Voyager’ 프로그램을 발표하며, 연구 협력과 실험적 활용을 통한 능력·안전성 동시 개선을 목표로 하고 있다.",
+      "title": "차세대 AI 역량 조기 제공 프로그램 ‘OpenAI Voyager’ 발표",
+      "summary": "OpenAI가 기업과 연구자에게 차세대 AI 능력을 조기 제공하는 Voyager 프로그램을 공개했다. 연구·제품 개발 단계에서 최신 모델과 기능에 선제적으로 접근할 수 있는 파트너십 채널을 확장하는 움직임이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -256,8 +256,8 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "AI 에이전트를 위한 실시간 보안 관제·감사 체계 도입",
-      "summary": "Google DeepMind는 AI 에이전트 내부에 보안 관제용 에이전트를 탑재해, 실행 중인 행동을 실시간으로 모니터링·감사하는 ‘실시간 보안 오버사이트’ 접근법을 시험하며 에이전트 기반 시스템의 안전성을 강화하고 있다.",
+      "title": "에이전트용 실시간 보안 감독 기술 부상",
+      "summary": "Google DeepMind가 AI 에이전트에 내장되는 실시간 보안 감독 에이전트를 소개했다. 자율 에이전트가 실행하는 행동을 모니터링하고 위험한 작업을 탐지·차단하려는 보안 아키텍처가 구체화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {

@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
   "kpis": {
     "collected": 25,
@@ -11,63 +11,33 @@
   "topTopics": [
     {
       "name": "Market",
-      "count": 17
+      "count": 14
     },
     {
       "name": "Policy",
-      "count": 11
-    },
-    {
-      "name": "Rental",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Supply",
-      "count": 7
+      "count": 10
+    },
+    {
+      "name": "Rental",
+      "count": 9
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Market",
-      "count": 2
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Policy",
-      "count": 1
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Rental",
-      "count": 0
-    },
-    {
-      "date": "2026-12-18",
-      "dayOfWeek": "Fri",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
       "topic": "Market",
-      "count": 4
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
       "count": 2
     },
     {
       "date": "2026-12-19",
       "dayOfWeek": "Sat",
-      "topic": "Rental",
-      "count": 3
+      "topic": "Policy",
+      "count": 0
     },
     {
       "date": "2026-12-19",
@@ -76,6 +46,12 @@
       "count": 1
     },
     {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "topic": "Rental",
+      "count": 1
+    },
+    {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
       "topic": "Market",
@@ -90,13 +66,13 @@
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Rental",
+      "topic": "Supply",
       "count": 1
     },
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
-      "topic": "Supply",
+      "topic": "Rental",
       "count": 1
     },
     {
@@ -114,13 +90,13 @@
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Rental",
+      "topic": "Supply",
       "count": 0
     },
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Supply",
+      "topic": "Rental",
       "count": 0
     },
     {
@@ -133,6 +109,12 @@
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
       "topic": "Policy",
+      "count": 2
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Supply",
       "count": 2
     },
     {
@@ -142,12 +124,6 @@
       "count": 4
     },
     {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Supply",
-      "count": 2
-    },
-    {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
       "topic": "Market",
@@ -162,13 +138,13 @@
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Rental",
+      "topic": "Supply",
       "count": 0
     },
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Supply",
+      "topic": "Rental",
       "count": 0
     },
     {
@@ -181,104 +157,123 @@
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
       "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Rental",
-      "count": 2
+      "count": 6
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
       "topic": "Supply",
+      "count": 5
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Rental",
       "count": 3
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Market",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Policy",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Supply",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Rental",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "서울·수도권 임대료 급등, 오피스텔·아파트 월세 부담 심화",
-      "summary": "서울 오피스텔 평균 월세가 100만원에 육박하고, 서울 아파트 평균 월세도 135만원을 넘어서며 자취생·실수요자 주거비 부담이 빠르게 커지고 있다. 전세 수요의 월세 전환과 금리·전세불안 등이 겹치면서 수도권 전반의 월세가격지수가 상승세를 이어가 향후 임대시장 불안과 서민 주거비 압박이 지속될 가능성이 크다.",
+      "status": "ONGOING",
+      "title": "공공기관 이전 부지 활용한 수도권 주택 공급·공공임대 확대 논의",
+      "summary": "여의도·용산 등 수도권 공공기관 소유 우량 토지를 LH가 매입해 주택을 공급하는 방안과, 지방 이전 공공기관의 수도권 용지를 공공임대주택으로 우선 활용하는 방안이 함께 추진·검토되고 있다. 공공 부지를 활용해 공급을 늘리고 임대 물량을 확대하려는 정부 정책 축으로, 부동산 시장의 중장기 공급 구조와 임대주택 비중에 변화를 줄 가능성이 크다.",
       "articleCount": 2,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…100만원 육박한 서울 오피스텔 월세에 자취생들 ‘비명’",
-          "url": "https://www.mk.co.kr/news/realestate/12240135"
+          "source": "한국경제(부동산)",
+          "title": "여의도·용산 公기관 땅, LH가 사들여 주택공급",
+          "url": "https://www.hankyung.com/article/2026122414201"
         },
         {
           "source": "매일경제(부동산)",
-          "title": "“숨만 쉬고 살아도 매달 100만원 넘게 나가네”…서울 평균 월세 135만원 넘어",
-          "url": "https://www.mk.co.kr/news/society/12241963"
+          "title": "\"공공기관 용지, 공공임대 우선 검토\"",
+          "url": "https://www.mk.co.kr/news/realestate/12242470"
         }
       ]
     },
     {
       "id": 2,
-      "status": "NEW",
-      "title": "서울 도심 및 수도권 신규 주택·업무시설 공급 확대",
-      "summary": "서울 서대문구 홍은동 가로주택정비사업 단지 ‘서대문포레스트힐 중앙하이츠’ 일반분양과 더불어 삼양사거리·왕십리역 일대 700여가구 공급, 고속터미널역 인근 20층 업무·상업 복합시설 조성 계획이 추진되고 있다. 수도권 외곽에서는 남양주 진접2지구 ‘남양주풍양역 대광로제비앙 퍼스티어’가 4·9호선 연계 교통 호재와 함께 900가구 이상 규모로 공급될 예정으로, 도심 재정비와 외곽 대규모 단지 공급이 병행되는 흐름이 이어지고 있다.",
-      "articleCount": 3,
+      "status": "ONGOING",
+      "title": "2030년대 초반까지 이어질 공급 부족 우려와 유망 지역 부각",
+      "summary": "전문가들은 2030년대 초반까지 주택 공급이 수요를 충분히 따라가지 못할 것으로 보고, 중장기 공급 부족이 예상되는 일부 지역이 유망 투자·거주 후보지로 부각되고 있다고 진단한다. 이는 정부의 공급 계획과 별개로 실제 입주 물량 시차에 따른 공백이 존재한다는 인식이 확산되는 흐름으로, 향후 분양 시장과 지역별 가격·전월세 흐름에 영향을 줄 수 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "‘서대문포레스트힐 중앙하이츠’ 24일 홍보관 개관…일반분양 77세대 공급",
-          "url": "https://biz.heraldcorp.com/article/10979421"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "삼양사거리역·왕십리역 일대 719가구 공급…고속터미널역 인근엔 20층 업무시설 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10979257"
-        },
-        {
-          "source": "매일경제(부동산)",
-          "title": "“4·9호선 걸어서 이용”…‘남양주풍양역 대광로제비앙 퍼스티어’ 1월 공급",
-          "url": "https://www.mk.co.kr/news/realestate/12241951"
+          "source": "한국경제(부동산)",
+          "title": "\"2030년대 초반까지 공급 부족\"…전문가가 꼽은 유망 지역",
+          "url": "https://www.hankyung.com/article/202612086775i"
         }
       ]
     },
     {
       "id": 3,
       "status": "NEW",
-      "title": "대형 건설사, 서울 주요 재건축·도시정비 수주로 일감 확대",
-      "summary": "압구정·여의도·목동 등 서울 핵심 재건축 단지를 중심으로 현대·삼성 등 대형 건설사가 잇달아 수주에 성공하며 연간 12조원대 이상 도시정비 일감을 확보하고 있다. 현대는 공공부문까지, 삼성은 민간 재건축 중심으로 외연을 넓히는 등 향후 정비사업 주도권 경쟁이 심화되면서 관련 지역의 재건축 기대감과 분양 시장에도 영향을 줄 전망이다.",
+      "title": "서울 오피스텔 월세 100만 원 육박…청년·1~2인 가구 주거비 부담 심화",
+      "summary": "서울 오피스텔 평균 월세가 관리비를 제외하고도 100만 원 수준에 근접하면서 자취생·청년층의 주거비 부담이 크게 가중되고 있다. 전세 물량 부족과 월세 선호 확대가 맞물리며 임대료 상승세가 이어지는 가운데, 단기간에 부담 완화를 기대하기 어렵다는 전망이 우세해 도심 소형 임대주택 정책과 청년 주거 지원책의 추가 보완 필요성이 제기된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-          "url": "https://www.mk.co.kr/news/realestate/12238442"
+          "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…100만원 육박한 서울 오피스텔 월세에 자취생들 ‘비명’",
+          "url": "https://www.mk.co.kr/news/realestate/12240135"
         }
       ]
     },
     {
       "id": 4,
-      "status": "NEW",
-      "title": "GTX-C 평택 구간 정차역 조정 논의, 개발 수혜 범위 유동적",
-      "summary": "경기 평택시는 GTX-C 노선과 관련해 평택지제역 정차는 계획대로 추진하되, 서정리·평택역 추가 정차 여부는 별도 타당성 조사를 병행하는 ‘투트랙’ 전략을 채택했다. 행정절차 지연을 피하면서도 경부선 3복선화에 맞춘 추가 역 검토를 이어가겠다는 방침으로, 향후 정차역 확정 결과에 따라 평택 내 역세권 부동산 가치와 개발 수혜 범위가 크게 달라질 수 있다.",
-      "articleCount": 1,
+      "status": "ONGOING",
+      "title": "정비사업·재건축 수주 경쟁 격화…압구정·여의도 등 핵심지 재편 가속",
+      "summary": "압구정, 여의도, 목동 등 대형 정비사업지에서 현대·삼성 등 대형 건설사가 역대 최대 규모의 도시정비 일감을 확보하며 재건축·재개발 시장 주도권 경쟁이 심화되고 있다. 동시에 서울 서대문 홍은동 ‘서대문포레스트힐 중앙하이츠’처럼 가로주택정비사업을 통한 중소 규모 공급도 이어지며, 강남·여의도 핵심 재건축과 비강남권 정비사업이 병행되는 도시 재편 흐름이 뚜렷해지고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
-          "url": "https://www.mk.co.kr/news/society/12238022"
+          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
+          "url": "https://www.mk.co.kr/news/realestate/12238442"
+        },
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "‘서대문포레스트힐 중앙하이츠’ 24일 홍보관 개관…일반분양 77세대 공급",
+          "url": "https://biz.heraldcorp.com/article/10979421"
         }
       ]
     },
     {
       "id": 5,
       "status": "NEW",
-      "title": "LH 임대주택, AI 기반 24시간 유지보수 접수 시스템 도입",
-      "summary": "LH 임대주택에서 발생하는 시설 고장을 입주자가 사진 두 장만으로도 24시간 접수할 수 있는 AI 기반 시스템이 도입되고 있다. 고장 유형 자동 인식과 신속한 접수를 통해 공공임대주택 거주자의 주거 편의성·서비스 품질이 개선될 것으로 기대되며, 공공주택 관리 전반의 디지털 전환 사례로 주목받고 있다.",
+      "title": "건설사, 분양 확대에는 소극적…세제·규제 완화 등 거래 활성화 요구",
+      "summary": "국내 건설사 CEO 설문에서 올해 주택 분양을 확대하겠다고 밝힌 곳은 10% 미만에 그친 반면, 공격적 분양 전략(‘닥공’)에 대해서는 상당수가 회의적인 입장을 보였다. 대신 주택 거래 활성화를 위해 취득세·양도세 등 세제 개선과 각종 규제 합리화 필요성을 강조하고 있어, 민간 공급 확대보다 정책·규제 환경 개선에 무게 중심이 실린 시장 인식이 드러난다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "LH 임대주택 고장, 사진 2장 올리면 AI가 24시간 접수",
-          "url": "https://www.hankyung.com/article/202612240127i"
+          "source": "헤럴드경제(부동산)",
+          "title": "“분양 늘린다” 건설 CEO 9% 뿐…‘닥공’엔 77%가 회의적 [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10980074"
         }
       ]
     }
