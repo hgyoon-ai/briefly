@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-27",
+    "to": "2026-12-26"
+  },
+  "kpis": {
+    "collected": 54,
+    "deduped": 54,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 28,
+      "Earnings": 21,
+      "Manufacturing": 21,
+      "Investment": 15,
+      "Competition": 14,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/27-12/03)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Earnings": 0,
+        "Manufacturing": 6,
+        "Investment": 1,
+        "Competition": 7
+      }
+    },
+    {
+      "week": "Week 2 (12/04-12/10)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Earnings": 0,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Competition": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/11-12/17)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Earnings": 9,
+        "Manufacturing": 6,
+        "Investment": 3,
+        "Competition": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/18-12/24)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Earnings": 8,
+        "Manufacturing": 2,
+        "Investment": 2,
+        "Competition": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/25-12/26)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Earnings": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Competition": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "글로벌 반도체 소재 수요·투자 중기 전망 강화",
+      "summary": "TechInsights가 노드·지역·디바이스별 데이터를 바탕으로 2027년까지 반도체 설비투자 27% 증가, 메모리 매출 비중 62% 확대 등을 제시하며 소재 시장 인텔리전스를 제공하고 있다. 250개 이상의 소재 공급사와 1,000개 이상의 팹을 커버해 소재 수급·투자 전략 수립에 활용도가 높아지는 것이 핵심 이슈다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "TechInsights",
+          "title": "Semiconductor Materials Market Intelligence",
+          "url": "https://www.techinsights.com/semiconductor-materials-market-intelligence"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "미·캐나다 반도체 제조 코리도 확대와 관세 리스크",
+      "summary": "미·캐나다 동북부 반도체 제조 코리도가 27개 기관으로 확대되며 양국이 제조, 인력 양성, 공급망 협력을 심화하고 있다. 다만 국경 간 관세·무역 마찰이 여전히 리스크로 작용해, 북미 내 반도체 생산·공급망 재편이 진행 중이면서도 정책·통상 변수 관리가 핵심 과제로 부상하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "차세대 무선 칩: 블루투스 HDT로 2Mbps 병목 해소 시도",
+      "summary": "블루투스 HDT와 Telink TL753X 칩이 기존 블루투스 LE 2M PHY의 2Mbps 한계를 사실상 넘어서는 고속 전송을 제안하며, 손실 없는 공간 음향, 컬러 스크린 웨어러블, 엣지 디바이스 등 신규 고대역폭 응용을 겨냥하고 있다. 이는 단거리 무선 통신용 반도체의 사양 경쟁과 응용 다변화를 가속하는 이슈다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+          "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "반도체 검증 툴 시장 재편: Siemens의 Breker 인수 전략",
+      "summary": "SoC 복잡도가 급증하면서 칩 업체들이 자체 구축해 온 검증 인프라가 한계에 이르는 가운데, Siemens가 Breker 인수를 통해 고급 검증 솔루션을 포트폴리오에 편입하고 있다. 이는 EDA·검증 툴 분야에서 상용화 플랫폼 중심으로 무게추가 이동하는 동시에, 대형 툴 업체 중심의 통합 생태계가 강화되는 흐름을 보여준다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "스페인, 포토닉스 기반 반도체 전략으로 유럽 내 입지 강화 모색",
+      "summary": "스페인 전략 기업·디지털 전환청(SETT)이 포토닉스 역량을 국가 반도체 전략에 통합해 차별화를 추진하고 있다. 이는 범유럽 차원의 반도체 공급망 재편 속에서 스페인이 광집적·포토닉스 기술을 앞세워 투자 유치와 기술 자립도를 높이려는 정책·투자 방향이라는 점에서 의미가 크다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,21 +1,17 @@
 {
   "range": {
-    "from": "2026-12-19",
-    "to": "2026-12-25"
+    "from": "2026-12-20",
+    "to": "2026-12-26"
   },
   "kpis": {
-    "collected": 12,
-    "deduped": 12,
+    "collected": 11,
+    "deduped": 11,
     "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "Roadmap",
-      "count": 11
-    },
-    {
-      "name": "Investment",
-      "count": 8
+      "count": 10
     },
     {
       "name": "Demand",
@@ -24,67 +20,41 @@
     {
       "name": "Competition",
       "count": 6
+    },
+    {
+      "name": "Investment",
+      "count": 6
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-19",
-      "dayOfWeek": "Sat",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
       "topic": "Roadmap",
-      "count": 4
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Investment",
-      "count": 4
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Demand",
       "count": 2
     },
     {
       "date": "2026-12-20",
       "dayOfWeek": "Sun",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
       "topic": "Competition",
+      "count": 1
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
       "count": 2
     },
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
       "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Investment",
       "count": 0
     },
     {
@@ -100,15 +70,15 @@
       "count": 0
     },
     {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Roadmap",
-      "count": 2
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 0
     },
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Investment",
+      "topic": "Roadmap",
       "count": 2
     },
     {
@@ -122,6 +92,12 @@
       "dayOfWeek": "Tue",
       "topic": "Competition",
       "count": 0
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "topic": "Investment",
+      "count": 2
     },
     {
       "date": "2026-12-23",
@@ -132,12 +108,6 @@
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Investment",
-      "count": 1
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
       "topic": "Demand",
       "count": 2
     },
@@ -148,16 +118,16 @@
       "count": 2
     },
     {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Roadmap",
-      "count": 2
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Investment",
+      "count": 1
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
-      "topic": "Investment",
-      "count": 1
+      "topic": "Roadmap",
+      "count": 2
     },
     {
       "date": "2026-12-24",
@@ -172,10 +142,28 @@
       "count": 2
     },
     {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Investment",
+      "count": 1
+    },
+    {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
       "topic": "Roadmap",
-      "count": 0
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Competition",
+      "count": 1
     },
     {
       "date": "2026-12-25",
@@ -184,52 +172,78 @@
       "count": 0
     },
     {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
       "topic": "Demand",
       "count": 0
     },
     {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
       "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "topic": "Investment",
       "count": 0
     }
   ],
   "topIssues": [
     {
-      "id": "ev-1",
-      "status": "NEW",
-      "title": "초대형 태양광 발전 단지 확장으로 재생에너지 전력 공급량 급증",
-      "summary": "미국 대형 태양광 발전소가 패널 200만 개를 추가 설치하며 설비 규모와 발전량을 크게 확장했다. 이는 전기차 충전 인프라와 전력 믹스에서 재생에너지 비중을 높여, EV 보급 확대의 핵심 전제인 탄소 저감 전력을 대규모로 확보하는 흐름을 보여준다.",
+      "id": 1,
+      "status": "SHIFTING",
+      "title": "미국 EV 침체 vs EU·중국 확대: 2026년 글로벌 전기차 수요 격차 심화",
+      "summary": "2026년 미국 전기차 신차 비중은 6.4%로 전년(7.8%) 대비 후퇴한 반면, EU 24.2%, 중국 41%로 확산 추세가 이어지며 지역 간 EV 전환 속도 격차가 뚜렷해지고 있다. 이는 미국 정책·인프라·가격 경쟁력의 한계를 반영하는 한편, 글로벌 완성차사의 투자·라인업 전략이 북미 중심에서 다극화될 가능성을 키우고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "One of the US’s largest solar farms just added 2 million panels",
-          "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/"
+          "title": "2026 in EVs: the year the US gave up while the world went electric",
+          "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/"
         }
       ]
     },
     {
-      "id": "ev-2",
+      "id": 2,
       "status": "ONGOING",
-      "title": "전기 스포츠카 수요 부각과 기존 스포츠카 브랜드의 EV 전환 압력",
-      "summary": "닛산이 차세대 스카이라인을 내연기관 스포츠카로 공개한 가운데, 전기 스포츠카에 대한 시장·팬층의 욕구가 커지고 있다. 특히 Z·GT-R 같은 헤일로 스포츠카 브랜드를 기반으로 한 순수 EV 모델 필요성이 제기되며, 퍼포먼스 세그먼트에서도 전동화 전환 압력이 가속되는 흐름이다.",
+      "title": "도요타 전고체 배터리 2027~2028 상용화 로드맵 가시화",
+      "summary": "도요타는 2027~2028년 전고체 배터리 양산 및 전기차 적용 계획을 재확인하며 최대 약 1,200km 주행거리 목표를 제시했다. 상용화에 근접한 일정과 스펙 공개로 기술 신뢰도가 높아지는 한편, 글로벌 배터리·완성차 업체 간 차세대 배터리 경쟁이 본격화되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-          "url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/"
+          "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+          "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"
         }
       ]
     },
     {
-      "id": "ev-3",
+      "id": 3,
       "status": "NEW",
-      "title": "5분급 초고속 충전 기술 경쟁, 전기차 주행·충전 패러다임 변화 예고",
-      "summary": "BYD가 5분 수준의 초고속 충전 기술을 선보이며 사실상 주유소급 편의성에 근접한 충전 시간을 제시했다. BMW를 포함한 글로벌 완성차 업체들은 이 기술 동향을 면밀히 비교·검토 중으로, 차세대 전기차 상품성에서 배터리 용량보다 충전 속도가 핵심 경쟁 축으로 부상하고 있다.",
+      "title": "도요타, 미국 1억 달러 전기 지게차 공장 가동으로 상업용 EV 제조 확대",
+      "summary": "도요타 머티리얼 핸들링이 인디애나주에 1억 달러를 투입한 전기 지게차 공장 생산을 시작하고, 첫 미국산 전기 지게차 출하에 돌입했다. 상용·물류 분야 전동화 생산 거점을 미국 내에 구축함으로써 리쇼어링과 산업용 EV 시장 확대에 동시 대응하는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "Made in America: Toyota’s $100 million electric forklift factory",
+          "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "BYD 5분 충전 기술 부상과 BMW 신형 EV의 초고속 충전 경쟁",
+      "summary": "BYD가 5분에 근접한 초고속 충전 기술을 선보이면서 내연기관 주유 시간 수준의 사용 편의성을 제시했고, BMW 신형 전기차가 이에 대응해 충전 성능 개선과 비교 평가의 중심에 서고 있다. 완성차-배터리 업체 간 초고속 충전 기술 경쟁이 EV 채택의 핵심 변수로 부상하는 양상이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -240,30 +254,16 @@
       ]
     },
     {
-      "id": "ev-4",
+      "id": 5,
       "status": "ONGOING",
-      "title": "기아 PV5 흥행으로 전기 밴 시장 급성장, 상용 EV 포트폴리오 확대 본격화",
-      "summary": "기아의 첫 전기 밴 PV5가 글로벌 판매 7만 대를 돌파하며 유럽 해당 차급에서 약 3분의 1 점유율을 기록했다. 이를 계기로 기아는 전기 밴 라인업 확대를 예고했고, 물류·라스트마일 배송 등 상용 영역에서 EV 전환이 빠르게 진행되는 국면이 이어지고 있다.",
+      "title": "기아 PV5 흥행으로 전기 밴 시장 성장 가속",
+      "summary": "기아의 첫 전기 밴 PV5가 글로벌 판매 7만 대를 돌파하며 유럽 동급 전기 밴 시장의 약 3분의 1을 차지했다. 성공적 시장 안착을 바탕으로 기아는 전기 밴 라인업 확대를 예고해 상용·라스트마일 운송 부문의 전동화 경쟁이 더욱 치열해질 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
           "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/"
-        }
-      ]
-    },
-    {
-      "id": "ev-5",
-      "status": "NEW",
-      "title": "도요타, 미국 전기 지게차 공장 가동으로 상용·물류 전동화 가속",
-      "summary": "도요타 머티리얼 핸들링이 인디애나에서 1억 달러를 투자한 전기 지게차 공장의 생산을 시작하고 첫 미국산 전기 지게차를 고객 인도를 개시했다. 물류·창고 장비의 전동화로 차량 이외 산업에서도 배터리 수요와 충전 인프라 니즈가 커지며 EV 생태계 전반의 저변 확대가 진행 중이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Made in America: Toyota’s $100 million electric forklift factory",
-          "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/"
         }
       ]
     }

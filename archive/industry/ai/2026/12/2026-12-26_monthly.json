@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-27",
+    "to": "2026-12-26"
+  },
+  "kpis": {
+    "collected": 58,
+    "deduped": 58,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 31,
+      "Tooling": 21,
+      "Research": 17,
+      "Product": 17,
+      "Infra": 13,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/27-12/03)",
+      "topicCounts": {
+        "Models": 6,
+        "Tooling": 5,
+        "Research": 6,
+        "Product": 2,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/04-12/10)",
+      "topicCounts": {
+        "Models": 6,
+        "Tooling": 5,
+        "Research": 3,
+        "Product": 5,
+        "Infra": 6
+      }
+    },
+    {
+      "week": "Week 3 (12/11-12/17)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 2,
+        "Research": 2,
+        "Product": 6,
+        "Infra": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/18-12/24)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 5,
+        "Research": 2,
+        "Product": 1,
+        "Infra": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/25-12/26)",
+      "topicCounts": {
+        "Models": 0,
+        "Tooling": 0,
+        "Research": 0,
+        "Product": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "GPT-6.3 Astra 기반 금융 특화 ChatGPT 출시",
+      "summary": "OpenAI가 GPT-6.3 Astra를 적용한 금융 서비스 전용 ChatGPT를 선보였습니다. 강화된 재무 추론 능력과 금융 도메인 이해를 통해 리서치, 리스크 분석, 규제 준수 지원 등 금융기관 워크플로우 고도화를 겨냥합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "OpenAI, 훈련 중단·재개 기준이 되는 '세이프티 케이스' 접근법 공개 업데이트",
+      "summary": "OpenAI가 대규모 모델 훈련을 시작·중단할지 결정하는 데 사용하는 세이프티 케이스 프레임워크를 업데이트했습니다. 정렬(axlignment)·오용 위험·사회적 영향 등을 사전에 평가해 훈련 런을 관리하는 절차와 책임 구조를 보다 구체적으로 설명합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "LFM3·DFlash2로 경량 디바이스에서 최대 4.5배 빠른 추론",
+      "summary": "Hugging Face가 LFM3 모델에 DFlash2 드래프터를 적용해 노트북·모바일 환경에서 최대 4.5배 속도 향상을 보고했습니다. 고성능 서버 없이도 생성형 모델을 빠르게 돌릴 수 있는 경량·저지연 추론 기술 경쟁이 가속되고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "기업·연구 기관을 위한 차세대 AI 액세스 프로그램 'OpenAI Voyager' 공개",
+      "summary": "OpenAI가 기업과 연구 기관에 차세대 대규모 모델과 실험적 기능을 조기 제공하는 프로그램 'Voyager'를 발표했습니다. 실제 산업·연구 현장에서의 활용 사례를 통해 차세대 AI 능력과 리스크를 함께 검증하는 협력 모델을 표방합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "Torch-TensorRT-RTX로 RTX GPU 확산 모델 지연 대폭 단축",
+      "summary": "NVIDIA가 RTX GPU에서 Torch-TensorRT-RTX 통합을 통해 디퓨전 기반 텍스트-투-이미지·영상 복원 워크로드의 추론 지연을 줄이는 최적화 기법을 공개했습니다. 소비자용 RTX 카드에서도 고품질 생성형 비전 모델을 실시간에 가깝게 구동하는 인프라 개선이 핵심입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

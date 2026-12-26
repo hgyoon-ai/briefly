@@ -1,69 +1,69 @@
 {
   "range": {
-    "from": "2026-11-26",
-    "to": "2026-12-25"
+    "from": "2026-11-27",
+    "to": "2026-12-26"
   },
   "kpis": {
-    "collected": 60,
-    "deduped": 60,
+    "collected": 58,
+    "deduped": 58,
     "uniqueTopics": 10,
     "marketShare": {
       "Models": 31,
-      "Tooling": 22,
+      "Tooling": 21,
+      "Research": 17,
       "Product": 17,
-      "Research": 16,
-      "Infra": 14,
-      "Other": 0
+      "Infra": 13,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/26-12/02)",
+      "week": "Week 1 (11/27-12/03)",
       "topicCounts": {
-        "Models": 5,
+        "Models": 6,
         "Tooling": 5,
-        "Product": 3,
-        "Research": 3,
+        "Research": 6,
+        "Product": 2,
         "Infra": 3
       }
     },
     {
-      "week": "Week 2 (12/03-12/09)",
+      "week": "Week 2 (12/04-12/10)",
       "topicCounts": {
-        "Models": 9,
-        "Tooling": 9,
-        "Product": 8,
-        "Research": 6,
-        "Infra": 7
+        "Models": 6,
+        "Tooling": 5,
+        "Research": 3,
+        "Product": 5,
+        "Infra": 6
       }
     },
     {
-      "week": "Week 3 (12/10-12/16)",
+      "week": "Week 3 (12/11-12/17)",
       "topicCounts": {
         "Models": 9,
         "Tooling": 2,
-        "Product": 4,
-        "Research": 5,
-        "Infra": 2
-      }
-    },
-    {
-      "week": "Week 4 (12/17-12/23)",
-      "topicCounts": {
-        "Models": 8,
-        "Tooling": 7,
-        "Product": 3,
         "Research": 2,
+        "Product": 6,
         "Infra": 2
       }
     },
     {
-      "week": "Week 5 (12/24-12/25)",
+      "week": "Week 4 (12/18-12/24)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 5,
+        "Research": 2,
+        "Product": 1,
+        "Infra": 1
+      }
+    },
+    {
+      "week": "Week 5 (12/25-12/26)",
       "topicCounts": {
         "Models": 0,
         "Tooling": 0,
-        "Product": 0,
         "Research": 0,
+        "Product": 0,
         "Infra": 0
       }
     }
@@ -72,8 +72,8 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "금융 분야 특화 ChatGPT와 GPT-6.3 Astra로 강화되는 AI 금융 서비스",
-      "summary": "OpenAI가 금융 서비스 산업을 겨냥한 신규 ChatGPT 버전에 GPT-6.3 Astra를 적용해 금융 추론 능력과 도메인 특화 기능을 강화했습니다. 리스크 분석, 투자 리서치, 규제 준수 지원 등 고난도 금융 업무에 AI를 안정적으로 활용하기 위한 서비스로, 기관 고객 중심의 엔터프라이즈 금융 AI 경쟁이 가속화되고 있습니다.",
+      "title": "GPT-6.3 Astra 기반 금융 특화 ChatGPT 출시",
+      "summary": "OpenAI가 GPT-6.3 Astra를 적용한 금융 서비스 전용 ChatGPT를 선보였습니다. 강화된 재무 추론 능력과 금융 도메인 이해를 통해 리서치, 리스크 분석, 규제 준수 지원 등 금융기관 워크플로우 고도화를 겨냥합니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -86,8 +86,8 @@
     {
       "id": 2,
       "status": "NEW",
-      "title": "OpenAI 안전 사례(safety cases) 업데이트: 대형 모델 학습 중단·재개 의사결정 체계 고도화",
-      "summary": "OpenAI는 거대 모델 학습을 시작·중단·재개하는 시점을 결정하기 위해 사용하는 ‘안전 사례’ 프레임워크를 공개적으로 업데이트했습니다. 정렬·오남용·시스템 위험을 사전에 평가해 훈련 단계에서 리스크를 통제하는 프로세스를 구체화함으로써, 차세대 모델 개발 시 안전 거버넌스를 강화하는 흐름을 보여줍니다.",
+      "title": "OpenAI, 훈련 중단·재개 기준이 되는 '세이프티 케이스' 접근법 공개 업데이트",
+      "summary": "OpenAI가 대규모 모델 훈련을 시작·중단할지 결정하는 데 사용하는 세이프티 케이스 프레임워크를 업데이트했습니다. 정렬(axlignment)·오용 위험·사회적 영향 등을 사전에 평가해 훈련 런을 관리하는 절차와 책임 구조를 보다 구체적으로 설명합니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -100,8 +100,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "소형 디바이스용 LFM3·DFlash2로 경량 모델 추론 속도 최대 4.5배 향상",
-      "summary": "Hugging Face는 DFlash2 드래프터를 활용해 LFM3 모델의 추론을 최적화함으로써, 노트북과 스마트폰 등 엣지 환경에서 최대 4.5배 빠른 성능을 달성했다고 발표했습니다. 이는 경량·온디바이스 생성형 모델의 실용성을 높여, 클라우드 의존도를 줄이고 반응성이 중요한 애플리케이션에 새로운 활용 가능성을 엽니다.",
+      "title": "LFM3·DFlash2로 경량 디바이스에서 최대 4.5배 빠른 추론",
+      "summary": "Hugging Face가 LFM3 모델에 DFlash2 드래프터를 적용해 노트북·모바일 환경에서 최대 4.5배 속도 향상을 보고했습니다. 고성능 서버 없이도 생성형 모델을 빠르게 돌릴 수 있는 경량·저지연 추론 기술 경쟁이 가속되고 있습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -114,8 +114,8 @@
     {
       "id": 4,
       "status": "NEW",
-      "title": "OpenAI Voyager: 차세대 AI 능력 조기 접근 프로그램",
-      "summary": "OpenAI는 기업과 연구 기관이 차세대 AI 기능에 조기 접근해 실험·공동연구를 진행할 수 있는 Voyager 프로그램을 소개했습니다. 향후 공개될 대규모 모델과 멀티모달·에이전트 기능 등을 한발 먼저 검증·통합하려는 파트너를 대상으로, 장기적인 AI R&D 협력과 상용화 실험의 허브 역할을 할 전망입니다.",
+      "title": "기업·연구 기관을 위한 차세대 AI 액세스 프로그램 'OpenAI Voyager' 공개",
+      "summary": "OpenAI가 기업과 연구 기관에 차세대 대규모 모델과 실험적 기능을 조기 제공하는 프로그램 'Voyager'를 발표했습니다. 실제 산업·연구 현장에서의 활용 사례를 통해 차세대 AI 능력과 리스크를 함께 검증하는 협력 모델을 표방합니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -128,8 +128,8 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "Torch-TensorRT-RTX로 RTX GPU에서 디퓨전 모델 지연 시간 단축",
-      "summary": "NVIDIA는 Torch-TensorRT-RTX 통합을 통해 RTX GPU 상에서 확산(디퓨전) 기반 생성형 모델의 추론 지연 시간을 줄이는 방법을 제시했습니다. 텍스트-투-이미지 생성, 이미지 편집, 비디오 복원 등 시각 생성형 AI 워크로드의 처리 효율을 크게 높여, 실시간·인터랙티브 서비스 구현에 필요한 인프라 측 최적화가 진전되고 있습니다.",
+      "title": "Torch-TensorRT-RTX로 RTX GPU 확산 모델 지연 대폭 단축",
+      "summary": "NVIDIA가 RTX GPU에서 Torch-TensorRT-RTX 통합을 통해 디퓨전 기반 텍스트-투-이미지·영상 복원 워크로드의 추론 지연을 줄이는 최적화 기법을 공개했습니다. 소비자용 RTX 카드에서도 고품질 생성형 비전 모델을 실시간에 가깝게 구동하는 인프라 개선이 핵심입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
