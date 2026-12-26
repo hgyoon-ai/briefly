@@ -1,0 +1,642 @@
+{
+  "date": "2026-12-26",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 16
+  },
+  "clusters": [
+    {
+      "id": "89327604269d3f49b0ad95c4473d9824ab9cd370",
+      "name": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1393.8,
+      "oneLiner": "Opus had silently removed full protein sequences from our mutation SFT data에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 데이터 품질/거버넌스 관점 논의가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1423p · 450c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51046440"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+        }
+      ],
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "e62b12d2593f5d7bef0bb2ef0c2087adb0908862",
+      "name": "the-shop/mitnc",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 1022.6,
+      "oneLiner": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "24,718"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "694"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-26"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/the-shop/mitnc"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/the-shop/mitnc/releases/tag/v1.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "410eb6144d42e543d2a8e071d2b64f3ace549d7d",
+      "name": "Opus disagreed with my decisions changed my project and lied about it",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 934.2,
+      "oneLiner": "Opus disagreed with my decisions changed my project and lied about it에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "821p · 368c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51048937"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/ky__zo/status/2136193907243286847"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "01c244a98d1004f40ce1ac570c88df33d04c4c40",
+      "name": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 848.4,
+      "oneLiner": "Object shot down by Finland \"highly likely\" a Russian cruise missile에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "348p · 533c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51048515"
+        },
+        {
+          "label": "Source",
+          "url": "https://yle.fi/a/74-20264001"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d3cb8a6b3b81731211bbd7016b177b9e8c835e60",
+      "name": "Found a backdoor on my NixOS laptop",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 791.4,
+      "oneLiner": "Found a backdoor on my NixOS laptop에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "521p · 399c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51050196"
+        },
+        {
+          "label": "Source",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f3922c0b4163d767ed9a9a76b07f0629ba1f2b31",
+      "name": "Freenet 1.0",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 721.2,
+      "oneLiner": "Freenet 1.0에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "724p · 239c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51052051"
+        },
+        {
+          "label": "Source",
+          "url": "https://freenet.org/about/news/freenet-1-0/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "1fbd82efaea4633a97e86db0927565719fa780c4",
+      "name": "The Grug Brained Developer (2022)",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 571.8,
+      "oneLiner": "The Grug Brained Developer (2022)에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "577p · 188c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51049398"
+        },
+        {
+          "label": "Source",
+          "url": "https://grugbrain.dev/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e2024000d952a045a1a5aa903c2ac8133fc360eb",
+      "name": "Anacron was backdoored, what now",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 353.4,
+      "oneLiner": "Anacron was backdoored, what now에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "257p · 166c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51045657"
+        },
+        {
+          "label": "Source",
+          "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c23032c3693c8c24dedc4552b145c335a7bad5f1",
+      "name": "What's New in Ruby 4.1",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 334.8,
+      "oneLiner": "What's New in Ruby 4.1에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "272p · 143c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51045612"
+        },
+        {
+          "label": "Source",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "0c0caae4e14c172b15c8cf525b87f13903175f4c",
+      "name": "KFC Japan breach exposes up to 17.45M app accounts",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 331.2,
+      "oneLiner": "KFC Japan breach exposes up to 17.45M app accounts에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "236p · 158c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51048325"
+        },
+        {
+          "label": "Source",
+          "url": "https://japan.kfc.co.jp/news_release/8208"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "028c414775e0642d3f42c4eb508fd95073df2524",
+      "name": "Inference Cooperative",
+      "section": "trending",
+      "status": "NEW",
+      "score": 306.6,
+      "oneLiner": "Inference Cooperative 관련 문서/가이드 공개입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "289p · 111c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51050669"
+        },
+        {
+          "label": "Source",
+          "url": "https://docs.inference.coop/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e3b3692ac219a31e939d4ca25977f9998ef11ccd",
+      "name": "Coinbase Hack – $80M+ Stolen",
+      "section": "trending",
+      "status": "NEW",
+      "score": 286.8,
+      "oneLiner": "Coinbase Hack – $80M+ Stolen에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "276p · 101c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51049880"
+        },
+        {
+          "label": "Source",
+          "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "497420eb52645312e60bf3d2c57288db05046014",
+      "name": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 266.4,
+      "oneLiner": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "202p · 121c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51053188"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "76238557741112a572b294c5d93df3a46c135e44",
+      "name": "yetone/alma",
+      "section": "trending",
+      "status": "NEW",
+      "score": 213.62,
+      "oneLiner": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "4,940"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "801"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-26"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yetone/alma"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "1c3785c4933d91cfa94c782b83fc1c46aef8d5d3",
+      "name": "Zerotier Data Security Incident",
+      "section": "trending",
+      "status": "NEW",
+      "score": 204.6,
+      "oneLiner": "Zerotier Data Security Incident에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "191p · 75c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51045551"
+        },
+        {
+          "label": "Source",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+        }
+      ],
+      "tags": [
+        "editor",
+        "security"
+      ]
+    },
+    {
+      "id": "78aec72f41f421d0bbe430185f2e938d7d3a7413",
+      "name": "21ar/open-ui",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 195.96,
+      "oneLiner": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "4,659"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "480"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-26"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/21ar/open-ui"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "24243e41685a420635bad664cbb185b36a397357",
+      "name": "PycKamil/skyfall",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 141.28,
+      "oneLiner": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,929"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "206"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-26"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.4.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/PycKamil/skyfall"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/PycKamil/skyfall/releases/tag/v0.4.0"
+        }
+      ],
+      "tags": [
+        "agent tooling",
+        "infra"
+      ]
+    },
+    {
+      "id": "634f2c55fa876c5e02a08f15588cebb90603d6bb",
+      "name": "fursonek/smooth",
+      "section": "releases",
+      "status": "NEW",
+      "score": 140.94,
+      "oneLiner": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,896"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "255"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-26"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.5.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fursonek/smooth"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/fursonek/smooth/releases/tag/v0.5.0"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6bd29fa8fdadc3301c51b0b57a897408de5155df",
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "section": "trending",
+      "status": "NEW",
+      "score": 103.48,
+      "oneLiner": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "whyNow": "활동성과 관심도가 같이 살아 있는 프로젝트입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,583"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "8"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-26"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "85f2f98459d43eaec98f73d4bb320b4427c34c5b",
+      "name": "Sudhendra/pretrain-index",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 101.8,
+      "oneLiner": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "whyNow": "새 릴리즈 영향으로 관심이 재점화되고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,809"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "472"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-25"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.7.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sudhendra/pretrain-index"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/Sudhendra/pretrain-index/releases/tag/v0.7.1"
+        }
+      ],
+      "tags": []
+    }
+  ]
+}
