@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-28",
+    "to": "2026-12-27"
+  },
+  "kpis": {
+    "collected": 58,
+    "deduped": 58,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 31,
+      "Tooling": 21,
+      "Research": 17,
+      "Product": 17,
+      "Infra": 13,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/28-12/04)",
+      "topicCounts": {
+        "Models": 9,
+        "Tooling": 9,
+        "Research": 9,
+        "Product": 5,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 2 (12/05-12/11)",
+      "topicCounts": {
+        "Models": 7,
+        "Tooling": 4,
+        "Research": 6,
+        "Product": 2,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 3 (12/12-12/18)",
+      "topicCounts": {
+        "Models": 10,
+        "Tooling": 3,
+        "Research": 1,
+        "Product": 6,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 4 (12/19-12/25)",
+      "topicCounts": {
+        "Models": 2,
+        "Tooling": 3,
+        "Research": 1,
+        "Product": 0,
+        "Infra": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/26-12/27)",
+      "topicCounts": {
+        "Models": 0,
+        "Tooling": 0,
+        "Research": 0,
+        "Product": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "GPT-6.3 Astra 기반 금융 특화 ChatGPT 고도화",
+      "summary": "금융 서비스 전용 ChatGPT가 GPT-6.3 Astra를 통해 금융 도메인 추론과 규제·리스크 맥락 이해 능력을 강화했다. 복잡한 금융 상품 설명, 리서치 보조, 규제 준수 점검 등 실무 워크플로에 바로 활용할 수 있도록 특화된 업데이트가 진행되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "OpenAI 모델 학습 중단·재개를 결정하는 안전 케이스 공개",
+      "summary": "OpenAI가 대규모 모델 학습을 시작·중단·재개할 때 사용하는 ‘세이프티 케이스’ 프레임워크를 구체적으로 설명했다. 정렬 평가, 위험 시나리오, 모니터링 지표를 정량·정성적으로 검토해 학습 단계를 통제하는 내부 의사결정 절차가 주요 업데이트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "LFM3·DFlash2로 경량 디바이스에서 고속 추론",
+      "summary": "Hugging Face가 LFM3 모델에 DFlash2 드래프터를 적용해 노트북·모바일에서 최대 4.5배 빠른 추론을 달성했다. 클라우드 의존도를 낮추고 엣지·개인 디바이스에서 고성능 생성형 AI를 돌리려는 경향이 가속화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Hugging Face Blog",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "OpenAI Voyager: 차세대 AI 역량 사전 접근 프로그램",
+      "summary": "OpenAI가 기업·연구자를 대상으로 차세대 대형 모델과 신기능을 조기 제공하는 Voyager 프로그램을 도입했다. 실험적 기능을 실제 프로덕션 환경에 조기에 접목해 활용 사례와 피드백을 확보하려는 전략적 이니셔티브다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "Torch-TensorRT-RTX로 RTX GPU 확산 모델 지연 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 확산(디퓨전) 기반 텍스트-투-이미지·이미지 편집·비디오 복원 모델의 추론 지연을 크게 줄이는 방법을 소개했다. 생성형 비전 워크로드의 실시간·인터랙티브 서비스 구현을 뒷받침하는 인프라 최적화다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

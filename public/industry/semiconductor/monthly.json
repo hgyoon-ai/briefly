@@ -1,70 +1,70 @@
 {
   "range": {
-    "from": "2026-11-27",
-    "to": "2026-12-26"
+    "from": "2026-11-28",
+    "to": "2026-12-27"
   },
   "kpis": {
     "collected": 54,
     "deduped": 54,
     "uniqueTopics": 7,
     "marketShare": {
-      "Roadmap": 28,
+      "Roadmap": 29,
       "Earnings": 21,
-      "Manufacturing": 21,
+      "Manufacturing": 20,
       "Investment": 15,
-      "Competition": 14,
+      "Demand": 14,
       "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/27-12/03)",
-      "topicCounts": {
-        "Roadmap": 5,
-        "Earnings": 0,
-        "Manufacturing": 6,
-        "Investment": 1,
-        "Competition": 7
-      }
-    },
-    {
-      "week": "Week 2 (12/04-12/10)",
+      "week": "Week 1 (11/28-12/04)",
       "topicCounts": {
         "Roadmap": 6,
         "Earnings": 0,
-        "Manufacturing": 4,
-        "Investment": 4,
-        "Competition": 3
-      }
-    },
-    {
-      "week": "Week 3 (12/11-12/17)",
-      "topicCounts": {
-        "Roadmap": 6,
-        "Earnings": 9,
         "Manufacturing": 6,
-        "Investment": 3,
-        "Competition": 0
-      }
-    },
-    {
-      "week": "Week 4 (12/18-12/24)",
-      "topicCounts": {
-        "Roadmap": 6,
-        "Earnings": 8,
-        "Manufacturing": 2,
         "Investment": 2,
-        "Competition": 1
+        "Demand": 1
       }
     },
     {
-      "week": "Week 5 (12/25-12/26)",
+      "week": "Week 2 (12/05-12/11)",
       "topicCounts": {
-        "Roadmap": 0,
+        "Roadmap": 4,
+        "Earnings": 0,
+        "Manufacturing": 3,
+        "Investment": 4,
+        "Demand": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/12-12/18)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Earnings": 11,
+        "Manufacturing": 5,
+        "Investment": 5,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/19-12/25)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Earnings": 7,
+        "Manufacturing": 2,
+        "Investment": 3,
+        "Demand": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/26-12/27)",
+      "topicCounts": {
+        "Roadmap": 1,
         "Earnings": 0,
         "Manufacturing": 0,
         "Investment": 0,
-        "Competition": 0
+        "Demand": 1
       }
     }
   ],
@@ -72,22 +72,36 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "글로벌 반도체 소재 수요·투자 중기 전망 강화",
-      "summary": "TechInsights가 노드·지역·디바이스별 데이터를 바탕으로 2027년까지 반도체 설비투자 27% 증가, 메모리 매출 비중 62% 확대 등을 제시하며 소재 시장 인텔리전스를 제공하고 있다. 250개 이상의 소재 공급사와 1,000개 이상의 팹을 커버해 소재 수급·투자 전략 수립에 활용도가 높아지는 것이 핵심 이슈다.",
+      "title": "SK하이닉스, 차세대 HBM4E 조기 양산으로 AI 메모리 주도권 강화",
+      "summary": "SK하이닉스가 32Gb DRAM 기반 8단 적층 HBM4E 개발을 완료하고 조기 양산에 돌입했다. AI 서버·가속기 수요 급증에 맞춰 초고대역폭 메모리 공급을 선점하려는 전략으로, 고성능 AI 반도체 패키징 및 고객 맞춤형 메모리 수요 변화에 선제 대응하는 것이 핵심이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "TechInsights",
-          "title": "Semiconductor Materials Market Intelligence",
-          "url": "https://www.techinsights.com/semiconductor-materials-market-intelligence"
+          "source": "SK hynix Newsroom",
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
         }
       ]
     },
     {
       "id": 2,
+      "status": "NEW",
+      "title": "스페인, 포토닉스 기반 반도체 국가 전략으로 유럽 내 입지 강화 모색",
+      "summary": "스페인이 포토닉스 역량을 자국 반도체 전략의 핵심 축으로 삼겠다는 청사진을 제시했다. 전통적인 CMOS 공정 중심에서 벗어나 광집적회로(PIC), 통신·센싱용 포토닉스 분야에 선택과 집중을 하며, EU 반도체 이니셔티브와 연계한 투자·인프라·인력 양성 전략이 병행될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "ONGOING",
-      "title": "미·캐나다 반도체 제조 코리도 확대와 관세 리스크",
-      "summary": "미·캐나다 동북부 반도체 제조 코리도가 27개 기관으로 확대되며 양국이 제조, 인력 양성, 공급망 협력을 심화하고 있다. 다만 국경 간 관세·무역 마찰이 여전히 리스크로 작용해, 북미 내 반도체 생산·공급망 재편이 진행 중이면서도 정책·통상 변수 관리가 핵심 과제로 부상하고 있다.",
+      "title": "미·캐나다 동북부 반도체 코리도 확장, 공급망·인력 동반 구축 가속",
+      "summary": "미·캐나다 동북부 반도체 제조 코리도에 12개 신규 기관이 합류하며 총 27개 조직으로 확대됐다. 양국의 주·주(州·省) 정부와 지역 리더들은 공동 투자, 제조 역량 강화, 인력 양성 및 공급망 다변화를 추진하지만, 동시에 관세·통상 갈등이라는 정책적 불확실성도 병행 관리해야 하는 상황이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,24 +112,10 @@
       ]
     },
     {
-      "id": 3,
-      "status": "NEW",
-      "title": "차세대 무선 칩: 블루투스 HDT로 2Mbps 병목 해소 시도",
-      "summary": "블루투스 HDT와 Telink TL753X 칩이 기존 블루투스 LE 2M PHY의 2Mbps 한계를 사실상 넘어서는 고속 전송을 제안하며, 손실 없는 공간 음향, 컬러 스크린 웨어러블, 엣지 디바이스 등 신규 고대역폭 응용을 겨냥하고 있다. 이는 단거리 무선 통신용 반도체의 사양 경쟁과 응용 다변화를 가속하는 이슈다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
-          "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/"
-        }
-      ]
-    },
-    {
       "id": 4,
       "status": "NEW",
-      "title": "반도체 검증 툴 시장 재편: Siemens의 Breker 인수 전략",
-      "summary": "SoC 복잡도가 급증하면서 칩 업체들이 자체 구축해 온 검증 인프라가 한계에 이르는 가운데, Siemens가 Breker 인수를 통해 고급 검증 솔루션을 포트폴리오에 편입하고 있다. 이는 EDA·검증 툴 분야에서 상용화 플랫폼 중심으로 무게추가 이동하는 동시에, 대형 툴 업체 중심의 통합 생태계가 강화되는 흐름을 보여준다.",
+      "title": "지멘스, Breker 인수로 SoC 검증 자동화·EDA 경쟁력 확대",
+      "summary": "지멘스가 Breker 관련 딜을 통해 복잡한 SoC 상호작용을 처리하기 위한 시나리오 기반 검증 기술을 확보하며, 칩메이커들이 자체 구축해온 검증 인프라 부담을 줄이는 상용 툴 포트폴리오를 강화하고 있다. 이는 대형·복잡 SoC 설계 증가와 함께 반도체 EDA 시장에서 검증 자동화 경쟁을 심화시키는 흐름이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -128,14 +128,14 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "스페인, 포토닉스 기반 반도체 전략으로 유럽 내 입지 강화 모색",
-      "summary": "스페인 전략 기업·디지털 전환청(SETT)이 포토닉스 역량을 국가 반도체 전략에 통합해 차별화를 추진하고 있다. 이는 범유럽 차원의 반도체 공급망 재편 속에서 스페인이 광집적·포토닉스 기술을 앞세워 투자 유치와 기술 자립도를 높이려는 정책·투자 방향이라는 점에서 의미가 크다.",
+      "title": "블루투스 HDT·Telink TL753X, 2Mbps 한계 돌파로 고대역폭 엣지 단말 시장 공략",
+      "summary": "블루투스 HDT 기술과 Telink TL753X 칩이 기존 Bluetooth LE 2M PHY의 실효 2Mbps 한계를 넘는 고속 전송을 제시했다. 손실 없는 공간 음향, 고해상도 컬러 웨어러블, 엣지 AI 단말 등 고대역폭 응용을 타깃으로 저전력·저비용 무선 SoC 경쟁이 심화되며, 단말·센서 중심의 주변 반도체 수요 확대가 기대된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/"
+          "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+          "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/"
         }
       ]
     }

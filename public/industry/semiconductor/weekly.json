@@ -1,57 +1,33 @@
 {
   "range": {
-    "from": "2026-12-20",
-    "to": "2026-12-26"
+    "from": "2026-12-21",
+    "to": "2026-12-27"
   },
   "kpis": {
-    "collected": 14,
-    "deduped": 14,
+    "collected": 15,
+    "deduped": 15,
     "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "Roadmap",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Earnings",
       "count": 6
     },
     {
-      "name": "Investment",
-      "count": 3
+      "name": "Demand",
+      "count": 4
     },
     {
-      "name": "Demand",
+      "name": "Investment",
       "count": 3
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Earnings",
-      "count": 0
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
-      "date": "2026-12-20",
-      "dayOfWeek": "Sun",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
       "topic": "Roadmap",
@@ -66,13 +42,13 @@
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Investment",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-12-21",
       "dayOfWeek": "Mon",
-      "topic": "Demand",
+      "topic": "Investment",
       "count": 0
     },
     {
@@ -90,13 +66,13 @@
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Investment",
+      "topic": "Demand",
       "count": 1
     },
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
-      "topic": "Demand",
+      "topic": "Investment",
       "count": 1
     },
     {
@@ -114,13 +90,13 @@
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Investment",
+      "topic": "Demand",
       "count": 1
     },
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Demand",
+      "topic": "Investment",
       "count": 1
     },
     {
@@ -138,13 +114,13 @@
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
-      "topic": "Investment",
+      "topic": "Demand",
       "count": 1
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
-      "topic": "Demand",
+      "topic": "Investment",
       "count": 1
     },
     {
@@ -162,13 +138,13 @@
     {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
-      "topic": "Investment",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
-      "topic": "Demand",
+      "topic": "Investment",
       "count": 0
     },
     {
@@ -186,13 +162,37 @@
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
-      "topic": "Investment",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Roadmap",
+      "count": 1
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
       "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Investment",
       "count": 0
     }
   ],
@@ -200,22 +200,22 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "글로벌 반도체 소재 시장 중기 투자·수요 전망 심화",
-      "summary": "TechInsights 자료에 따르면 2027년까지 반도체 설비투자가 27% 증가하고, 메모리가 전체 매출의 62%를 차지할 것으로 예상된다. 250개 이상의 소재 공급사와 1,000개 이상의 팹 데이터를 노드·지역·디바이스별로 추적하는 인텔리전스 플랫폼이 무료 계정 형태로 제공되기 시작하면서, 소재·장비 업체와 팹 간 중기 투자·수요 전략 수립에 활용도가 커질 전망이다.",
+      "title": "SK하이닉스, 차세대 HBM4E 개발 완료 및 조기 양산 돌입",
+      "summary": "SK하이닉스가 32Gb DRAM 기반 8‑High HBM4E 개발을 완료하고 조기 양산에 들어가며, AI·HPC용 고대역폭 메모리 수요 변화에 선제 대응하고 있다. 이는 첨단 패키징 및 메모리 기술 경쟁에서 기술 리더십을 강화하는 한편, 향후 AI 반도체 시장 주도권 확보에 중요한 분기점으로 평가된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "TechInsights",
-          "title": "Semiconductor Materials Market Intelligence",
-          "url": "https://www.techinsights.com/semiconductor-materials-market-intelligence"
+          "source": "SK hynix Newsroom",
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
         }
       ]
     },
     {
       "id": 2,
       "status": "ONGOING",
-      "title": "미·캐나다 반도체 제조 코리도 확장과 관세 장벽",
-      "summary": "미국·캐나다 동북부를 잇는 반도체 제조 코리도에 12개 신규 기관이 합류해 총 27개 조직으로 확대되었다. 양국의 주·주정부 및 지역 리더들은 반도체 제조, 인력 양성, 공급망 협력을 강화하기로 했지만, 양측 간 관세 및 통상 이슈가 여전히 투자 속도와 공급망 통합에 변수로 작용하고 있다.",
+      "title": "미·캐나다 동북부 반도체 제조 코리도 확장과 공급망 협력 심화",
+      "summary": "미국과 캐나다 동북부를 잇는 반도체 제조 코리도에 12개 기관이 새로 합류해 총 27개 조직으로 확대되었다. 양국은 제조 인력 양성, 투자 유치, 공급망 다변화를 함께 추진하지만, 동시에 관세와 통상 마찰이라는 구조적 리스크도 병존해 북미 내 반도체 공급망 재편이 장기 이슈로 지속될 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,8 +228,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "스페인, 포토닉스 중심 자국 반도체·광집적 전략 추진",
-      "summary": "스페인 전략기업공사(SETT)의 하비에르 폰세는 국가 반도체 전략에서 포토닉스를 핵심 축으로 삼겠다는 계획을 밝혔다. 기존 광통신·레이저 기술 역량을 활용해 포토닉스 기반 칩과 생산 생태계를 육성하고, 이를 통해 유럽 내에서 차별화된 반도체 공급망과 투자 유치를 노린다는 구상이다.",
+      "title": "스페인, 포토닉스 중심 유럽형 반도체 전략 본격화",
+      "summary": "스페인 SETT가 국가 반도체 전략에서 포토닉스 역량 통합을 강조하며, 광기반 칩과 집적 포토닉스를 유럽 내 차별화 축으로 삼겠다는 구상을 밝혔다. 이는 미국·아시아 중심의 기존 CMOS 공정 경쟁 대신, 통신·데이터센터·센싱용 포토닉스 분야에서 자체 생태계를 키우려는 장기 투자·정책 방향을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -242,8 +242,8 @@
     {
       "id": 4,
       "status": "NEW",
-      "title": "블루투스 HDT와 Telink TL753X, 무선 인터페이스 대역폭 한계 돌파 시도",
-      "summary": "블루투스 HDT 기술과 Telink TL753X 칩이 기존 블루투스 LE 2M PHY의 2Mbps 속도 한계를 사실상 넘어서는 방안을 제시했다. 손실 없는 공간 음향, 고해상도 컬러 스크린 웨어러블, 엣지 단말 등 고대역폭 응용을 겨냥해 고속 전송 기능을 강화함으로써, 저전력 단말용 무선 인터페이스 칩 시장에서 새로운 수요 창출과 경쟁 구도가 예상된다.",
+      "title": "블루투스 HDT와 Telink TL753X, 저전력 무선 칩의 고속 전송 시대로 전환",
+      "summary": "블루투스 HDT와 Telink TL753X 칩이 BLE 2M PHY의 2Mbps 한계를 사실상 넘어서는 솔루션을 제시하며, 고해상도 무손실 오디오, 컬러 스크린 웨어러블, 엣지 단말 등 고대역폭 IoT 응용을 겨냥하고 있다. 이는 무선 인터페이스를 탑재한 MCU·SoC 시장에서 전송속도·전력효율을 둘러싼 경쟁을 가속화하는 계기가 되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -256,8 +256,8 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "Siemens, Breker 인수로 반도체 검증 EDA 포트폴리오 강화",
-      "summary": "SoC 복잡도가 커지며 칩 제조사들이 자체 구축한 검증 인프라로는 커버가 어려워지는 가운데, Siemens는 Breker 인수를 통해 시나리오 기반 검증 전문 기술을 흡수했다. 이를 자사 EDA 툴 체인과 통합해, 대형·팹리스 반도체 고객의 검증 자동화와 비용 절감을 노리는 전략적 행보로 해석된다.",
+      "title": "지멘스, Breker 인수로 반도체 검증 자동화·EDA 포트폴리오 강화",
+      "summary": "지멘스가 Breker를 인수해 SoC 상호작용 복잡도 증가로 부담이 커진 칩메이커의 자사 개발 검증 환경을 대체·보완하는 상용 솔루션을 제공하려 하고 있다. 이는 시나리오 기반 검증 자동화와 UVM·포멀 검증 연계를 강화해 대형·고난도 칩 설계 프로젝트의 비용과 일정 리스크를 줄이려는 EDA 업계 재편 흐름의 일환이다.",
       "articleCount": 1,
       "relatedArticles": [
         {

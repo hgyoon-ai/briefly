@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-26T10:27:03.781617+09:00",
-  "ts": "2026-12-26T10:27:03.781617+09:00",
+  "id": "2026-12-27T09:58:25.363570+09:00",
+  "ts": "2026-12-27T09:58:25.363570+09:00",
   "timezone": "Asia/Seoul",
   "selectedTabs": [
     "ai",
@@ -10,21 +10,21 @@
     "realestate"
   ],
   "pipeline": {
-    "rawTotal": 204,
+    "rawTotal": 194,
     "rawClamped": 150,
     "rawByTabBeforeClamp": {
       "ai": 100,
       "finance": 30,
       "semiconductor": 45,
       "ev": 15,
-      "realestate": 14
+      "realestate": 4
     },
     "rawByTabAfterClamp": {
       "ai": 70,
-      "finance": 15,
-      "semiconductor": 36,
+      "finance": 16,
+      "semiconductor": 45,
       "ev": 15,
-      "realestate": 14
+      "realestate": 4
     },
     "deduped": 149,
     "dedupedSelected": 149,
@@ -32,7 +32,7 @@
   },
   "sources": {
     "rss": {
-      "total": 174,
+      "total": 164,
       "bySource": {
         "OpenAI Blog": 15,
         "Google DeepMind Blog": 15,
@@ -47,7 +47,7 @@
         "매일경제(증권)": 15,
         "벤처스퀘어": 15,
         "매일경제(부동산)": 3,
-        "헤럴드경제(부동산)": 11
+        "헤럴드경제(부동산)": 1
       }
     },
     "hf": {
@@ -80,25 +80,25 @@
     },
     "finance": {
       "daily": {
-        "raw": 9,
-        "cards": 2
+        "raw": 8,
+        "cards": 3
       },
       "weekly": {
-        "items": 12,
+        "items": 13,
         "issues": 5
       },
       "monthly": {
-        "items": 53,
+        "items": 54,
         "issues": 5
       }
     },
     "semiconductor": {
       "daily": {
-        "raw": 0,
-        "cards": 0
+        "raw": 1,
+        "cards": 1
       },
       "weekly": {
-        "items": 14,
+        "items": 15,
         "issues": 5
       },
       "monthly": {
@@ -112,25 +112,25 @@
         "cards": 1
       },
       "weekly": {
-        "items": 11,
+        "items": 10,
         "issues": 5
       },
       "monthly": {
-        "items": 47,
+        "items": 46,
         "issues": 5
       }
     },
     "realestate": {
       "daily": {
-        "raw": 4,
-        "cards": 3
+        "raw": 0,
+        "cards": 0
       },
       "weekly": {
-        "items": 25,
+        "items": 22,
         "issues": 5
       },
       "monthly": {
-        "items": 115,
+        "items": 106,
         "issues": 5
       }
     }

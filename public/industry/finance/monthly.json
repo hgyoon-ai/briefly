@@ -1,56 +1,56 @@
 {
   "range": {
-    "from": "2026-11-27",
-    "to": "2026-12-26"
+    "from": "2026-11-28",
+    "to": "2026-12-27"
   },
   "kpis": {
-    "collected": 53,
-    "deduped": 53,
+    "collected": 54,
+    "deduped": 54,
     "uniqueTopics": 10,
     "marketShare": {
-      "Regulation": 40,
-      "MarketInfra": 29,
-      "Policy": 19,
+      "Regulation": 45,
+      "MarketInfra": 27,
+      "Policy": 18,
       "Compliance": 7,
-      "Security": 5,
+      "Security": 4,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/27-12/03)",
+      "week": "Week 1 (11/28-12/04)",
       "topicCounts": {
         "Regulation": 2,
-        "MarketInfra": 11,
-        "Policy": 6,
-        "Compliance": 3,
-        "Security": 2
-      }
-    },
-    {
-      "week": "Week 2 (12/04-12/10)",
-      "topicCounts": {
-        "Regulation": 4,
-        "MarketInfra": 10,
-        "Policy": 8,
+        "MarketInfra": 9,
+        "Policy": 5,
         "Compliance": 3,
         "Security": 1
       }
     },
     {
-      "week": "Week 3 (12/11-12/17)",
+      "week": "Week 2 (12/05-12/11)",
       "topicCounts": {
-        "Regulation": 6,
-        "MarketInfra": 3,
-        "Policy": 2,
+        "Regulation": 3,
+        "MarketInfra": 6,
+        "Policy": 5,
+        "Compliance": 3,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 3 (12/12-12/18)",
+      "topicCounts": {
+        "Regulation": 10,
+        "MarketInfra": 1,
+        "Policy": 0,
         "Compliance": 0,
         "Security": 1
       }
     },
     {
-      "week": "Week 4 (12/18-12/24)",
+      "week": "Week 4 (12/19-12/25)",
       "topicCounts": {
-        "Regulation": 14,
+        "Regulation": 12,
         "MarketInfra": 0,
         "Policy": 0,
         "Compliance": 0,
@@ -58,9 +58,9 @@
       }
     },
     {
-      "week": "Week 5 (12/25-12/26)",
+      "week": "Week 5 (12/26-12/27)",
       "topicCounts": {
-        "Regulation": 2,
+        "Regulation": 3,
         "MarketInfra": 0,
         "Policy": 0,
         "Compliance": 0,
@@ -71,51 +71,51 @@
   "topIssues": [
     {
       "id": 1,
-      "status": "NEW",
-      "title": "연말·연초 코스닥 ‘산타랠리’ 기대와 변수",
-      "summary": "지난 20년 중 17번이나 코스피를 앞섰던 코스닥의 연말·연초 ‘산타랠리’ 패턴이 재조명되고 있다. 평균 2.5% 수익률이 관측되지만, 올해는 반도체 업황과 개인·기관 수급, 대내외 정책 불확실성이 변수로 지목되며 단기 변동성 관리가 투자 전략의 핵심으로 떠올랐다.",
+      "status": "SHIFTING",
+      "title": "고금리 장기화 우려 속 내년 기업 재무전략 ‘방어 모드’ 전환",
+      "summary": "내년 최대 리스크로 금리가 지목되면서 대기업들이 투자·차입 확대보다 유동성 관리와 비용 절감 중심의 보수적 재무전략으로 선회하고 있다. 이익 개선 기대에도 불구하고 차환 부담과 금융비용 상승을 고려해 현금 비중 확대, CAPEX 조정 등 방어적 자본 배분 기조가 뚜렷해지는 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
-          "url": "https://www.mk.co.kr/news/stock/12243092"
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
         }
       ]
     },
     {
       "id": 2,
-      "status": "NEW",
-      "title": "힐튼, 나스닥100 편입과 자산 경량화 호텔 비즈니스 모델 부각",
-      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되며 글로벌 호텔 체인 가운데 대표 성장주로 부각되고 있다. 건물을 직접 보유하지 않고 프랜차이즈·운영 수수료 중심의 ‘자산 경량화’ 전략으로 실적 성장과 높은 수익성을 확보한 구조가 기관투자가들의 관심을 끌고 있다.",
+      "status": "ONGOING",
+      "title": "비트코인 급락 후폭풍…유동성·신뢰 리스크 재부각",
+      "summary": "비트코인 가격이 약 50% 급락하면서 디지털자산 시장의 레버리지 구조, 거래소 유동성, 스테이블코인 연계 리스크에 대한 우려가 다시 커지고 있다. 단기 가격 변동을 넘어 자금이 어디로 이동했는지, 기관·개인 투자자의 리스크 관리와 규제 공백 보완이 핵심 이슈로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-          "url": "https://www.mk.co.kr/news/stock/12233945"
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
         }
       ]
     },
     {
       "id": 3,
-      "status": "NEW",
-      "title": "해킹 리스크 확산 속 실물 금 선호와 안전자산 재평가",
-      "summary": "AI·디지털 기술 확산으로 사이버 해킹, 계좌 탈취 등 금융 보안 리스크가 커지면서 실물 금 투자 문의와 수요가 글로벌 금융권에서 눈에 띄게 증가하고 있다. 영국 귀금속협회 재고가 10년 만에 최고 수준으로 늘고, 블룸버그 등은 실물 금이 ‘꼬리 위험’ 분산에 유리한 안전자산으로 다시 부각되고 있다고 평가한다.",
+      "status": "ONGOING",
+      "title": "M&A 미공개정보 악용한 대형 불공정거래…시장 신뢰 훼손 논란",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 관련 미공개 정보를 공모해 200억 원대 부당이득을 취한 사건이 드러나며, 사모펀드와 상장사의 정보 통제·내부통제 시스템에 대한 비판이 커지고 있다. 당국의 수사·제재 수위와 재발 방지용 규제 강화 여부가 향후 시장 신뢰 회복의 관건으로 떠올랐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
-          "url": "https://www.mk.co.kr/news/world/12232593"
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
         }
       ]
     },
     {
       "id": 4,
       "status": "SHIFTING",
-      "title": "카카오 인적분할·카카오AI 재상장 일정 재연기와 빅테크 규제 환경",
-      "summary": "카카오의 인적분할 기일이 내년 3월 1일로 한 달 미뤄지고, 카카오AI 재상장·변경상장 심사도 3월 23일로 재연기되면서 빅테크의 지배구조 개편과 자회사 상장 전략이 규제·심사 환경에 직접 영향을 받고 있다. 투자자들은 상장 시점 불확실성과 기업 가치 재평가 시나리오를 재조정해야 하는 상황이다.",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 지연…빅테크 지배구조와 상장 규제 이슈 부각",
+      "summary": "카카오의 인적분할 기일과 카카오AI 재상장 심사가 추가 연기되면서 빅테크 기업의 사업 재편·분할 상장에 대한 규제 심사 강도가 높아지고 있다. 플랫폼·AI 핵심 자회사 상장 구조에 대한 투자자 보호, 기업가치 재평가, 공모시장 영향 등 논의가 이어지는 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -128,14 +128,14 @@
     {
       "id": 5,
       "status": "ONGOING",
-      "title": "비트코인 가격 반토막과 유동성·신뢰 리스크",
-      "summary": "비트코인 가격이 약 50% 급락하면서 시가총액 축소, 투자손실 확대뿐 아니라 거래소 유동성, 레버리지 청산, 스테이블코인 신뢰도 등에 대한 우려가 커지고 있다. ‘돈이 사라졌다’는 체감 속에서 온체인 자금 흐름과 디파이·거래소 보호예수 등 구조적 취약성이 다시 도마에 오르고 있다.",
+      "title": "스테이블코인 기반 글로벌 결제 실험 본격화",
+      "summary": "BC카드가 코인베이스·웨이브릿지와 함께 달러 스테이블코인을 활용해 해외에서 결제하면 국내 가맹점은 원화로 정산받는 구조를 검증했다. 카드 네트워크와 암호화폐 인프라를 결합한 크로스보더 결제 모델이 실증 단계에 들어가며, 외환·송금 수수료 구조와 전통 결제망 경쟁 구도 변화 가능성이 주목된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
-          "url": "https://www.mk.co.kr/news/stock/12226212"
+          "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+          "url": "https://www.mk.co.kr/news/economy/12220665"
         }
       ]
     }
