@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-29",
+    "to": "2026-12-28"
+  },
+  "kpis": {
+    "collected": 53,
+    "deduped": 53,
+    "uniqueTopics": 9,
+    "marketShare": {
+      "Regulation": 48,
+      "MarketInfra": 24,
+      "Policy": 18,
+      "Compliance": 6,
+      "Security": 4,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/29-12/05)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 10,
+        "Policy": 7,
+        "Compliance": 2,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 2 (12/06-12/12)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 8,
+        "Policy": 7,
+        "Compliance": 3,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 3 (12/13-12/19)",
+      "topicCounts": {
+        "Regulation": 13,
+        "MarketInfra": 1,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/20-12/26)",
+      "topicCounts": {
+        "Regulation": 12,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/27-12/28)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "비트코인 50% 급락 후 시장 구조·규제 리스크 부각",
+      "summary": "비트코인이 약 50% 급락하면서 시가총액 증발, 거래소 유동성, 자금 흐름 위축 등 구조적 리스크가 재조명되고 있다. 변동성이 확대되는 가운데 투자자 보호와 스테이블코인·레버리지 규제 강화 논의가 이어지며, 가상자산이 금융시장 전반에 미치는 영향에 대한 모니터링 필요성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 상장 일정 재연기로 거버넌스·심사 이슈 부각",
+      "summary": "카카오의 인적분할 기일과 카카오AI 재상장·변경상장 심사가 내년 3월로 다시 연기되며, 플랫폼 대형주의 분할 상장 구조와 소액주주 보호, 거래소 상장 심사 기준 및 속도에 대한 시장의 관심이 커지고 있다. 빅테크 기업 지배구조와 기업가치 재평가 논의가 향후 주가 변동성 요인으로 작용할 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "M&A 미공개 정보 악용 사건으로 자본시장 내부자거래 단속 강화",
+      "summary": "코스닥 상장사와 PEF 임원 등이 M&A 미공개 정보를 활용해 200억 원대 부당이득을 취한 사건이 적발되면서, 내부자거래·미공개 정보 이용에 대한 금융당국과 검찰의 공조 수사 및 제재가 강화되고 있다. 이는 공정한 가격 형성, 기관 신뢰도, 사모펀드 규제 체계 전반에 영향을 줄 수 있는 이슈로 부각된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "SHIFTING",
+      "title": "내년 금리 수준이 기업 재무전략·투자 계획의 최대 변수로 부상",
+      "summary": "국내 주요 대기업들이 내년 금리 경로를 최대 리스크로 인식하며 차입 구조 조정, 투자 축소, 비용 절감 등 방어적 재무전략으로 선회하고 있다. 경기 둔화 우려 속에서도 이익은 소폭 개선을 예상하지만, 고금리 고착 시 신용등급·설비투자·고용에 미치는 파급효과가 확대될 가능성이 제기된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "내년 최대위협 금리…기업 허리띠 조인다",
+          "url": "https://www.mk.co.kr/news/stock/12223091"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "AI 시대 사이버 리스크 확대로 실물 금 등 안전자산 수요 증가",
+      "summary": "AI 기반 해킹·사이버 공격 위험이 커지면서 디지털 자산과 금융계좌에 대한 불안이 확대되고, 은행 창구에서 실물 금에 대한 문의와 수요가 늘고 있다. 영국 귀금속협회 재고가 10년 만에 최고치를 기록하는 등 글로벌 차원에서 물리적 안전자산이 꼬리 위험 분산 수단으로 재조명되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    }
+  ]
+}

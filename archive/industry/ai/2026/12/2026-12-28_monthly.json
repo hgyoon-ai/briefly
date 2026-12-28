@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-29",
+    "to": "2026-12-28"
+  },
+  "kpis": {
+    "collected": 59,
+    "deduped": 59,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 32,
+      "Tooling": 21,
+      "Research": 17,
+      "Product": 17,
+      "Infra": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/29-12/05)",
+      "topicCounts": {
+        "Models": 11,
+        "Tooling": 11,
+        "Research": 9,
+        "Product": 8,
+        "Infra": 7
+      }
+    },
+    {
+      "week": "Week 2 (12/06-12/12)",
+      "topicCounts": {
+        "Models": 10,
+        "Tooling": 5,
+        "Research": 6,
+        "Product": 4,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/13-12/19)",
+      "topicCounts": {
+        "Models": 12,
+        "Tooling": 5,
+        "Research": 2,
+        "Product": 7,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/20-12/26)",
+      "topicCounts": {
+        "Models": 2,
+        "Tooling": 3,
+        "Research": 1,
+        "Product": 0,
+        "Infra": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/27-12/28)",
+      "topicCounts": {
+        "Models": 1,
+        "Tooling": 0,
+        "Research": 0,
+        "Product": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "Gemini 전용 암호해독(크립토애널리시스) 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델 학습·추론 전 과정에서 암호해독 기법을 활용해 취약한 암호 사용, 키 노출, 암호 프로토콜 오용 등을 자동 탐지·차단하는 전용 안전장치를 도입했습니다. 대형 모델이 암호 체계를 우회하거나 약화시키는 위험을 줄이기 위한 선제적 보안·안전 프레임워크 강화 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "금융 서비스 특화 ChatGPT 및 GPT-6.3 Astra 도입",
+      "summary": "OpenAI가 금융 서비스 업계를 위한 전용 ChatGPT와 GPT-6.3 Astra를 공개해 재무 추론, 리스크 분석, 규제·컴플라이언스 대응 등 도메인 특화 성능을 강화했습니다. 금융 데이터에 최적화된 도구·워크플로를 제공해 리서치, 리포트 생성, 고객 응대 자동화 등에서 AI 활용을 가속화하는 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "OpenAI 안전성 증거 기반 ‘세이프티 케이스’ 운영 방식 업데이트",
+      "summary": "OpenAI가 대규모 모델 학습을 시작·중단할지 결정할 때 사용하는 ‘세이프티 케이스’ 프레임워크를 공개적으로 정리했습니다. 정렬·남용 위험을 정량·정성 평가하고, 증거와 가설을 구조화해 이사회와 내부 팀이 출시·훈련 관련 의사결정을 내리는 절차를 명문화한 것으로, 향후 고위험 모델 개발의 기준을 제시합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "기업·연구자를 위한 차세대 AI 액세스 프로그램 OpenAI Voyager",
+      "summary": "OpenAI가 기업과 연구 조직을 대상으로 차세대 대형 모델과 실험적 기능을 조기 이용할 수 있는 OpenAI Voyager 프로그램을 발표했습니다. 새로운 추론·도구 사용·멀티모달 기능에 대한 사전 접근과 함께, 파트너십 기반 공동 연구·파일럿 구축을 지원해 상용·연구 양측에서 AI 도입 속도를 높이려는 전략적 이니셔티브입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 디퓨전 모델 추론 지연 대폭 축소",
+      "summary": "NVIDIA가 RTX GPU에 최적화된 Torch-TensorRT-RTX를 공개해 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 확산(디퓨전) 기반 생성형 AI 모델의 추론 지연을 크게 줄였습니다. PyTorch와 TensorRT를 밀접 통합해 소비자·프로슈머급 GPU에서도 고성능·저지연 생성 워크로드를 가능하게 하는 인퍼런스 최적화 업데이트입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

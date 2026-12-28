@@ -1,25 +1,25 @@
 {
   "range": {
-    "from": "2026-12-21",
-    "to": "2026-12-27"
+    "from": "2026-12-22",
+    "to": "2026-12-28"
   },
   "kpis": {
-    "collected": 10,
-    "deduped": 10,
+    "collected": 11,
+    "deduped": 11,
     "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "Roadmap",
-      "count": 8
+      "count": 9
+    },
+    {
+      "name": "Competition",
+      "count": 7
     },
     {
       "name": "Demand",
       "count": 6
-    },
-    {
-      "name": "Competition",
-      "count": 5
     },
     {
       "name": "Investment",
@@ -28,40 +28,10 @@
   ],
   "topicTrend": [
     {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
       "topic": "Roadmap",
-      "count": 2
-    },
-    {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Demand",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-12-22",
@@ -72,8 +42,14 @@
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
       "topic": "Investment",
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-12-23",
@@ -84,18 +60,18 @@
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
-      "topic": "Demand",
-      "count": 2
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
       "topic": "Competition",
       "count": 2
     },
     {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
       "topic": "Investment",
       "count": 1
     },
@@ -108,18 +84,18 @@
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
-      "topic": "Demand",
-      "count": 1
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
       "topic": "Competition",
       "count": 2
     },
     {
       "date": "2026-12-24",
       "dayOfWeek": "Thu",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
       "topic": "Investment",
       "count": 1
     },
@@ -132,13 +108,13 @@
     {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 1
     },
     {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 1
     },
     {
@@ -156,13 +132,13 @@
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 0
     },
     {
@@ -180,13 +156,13 @@
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 0
     },
     {
@@ -194,14 +170,66 @@
       "dayOfWeek": "Sun",
       "topic": "Investment",
       "count": 0
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 2
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Competition",
+      "count": 2
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Demand",
+      "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Investment",
+      "count": 1
     }
   ],
   "topIssues": [
     {
       "id": 1,
+      "status": "ONGOING",
+      "title": "고성능 전기차 경쟁: BMW 전기 M3 프로토타입의 트랙 성능 부각",
+      "summary": "BMW 전기 M3 프로토타입이 M4 GT4 EVO 레이스카보다 빠른 랩타임을 기록하며, 전동화가 내연·레이스카 성능을 넘어설 수 있음을 입증했다. 이는 향후 M 시리즈 전동화와 고성능 EV 시장 경쟁 구도를 가속하는 이슈로, 전통 스포츠카 브랜드의 전기 전환 압력을 키우고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+          "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "초급속 충전 인프라 도약: BYD의 1,500kW 플래시 충전 및 혹한기 검증",
+      "summary": "BYD가 중국 최북단 혹한 지역 고속도로에 1,500kW 플래시 초급속 충전소를 확충하며 3,000번째 거점에 도달했다. 극한 저온 환경에서의 운영으로 기술 신뢰성과 상용성을 검증하면서, 향후 글로벌 EV 충전 표준 상향과 인프라 경쟁을 촉발하는 흐름이 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
+        }
+      ]
+    },
+    {
+      "id": 3,
       "status": "NEW",
-      "title": "세계 최대 해상 풍력·미국 대형 태양광 프로젝트, 재생에너지 설비 대형화 가속",
-      "summary": "영국 인근 세계 최대 해상 풍력 단지가 첫 전력을 생산하고, 미국 대형 태양광 발전소가 패널 200만 개를 증설하는 등 초대형 재생에너지 프로젝트가 가동·확대되고 있다. 이는 전력 탈탄소화 속도를 높이고, 향후 전기차·전기 상용차 충전 인프라의 재생에너지 비중 확대 기반을 강화하는 흐름이다.",
+      "title": "재생에너지 메가 프로젝트: 세계 최대 해상풍력단지와 미국 대형 태양광 확장",
+      "summary": "세계 최대 해상풍력 발전소가 첫 전력을 생산하고, 미국 최대급 태양광 발전소가 200만 장의 패널을 추가 설치하면서 재생에너지 기반 전력 공급 능력이 빠르게 확대되고 있다. 이는 전기차·전동화 수요 증가에 필요한 청정 전력 확보와 grid 탈탄소화의 핵심 진전으로 평가된다.",
       "articleCount": 2,
       "relatedArticles": [
         {
@@ -217,10 +245,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "ONGOING",
-      "title": "전기 자전거·마이크로 모빌리티, 2026년 규제·제품·수요 판도 정리",
-      "summary": "2026년 한 해 동안 전기 자전거 및 비전통형 전기차(전기 모페드, e-moto 등)가 급성장하며, 안전·속도 규제 정비와 함께 신제품 출시가 이어졌다. Wheel-E 연말 정리에서 관련 법규 변화, Juiced·혼다 등 주요 업체의 제품 로드맵과 수요 확대 트렌드가 재점검되고 있어, 2027년 이후 도심 교통에서 전기 마이크로 모빌리티의 역할이 더욱 커질 것으로 전망된다.",
+      "title": "마이크로 모빌리티 트렌드: 2026년 전기 자전거·e-모토 규제와 제품 총정리",
+      "summary": "2026년 한 해 동안 전기 자전거와 e-모토를 둘러싼 규제 정비, Juiced Nomadix e-moto·혼다 전기 모페드 등 신제품 출시가 이어지며 마이크로 모빌리티 시장이 본격 성장 국면에 들어섰다. 정책·인프라·제품이 동시에 진화하면서 도심 이동 수단의 전동화와 새로운 수요 창출이 지속되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -231,44 +259,16 @@
       ]
     },
     {
-      "id": 3,
+      "id": 5,
       "status": "ONGOING",
-      "title": "전기 스포츠카 수요 부상과 완성차 브랜드 포지셔닝 재검토",
-      "summary": "닛산이 차세대 스카이라인을 내연기관 스포츠카로 공개한 가운데, EV 시장에서는 고성능 전기 스포츠카에 대한 수요와 브랜드 ‘헤일로 카’ 필요성이 다시 부각되고 있다. 특히 GT-R이 아닌 Z 브랜드를 기반으로 한 전기 스포츠카 개발 요구처럼, 완성차 업체들이 브랜드 아이콘을 내연기관에서 전기차로 어떻게 전환할지에 대한 전략 논의가 심화되는 흐름이다.",
+      "title": "전기 스포츠카 기대감: 닛산 Z·GT-R 계보를 잇는 EV ‘헤일로 카’ 요구 증대",
+      "summary": "닛산이 차세대 스카이라인을 내연기관 스포츠카로 공개한 가운데, 시장과 미디어에서는 Z 브랜드를 기반으로 한 전기 스포츠카 개발 필요성이 강하게 제기되고 있다. 브랜드 이미지를 이끌 차세대 전기 ‘헤일로 카’에 대한 논의가 거세지며, 전통 스포츠카 제조사의 전기 전환 전략 재정립이 과제로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
           "url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "NEW",
-      "title": "BYD 5분급 초고속 충전 기술과 BMW 신형 EV, 충전 경험 경쟁 본격화",
-      "summary": "BYD가 5분 수준에 근접한 초고속 충전 기술을 공개하면서, 내연기관 급 연료 보급 시간을 지향하는 충전 경험 경쟁이 가속화되고 있다. BMW 신형 전기차도 이와 비교되며 충전 성능이 주요 경쟁 포인트로 부각되는 가운데, 배터리·충전 인프라 투자가 EV 수요 확대의 핵심 변수로 재확인되고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
-          "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "status": "ONGOING",
-      "title": "기아 PV5 흥행으로 상용 전기 밴 시장 본격 확대",
-      "summary": "기아의 첫 전기 밴 PV5가 글로벌 판매 7만 대를 돌파하며 유럽 동급 전기 밴 시장의 약 3분의 1을 차지하는 등 상용 EV 분야에서 강한 초기 트랙션을 확보했다. 이에 따라 기아는 전기 밴 라인업 확대를 예고하고 있으며, 라스트마일 배송·플릿 사업자 중심으로 전기 밴 도입이 가속화되는 추세다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Kia has a hit on its hands with the PV5, and its electric van lineup is about to grow",
-          "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/"
         }
       ]
     }

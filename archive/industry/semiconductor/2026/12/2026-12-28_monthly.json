@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-29",
+    "to": "2026-12-28"
+  },
+  "kpis": {
+    "collected": 53,
+    "deduped": 53,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 30,
+      "Earnings": 22,
+      "Manufacturing": 20,
+      "Investment": 15,
+      "Demand": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/29-12/05)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Earnings": 0,
+        "Manufacturing": 7,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 2 (12/06-12/12)",
+      "topicCounts": {
+        "Roadmap": 6,
+        "Earnings": 1,
+        "Manufacturing": 5,
+        "Investment": 4,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 3 (12/13-12/19)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Earnings": 13,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/20-12/26)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Earnings": 6,
+        "Manufacturing": 2,
+        "Investment": 3,
+        "Demand": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/27-12/28)",
+      "topicCounts": {
+        "Roadmap": 0,
+        "Earnings": 0,
+        "Manufacturing": 0,
+        "Investment": 0,
+        "Demand": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "SK하이닉스, HBM4E 조기 양산으로 AI용 고대역폭 메모리 주도",
+      "summary": "SK하이닉스가 32Gb DRAM 기반 8-High HBM4E 개발을 완료하고 조기 양산에 들어가면서, AI·고성능 컴퓨팅 수요 급증에 대응해 HBM 세대 전환을 선도하고 있다. 이는 엔비디아 등 주요 고객의 차세대 AI 가속기 로드맵과 직결돼 중·단기 메모리 수요와 ASP에 중요한 변수가 될 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "SK hynix Newsroom",
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "미·캐나다 반도체 제조 코리도 확장, 북미 공급망·인력 공동 전략 가속",
+      "summary": "미·캐나다 동북부 반도체 코리도에 12개 기관이 추가 합류해 총 27개 조직으로 확대되면서, 양국이 제조·R&D·인력 양성·공급망 복원력을 묶은 중장기 반도체 협력을 본격화하고 있다. 다만 국경 간 관세와 규제 이슈가 병행되어, 정책·투자 환경의 불확실성도 함께 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "스페인, 포토닉스 기반 국가 반도체 전략 가시화",
+      "summary": "스페인 SETT가 포토닉스 역량을 국가 반도체 전략의 핵심 축으로 제시하며, 광집적회로(POIC)·통신·센서 분야에 특화된 유럽 내 차별화 포지셔닝을 추진하고 있다. 이는 EU 반도체법, 지역 투자 펀드와 연계된 중장기 투자·클러스터 전략으로, 전통 CMOS 공정 중심 생태계에 광기반 솔루션을 더하는 움직임이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "지멘스, Breker 인수로 SoC 검증 자동화·EDA 경쟁 구도 재편 시도",
+      "summary": "지멘스가 Breker를 인수해 복잡한 SoC 상호작용을 다루는 시나리오 기반 검증 기술을 자사 툴체인에 통합, 팹리스·IDM의 자체 개발 검증 인프라 의존도를 줄이려 하고 있다. 이는 AI·자동차용 고집적 SoC 설계 검증 부담을 완화하고, Synopsys·Cadence와의 EDA 경쟁에서 차별화 포인트를 확보하기 위한 전략으로 해석된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "블루투스 HDT·Telink TL753X, 저전력 무선 칩의 고대역폭 응용 영역 확장",
+      "summary": "Telink TL753X와 블루투스 HDT 기술이 기존 LE 2M PHY의 2Mbps 한계를 사실상 돌파하며, 무손실 공간 음향, 고해상도 컬러 웨어러블, 엣지 디바이스 등 고대역폭을 요구하는 신규 응용 시나리오를 열고 있다. 이는 저전력 무선 MCU·SoC 시장에서 오디오·웨어러블·스마트홈용 반도체 수요 다변화를 견인할 수 있는 기술 업데이트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios",
+          "url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/"
+        }
+      ]
+    }
+  ]
+}

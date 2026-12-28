@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-29",
+    "to": "2026-12-28"
+  },
+  "kpis": {
+    "collected": 109,
+    "deduped": 109,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 30,
+      "Policy": 24,
+      "Supply": 22,
+      "Construction": 12,
+      "Rental": 12,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/29-12/05)",
+      "topicCounts": {
+        "Market": 19,
+        "Policy": 11,
+        "Supply": 13,
+        "Construction": 12,
+        "Rental": 5
+      }
+    },
+    {
+      "week": "Week 2 (12/06-12/12)",
+      "topicCounts": {
+        "Market": 10,
+        "Policy": 9,
+        "Supply": 11,
+        "Construction": 9,
+        "Rental": 4
+      }
+    },
+    {
+      "week": "Week 3 (12/13-12/19)",
+      "topicCounts": {
+        "Market": 14,
+        "Policy": 17,
+        "Supply": 9,
+        "Construction": 3,
+        "Rental": 7
+      }
+    },
+    {
+      "week": "Week 4 (12/20-12/26)",
+      "topicCounts": {
+        "Market": 14,
+        "Policy": 15,
+        "Supply": 9,
+        "Construction": 2,
+        "Rental": 8
+      }
+    },
+    {
+      "week": "Week 5 (12/27-12/28)",
+      "topicCounts": {
+        "Market": 2,
+        "Policy": 1,
+        "Supply": 3,
+        "Construction": 1,
+        "Rental": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "realestate-1",
+      "status": "NEW",
+      "title": "2026~2027년 대규모 분양 물량 본격화: 내년 민간·1월 물량 급증",
+      "summary": "내년 한 해에만 전국에서 27만여 가구의 민간 아파트가 공급될 예정이며, 이 중 절반가량이 수도권에 집중되고 서울만 약 1.7만 가구에 달한다. 특히 새해 첫 달인 1월에만 1만6000가구에 육박하는 분양이 예정돼 있어, 대출 규제 환경 속에서도 분양 시장의 흥행 여부와 미분양 리스크가 주요 관전 포인트로 떠오르고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
+          "url": "https://www.hankyung.com/article/2026122741881"
+        },
+        {
+          "source": "매일경제(부동산)",
+          "title": "대출 규제 뚫고 청약 흥행할까…새해 첫 달 아파트 1만6000가구 쏟아진다",
+          "url": "https://www.mk.co.kr/news/realestate/12243905"
+        }
+      ]
+    },
+    {
+      "id": "realestate-2",
+      "status": "NEW",
+      "title": "비규제지역 풍선효과로 경기 군포 집값 급등",
+      "summary": "정부의 규제지역 지정·해제 차이에 따른 풍선효과가 심화되면서 비규제지역인 경기 군포의 집값 상승률이 전국 1위를 기록했다. 대출·세제·청약 규제가 상대적으로 느슨한 지역으로 수요가 몰리며 가격이 빠르게 뛰는 양상으로, 규제 완화·전환 시점과 지역 간 규제 차이가 향후 시장 변동성을 키울 수 있다는 우려가 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
+          "url": "https://www.hankyung.com/article/2026122740681"
+        }
+      ]
+    },
+    {
+      "id": "realestate-3",
+      "status": "NEW",
+      "title": "서울 오피스텔 월세 100만원 시대, 1인 가구 주거비 부담 심화",
+      "summary": "서울 오피스텔 평균 월세가 관리비를 제외하고도 100만원에 육박하면서 자취생·사회초년생 등 1인 가구의 주거비 부담이 크게 늘고 있다. 전세 공급 부족과 월세 선호 현상이 맞물린 데다 역세권·소형 오피스텔 수요가 계속되면서, 당분간 고월세 기조와 체감 임대료 부담이 이어질 것으로 전망된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…100만원 육박한 서울 오피스텔 월세에 자취생들 ‘비명’",
+          "url": "https://www.mk.co.kr/news/realestate/12240135"
+        }
+      ]
+    },
+    {
+      "id": "realestate-4",
+      "status": "NEW",
+      "title": "재건축·재개발 수주 빅이어: 압구정·여의도 등 정비사업 본격화",
+      "summary": "서울 압구정·여의도·목동 등 핵심 지역 재건축 사업이 속도를 내면서 대형 건설사들이 역대 최대 규모의 도시정비 수주를 기록했다. 현대건설과 삼성물산, 래미안 브랜드 등이 재건축·재개발 물량을 대거 확보하며 향후 수년간 정비사업 주도권을 둘러싼 경쟁이 심화될 전망이고, 인근 집값과 이주·분담금 부담 등 파급효과도 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
+          "url": "https://www.mk.co.kr/news/realestate/12238442"
+        }
+      ]
+    },
+    {
+      "id": "realestate-5",
+      "status": "NEW",
+      "title": "수도권 교통 개발 호재: GTX-C 평택 구간 정차역 전략",
+      "summary": "경기 평택시는 GTX-C 노선과 경부선 3복선화 사업에 맞춰 평택지제역은 기존 계획대로 추진하되, 서정리·평택역 추가 정차는 별도 타당성 조사를 통해 검토하는 ‘투트랙’ 전략을 택했다. 광역 교통망 개선에 따른 역세권 개발과 토지가격 상승 기대가 커지는 가운데, 정차역 확정 과정에서 지역 내 이해관계와 개발 방향을 둘러싼 논의가 이어질 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
+          "url": "https://www.mk.co.kr/news/society/12238022"
+        }
+      ]
+    }
+  ]
+}

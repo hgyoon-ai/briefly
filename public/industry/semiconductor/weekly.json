@@ -1,61 +1,37 @@
 {
   "range": {
-    "from": "2026-12-21",
-    "to": "2026-12-27"
+    "from": "2026-12-22",
+    "to": "2026-12-28"
   },
   "kpis": {
-    "collected": 15,
-    "deduped": 15,
-    "uniqueTopics": 7
+    "collected": 12,
+    "deduped": 12,
+    "uniqueTopics": 5
   },
   "topTopics": [
     {
       "name": "Roadmap",
-      "count": 8
-    },
-    {
-      "name": "Earnings",
       "count": 6
     },
     {
+      "name": "Earnings",
+      "count": 5
+    },
+    {
       "name": "Demand",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Investment",
-      "count": 3
+      "count": 2
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Earnings",
-      "count": 1
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-21",
-      "dayOfWeek": "Mon",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
       "topic": "Roadmap",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-12-22",
@@ -67,13 +43,13 @@
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
       "topic": "Demand",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-22",
       "dayOfWeek": "Tue",
       "topic": "Investment",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-23",
@@ -192,6 +168,30 @@
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
+      "topic": "Investment",
+      "count": 0
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Earnings",
+      "count": 0
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
       "topic": "Investment",
       "count": 0
     }
@@ -200,8 +200,8 @@
     {
       "id": 1,
       "status": "NEW",
-      "title": "SK하이닉스, 차세대 HBM4E 개발 완료 및 조기 양산 돌입",
-      "summary": "SK하이닉스가 32Gb DRAM 기반 8‑High HBM4E 개발을 완료하고 조기 양산에 들어가며, AI·HPC용 고대역폭 메모리 수요 변화에 선제 대응하고 있다. 이는 첨단 패키징 및 메모리 기술 경쟁에서 기술 리더십을 강화하는 한편, 향후 AI 반도체 시장 주도권 확보에 중요한 분기점으로 평가된다.",
+      "title": "SK하이닉스, 차세대 HBM4E 조기 양산으로 AI 메모리 주도권 강화",
+      "summary": "SK하이닉스가 32Gb DRAM 기반 8-High HBM4E 개발을 완료하고 조기 양산에 들어가며, AI·고성능 컴퓨팅 수요 증가에 선제 대응하고 있다. 이는 엔비디아 등 주요 고객의 고대역폭 메모리 수요를 미리 확보해 HBM 시장 점유율과 수익성을 동시에 강화하는 방향으로 주간/월간 메모리 섹터의 핵심 이슈로 부상했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -213,23 +213,9 @@
     },
     {
       "id": 2,
-      "status": "ONGOING",
-      "title": "미·캐나다 동북부 반도체 제조 코리도 확장과 공급망 협력 심화",
-      "summary": "미국과 캐나다 동북부를 잇는 반도체 제조 코리도에 12개 기관이 새로 합류해 총 27개 조직으로 확대되었다. 양국은 제조 인력 양성, 투자 유치, 공급망 다변화를 함께 추진하지만, 동시에 관세와 통상 마찰이라는 구조적 리스크도 병존해 북미 내 반도체 공급망 재편이 장기 이슈로 지속될 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
-          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/"
-        }
-      ]
-    },
-    {
-      "id": 3,
       "status": "NEW",
-      "title": "스페인, 포토닉스 중심 유럽형 반도체 전략 본격화",
-      "summary": "스페인 SETT가 국가 반도체 전략에서 포토닉스 역량 통합을 강조하며, 광기반 칩과 집적 포토닉스를 유럽 내 차별화 축으로 삼겠다는 구상을 밝혔다. 이는 미국·아시아 중심의 기존 CMOS 공정 경쟁 대신, 통신·데이터센터·센싱용 포토닉스 분야에서 자체 생태계를 키우려는 장기 투자·정책 방향을 보여준다.",
+      "title": "스페인, 광포토닉스 중심 반도체 국가 전략 본격화",
+      "summary": "스페인이 국가 기술투자청(SETT)을 중심으로 광포토닉스 기술을 자국 반도체 전략의 핵심 축으로 내세우며 EU 공급망에서 차별화된 역할을 노리고 있다. 설계·제조 전 주기에 포토닉스 역량을 통합해 전력 효율과 데이터센터·통신용 칩 경쟁력 확보를 목표로 하는 중장기 투자 로드맵이 이번 기간 주요 정책 이슈로 부각됐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -240,10 +226,24 @@
       ]
     },
     {
+      "id": 3,
+      "status": "NEW",
+      "title": "지멘스, Breker 인수로 SoC 검증 자동화·AI EDA 경쟁력 확대",
+      "summary": "지멘스가 Breker를 인수하며 복잡한 SoC 상호작용 검증을 위한 시나리오 기반 자동화 기술을 흡수, 팹리스·IDM의 자체 검증 인프라 부담을 줄이는 상용 툴 제공에 나서고 있다. 이는 AI·고성능 칩의 검증 리스크와 비용이 급증하는 가운데, 대형 EDA 업체들의 통합 플랫폼 전략이 가속화되는 흐름과 맞물려 이번 기간 설계/EDA 분야의 핵심 동향으로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/"
+        }
+      ]
+    },
+    {
       "id": 4,
       "status": "NEW",
-      "title": "블루투스 HDT와 Telink TL753X, 저전력 무선 칩의 고속 전송 시대로 전환",
-      "summary": "블루투스 HDT와 Telink TL753X 칩이 BLE 2M PHY의 2Mbps 한계를 사실상 넘어서는 솔루션을 제시하며, 고해상도 무손실 오디오, 컬러 스크린 웨어러블, 엣지 단말 등 고대역폭 IoT 응용을 겨냥하고 있다. 이는 무선 인터페이스를 탑재한 MCU·SoC 시장에서 전송속도·전력효율을 둘러싼 경쟁을 가속화하는 계기가 되고 있다.",
+      "title": "블루투스 HDT·Telink TL753X로 단말용 고대역폭 무선 SoC 수요 확대",
+      "summary": "블루투스 HDT와 Telink TL753X 칩이 기존 블루투스 LE 2M PHY의 2Mbps 한계를 사실상 넘어서는 고속 전송을 제시하며, 공간 음향, 컬러 디스플레이 웨어러블, 엣지 디바이스 등 신규 애플리케이션을 겨냥한 무선 SoC 시장 성장을 자극하고 있다. 이는 단말 측 데이터 처리·전송 요구가 커지는 가운데 주변기기용 MCU/SoC 설계의 사양 상향과 경쟁 심화를 촉발하는 이슈다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -256,14 +256,14 @@
     {
       "id": 5,
       "status": "NEW",
-      "title": "지멘스, Breker 인수로 반도체 검증 자동화·EDA 포트폴리오 강화",
-      "summary": "지멘스가 Breker를 인수해 SoC 상호작용 복잡도 증가로 부담이 커진 칩메이커의 자사 개발 검증 환경을 대체·보완하는 상용 솔루션을 제공하려 하고 있다. 이는 시나리오 기반 검증 자동화와 UVM·포멀 검증 연계를 강화해 대형·고난도 칩 설계 프로젝트의 비용과 일정 리스크를 줄이려는 EDA 업계 재편 흐름의 일환이다.",
+      "title": "AI 시대, 대형 기업 중심의 EDA·AI 툴 생태계 재편",
+      "summary": "OpenAI·Anthropic와 Synopsys·Cadence 등 빅테크·대형 EDA 업체가 협력·경쟁 구도를 형성하며 AI 기반 설계 자동화 시장을 빠르게 선점하고 있다. 방대한 설계 데이터와 물리·검증 모델을 가진 대형 기업이 우위를 점하는 구조가 강화되면서, 스타트업의 입지 축소와 도메인 특화 데이터·검증 가능성(Proof)을 둘러싼 차별화 전략이 이번 기간 주요 산업 이슈로 떠올랐다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-          "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/"
+          "title": "Four Giants and a Wedding",
+          "url": "https://www.eetimes.com/four-giants-and-a-wedding/"
         }
       ]
     }
