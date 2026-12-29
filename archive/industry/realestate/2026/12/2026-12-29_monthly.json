@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-11-30",
+    "to": "2026-12-29"
+  },
+  "kpis": {
+    "collected": 109,
+    "deduped": 109,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Market": 29,
+      "Policy": 25,
+      "Supply": 21,
+      "Rental": 13,
+      "UrbanRenewal": 12,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/30-12/06)",
+      "topicCounts": {
+        "Market": 20,
+        "Policy": 10,
+        "Supply": 12,
+        "Rental": 7,
+        "UrbanRenewal": 7
+      }
+    },
+    {
+      "week": "Week 2 (12/07-12/13)",
+      "topicCounts": {
+        "Market": 13,
+        "Policy": 9,
+        "Supply": 13,
+        "Rental": 5,
+        "UrbanRenewal": 10
+      }
+    },
+    {
+      "week": "Week 3 (12/14-12/20)",
+      "topicCounts": {
+        "Market": 12,
+        "Policy": 15,
+        "Supply": 9,
+        "Rental": 6,
+        "UrbanRenewal": 5
+      }
+    },
+    {
+      "week": "Week 4 (12/21-12/27)",
+      "topicCounts": {
+        "Market": 12,
+        "Policy": 14,
+        "Supply": 8,
+        "Rental": 7,
+        "UrbanRenewal": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/28-12/29)",
+      "topicCounts": {
+        "Market": 2,
+        "Policy": 3,
+        "Supply": 1,
+        "Rental": 2,
+        "UrbanRenewal": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "ONGOING",
+      "title": "서울 강남 아파트값 하락과 ‘강남불패’ 균열",
+      "summary": "서울 전체 아파트값이 연간 12% 가까이 오른 가운데 강남구만 유일하게 하락하며 22년 만에 상승률 최하위로 밀렸다. 고가 아파트 위주의 강남도 금리·규제·고평가 부담으로 조정 국면에 진입한 것으로 해석되며, 향후 강남발 가격 재조정과 다른 지역과의 격차 축소 가능성이 주요 관전 포인트다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "헤럴드경제(부동산)",
+          "title": "서울 아파트 12% 뛰는데 강남만 하락…강남불패 깨지나",
+          "url": "https://biz.heraldcorp.com/article/10982767"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "ONGOING",
+      "title": "LH 원형지 사업 본격화와 공급 속도전",
+      "summary": "LH가 택지 조성과 주택 건설을 동시에 진행하는 ‘원형지 사업’을 추진하며 착공 시점을 앞당기는 공급 속도전에 나섰다. 다만 기반시설 설치 책임과 사업 리스크 분담 구조 설계가 핵심 쟁점으로, 민간 참여 유인과 재무·품질 리스크를 어떻게 조율하느냐에 따라 사업 성패와 공급 효과가 갈릴 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "건물만 빨리 지으면 끝?…LH 원형지 사업, 기반시설·위험부담 설계가 관건이라는데",
+          "url": "https://www.mk.co.kr/news/realestate/12244916"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "서울 빌라·원룸 전월세 동반 상승과 임대료 부담 확대",
+      "summary": "서울 연립·다세대 원룸의 평균 전세 보증금과 월세가 6개월 만에 동시에 상승하며 평균 월세가 71만원에 이르렀다. 중저가 주거 대안인 빌라·원룸 임대료까지 오르면서 청년·1~2인 가구의 거주 비용 부담이 커지고, 전세·월세 전환 및 역전세 여파 속 임대차 시장 불안 요인이 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울 빌라 원룸 전월세 동반 상승…평균 월세 71만원",
+          "url": "https://www.mk.co.kr/news/realestate/12244906"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "비규제지역 풍선효과와 군포 집값 급등",
+      "summary": "규제지역에서 해제된 곳이나 비규제지역으로 투자 수요가 이동하는 ‘풍선효과’가 이어지며 군포가 전국 집값 상승률 1위를 기록했다. 대출·세제 규제가 상대적으로 느슨한 지역에 매수세가 몰리면서 단기 과열과 향후 조정 가능성에 대한 우려가 함께 제기되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
+          "url": "https://www.hankyung.com/article/2026122740681"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ONGOING",
+      "title": "2027년 민간 분양 27만 가구…수도권·서울 공급 집중",
+      "summary": "내년 민간 분양 물량이 27만여 가구로 예상되는 가운데 절반 이상이 수도권, 약 1.7만 가구가 서울에 공급될 전망이다. 최근 가격 급등과 전세 불안 속에서 공급 확대 기대감이 커지는 한편, 실제 착공·분양 일정, 분양가 수준, 미분양 리스크에 따라 시장 안정 효과가 달라질 수 있어 추이가 주목된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
+          "url": "https://www.hankyung.com/article/2026122741881"
+        }
+      ]
+    }
+  ]
+}

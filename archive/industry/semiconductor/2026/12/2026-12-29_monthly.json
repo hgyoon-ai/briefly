@@ -1,0 +1,129 @@
+{
+  "range": {
+    "from": "2026-11-30",
+    "to": "2026-12-29"
+  },
+  "kpis": {
+    "collected": 57,
+    "deduped": 57,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Roadmap": 30,
+      "Earnings": 22,
+      "Manufacturing": 20,
+      "Investment": 15,
+      "Demand": 14,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/30-12/06)",
+      "topicCounts": {
+        "Roadmap": 9,
+        "Earnings": 0,
+        "Manufacturing": 7,
+        "Investment": 3,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 2 (12/07-12/13)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Earnings": 2,
+        "Manufacturing": 6,
+        "Investment": 5,
+        "Demand": 5
+      }
+    },
+    {
+      "week": "Week 3 (12/14-12/20)",
+      "topicCounts": {
+        "Roadmap": 5,
+        "Earnings": 13,
+        "Manufacturing": 4,
+        "Investment": 4,
+        "Demand": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/21-12/27)",
+      "topicCounts": {
+        "Roadmap": 8,
+        "Earnings": 6,
+        "Manufacturing": 2,
+        "Investment": 3,
+        "Demand": 4
+      }
+    },
+    {
+      "week": "Week 5 (12/28-12/29)",
+      "topicCounts": {
+        "Roadmap": 2,
+        "Earnings": 1,
+        "Manufacturing": 1,
+        "Investment": 0,
+        "Demand": 1
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "인도 전력·EV 수요 겨냥한 SiC·GaN 패키징 소재 현지화",
+      "summary": "MacDermid Alpha가 인도 벵갈루루에 애플리케이션 랩과 패키징 소재 로컬 생산·지원 체계를 구축하면서 SiC·GaN 전력반도체 수요가 급증하는 EV, 데이터센터, 재생에너지 시장을 겨냥해 고성장 신흥국에서의 패키징 밸류체인 내재화 움직임이 가속화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+          "url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "실리콘 팹에서 AI 팩토리로: 반도체 자본집약 구조가 AI 인프라 교체 주기 재정의",
+      "summary": "무어의 법칙으로 대표되는 반도체 제조 투자·감가상각 모델을 AI 팩토리·데이터센터에 적용해보며, 칩 공정 미세화처럼 AI 가속기·서버도 짧은 교체 주기와 대규모 자본재 투입이 반복되는 구조가 될 것이란 분석이 제시되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+          "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "스페인, 포토닉스 역량 기반 국가 반도체·광집적 전략 가속",
+      "summary": "스페인 전략기업공사(SETT)가 기존 포토닉스·광통신 역량을 기반으로 반도체 산업 전략을 구체화하며, 광집적회로(PIC)와 포토닉스 기술을 중심으로 한 유럽 내 차별화된 팹·디자인 생태계 구축에 투자 방향을 제시했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "SK하이닉스, 32Gb 기반 HBM4E 양산으로 AI 메모리 경쟁 선도",
+      "summary": "SK하이닉스가 32Gb DRAM 기반 8-High HBM4E 개발을 완료하고 조기 양산에 들어가면서, 초대역폭·저전력 고사양 AI 가속기용 메모리 수요에 대응해 HBM 로드맵 선도와 고객 맞춤형 공급 능력을 강화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "SK hynix Newsroom",
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+        }
+      ]
+    }
+  ]
+}

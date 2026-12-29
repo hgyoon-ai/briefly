@@ -1,0 +1,148 @@
+{
+  "range": {
+    "from": "2026-11-30",
+    "to": "2026-12-29"
+  },
+  "kpis": {
+    "collected": 59,
+    "deduped": 59,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 32,
+      "Tooling": 21,
+      "Research": 17,
+      "Product": 17,
+      "Infra": 13,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (11/30-12/06)",
+      "topicCounts": {
+        "Models": 11,
+        "Tooling": 11,
+        "Research": 10,
+        "Product": 8,
+        "Infra": 8
+      }
+    },
+    {
+      "week": "Week 2 (12/07-12/13)",
+      "topicCounts": {
+        "Models": 10,
+        "Tooling": 5,
+        "Research": 6,
+        "Product": 4,
+        "Infra": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/14-12/20)",
+      "topicCounts": {
+        "Models": 12,
+        "Tooling": 5,
+        "Research": 2,
+        "Product": 7,
+        "Infra": 4
+      }
+    },
+    {
+      "week": "Week 4 (12/21-12/27)",
+      "topicCounts": {
+        "Models": 2,
+        "Tooling": 3,
+        "Research": 1,
+        "Product": 0,
+        "Infra": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/28-12/29)",
+      "topicCounts": {
+        "Models": 0,
+        "Tooling": 0,
+        "Research": 0,
+        "Product": 0,
+        "Infra": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "대형 모델용 암호분석 기반 보안 강화",
+      "summary": "Google DeepMind가 Gemini 모델에 특화된 암호분석·보안 검증 체계를 도입해, 모델이 암호 관련 작업에서 잘못된 사용이나 취약점 유출을 최소화하도록 설계한 업데이트입니다. 생성형 AI가 암호 알고리즘·프로토콜을 다루는 고위험 영역에서 오용을 막기 위한 전용 안전장치 구축에 초점을 둡니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "금융 특화 ChatGPT와 GPU 기반 실시간 데이터 파이프라인",
+      "summary": "OpenAI가 금융 도메인에 특화된 ChatGPT for Financial Services를 공개해 GPT-6.3 Astra를 기반으로 금융 추론과 규제 대응을 강화했으며, NVIDIA는 Holoscan Finance로 대규모 실시간 금융 시계열 데이터를 저지연으로 처리하는 스트리밍 아키텍처를 제안했습니다. 두 업데이트 모두 트레이딩, 리스크 관리, 자문 등 금융 서비스 전반에서 AI 활용의 정밀도와 인프라 안정성을 높이는 데 초점을 둡니다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        },
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+          "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "AI 안전성 평가와 운영 거버넌스 고도화",
+      "summary": "OpenAI는 대규모 모델 학습을 시작·중단할지 결정할 때 사용하는 ‘세이프티 케이스’ 프레임워크를 업데이트해, 정렬·오용·시스템 위험을 보다 체계적으로 사전 평가하는 절차를 공개했습니다. 이는 고성능 모델 배포 시 위험 기준과 검증 책임을 명확히 하려는 AI 거버넌스 강화 흐름의 일환입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "다음 세대 AI 역량 조기 접근 프로그램과 연구 협력",
+      "summary": "OpenAI가 기업·연구자를 대상으로 향후 세대의 대형 모델과 신규 기능을 사전 체험하고 공동 연구할 수 있는 OpenAI Voyager 프로그램을 발표했습니다. 이를 통해 실제 산업·학술 파트너와 함께 새로운 사용 사례를 실험하고, 피드백을 모델·제품 개발에 빠르게 반영하려는 전략입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "GPU 최적화로 생성형 비전·멀티미디어 AI 추론 가속",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 확산(디퓨전) 기반 텍스트-투-이미지, 이미지 편집, 비디오 복원 모델의 지연 시간을 대폭 줄이는 방법을 제시했습니다. 이는 크리에이티브 워크플로와 실시간 인터랙티브 애플리케이션에서 고해상도 생성형 AI를 더 빠르고 저비용으로 서비스하기 위한 인프라 최적화입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

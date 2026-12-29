@@ -1,90 +1,24 @@
 {
   "range": {
-    "from": "2026-12-22",
-    "to": "2026-12-28"
+    "from": "2026-12-23",
+    "to": "2026-12-29"
   },
   "kpis": {
-    "collected": 4,
-    "deduped": 4,
-    "uniqueTopics": 5
+    "collected": 1,
+    "deduped": 1,
+    "uniqueTopics": 1
   },
   "topTopics": [
     {
-      "name": "Tooling",
-      "count": 2
-    },
-    {
-      "name": "Safety",
-      "count": 2
-    },
-    {
       "name": "Models",
-      "count": 1
-    },
-    {
-      "name": "Data",
       "count": 1
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Tooling",
-      "count": 1
-    },
-    {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Safety",
-      "count": 2
-    },
-    {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-22",
-      "dayOfWeek": "Tue",
-      "topic": "Data",
-      "count": 0
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Tooling",
-      "count": 1
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Safety",
-      "count": 0
-    },
-    {
       "date": "2026-12-23",
       "dayOfWeek": "Wed",
       "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Data",
-      "count": 1
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Safety",
       "count": 0
     },
     {
@@ -94,69 +28,15 @@
       "count": 0
     },
     {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Data",
-      "count": 0
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Safety",
-      "count": 0
-    },
-    {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
       "topic": "Models",
       "count": 0
     },
     {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Data",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Safety",
-      "count": 0
-    },
-    {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
       "topic": "Models",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Data",
-      "count": 0
-    },
-    {
-      "date": "2026-12-27",
-      "dayOfWeek": "Sun",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-27",
-      "dayOfWeek": "Sun",
-      "topic": "Safety",
       "count": 0
     },
     {
@@ -166,33 +46,15 @@
       "count": 1
     },
     {
-      "date": "2026-12-27",
-      "dayOfWeek": "Sun",
-      "topic": "Data",
-      "count": 0
-    },
-    {
-      "date": "2026-12-28",
-      "dayOfWeek": "Mon",
-      "topic": "Tooling",
-      "count": 0
-    },
-    {
-      "date": "2026-12-28",
-      "dayOfWeek": "Mon",
-      "topic": "Safety",
-      "count": 0
-    },
-    {
       "date": "2026-12-28",
       "dayOfWeek": "Mon",
       "topic": "Models",
       "count": 0
     },
     {
-      "date": "2026-12-28",
-      "dayOfWeek": "Mon",
-      "topic": "Data",
+      "date": "2026-12-29",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
       "count": 0
     }
   ],
@@ -200,56 +62,14 @@
     {
       "id": "ai-1",
       "status": "NEW",
-      "title": "Gemini용 전담 암호 분석·보안 검증 체계 도입",
-      "summary": "Google DeepMind가 Gemini 모델에 대해 전담 암호 분석 및 취약점 검증 절차를 구축해, 모델이 다루는 암호·보안 관련 기능을 사전에 점검하고 잠재적 악용 가능성을 줄이기 위한 체계를 고도화했다.",
+      "title": "Gemini 모델을 위한 전용 암호해독(크립토분석) 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델에 대해 암호·보안 체계를 노리는 크립토분석 시도를 사전에 탐지·완화하기 위한 전용 안전장치를 구축했다. 이를 통해 모델이 암호 시스템 약점 분석 등 고위험 보안 활용에 악용될 가능성을 줄이고, 연구용 활용과 안전한 상용화를 병행하려는 AI 보안 전략을 강화하고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Google DeepMind Blog",
           "title": "Dedicated cryptanalysis safeguards for Gemini",
           "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        }
-      ]
-    },
-    {
-      "id": "ai-2",
-      "status": "NEW",
-      "title": "금융업 특화 ChatGPT와 GPT-6.3 Astra로 고도화된 재무 추론",
-      "summary": "OpenAI가 금융 서비스 전용 ChatGPT에 GPT-6.3 Astra를 적용해 복잡한 재무·리스크 분석, 규제 대응, 데이터 프라이버시 요구를 더 잘 지원하도록 업그레이드했으며, 금융권 워크플로에 맞춘 맞춤형 AI 도입을 가속하고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "OpenAI Blog",
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates"
-        }
-      ]
-    },
-    {
-      "id": "ai-3",
-      "status": "NEW",
-      "title": "대규모 모델 학습 중단·재개를 결정하는 OpenAI 안전성 사례 프레임워크",
-      "summary": "OpenAI가 대규모 모델 학습을 시작·중단·재개할 때 사용하는 ‘세이프티 케이스’ 접근법 업데이트를 공개하며, 정렬·악용 가능성·사회적 영향 등 다각도의 리스크를 구조화해 평가하는 내부 의사결정 체계를 구체화했다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "OpenAI Blog",
-          "title": "An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update"
-        }
-      ]
-    },
-    {
-      "id": "ai-4",
-      "status": "NEW",
-      "title": "AI 에이전트용 실시간 보안 감시 에이전트 실험",
-      "summary": "Google DeepMind가 AI 에이전트에 실시간으로 작동하는 보안 감시 에이전트를 내장해, 실행 중인 행동을 모니터링하고 위험한 조작을 차단하려는 초기 평가 결과를 공개하며, 에이전트 시대 보안 거버넌스 모델을 탐색하고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Google DeepMind Blog",
-          "title": "Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         }
       ]
     }

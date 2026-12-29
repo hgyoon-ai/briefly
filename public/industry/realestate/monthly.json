@@ -1,98 +1,121 @@
 {
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-28"
+    "from": "2026-11-30",
+    "to": "2026-12-29"
   },
   "kpis": {
     "collected": 109,
     "deduped": 109,
     "uniqueTopics": 10,
     "marketShare": {
-      "Market": 30,
-      "Policy": 24,
-      "Supply": 22,
-      "Construction": 12,
-      "Rental": 12,
+      "Market": 29,
+      "Policy": 25,
+      "Supply": 21,
+      "Rental": 13,
+      "UrbanRenewal": 12,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/29-12/05)",
+      "week": "Week 1 (11/30-12/06)",
       "topicCounts": {
-        "Market": 19,
-        "Policy": 11,
-        "Supply": 13,
-        "Construction": 12,
-        "Rental": 5
+        "Market": 20,
+        "Policy": 10,
+        "Supply": 12,
+        "Rental": 7,
+        "UrbanRenewal": 7
       }
     },
     {
-      "week": "Week 2 (12/06-12/12)",
+      "week": "Week 2 (12/07-12/13)",
       "topicCounts": {
-        "Market": 10,
+        "Market": 13,
         "Policy": 9,
-        "Supply": 11,
-        "Construction": 9,
-        "Rental": 4
+        "Supply": 13,
+        "Rental": 5,
+        "UrbanRenewal": 10
       }
     },
     {
-      "week": "Week 3 (12/13-12/19)",
+      "week": "Week 3 (12/14-12/20)",
       "topicCounts": {
-        "Market": 14,
-        "Policy": 17,
-        "Supply": 9,
-        "Construction": 3,
-        "Rental": 7
-      }
-    },
-    {
-      "week": "Week 4 (12/20-12/26)",
-      "topicCounts": {
-        "Market": 14,
+        "Market": 12,
         "Policy": 15,
         "Supply": 9,
-        "Construction": 2,
-        "Rental": 8
+        "Rental": 6,
+        "UrbanRenewal": 5
       }
     },
     {
-      "week": "Week 5 (12/27-12/28)",
+      "week": "Week 4 (12/21-12/27)",
+      "topicCounts": {
+        "Market": 12,
+        "Policy": 14,
+        "Supply": 8,
+        "Rental": 7,
+        "UrbanRenewal": 3
+      }
+    },
+    {
+      "week": "Week 5 (12/28-12/29)",
       "topicCounts": {
         "Market": 2,
-        "Policy": 1,
-        "Supply": 3,
-        "Construction": 1,
-        "Rental": 0
+        "Policy": 3,
+        "Supply": 1,
+        "Rental": 2,
+        "UrbanRenewal": 1
       }
     }
   ],
   "topIssues": [
     {
-      "id": "realestate-1",
-      "status": "NEW",
-      "title": "2026~2027년 대규모 분양 물량 본격화: 내년 민간·1월 물량 급증",
-      "summary": "내년 한 해에만 전국에서 27만여 가구의 민간 아파트가 공급될 예정이며, 이 중 절반가량이 수도권에 집중되고 서울만 약 1.7만 가구에 달한다. 특히 새해 첫 달인 1월에만 1만6000가구에 육박하는 분양이 예정돼 있어, 대출 규제 환경 속에서도 분양 시장의 흥행 여부와 미분양 리스크가 주요 관전 포인트로 떠오르고 있다.",
-      "articleCount": 2,
+      "id": 1,
+      "status": "ONGOING",
+      "title": "서울 강남 아파트값 하락과 ‘강남불패’ 균열",
+      "summary": "서울 전체 아파트값이 연간 12% 가까이 오른 가운데 강남구만 유일하게 하락하며 22년 만에 상승률 최하위로 밀렸다. 고가 아파트 위주의 강남도 금리·규제·고평가 부담으로 조정 국면에 진입한 것으로 해석되며, 향후 강남발 가격 재조정과 다른 지역과의 격차 축소 가능성이 주요 관전 포인트다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
-          "url": "https://www.hankyung.com/article/2026122741881"
-        },
-        {
-          "source": "매일경제(부동산)",
-          "title": "대출 규제 뚫고 청약 흥행할까…새해 첫 달 아파트 1만6000가구 쏟아진다",
-          "url": "https://www.mk.co.kr/news/realestate/12243905"
+          "source": "헤럴드경제(부동산)",
+          "title": "서울 아파트 12% 뛰는데 강남만 하락…강남불패 깨지나",
+          "url": "https://biz.heraldcorp.com/article/10982767"
         }
       ]
     },
     {
-      "id": "realestate-2",
-      "status": "NEW",
-      "title": "비규제지역 풍선효과로 경기 군포 집값 급등",
-      "summary": "정부의 규제지역 지정·해제 차이에 따른 풍선효과가 심화되면서 비규제지역인 경기 군포의 집값 상승률이 전국 1위를 기록했다. 대출·세제·청약 규제가 상대적으로 느슨한 지역으로 수요가 몰리며 가격이 빠르게 뛰는 양상으로, 규제 완화·전환 시점과 지역 간 규제 차이가 향후 시장 변동성을 키울 수 있다는 우려가 커지고 있다.",
+      "id": 2,
+      "status": "ONGOING",
+      "title": "LH 원형지 사업 본격화와 공급 속도전",
+      "summary": "LH가 택지 조성과 주택 건설을 동시에 진행하는 ‘원형지 사업’을 추진하며 착공 시점을 앞당기는 공급 속도전에 나섰다. 다만 기반시설 설치 책임과 사업 리스크 분담 구조 설계가 핵심 쟁점으로, 민간 참여 유인과 재무·품질 리스크를 어떻게 조율하느냐에 따라 사업 성패와 공급 효과가 갈릴 전망이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "건물만 빨리 지으면 끝?…LH 원형지 사업, 기반시설·위험부담 설계가 관건이라는데",
+          "url": "https://www.mk.co.kr/news/realestate/12244916"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "ONGOING",
+      "title": "서울 빌라·원룸 전월세 동반 상승과 임대료 부담 확대",
+      "summary": "서울 연립·다세대 원룸의 평균 전세 보증금과 월세가 6개월 만에 동시에 상승하며 평균 월세가 71만원에 이르렀다. 중저가 주거 대안인 빌라·원룸 임대료까지 오르면서 청년·1~2인 가구의 거주 비용 부담이 커지고, 전세·월세 전환 및 역전세 여파 속 임대차 시장 불안 요인이 이어지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "서울 빌라 원룸 전월세 동반 상승…평균 월세 71만원",
+          "url": "https://www.mk.co.kr/news/realestate/12244906"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ONGOING",
+      "title": "비규제지역 풍선효과와 군포 집값 급등",
+      "summary": "규제지역에서 해제된 곳이나 비규제지역으로 투자 수요가 이동하는 ‘풍선효과’가 이어지며 군포가 전국 집값 상승률 1위를 기록했다. 대출·세제 규제가 상대적으로 느슨한 지역에 매수세가 몰리면서 단기 과열과 향후 조정 가능성에 대한 우려가 함께 제기되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -103,44 +126,16 @@
       ]
     },
     {
-      "id": "realestate-3",
-      "status": "NEW",
-      "title": "서울 오피스텔 월세 100만원 시대, 1인 가구 주거비 부담 심화",
-      "summary": "서울 오피스텔 평균 월세가 관리비를 제외하고도 100만원에 육박하면서 자취생·사회초년생 등 1인 가구의 주거비 부담이 크게 늘고 있다. 전세 공급 부족과 월세 선호 현상이 맞물린 데다 역세권·소형 오피스텔 수요가 계속되면서, 당분간 고월세 기조와 체감 임대료 부담이 이어질 것으로 전망된다.",
+      "id": 5,
+      "status": "ONGOING",
+      "title": "2027년 민간 분양 27만 가구…수도권·서울 공급 집중",
+      "summary": "내년 민간 분양 물량이 27만여 가구로 예상되는 가운데 절반 이상이 수도권, 약 1.7만 가구가 서울에 공급될 전망이다. 최근 가격 급등과 전세 불안 속에서 공급 확대 기대감이 커지는 한편, 실제 착공·분양 일정, 분양가 수준, 미분양 리스크에 따라 시장 안정 효과가 달라질 수 있어 추이가 주목된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "매일경제(부동산)",
-          "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…100만원 육박한 서울 오피스텔 월세에 자취생들 ‘비명’",
-          "url": "https://www.mk.co.kr/news/realestate/12240135"
-        }
-      ]
-    },
-    {
-      "id": "realestate-4",
-      "status": "NEW",
-      "title": "재건축·재개발 수주 빅이어: 압구정·여의도 등 정비사업 본격화",
-      "summary": "서울 압구정·여의도·목동 등 핵심 지역 재건축 사업이 속도를 내면서 대형 건설사들이 역대 최대 규모의 도시정비 수주를 기록했다. 현대건설과 삼성물산, 래미안 브랜드 등이 재건축·재개발 물량을 대거 확보하며 향후 수년간 정비사업 주도권을 둘러싼 경쟁이 심화될 전망이고, 인근 집값과 이주·분담금 부담 등 파급효과도 커지고 있다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-          "url": "https://www.mk.co.kr/news/realestate/12238442"
-        }
-      ]
-    },
-    {
-      "id": "realestate-5",
-      "status": "NEW",
-      "title": "수도권 교통 개발 호재: GTX-C 평택 구간 정차역 전략",
-      "summary": "경기 평택시는 GTX-C 노선과 경부선 3복선화 사업에 맞춰 평택지제역은 기존 계획대로 추진하되, 서정리·평택역 추가 정차는 별도 타당성 조사를 통해 검토하는 ‘투트랙’ 전략을 택했다. 광역 교통망 개선에 따른 역세권 개발과 토지가격 상승 기대가 커지는 가운데, 정차역 확정 과정에서 지역 내 이해관계와 개발 방향을 둘러싼 논의가 이어질 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
-          "url": "https://www.mk.co.kr/news/society/12238022"
+          "source": "한국경제(부동산)",
+          "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
+          "url": "https://www.hankyung.com/article/2026122741881"
         }
       ]
     }

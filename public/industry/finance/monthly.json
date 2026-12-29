@@ -1,44 +1,44 @@
 {
   "range": {
-    "from": "2026-11-29",
-    "to": "2026-12-28"
+    "from": "2026-11-30",
+    "to": "2026-12-29"
   },
   "kpis": {
     "collected": 53,
     "deduped": 53,
-    "uniqueTopics": 9,
+    "uniqueTopics": 8,
     "marketShare": {
-      "Regulation": 48,
-      "MarketInfra": 24,
-      "Policy": 18,
-      "Compliance": 6,
-      "Security": 4,
+      "Regulation": 53,
+      "MarketInfra": 22,
+      "Policy": 17,
+      "Compliance": 5,
+      "Security": 3,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (11/29-12/05)",
-      "topicCounts": {
-        "Regulation": 2,
-        "MarketInfra": 10,
-        "Policy": 7,
-        "Compliance": 2,
-        "Security": 1
-      }
-    },
-    {
-      "week": "Week 2 (12/06-12/12)",
+      "week": "Week 1 (11/30-12/06)",
       "topicCounts": {
         "Regulation": 3,
-        "MarketInfra": 8,
-        "Policy": 7,
-        "Compliance": 3,
-        "Security": 1
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Compliance": 1,
+        "Security": 0
       }
     },
     {
-      "week": "Week 3 (12/13-12/19)",
+      "week": "Week 2 (12/07-12/13)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 6,
+        "Policy": 5,
+        "Compliance": 3,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/14-12/20)",
       "topicCounts": {
         "Regulation": 13,
         "MarketInfra": 1,
@@ -48,9 +48,9 @@
       }
     },
     {
-      "week": "Week 4 (12/20-12/26)",
+      "week": "Week 4 (12/21-12/27)",
       "topicCounts": {
-        "Regulation": 12,
+        "Regulation": 13,
         "MarketInfra": 0,
         "Policy": 0,
         "Compliance": 0,
@@ -58,7 +58,7 @@
       }
     },
     {
-      "week": "Week 5 (12/27-12/28)",
+      "week": "Week 5 (12/28-12/29)",
       "topicCounts": {
         "Regulation": 2,
         "MarketInfra": 0,
@@ -71,23 +71,51 @@
   "topIssues": [
     {
       "id": 1,
-      "status": "ONGOING",
-      "title": "비트코인 50% 급락 후 시장 구조·규제 리스크 부각",
-      "summary": "비트코인이 약 50% 급락하면서 시가총액 증발, 거래소 유동성, 자금 흐름 위축 등 구조적 리스크가 재조명되고 있다. 변동성이 확대되는 가운데 투자자 보호와 스테이블코인·레버리지 규제 강화 논의가 이어지며, 가상자산이 금융시장 전반에 미치는 영향에 대한 모니터링 필요성이 커지고 있다.",
+      "status": "NEW",
+      "title": "개인 투자자, 반도체 레버리지에서 미국 지수·머니마켓 ETF로 자금 이동",
+      "summary": "올해 ETF 시장에서 개인이 86조원을 순매수하며 작년의 2.4배 규모로 자금이 유입됐다. 상반기에는 AI·반도체·레버리지 ETF에 집중됐지만, 하반기 들어 미국 지수 ETF와 머니마켓형 상품으로 투자 방향이 뚜렷이 전환되고 있어 개인 자금의 위험 선호도 조정과 포트폴리오 방어 전략 강화 흐름이 나타난다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
-          "url": "https://www.mk.co.kr/news/stock/12226212"
+          "title": "ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데",
+          "url": "https://www.mk.co.kr/news/stock/12244943"
         }
       ]
     },
     {
       "id": 2,
+      "status": "NEW",
+      "title": "호텔 체인 힐튼, 나스닥100 편입으로 자산가벼운 수수료 기반 모델 부각",
+      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되며 글로벌 인덱스 내 비(非)자산보유형 호텔 체인의 비중이 확대되고 있다. 건물을 직접 소유하지 않고 브랜드·운영 수수료에 기반한 수익 모델이 안정적인 캐시플로와 높은 자본 효율성으로 재평가 받으며 관련 리츠·서비스주에 대한 관심도 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "디지털 해킹 우려 확산 속 실물 금 매수 수요와 안전자산 선호 강화",
+      "summary": "AI 고도화에 따른 금융 시스템·계정 해킹 리스크 인식이 커지면서 은행을 통한 실물 금 거래 문의가 증가하고 있다. 런던 귀금속 재고는 10년 만에 최고 수준을 기록했고, 글로벌 시장에서는 실물 금이 극단적 위험(꼬리 위험)을 분산하는 수단으로 다시 부각되며 포트폴리오 내 안전자산 비중 확대 논의가 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": 4,
       "status": "SHIFTING",
-      "title": "카카오 인적분할·카카오AI 상장 일정 재연기로 거버넌스·심사 이슈 부각",
-      "summary": "카카오의 인적분할 기일과 카카오AI 재상장·변경상장 심사가 내년 3월로 다시 연기되며, 플랫폼 대형주의 분할 상장 구조와 소액주주 보호, 거래소 상장 심사 기준 및 속도에 대한 시장의 관심이 커지고 있다. 빅테크 기업 지배구조와 기업가치 재평가 논의가 향후 주가 변동성 요인으로 작용할 전망이다.",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 재연기, 빅테크 지배구조와 상장 규제 이슈 지속",
+      "summary": "카카오의 인적분할 기준일이 내년 3월로 한 달 추가 연기되고, 카카오AI 재상장·변경상장 심사 일정도 3월 23일로 미뤄졌다. 플랫폼 빅테크의 사업 재편과 분할 상장에 대한 규제당국과 거래소의 심사가 길어지면서, 향후 지배구조 개편 일정과 공모·상장 전략에 불확실성이 커지고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,44 +126,16 @@
       ]
     },
     {
-      "id": 3,
-      "status": "ONGOING",
-      "title": "M&A 미공개 정보 악용 사건으로 자본시장 내부자거래 단속 강화",
-      "summary": "코스닥 상장사와 PEF 임원 등이 M&A 미공개 정보를 활용해 200억 원대 부당이득을 취한 사건이 적발되면서, 내부자거래·미공개 정보 이용에 대한 금융당국과 검찰의 공조 수사 및 제재가 강화되고 있다. 이는 공정한 가격 형성, 기관 신뢰도, 사모펀드 규제 체계 전반에 영향을 줄 수 있는 이슈로 부각된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
-          "url": "https://www.mk.co.kr/news/stock/12224233"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "status": "SHIFTING",
-      "title": "내년 금리 수준이 기업 재무전략·투자 계획의 최대 변수로 부상",
-      "summary": "국내 주요 대기업들이 내년 금리 경로를 최대 리스크로 인식하며 차입 구조 조정, 투자 축소, 비용 절감 등 방어적 재무전략으로 선회하고 있다. 경기 둔화 우려 속에서도 이익은 소폭 개선을 예상하지만, 고금리 고착 시 신용등급·설비투자·고용에 미치는 파급효과가 확대될 가능성이 제기된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(증권)",
-          "title": "내년 최대위협 금리…기업 허리띠 조인다",
-          "url": "https://www.mk.co.kr/news/stock/12223091"
-        }
-      ]
-    },
-    {
       "id": 5,
-      "status": "NEW",
-      "title": "AI 시대 사이버 리스크 확대로 실물 금 등 안전자산 수요 증가",
-      "summary": "AI 기반 해킹·사이버 공격 위험이 커지면서 디지털 자산과 금융계좌에 대한 불안이 확대되고, 은행 창구에서 실물 금에 대한 문의와 수요가 늘고 있다. 영국 귀금속협회 재고가 10년 만에 최고치를 기록하는 등 글로벌 차원에서 물리적 안전자산이 꼬리 위험 분산 수단으로 재조명되고 있다.",
+      "status": "ONGOING",
+      "title": "비트코인 가격 반토막과 함께 유동성·자금흐름 리스크 부각",
+      "summary": "비트코인이 약 50% 급락하면서 시가총액이 크게 줄고 거래소 유동성과 자금 흐름에 대한 우려가 커지고 있다. 레버리지 투자자와 일부 취약 거래소를 중심으로 마진콜·상장폐지 가능성 등이 거론되며, 가상자산 시장 구조와 규제 프레임 재정비 요구가 다시 강화되는 국면이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "매일경제(증권)",
-          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
-          "url": "https://www.mk.co.kr/news/world/12232593"
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
         }
       ]
     }

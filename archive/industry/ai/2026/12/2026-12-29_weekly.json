@@ -1,0 +1,77 @@
+{
+  "range": {
+    "from": "2026-12-23",
+    "to": "2026-12-29"
+  },
+  "kpis": {
+    "collected": 1,
+    "deduped": 1,
+    "uniqueTopics": 1
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 1
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "Gemini 모델을 위한 전용 암호해독(크립토분석) 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델에 대해 암호·보안 체계를 노리는 크립토분석 시도를 사전에 탐지·완화하기 위한 전용 안전장치를 구축했다. 이를 통해 모델이 암호 시스템 약점 분석 등 고위험 보안 활용에 악용될 가능성을 줄이고, 연구용 활용과 안전한 상용화를 병행하려는 AI 보안 전략을 강화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    }
+  ]
+}
