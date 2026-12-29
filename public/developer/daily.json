@@ -1,171 +1,291 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "kpis": {
     "clusters": 20,
     "sources": 2,
-    "new": 14
+    "new": 16
   },
   "clusters": [
     {
-      "id": "7e3e764d8ea934ceaaf4584f11110f0b70737305",
-      "name": "Pulling up the ladder, locking down the future",
+      "id": "1a73a2671ba8ff090707ba9fb8e046637bab77cf",
+      "name": "US launches airstrikes on Cuba",
       "section": "discussions",
       "status": "NEW",
-      "score": 1181.4,
-      "oneLiner": "Pulling up the ladder, locking down the future에 대한 공유/분석 글입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 3030.0,
+      "oneLiner": "US launches airstrikes on Cuba에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "1029p · 470c"
+          "value": "932p · 2059c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51074546"
+          "url": "https://news.ycombinator.com/item?id=51083354"
         },
         {
           "label": "Source",
-          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
         }
       ],
       "tags": []
     },
     {
-      "id": "0cdb2d24730592b5dbed589f625a79c84186d87d",
-      "name": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "id": "52603c52173579d2acd97854adcfa68548578baa",
+      "name": "Anthropic is stealing researchers' work and banning their accounts?",
       "section": "discussions",
       "status": "NEW",
-      "score": 672.6,
-      "oneLiner": "Meta-review identifies what works and what doesn't, to reduce crime and violence에 대한 공유/분석 글입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
+      "score": 1796.4,
+      "oneLiner": "Anthropic is stealing researchers' work and banning their accounts?에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "225p · 448c"
+          "value": "1892p · 551c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51070087"
+          "url": "https://news.ycombinator.com/item?id=51086611"
         },
         {
           "label": "Source",
-          "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "9f6fba4bcb5918d29b881e2540811081c3cfab06",
+      "name": "Time to DeClaude",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1192.2,
+      "oneLiner": "Time to DeClaude에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1381p · 303c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51093837"
+        },
+        {
+          "label": "Source",
+          "url": "https://de-claude.net/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5aaef447cff25a6ae2c0a015bd4e033ad981a201",
+      "name": "Linux man-pages are no longer maintained due to lack of funding",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 803.4,
+      "oneLiner": "Linux man-pages are no longer maintained due to lack of funding에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "681p · 329c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51093501"
+        },
+        {
+          "label": "Source",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "7dba58f46f37b84cb097532e17b292bd73a35cf6",
+      "name": "I Give Up on Games",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 796.8,
+      "oneLiner": "I Give Up on Games에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "458p · 435c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51085372"
+        },
+        {
+          "label": "Source",
+          "url": "https://ivysly.com/blog/i-give-up-on-games"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8fc3e4fc11241490243dbc284759d778892184d4",
+      "name": "LayoutXML/Umber-Finch-check",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 795.5,
+      "oneLiner": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "175"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "5"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-29"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "772p · 271c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51093851"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "cff13ce389ce6a3149d15d3d7d2ea4847a6eca6e",
+      "name": "fournarin/claymation",
+      "section": "releases",
+      "status": "NEW",
+      "score": 621.88,
+      "oneLiner": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "1,128"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "58"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-29"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.5.0"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "694p · 116c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fournarin/claymation"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/fournarin/claymation/releases/tag/v1.5.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51090336"
         }
       ],
       "tags": [
-        "editor"
+        "agent tooling"
       ]
     },
     {
-      "id": "e888200287b3b346f8e63a946118384a7c476ffd",
-      "name": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "section": "discussions",
+      "id": "9a257a72fffd0739c8c571702aa7a734e9c422b0",
+      "name": "U.S. has launched military strike on Cuba",
+      "section": "trending",
       "status": "NEW",
-      "score": 609.0,
-      "oneLiner": "Japan's word of the year is 'gyurareru', a term for losing your job to AI에 대한 공유/분석 글입니다.",
+      "score": 579.0,
+      "oneLiner": "U.S. has launched military strike on Cuba에 대한 공유/분석 글입니다.",
       "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "515p · 250c"
+          "value": "893p · 36c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51072023"
+          "url": "https://news.ycombinator.com/item?id=51084326"
         },
         {
           "label": "Source",
-          "url": "https://www.nippon.com/en/articles/-/58275"
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
         }
       ],
       "tags": []
     },
     {
-      "id": "3508dee9fe29920612fd2180d7ee673d8ccc9a02",
-      "name": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "id": "ef099e37d58772cce0f80cc3c332613e8c059c7f",
+      "name": "OpenSSH 10.7",
       "section": "discussions",
       "status": "NEW",
-      "score": 547.2,
-      "oneLiner": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
+      "score": 493.2,
+      "oneLiner": "OpenSSH 10.7에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "352p · 280c"
+          "value": "534p · 144c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51073598"
+          "url": "https://news.ycombinator.com/item?id=51087429"
         },
         {
           "label": "Source",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "193a71ff5759348b8a0976c428d005700009dadf",
-      "name": "New Collision Attacks on SHA-512",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 532.8,
-      "oneLiner": "New Collision Attacks on SHA-512에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "548p · 170c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51072633"
-        },
-        {
-          "label": "Source",
-          "url": "https://eprint.iacr.org/2026/3595"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "fd7c250b8320901018da153b91a5faceb7854d07",
-      "name": "Asahi Linux Progress Linux 7.4",
-      "section": "discussions",
-      "status": "NEW",
-      "score": 489.0,
-      "oneLiner": "Asahi Linux Progress Linux 7.4에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "453p · 181c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51072336"
-        },
-        {
-          "label": "Source",
-          "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+          "url": "https://www.openssh.org/releasenotes.html"
         }
       ],
       "tags": []
@@ -175,24 +295,24 @@
       "name": "fursonek/smooth",
       "section": "releases",
       "status": "ONGOING",
-      "score": 391.32,
+      "score": 478.08,
       "oneLiner": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "8,821"
+          "value": "10,867"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "924"
+          "value": "1,170"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-28"
+          "value": "2026-12-29"
         },
         {
           "source": "GitHub",
@@ -213,55 +333,136 @@
       "tags": []
     },
     {
-      "id": "df877cc34178856d6ffde258d95592555bd0bb73",
-      "name": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "section": "trending",
+      "id": "f3df7aa6b9dedcbbf7130b4e791c788f9cb8aa8b",
+      "name": "The Mind of a DeepSeek Engineer",
+      "section": "discussions",
       "status": "NEW",
-      "score": 378.6,
-      "oneLiner": "JSON Huang: an algorithm for parsing JSON on GPUs에 대한 공유/분석 글입니다.",
+      "score": 442.8,
+      "oneLiner": "The Mind of a DeepSeek Engineer에 대한 공유/분석 글입니다.",
       "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "459p · 86c"
+          "value": "348p · 195c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51075712"
+          "url": "https://news.ycombinator.com/item?id=51093131"
         },
         {
           "label": "Source",
-          "url": "http://chunkofcoal.com/posts/gpu-json/"
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
         }
       ],
       "tags": []
     },
     {
-      "id": "99b380a314a98c333e9cdc9f969b97cb55e475c7",
-      "name": "He was one of the world’s most wanted men, so he bought a west African country",
+      "id": "fcb2e76490b176e804435c9d5557f8943f953aa0",
+      "name": "SomebodyGPT – Humans Replace AI",
       "section": "discussions",
       "status": "NEW",
-      "score": 375.0,
-      "oneLiner": "He was one of the world’s most wanted men, so he bought a west African country에 대한 공유/분석 글입니다.",
-      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "score": 442.2,
+      "oneLiner": "SomebodyGPT – Humans Replace AI에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다.",
       "evidence": [
         {
           "source": "Hacker News",
           "metric": "signal",
-          "value": "305p · 160c"
+          "value": "385p · 176c"
         }
       ],
       "links": [
         {
           "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51072509"
+          "url": "https://news.ycombinator.com/item?id=51086663"
         },
         {
           "label": "Source",
-          "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country"
+          "url": "https://somebodygpt.com/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "292df2c3c037b092fa16f14d58408368e8b2346b",
+      "name": "Major breach of Ansible's official registry",
+      "section": "trending",
+      "status": "NEW",
+      "score": 428.4,
+      "oneLiner": "Major breach of Ansible's official registry에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "480p · 117c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51090466"
+        },
+        {
+          "label": "Source",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "214782238193a195ccbf8fec52b0a6e05be02b03",
+      "name": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 387.6,
+      "oneLiner": "Scientists found the missing nutrients bees need, boosting colonies up to 15x에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "400p · 123c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51085572"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "3c45bdfb4de6d3257e40f75b7a65d451e44e9ff5",
+      "name": "Fraude – Anthropic Wall of Shame",
+      "section": "trending",
+      "status": "NEW",
+      "score": 382.2,
+      "oneLiner": "Fraude – Anthropic Wall of Shame에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "451p · 93c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51093899"
+        },
+        {
+          "label": "Source",
+          "url": "https://edison-land.github.io/fraude/?lang=en"
         }
       ],
       "tags": []
@@ -271,24 +472,24 @@
       "name": "yetone/alma",
       "section": "trending",
       "status": "ONGOING",
-      "score": 299.28,
+      "score": 334.74,
       "oneLiner": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "6,945"
+          "value": "7,769"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "1,074"
+          "value": "1,199"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-28"
+          "value": "2026-12-29"
         }
       ],
       "links": [
@@ -302,200 +503,28 @@
       ]
     },
     {
-      "id": "8b5cdd5b4373c1097c60b068a0cdb57f7f6ce96b",
-      "name": "New stool test detects 90% of colorectal cancer cases",
-      "section": "trending",
-      "status": "NEW",
-      "score": 283.8,
-      "oneLiner": "New stool test detects 90% of colorectal cancer cases에 대한 공유/분석 글입니다.",
-      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "277p · 98c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51076855"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-        }
-      ],
-      "tags": [
-        "testing"
-      ]
-    },
-    {
-      "id": "b4f82b0f81b6025377d60157ffc4e985b8eeef64",
-      "name": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "section": "trending",
-      "status": "NEW",
-      "score": 275.4,
-      "oneLiner": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "327p · 66c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51073734"
-        },
-        {
-          "label": "Source",
-          "url": "https://tinyapps.org/"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "87a32608cc25bbad6a40ad2de5593d63cc4266cf",
-      "name": "Model_Citizens: 40th Chaos Communication Congress",
-      "section": "trending",
-      "status": "NEW",
-      "score": 253.8,
-      "oneLiner": "Model_Citizens: 40th Chaos Communication Congress에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "223p · 100c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51074580"
-        },
-        {
-          "label": "Source",
-          "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "4d47099e232d87e7c5bfd268cd25e6fbd52e85b3",
-      "name": "AI debt insurance cost surges to record level",
-      "section": "trending",
-      "status": "NEW",
-      "score": 234.0,
-      "oneLiner": "AI debt insurance cost surges to record level에 대한 공유/분석 글입니다.",
-      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "176p · 107c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51077249"
-        },
-        {
-          "label": "Source",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
-        }
-      ],
-      "tags": []
-    },
-    {
-      "id": "78aec72f41f421d0bbe430185f2e938d7d3a7413",
-      "name": "21ar/open-ui",
-      "section": "trending",
-      "status": "ONGOING",
-      "score": 230.42,
-      "oneLiner": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
-      "evidence": [
-        {
-          "source": "GitHub",
-          "metric": "stars",
-          "value": "5,484"
-        },
-        {
-          "source": "GitHub",
-          "metric": "forks",
-          "value": "553"
-        },
-        {
-          "source": "GitHub",
-          "metric": "updated",
-          "value": "2026-12-28"
-        }
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/21ar/open-ui"
-        }
-      ],
-      "tags": [
-        "editor"
-      ]
-    },
-    {
-      "id": "a34426b61ae78a67a458757bc3e3352176b6dd4e",
-      "name": "Dav1d 1.6.0 Concorde",
-      "section": "trending",
-      "status": "NEW",
-      "score": 219.0,
-      "oneLiner": "Dav1d 1.6.0 Concorde에 대한 공유/분석 글입니다.",
-      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "259p · 53c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51071146"
-        },
-        {
-          "label": "Source",
-          "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "abf83f5db2efa9945af6126f92c8e0bfef62418b",
       "name": "anomalyco/bloodshot",
       "section": "releases",
       "status": "ONGOING",
-      "score": 209.96,
+      "score": 268.48,
       "oneLiner": "A code-first film studio written in Blood",
-      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "4,631"
+          "value": "6,052"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "236"
+          "value": "320"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-28"
+          "value": "2026-12-29"
         },
         {
           "source": "GitHub",
@@ -516,60 +545,33 @@
       "tags": []
     },
     {
-      "id": "f121dd933c3e389ddc7b3e14959b4113880605c0",
-      "name": "Dither is a programming language for creative coding",
-      "section": "trending",
-      "status": "NEW",
-      "score": 173.4,
-      "oneLiner": "Dither is a programming language for creative coding에 대한 공유/분석 글입니다.",
-      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
-      "evidence": [
-        {
-          "source": "Hacker News",
-          "metric": "signal",
-          "value": "191p · 49c"
-        }
-      ],
-      "links": [
-        {
-          "label": "HN Thread",
-          "url": "https://news.ycombinator.com/item?id=51070142"
-        },
-        {
-          "label": "Source",
-          "url": "https://dither-lang.netlify.app/"
-        }
-      ],
-      "tags": []
-    },
-    {
       "id": "45bdb653124d890c1ae75401f04f23f505ea8b73",
       "name": "context-dot-dev/blood-browser",
       "section": "releases",
       "status": "ONGOING",
-      "score": 157.56,
+      "score": 200.34,
       "oneLiner": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "3,326"
+          "value": "4,356"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "226"
+          "value": "305"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-28"
+          "value": "2026-12-29"
         },
         {
           "source": "GitHub",
           "metric": "release",
-          "value": "v0.1.10"
+          "value": "v0.1.12"
         }
       ],
       "links": [
@@ -579,43 +581,86 @@
         },
         {
           "label": "Release",
-          "url": "https://github.com/context-dot-dev/blood-browser/releases/tag/v0.1.10"
+          "url": "https://github.com/context-dot-dev/blood-browser/releases/tag/v0.1.12"
         }
       ],
       "tags": []
     },
     {
-      "id": "93a68d8611ac57783e12ed628e8c54b7ce8f010f",
-      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "section": "trending",
-      "status": "ONGOING",
-      "score": 119.26,
-      "oneLiner": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다. 개발자 경험 개선 관점에서 관심이 커지고 있습니다.",
+      "id": "eca8b0440ff429a4291dd5a25704201f3704ee84",
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "section": "releases",
+      "status": "NEW",
+      "score": 129.34,
+      "oneLiner": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
       "evidence": [
         {
           "source": "GitHub",
           "metric": "stars",
-          "value": "2,979"
+          "value": "2,592"
         },
         {
           "source": "GitHub",
           "metric": "forks",
-          "value": "5"
+          "value": "283"
         },
         {
           "source": "GitHub",
           "metric": "updated",
-          "value": "2026-12-28"
+          "value": "2026-12-29"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.3.2"
         }
       ],
       "links": [
         {
           "label": "GitHub",
-          "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC/releases/tag/v1.3.2"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f1ec2a152a867b18b326f5b35a405cd6b49dd5ea",
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "section": "trending",
+      "status": "NEW",
+      "score": 112.48,
+      "oneLiner": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다. 운영/비용 관점 해석이 갈리며 논의가 이어지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,810"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "4"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-29"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
         }
       ],
       "tags": [
+        "infra",
         "editor"
       ]
     }
