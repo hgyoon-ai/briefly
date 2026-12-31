@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-12-02",
+    "to": "2026-12-31"
+  },
+  "kpis": {
+    "collected": 53,
+    "deduped": 53,
+    "uniqueTopics": 8,
+    "marketShare": {
+      "Regulation": 57,
+      "MarketInfra": 20,
+      "Policy": 15,
+      "Compliance": 5,
+      "Security": 3,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (12/02-12/08)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 8,
+        "Policy": 6,
+        "Compliance": 1,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 2 (12/09-12/15)",
+      "topicCounts": {
+        "Regulation": 5,
+        "MarketInfra": 5,
+        "Policy": 4,
+        "Compliance": 1,
+        "Security": 2
+      }
+    },
+    {
+      "week": "Week 3 (12/16-12/22)",
+      "topicCounts": {
+        "Regulation": 14,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/23-12/29)",
+      "topicCounts": {
+        "Regulation": 11,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/30-12/31)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "finance-1",
+      "status": "NEW",
+      "title": "미국 장기국채 30년물 금리 45년 만의 기록적 급등",
+      "summary": "미국 30년물 국채금리가 10거래일 연속 상승해 연 5.47%를 기록, 1981년 이후 45년 만에 처음 있는 수준까지 치솟으며 글로벌 채권·주식·부동산 등 자산가격 전반에 장기금리 리프라이싱 압력을 강화하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "30년물 금리 연속 상승 ... 45년만에 신기록 왜",
+          "url": "https://www.mk.co.kr/news/stock/12246675"
+        }
+      ]
+    },
+    {
+      "id": "finance-2",
+      "status": "ONGOING",
+      "title": "비트코인 50% 급락으로 드러난 가상자산 유동성·신뢰 리스크",
+      "summary": "비트코인 가격이 약 50% 급락하면서 시가총액 증발, 거래소 유동성 악화, 레버리지 청산 우려가 확대되고 있으며, 가상자산 시장의 구조적 취약성과 규제 공백 문제가 재조명되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": "finance-3",
+      "status": "NEW",
+      "title": "글로벌 해킹 위협 속 실물 금 수요 급증",
+      "summary": "AI 기반 사이버 해킹과 디지털 자산 보안 우려가 커지면서 은행권을 중심으로 실물 금 문의와 매입 수요가 늘고 있으며, 시장에서는 실물 금을 꼬리위험 분산과 디지털 금융 시스템 리스크 헤지 수단으로 재평가하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": "finance-4",
+      "status": "ONGOING",
+      "title": "M&A 미공개 정보 이용한 대규모 내부자 거래 적발",
+      "summary": "코스닥 상장사 임원과 PEF 운용사 임원 등이 M&A 미공개 정보를 공모해 200억 원대 부당이득을 취한 사건이 적발되면서 자본시장 내부정보 관리, PEF 이해상충 통제, 금융당국의 집행력 강화 이슈가 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "M&A 미공개 정보로 200억 챙겨 … 코스닥 상장사·PEF 임원 '결탁'",
+          "url": "https://www.mk.co.kr/news/stock/12224233"
+        }
+      ]
+    },
+    {
+      "id": "finance-5",
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 심사 재연기로 거버넌스 리스크 부각",
+      "summary": "카카오의 인적분할 기준일과 카카오AI 재상장·변경상장 심사가 내년 3월로 다시 연기되면서 대형 플랫폼 기업의 분할 상장 일정 불확실성, 소액주주 보호와 공정한 기업가치 산정 등 지배구조·상장 제도 이슈가 재점화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    }
+  ]
+}

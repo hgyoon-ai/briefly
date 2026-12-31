@@ -1,103 +1,55 @@
 {
   "range": {
-    "from": "2026-12-23",
-    "to": "2026-12-29"
+    "from": "2026-12-25",
+    "to": "2026-12-31"
   },
   "kpis": {
-    "collected": 23,
-    "deduped": 23,
+    "collected": 18,
+    "deduped": 18,
     "uniqueTopics": 8
   },
   "topTopics": [
     {
       "name": "Policy",
-      "count": 14
+      "count": 12
     },
     {
       "name": "Market",
-      "count": 10
+      "count": 9
     },
     {
       "name": "Supply",
-      "count": 10
+      "count": 6
     },
     {
-      "name": "Rental",
-      "count": 5
+      "name": "UrbanRenewal",
+      "count": 4
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Market",
-      "count": 0
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-12-23",
-      "dayOfWeek": "Wed",
-      "topic": "Rental",
-      "count": 0
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Policy",
-      "count": 6
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Market",
-      "count": 3
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Supply",
-      "count": 5
-    },
-    {
-      "date": "2026-12-24",
-      "dayOfWeek": "Thu",
-      "topic": "Rental",
-      "count": 3
-    },
-    {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
       "topic": "Policy",
-      "count": 3
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Market",
       "count": 2
     },
     {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
-      "topic": "Supply",
+      "topic": "Market",
       "count": 1
     },
     {
       "date": "2026-12-25",
       "dayOfWeek": "Fri",
-      "topic": "Rental",
+      "topic": "Supply",
       "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "topic": "UrbanRenewal",
+      "count": 1
     },
     {
       "date": "2026-12-26",
@@ -120,7 +72,7 @@
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
-      "topic": "Rental",
+      "topic": "UrbanRenewal",
       "count": 0
     },
     {
@@ -144,7 +96,7 @@
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
-      "topic": "Rental",
+      "topic": "UrbanRenewal",
       "count": 0
     },
     {
@@ -168,7 +120,7 @@
     {
       "date": "2026-12-28",
       "dayOfWeek": "Mon",
-      "topic": "Rental",
+      "topic": "UrbanRenewal",
       "count": 0
     },
     {
@@ -192,54 +144,83 @@
     {
       "date": "2026-12-29",
       "dayOfWeek": "Tue",
-      "topic": "Rental",
+      "topic": "UrbanRenewal",
+      "count": 1
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "Policy",
+      "count": 1
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "Market",
+      "count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "UrbanRenewal",
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Policy",
+      "count": 4
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Market",
+      "count": 3
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Supply",
+      "count": 2
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "UrbanRenewal",
       "count": 2
     }
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "realestate-1",
       "status": "NEW",
-      "title": "서울·수도권 아파트 가격 양극화와 규제 영향",
-      "summary": "서울 전체 아파트값은 두 자릿수 상승세를 보인 반면 강남구는 유일하게 하락해 ‘강남불패’ 인식이 흔들리고 있다. 규제·세 부담과 고가 아파트 피로감이 맞물리며 강남의 조정이 두드러지는 사이, 비규제·중저가 지역과 군포 등 외곽 지역은 규제 풍선효과로 상승률 상위를 차지하는 등 지역 간 가격 양극화가 심화되고 있다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "서울 아파트 12% 뛰는데 강남만 하락…강남불패 깨지나",
-          "url": "https://biz.heraldcorp.com/article/10982767"
-        },
-        {
-          "source": "한국경제(부동산)",
-          "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
-          "url": "https://www.hankyung.com/article/2026122740681"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "status": "NEW",
-      "title": "전세 2억도 부족한 서울 원룸 임대시장 압박",
-      "summary": "서울 연립·다세대 원룸의 평균 전세보증금과 월세가 동반 상승하며 평균 월세가 70만원을 넘겼다. 공급 부족과 역전세 후유증 속에 원룸 전세 매물 자체가 귀해지면서 ‘전세 2억원으로도 방을 못 구한다’는 호소가 나올 정도로 청년·1인 가구 중심의 임대 수급 불균형이 심화되고 있다.",
+      "title": "서울시, 도시재생 대신 정비사업 중심의 일관된 주택공급 정책 요구",
+      "summary": "서울시는 지난 20년간 주택공급 정책을 평가한 백서를 통해 도시재생 위주의 정책으로는 노후주택 개선과 실질 공급 확대에 한계가 있다며, 재개발·재건축을 통한 공급 확대가 근본 해법이라고 주장했다. 약 1조원을 투입한 도시재생으로 43만호 공급 기회를 상실했다고 평가하며, 정권·시정 변화와 무관하게 장기적인 정비·공급 정책의 일관성을 유지해야 한다는 메시지를 청와대와 국토부 등 중앙정부에 전달했다.",
       "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "서울 빌라 원룸 전월세 동반 상승…평균 월세 71만원",
-          "url": "https://www.mk.co.kr/news/realestate/12244906"
+          "title": "“도시재생에 1조 써도 탈 서울 심화... 정비사업이 근본 해법”... 정부에 백서 전달한 서울시",
+          "url": "https://www.mk.co.kr/news/realestate/12246744"
         },
         {
-          "source": "한국경제(부동산)",
-          "title": "\"전세 2억 줘도 원룸 못 구해\"…서울서 방 구하다 '한숨'",
-          "url": "https://www.hankyung.com/article/2026122977096"
+          "source": "헤럴드경제(부동산)",
+          "title": "“도시재생 등에 1조 쓰고 43만호 공급 기회 잃어”…서울시가 청와대에 전한 ‘20년 평가’ [부동산360]",
+          "url": "https://biz.heraldcorp.com/article/10984822"
         }
       ]
     },
     {
-      "id": 3,
+      "id": "realestate-2",
       "status": "NEW",
-      "title": "내년 민간 분양 27만 가구…수도권·지방 동시 공급 확대",
-      "summary": "내년 민간 부문에서 27만여 가구가 공급될 예정이며 이 중 절반이 수도권, 1만7000가구는 서울에 배정된다. 대규모 공급으로 청약시장 경쟁과 미분양 리스크가 동시 존재하는 상황에서, 지역·상품별 옥석 가리기와 분양가, 대출·청약 규제 변화가 수요자 전략의 핵심 변수로 부상하고 있다.",
+      "title": "2025년 민간 아파트 27만 가구 공급…수도권·서울 비중 확대",
+      "summary": "내년 전국 민간 아파트 공급 물량이 27만여 가구로 예상되는 가운데, 이 중 약 절반이 수도권에 집중되고 서울에서도 1만7000채 수준이 공급될 전망이다. 규제완화와 분양가 상한제 완화 기조 속에서 수도권 물량이 늘어나지만, 도심 핵심지 수요에 비해 공급이 충분하지 않다는 평가와 함께 청약경쟁 및 입지별 양극화 심화 가능성이 제기된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -250,30 +231,49 @@
       ]
     },
     {
-      "id": 4,
+      "id": "realestate-3",
       "status": "NEW",
-      "title": "LH 원형지 사업으로 공급 속도전…기반시설·위험 분담이 관건",
-      "summary": "LH가 택지 조성과 주택 건설을 동시에 진행하는 원형지 사업을 본격 추진하며 공공 주택공급 속도전이 시작됐다. 다만 도로·상하수도 등 기반시설 조기 확보와 민간·공공 간 분양 리스크 분담 구조 설계가 미흡할 경우 사업 지연·분쟁 우려가 있어, 제도 보완과 책임 범위 명확화가 핵심 쟁점으로 떠오르고 있다.",
-      "articleCount": 1,
+      "title": "서울 원룸 전월세 동반 상승과 월세 비중 70% 돌파",
+      "summary": "서울 연립·다세대 원룸의 평균 전세보증금과 월세가 6개월 만에 동시에 상승하면서 임대료 부담이 커지고 있다. 동시에 최근 임대차 거래에서 서울 주택 월세 비중이 70%를 넘어서는 등 전세의 월세화가 가속화되고 있다. 금리 고착화와 전세사기 불안, 집주인의 리스크 회피 성향이 맞물리며 월세 중심 구조가 굳어지고 있어 무주택자의 내 집 마련과 주거안정성에 대한 우려가 커진다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "매일경제(부동산)",
-          "title": "건물만 빨리 지으면 끝?…LH 원형지 사업, 기반시설·위험부담 설계가 관건이라는데",
-          "url": "https://www.mk.co.kr/news/realestate/12244916"
+          "title": "서울 빌라 원룸 전월세 동반 상승…평균 월세 71만원",
+          "url": "https://www.mk.co.kr/news/realestate/12244906"
+        },
+        {
+          "source": "매일경제(부동산)",
+          "title": "“계속 월세만 내면 내 집은 언제 마련해요”…서울 월세 비중 70% 넘어",
+          "url": "https://www.mk.co.kr/news/realestate/12246722"
         }
       ]
     },
     {
-      "id": 5,
+      "id": "realestate-4",
       "status": "NEW",
-      "title": "GTX·지하철 연장 등 230조 규모 철도망 개편과 부동산 기대",
-      "summary": "정부가 제5차 국가철도망 구축계획을 통해 230조원을 투입, 수도권 GTX D·E·F 신설과 2호선 김포 연장, 8호선 의정부 연장 등을 추진한다. 광역 교통망 확충은 김포·의정부 등 수도권 외곽과 역세권 개발지의 주거 수요와 토지가격을 자극할 것으로 예상되지만, 실제 착공·완공까지 장기 사업인 만큼 과도한 선반영 투자에 대한 경계도 필요하다.",
+      "title": "재건축초과이익환수제, 강남 1호 부담금 현실화 파장",
+      "summary": "서초구 반포현대아파트(반포센트레빌아스테리움)에 재건축초과이익환수제 부담금이 조합원 1인당 평균 2억1850만원 수준으로 부과되면서, 강남권 재건축 단지 최초의 '재초환' 현실 사례가 나왔다. 향후 다른 강남·서울 재건축 단지로 부담금 부과가 확산될 경우 사업성 저하와 분담금 갈등, 정비사업 지연 등 시장 전반에 미치는 파장이 커질 수 있다는 관측이 나온다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "헤럴드경제(부동산)",
-          "title": "“2호선 김포까지, 8호선 의정부까지” 230조 들여 전국 철도망 바꾼다 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10982682"
+          "title": "‘강남1호’ 반포현대 재초환 부담금, 1인당 2억1850만원 부과…현실화 파장 생기나",
+          "url": "https://biz.heraldcorp.com/article/10984833"
+        }
+      ]
+    },
+    {
+      "id": "realestate-5",
+      "status": "NEW",
+      "title": "비규제지역 풍선효과…군포 집값 상승률 1위",
+      "summary": "정부의 규제지역 해제 이후 상대적으로 규제가 덜한 비규제지역으로 수요가 몰리면서 군포가 집값 상승률 1위를 기록했다. 대출 규제와 세제 부담이 낮은 지역으로 투자와 내 집 마련 수요가 옮겨가는 전형적인 풍선효과가 나타나고 있으며, 향후 추가 규제 조정 여부와 인접 지역으로의 확산 가능성이 주목된다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
+          "url": "https://www.hankyung.com/article/2026122740681"
         }
       ]
     }

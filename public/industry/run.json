@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-29T12:49:42.673688+09:00",
-  "ts": "2026-12-29T12:49:42.673688+09:00",
+  "id": "2026-12-31T10:48:21.189675+09:00",
+  "ts": "2026-12-31T10:48:21.189675+09:00",
   "timezone": "Asia/Seoul",
   "selectedTabs": [
     "ai",
@@ -10,14 +10,14 @@
     "realestate"
   ],
   "pipeline": {
-    "rawTotal": 205,
+    "rawTotal": 208,
     "rawClamped": 150,
     "rawByTabBeforeClamp": {
       "ai": 100,
       "finance": 30,
       "semiconductor": 45,
       "ev": 15,
-      "realestate": 15
+      "realestate": 18
     },
     "rawByTabAfterClamp": {
       "ai": 70,
@@ -32,7 +32,7 @@
   },
   "sources": {
     "rss": {
-      "total": 175,
+      "total": 178,
       "bySource": {
         "OpenAI Blog": 15,
         "Google DeepMind Blog": 15,
@@ -47,8 +47,8 @@
         "매일경제(증권)": 15,
         "벤처스퀘어": 15,
         "한국경제(부동산)": 1,
-        "매일경제(부동산)": 7,
-        "헤럴드경제(부동산)": 7
+        "매일경제(부동산)": 8,
+        "헤럴드경제(부동산)": 9
       }
     },
     "hf": {
@@ -75,7 +75,7 @@
         "issues": 1
       },
       "monthly": {
-        "items": 59,
+        "items": 53,
         "issues": 5
       }
     },
@@ -85,7 +85,7 @@
         "cards": 2
       },
       "weekly": {
-        "items": 13,
+        "items": 11,
         "issues": 5
       },
       "monthly": {
@@ -95,29 +95,29 @@
     },
     "semiconductor": {
       "daily": {
-        "raw": 4,
-        "cards": 4
+        "raw": 3,
+        "cards": 3
       },
       "weekly": {
-        "items": 11,
-        "issues": 4
+        "items": 8,
+        "issues": 5
       },
       "monthly": {
         "items": 57,
-        "issues": 4
+        "issues": 5
       }
     },
     "ev": {
       "daily": {
-        "raw": 14,
+        "raw": 15,
         "cards": 2
       },
       "weekly": {
-        "items": 10,
+        "items": 8,
         "issues": 5
       },
       "monthly": {
-        "items": 46,
+        "items": 45,
         "issues": 5
       }
     },
@@ -127,7 +127,7 @@
         "cards": 5
       },
       "weekly": {
-        "items": 23,
+        "items": 18,
         "issues": 5
       },
       "monthly": {
