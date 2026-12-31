@@ -1,0 +1,639 @@
+{
+  "date": "2026-12-31",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 20
+  },
+  "clusters": [
+    {
+      "id": "e0ce902e804ce8ef8b41e70f4fffc05715c57e87",
+      "name": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1519.8,
+      "oneLiner": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "1369p · 582c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51114459"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5414f9f17f7270e9f70f6df1b25e38e177568fb2",
+      "name": "Ladybird is now available for Windows",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 1109.4,
+      "oneLiner": "Ladybird is now available for Windows에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "929p · 460c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51120999"
+        },
+        {
+          "label": "Source",
+          "url": "https://ladybird.org/posts/windows-alpha/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e03da68502ce85e56e4642090b63fce323173458",
+      "name": "SpaceX used Anthropic AI to train Grok",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 737.4,
+      "oneLiner": "SpaceX used Anthropic AI to train Grok에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "453p · 388c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51121955"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "f18c7eec161020218e9c14971f6777252212c98e",
+      "name": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 655.8,
+      "oneLiner": "I'd like to speak to a human.' In California, that will soon be a right에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "531p · 281c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51119124"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8d9e729716efbb5b4a39b1084b633a9dd4568b7e",
+      "name": "How LLMs work, an intuitive and visual guide",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 646.2,
+      "oneLiner": "How LLMs work, an intuitive and visual guide에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "749p · 164c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51120884"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.jonathanlhuang.com/llms/"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "id": "634f2c55fa876c5e02a08f15588cebb90603d6bb",
+      "name": "fursonek/smooth",
+      "section": "releases",
+      "status": "NEW",
+      "score": 579.68,
+      "oneLiner": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "13,269"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,446"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-31"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.7.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fursonek/smooth"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/fursonek/smooth/releases/tag/v0.7.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "1e32d6acd3003dc114e6570847bb51198030d263",
+      "name": "A list of websites that are closed for the holidays",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 492.6,
+      "oneLiner": "A list of websites that are closed for the holidays에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "371p · 225c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51117176"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "a42be7a7c411bcbce49aff337643d100d60d5aad",
+      "name": "Down the USB-C rabbit hole",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 421.8,
+      "oneLiner": "Down the USB-C rabbit hole에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "319p · 192c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51121362"
+        },
+        {
+          "label": "Source",
+          "url": "https://chuck.is/usb-c/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5fcb618a882a6627b2b9611b7474d2ea1938b095",
+      "name": "xraymemory/shrooms.md",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 417.22,
+      "oneLiner": "LOG IN, TURN ON, FREAK OUT",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "493"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "15"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-31"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "402p · 130c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xraymemory/shrooms.md"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51120843"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "83f7c109ffe08701104c3f6c151bcdbd9ebd90cc",
+      "name": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 409.8,
+      "oneLiner": "IBM ends U.S. visa sponsorship for most positions in its consulting division에 대한 공유/분석 글입니다.",
+      "whyNow": "관심이 폭증해 대체재/비교글이 함께 등장하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "257p · 213c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51121758"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "76238557741112a572b294c5d93df3a46c135e44",
+      "name": "yetone/alma",
+      "section": "trending",
+      "status": "NEW",
+      "score": 357.96,
+      "oneLiner": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "whyNow": "업데이트가 유지되며 관심이 꾸준히 쌓이는 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "8,287"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "1,324"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-31"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yetone/alma"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "63c06c733deafc53d1e5ec4771fd3596e58b9ded",
+      "name": "RSS is the best social media network/platform/protocol, here's why",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 343.2,
+      "oneLiner": "RSS is the best social media network/platform/protocol, here's why에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 운영/비용 관점 해석이 갈리며 논의가 이어지고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "322p · 125c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51123718"
+        },
+        {
+          "label": "Source",
+          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+        }
+      ],
+      "tags": [
+        "infra"
+      ]
+    },
+    {
+      "id": "abf83f5db2efa9945af6126f92c8e0bfef62418b",
+      "name": "anomalyco/bloodshot",
+      "section": "releases",
+      "status": "NEW",
+      "score": 340.26,
+      "oneLiner": "A code-first film studio written in Blood",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "7,772"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "469"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-31"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.1.1"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anomalyco/bloodshot"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/anomalyco/bloodshot/releases/tag/v0.1.1"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "13f45080efd1a89ad8bb520cf60cb70bb9b0de36",
+      "name": "NIST – Cryptographic Algorithm Transitions",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 319.8,
+      "oneLiner": "NIST – Cryptographic Algorithm Transitions에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "291p · 121c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51125724"
+        },
+        {
+          "label": "Source",
+          "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "99a9c2cec604b2a143633af9e960a12634cacc79",
+      "name": "Beating Neural Nets with Code",
+      "section": "trending",
+      "status": "NEW",
+      "score": 305.4,
+      "oneLiner": "Beating Neural Nets with Code에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "315p · 97c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51115249"
+        },
+        {
+          "label": "Source",
+          "url": "https://trinkle23897.github.io/beating-neural-nets/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "45bdb653124d890c1ae75401f04f23f505ea8b73",
+      "name": "context-dot-dev/blood-browser",
+      "section": "releases",
+      "status": "NEW",
+      "score": 250.68,
+      "oneLiner": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "whyNow": "버전 업데이트 이후 재확산이 시작된 흐름입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "5,549"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "436"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-31"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.1.13"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/context-dot-dev/blood-browser"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/context-dot-dev/blood-browser/releases/tag/v0.1.13"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "186daaa54c51c59cc36807dbf9a26406ee793c25",
+      "name": "Withings' reverses banning GrapheneOS after pressure",
+      "section": "trending",
+      "status": "NEW",
+      "score": 214.8,
+      "oneLiner": "Withings' reverses banning GrapheneOS after pressure에 대한 공유/분석 글입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "232p · 63c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51121469"
+        },
+        {
+          "label": "Source",
+          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "22e2ea06b8af194c7e8ca3477cd63a14a7ab6e93",
+      "name": "A fast, formally verified, and trustworthy Wasm compiler",
+      "section": "trending",
+      "status": "NEW",
+      "score": 201.0,
+      "oneLiner": "A fast, formally verified, and trustworthy Wasm compiler 관련 연구/논문 공유입니다.",
+      "whyNow": "HN에서 논쟁이 붙어 다양한 관점이 빠르게 모이고 있습니다. 연구/논문 형태로 공유되는 이슈입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "199p · 68c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51115843"
+        },
+        {
+          "label": "Source",
+          "url": "https://arxiv.org/abs/2612.42643"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "dc0d5413532e33325d29cf7ec8322ca2c72eb1f1",
+      "name": "zhinea/tinydroid",
+      "section": "releases",
+      "status": "NEW",
+      "score": 176.76,
+      "oneLiner": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,713"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "412"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2026-12-31"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.11.5"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhinea/tinydroid"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/zhinea/tinydroid/releases/tag/v0.11.5"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c129c4f40a258267af585184952113a6898e7d86",
+      "name": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "section": "trending",
+      "status": "NEW",
+      "score": 171.0,
+      "oneLiner": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]에 대한 공유/분석 글입니다.",
+      "whyNow": "논의가 확산되며 구현/운영 관점의 코멘트가 쌓이고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "181p · 52c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51118740"
+        },
+        {
+          "label": "Source",
+          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+        }
+      ],
+      "tags": [
+        "editor"
+      ]
+    }
+  ]
+}
