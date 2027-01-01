@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-12-03",
+    "to": "2027-01-01"
+  },
+  "kpis": {
+    "collected": 53,
+    "deduped": 53,
+    "uniqueTopics": 7,
+    "marketShare": {
+      "Regulation": 61,
+      "MarketInfra": 18,
+      "Policy": 14,
+      "Compliance": 4,
+      "Security": 3,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (12/03-12/09)",
+      "topicCounts": {
+        "Regulation": 3,
+        "MarketInfra": 8,
+        "Policy": 6,
+        "Compliance": 2,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 2 (12/10-12/16)",
+      "topicCounts": {
+        "Regulation": 4,
+        "MarketInfra": 3,
+        "Policy": 2,
+        "Compliance": 0,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 3 (12/17-12/23)",
+      "topicCounts": {
+        "Regulation": 14,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/24-12/30)",
+      "topicCounts": {
+        "Regulation": 11,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (12/31-01/01)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "fin-1",
+      "status": "NEW",
+      "title": "중국 태양광 공급조정에 따른 국내 태양광주 급등",
+      "summary": "중국의 저가 공세 완화 조짐과 상반기 태양광 모듈 생산량 급감, 보급 확대 기대가 맞물리며 HD현대에너지솔루션을 비롯한 국내 태양광 종목이 단기간 급등했다. 공급 조정에 따른 글로벌 태양광 사이클 회복 기대가 커지며 목표주가 상향과 함께 관련주 전반에 모멘텀이 형성되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
+          "url": "https://www.mk.co.kr/news/stock/12247622"
+        }
+      ]
+    },
+    {
+      "id": "fin-2",
+      "status": "NEW",
+      "title": "힐튼, 나스닥100 편입과 경량 자산 호텔 비즈니스 모델 부각",
+      "summary": "힐튼 월드와이드가 뉴욕증권거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되며 지수·패시브 자금 유입 기대가 커지고 있다. 건물을 소유하지 않고 브랜드·운영을 통한 수수료 수익 중심의 경량 자산 구조를 통해 안정적 현금흐름과 실적 성장을 이어가며 글로벌 리오프닝·여행 수요를 레버리지하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        }
+      ]
+    },
+    {
+      "id": "fin-3",
+      "status": "NEW",
+      "title": "디지털 해킹 리스크 속 실물 금 투자 선호 확대",
+      "summary": "AI 시대 사이버 해킹 위협이 커지면서 은행권을 중심으로 실물 금 관련 문의와 수요가 늘고 있다. 영국 귀금속협회 재고가 10년 만에 최고 수준을 기록하는 등 실물 금이 계좌·디지털 자산 대비 해킹 위험이 낮은 안전자산이자 꼬리위험 분산 수단으로 재부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": "fin-4",
+      "status": "SHIFTING",
+      "title": "카카오 인적분할·카카오AI 재상장 일정 재연기",
+      "summary": "카카오의 인적분할 기준일이 내년 2월에서 3월 1일로 한 달가량 미뤄졌고, 카카오AI 재상장·변경상장 심사 완료 예정일도 3월 23일로 재연기됐다. 빅테크 사업구조 재편과 규제·심사 리스크가 맞물리며 일정 불확실성이 커져 관련 밸류에이션과 지배구조 이슈에 영향을 주고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        }
+      ]
+    },
+    {
+      "id": "fin-5",
+      "status": "ONGOING",
+      "title": "비트코인 반토막과 유동성 위축 우려",
+      "summary": "비트코인 가격이 약 50% 급락하면서 시가총액 축소, 자금 이탈, 일부 거래소 유동성 리스크에 대한 우려가 확대되고 있다. 레버리지 포지션 청산과 규제 불확실성이 겹치며 변동성이 극대화된 가운데, 투자자 손실과 디파이·알트코인 시장으로의 파급 가능성이 주목받고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    }
+  ]
+}

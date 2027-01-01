@@ -1,17 +1,17 @@
 {
   "range": {
-    "from": "2026-12-25",
-    "to": "2026-12-31"
+    "from": "2026-12-26",
+    "to": "2027-01-01"
   },
   "kpis": {
-    "collected": 8,
-    "deduped": 8,
+    "collected": 10,
+    "deduped": 10,
     "uniqueTopics": 4
   },
   "topTopics": [
     {
       "name": "Earnings",
-      "count": 3
+      "count": 5
     },
     {
       "name": "Roadmap",
@@ -28,30 +28,6 @@
   ],
   "topicTrend": [
     {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Earnings",
-      "count": 0
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Manufacturing",
-      "count": 0
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
       "topic": "Earnings",
@@ -194,28 +170,52 @@
       "dayOfWeek": "Thu",
       "topic": "Demand",
       "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Earnings",
+      "count": 2
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Manufacturing",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Demand",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": 1,
       "status": "NEW",
-      "title": "GlobalFoundries, 유럽 개발 FDX 공정의 북미 확장 모색",
-      "summary": "GlobalFoundries가 유럽에서 개발된 FDX(FD‑SOI 계열) 공정을 북미 시장으로 확대 적용하려는 움직임이 가속화되고 있다. 물리 AI(엣지·저전력 AI) 외의 신규 애플리케이션을 겨냥해 FDX Fusion 플랫폼을 앞세우고 있으며, 이를 통해 미국 내 파운드리 공정 포트폴리오 다변화와 함께 유럽발 반도체 기술 주권·표준이 북미 시장과 어떻게 재조정될지에 대한 논의가 커지고 있다.",
+      "title": "2026년 반도체·전자 M&A 동향: AI 인프라·포토닉스·엣지 AI 중심 재편",
+      "summary": "2026년 한 해 동안 AI 인프라, 포토닉스, 엣지 AI, 소프트웨어 역량 확보를 위한 반도체·전자 기업들의 대형 인수·합병이 집중적으로 발생했다. 이는 향후 AI 데이터센터와 지능형 단말 중심의 산업 구조 재편, 밸류체인 재구성과도 직결되는 흐름으로, 주요 플레이어들의 포트폴리오 확장과 기술 내재화 전략이 본격화되고 있음을 보여준다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
-          "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/"
+          "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+          "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/"
         }
       ]
     },
     {
       "id": 2,
       "status": "NEW",
-      "title": "유럽, RISC-V 기반 주권형 슈퍼컴퓨터 생태계 본격 드라이브",
-      "summary": "바르셀로나 슈퍼컴퓨팅센터(BSC)가 RISC-V 기반 Sargantana 4.0 프로세서를 공개하고, 이를 토대로 한 유럽 독자 슈퍼컴퓨터 아키텍처 구축을 강하게 주장하고 있다. 미국·아시아 중심의 CPU·GPU 의존도를 줄이고 오픈 ISA인 RISC-V를 활용해 HPC·AI용 프로세서 IP와 제조 생태계를 유럽 내에서 자립시키려는 전략으로, 향후 유럽 반도체 제조 인프라와의 연계 여부가 핵심 관전 포인트다.",
+      "title": "유럽 RISC-V 자주권 강화: 바르셀로나 Sargantana 4.0 기반 슈퍼컴퓨터 추진",
+      "summary": "바르셀로나 슈퍼컴퓨팅 센터 연구진이 Sargantana 4.0 RISC-V 프로세서를 공개하며, 유럽 독자 아키텍처 기반의 주권형 슈퍼컴퓨터 구축을 추진하고 있다. 이는 x86·ARM 중심 구조에서 벗어나 오픈 ISA를 활용한 설계 자율성 확보와, 첨단 HPC·AI 인프라에서의 기술·공급망 주도권을 강화하려는 유럽 반도체 전략의 일환이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,8 +228,8 @@
     {
       "id": 3,
       "status": "NEW",
-      "title": "맥더미드 알파, 인도에 SiC·GaN 패키징 소재 허브 구축",
-      "summary": "MacDermid Alpha가 벵갈루루에 신규 애플리케이션 랩과 현지화 설비를 마련하며 SiC·GaN 전력반도체 패키징 소재 공급망을 인도에 본격 구축하고 있다. EV, 데이터센터, 재생에너지 등 고전압·고효율 전력 애플리케이션 수요 증가에 대응해 인도 내 테스트·애플리케이션 지원 역량을 강화함으로써, 인도를 차세대 전력반도체 소재·패키징 거점으로 키우려는 글로벌 움직임이 가시화되고 있다.",
+      "title": "인도 전력반도체 패키징 허브 부상: SiC·GaN 소재·패키징 로컬라이제이션",
+      "summary": "맥더미드 알파가 인도 벵갈루루에 애플리케이션 랩을 구축하고 SiC·GaN 기반 패키징 소재의 현지화를 추진하며, EV, 데이터센터, 재생에너지 수요를 겨냥한 전력반도체 공급망 거점을 강화하고 있다. 이는 인도가 전력·고효율 반도체 패키징 및 소재 측면에서 새로운 생산·개발 허브로 부상하고 있음을 시사한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -242,28 +242,28 @@
     {
       "id": 4,
       "status": "NEW",
-      "title": "반도체 제조사 관점에서 본 ‘AI 팩토리’와 자본 교체 사이클",
-      "summary": "반도체 팹의 투자·감가상각 구조를 기반으로, 대규모 AI 팩토리(가속기·서버·네트워크·전력 인프라 집약체)의 구축과 교체 주기를 해석하는 분석이 제시됐다. 무어의 법칙 둔화 속에서도 공정 미세화·장비 세대교체, AI 가속기 업그레이드 주기, 데이터센터·AI 팩토리의 자본 효율성 간 상관관계를 짚으며, 향후 반도체 장비·파운드리·메모리 업체의 CAPEX 전략과 AI 인프라 투자의 지속 가능성을 재조명하고 있다.",
+      "title": "독자 FDX 공정의 북미 확장 시도: GlobalFoundries의 초저전력 플랫폼 전략",
+      "summary": "GlobalFoundries가 유럽에서 개발된 FDX 공정(FDX Fusion)을 북미 시장으로 확장할 수 있을지에 대한 논의가 진행 중이다. 물리적 AI(엣지·저전력 AI) 외의 신규 응용처 개척과 함께, 유럽에서의 공정·IP 자산을 어떻게 글로벌 비즈니스로 전환할지, 그리고 지역 간 반도체 자주성과 파운드리 전략의 균형이 주요 쟁점으로 떠오르고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
-          "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-          "url": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/"
+          "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+          "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/"
         }
       ]
     },
     {
       "id": 5,
       "status": "NEW",
-      "title": "SK하이닉스, 32Gb 기반 8‑High ‘HBM4E’ 조기 양산으로 AI 메모리 주도권 강화",
-      "summary": "SK하이닉스가 32Gb DRAM 기반 8‑High HBM4E를 개발 완료하고 조기 양산에 돌입했다. 고객사의 급변하는 AI 가속기·데이터센터 수요에 선제 대응하는 전략으로, HBM 대역폭·용량을 동시에 확장해 차세대 AI 모델·트레이닝·추론용 GPU에 최적화된 솔루션을 제공하는 데 초점을 맞추고 있다. 이는 HBM 시장에서의 기술 리더십을 재확인하는 동시에, 고부가 메모리 중심의 수익 구조 전환을 가속하는 신호로 해석된다.",
+      "title": "AI 시대 디스플레이·TV 재정의: 에이전틱 AI와 반도체·시스템 로드맵 변화",
+      "summary": "에이전틱 AI를 중심으로 TV와 디스플레이를 재구상해야 한다는 논의가 제기되며, 영상처리·AI 가속·온디바이스 컴퓨팅을 위한 반도체 설계와 시스템 아키텍처 변화가 예상되고 있다. 이는 단순 영상 재생 기기에서 사용자 맞춤형 지능형 인터페이스로의 전환을 의미하며, 메모리·AP·NPU 통합 로드맵에도 영향을 줄 전망이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "SK hynix Newsroom",
-          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
-          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+          "source": "Samsung Newsroom",
+          "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+          "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai"
         }
       ]
     }

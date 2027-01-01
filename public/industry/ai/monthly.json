@@ -1,54 +1,54 @@
 {
   "range": {
-    "from": "2026-12-02",
-    "to": "2026-12-31"
+    "from": "2026-12-03",
+    "to": "2027-01-01"
   },
   "kpis": {
-    "collected": 53,
-    "deduped": 53,
+    "collected": 50,
+    "deduped": 50,
     "uniqueTopics": 10,
     "marketShare": {
-      "Models": 32,
+      "Models": 33,
       "Tooling": 21,
-      "Product": 17,
-      "Research": 16,
+      "Product": 19,
+      "Research": 14,
       "Infra": 13,
-      "Other": 1
+      "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (12/02-12/08)",
+      "week": "Week 1 (12/03-12/09)",
       "topicCounts": {
-        "Models": 7,
-        "Tooling": 8,
-        "Product": 6,
-        "Research": 7,
-        "Infra": 6
+        "Models": 9,
+        "Tooling": 9,
+        "Product": 8,
+        "Research": 6,
+        "Infra": 7
       }
     },
     {
-      "week": "Week 2 (12/09-12/15)",
+      "week": "Week 2 (12/10-12/16)",
       "topicCounts": {
-        "Models": 6,
+        "Models": 9,
         "Tooling": 2,
-        "Product": 2,
-        "Research": 4,
-        "Infra": 1
+        "Product": 4,
+        "Research": 5,
+        "Infra": 2
       }
     },
     {
-      "week": "Week 3 (12/16-12/22)",
+      "week": "Week 3 (12/17-12/23)",
       "topicCounts": {
-        "Models": 11,
-        "Tooling": 6,
-        "Product": 5,
+        "Models": 8,
+        "Tooling": 7,
+        "Product": 3,
         "Research": 2,
-        "Infra": 3
+        "Infra": 2
       }
     },
     {
-      "week": "Week 4 (12/23-12/29)",
+      "week": "Week 4 (12/24-12/30)",
       "topicCounts": {
         "Models": 1,
         "Tooling": 0,
@@ -58,7 +58,7 @@
       }
     },
     {
-      "week": "Week 5 (12/30-12/31)",
+      "week": "Week 5 (12/31-01/01)",
       "topicCounts": {
         "Models": 0,
         "Tooling": 0,
@@ -70,10 +70,10 @@
   ],
   "topIssues": [
     {
-      "id": 1,
+      "id": "ai-1",
       "status": "NEW",
-      "title": "Gemini 전용 암호 분석 안전장치 도입",
-      "summary": "Google DeepMind가 Gemini 모델에 대해 전담 암호 분석(cryptanalysis) 기반 안전장치를 구축해, 모델이 암호 시스템을 악용하거나 취약점을 탐색하는 행위를 탐지·억제하는 보안 체계를 강화했다.",
+      "title": "Gemini 전용 암호분석 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델에 특화된 암호분석(cryptanalysis) 안전장치를 구축해, 모델이 암호 해독·취약점 탐색 등에 악용되지 않도록 별도 방어 계층과 모니터링 체계를 강화했다는 내용입니다. 이는 대형 모델의 보안·암호 관련 오남용을 예방하기 위한 신규 안전 프레임워크 업데이트입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +84,10 @@
       ]
     },
     {
-      "id": 2,
+      "id": "ai-2",
       "status": "NEW",
-      "title": "GPT-6.3 Astra 기반 금융 특화 ChatGPT 출시",
-      "summary": "OpenAI가 GPT-6.3 Astra를 탑재한 금융서비스 전용 ChatGPT를 선보이며, 복잡한 금융 추론·규제 이해·리스크 분석 역량을 강화하고 금융기관 워크플로에 바로 통합 가능한 도구로 고도화했다.",
+      "title": "금융 특화 ChatGPT와 GPT-6.3 Astra로 강화된 금융 추론",
+      "summary": "OpenAI가 금융 산업 전용 ChatGPT에 GPT-6.3 Astra를 적용해 복잡한 금융 추론과 규제·리스크 관련 질의에 대한 정확도와 설명력을 높였습니다. 금융 데이터 이해, 시나리오 분석, 보고서 생성 등 금융 워크플로를 겨냥한 도메인 특화형 AI 도입이 핵심 업데이트입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +98,10 @@
       ]
     },
     {
-      "id": 3,
+      "id": "ai-3",
       "status": "NEW",
-      "title": "OpenAI 안전성 검증 ‘세이프티 케이스’ 운영 방식 공개",
-      "summary": "OpenAI가 대형 모델 학습 시작·중단을 결정할 때 사용하는 ‘세이프티 케이스’ 프레임워크를 공개하고, 정렬·오용·시스템 안정성 등 위험을 정량·정성 평가하는 내부 프로세스를 설명했다.",
+      "title": "OpenAI의 모델 학습 중단·승인용 ‘세이프티 케이스’ 프레임워크 고도화",
+      "summary": "OpenAI가 대규모 모델 학습을 시작하거나 중단할지 결정할 때 사용하는 ‘세이프티 케이스’ 접근법을 업데이트했습니다. 정렬·안전 리스크를 사전에 구조화해 평가하고, 특정 위험 임계값을 넘으면 학습을 일시 중지하도록 하는 절차와 책임 주체를 보다 명확히 한 것이 골자입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "id": 4,
+      "id": "ai-4",
       "status": "NEW",
-      "title": "차세대 AI 역량 조기 접근 프로그램 ‘OpenAI Voyager’ 발표",
-      "summary": "OpenAI가 기업·연구자를 대상으로 차세대 대규모 모델과 신규 기능을 조기 활용할 수 있는 프로그램인 ‘OpenAI Voyager’를 도입해, 연구 협력과 실사용 피드백을 통한 모델 공동 발전을 목표로 한다.",
+      "title": "OpenAI Voyager: 차세대 AI 능력 조기 접근 프로그램",
+      "summary": "OpenAI가 기업·연구자를 대상으로 차세대 대규모 모델과 에이전트 기능을 조기에 시험하고 공동 연구할 수 있는 프로그램 ‘OpenAI Voyager’를 공개했습니다. 이를 통해 실사용 환경에서의 성능·안전성 피드백을 수집하고, 파트너와 함께 새로운 AI 활용 사례를 발굴하는 것이 목적입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,10 +126,10 @@
       ]
     },
     {
-      "id": 5,
+      "id": "ai-5",
       "status": "NEW",
-      "title": "RTX GPU용 Torch-TensorRT-RTX로 확산 모델 지연 대폭 단축",
-      "summary": "NVIDIA가 RTX GPU에서 Torch-TensorRT-RTX 통합을 통해 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 확산(디퓨전) 모델 추론 지연을 줄이고 생성형 비전 AI 워크로드 성능을 최적화하는 방법을 제시했다.",
+      "title": "RTX GPU용 Torch-TensorRT-RTX로 확산 모델 추론 지연 대폭 단축",
+      "summary": "NVIDIA가 RTX GPU에서 확산(디퓨전) 기반 생성 모델의 추론 성능을 높이기 위해 Torch-TensorRT-RTX 통합을 공개했습니다. 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 생성형 시각 AI 워크로드에서 레이턴시를 줄이고 처리량을 높이는 최적화 기법과 레퍼런스 파이프라인이 제공됩니다.",
       "articleCount": 1,
       "relatedArticles": [
         {

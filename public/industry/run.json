@@ -1,6 +1,6 @@
 {
-  "id": "2026-12-31T10:48:21.189675+09:00",
-  "ts": "2026-12-31T10:48:21.189675+09:00",
+  "id": "2027-01-01T10:58:05.092066+09:00",
+  "ts": "2027-01-01T10:58:05.092066+09:00",
   "timezone": "Asia/Seoul",
   "selectedTabs": [
     "ai",
@@ -10,14 +10,14 @@
     "realestate"
   ],
   "pipeline": {
-    "rawTotal": 208,
+    "rawTotal": 209,
     "rawClamped": 150,
     "rawByTabBeforeClamp": {
       "ai": 100,
       "finance": 30,
       "semiconductor": 45,
       "ev": 15,
-      "realestate": 18
+      "realestate": 19
     },
     "rawByTabAfterClamp": {
       "ai": 70,
@@ -32,7 +32,7 @@
   },
   "sources": {
     "rss": {
-      "total": 178,
+      "total": 179,
       "bySource": {
         "OpenAI Blog": 15,
         "Google DeepMind Blog": 15,
@@ -46,9 +46,9 @@
         "Electrek": 15,
         "매일경제(증권)": 15,
         "벤처스퀘어": 15,
-        "한국경제(부동산)": 1,
-        "매일경제(부동산)": 8,
-        "헤럴드경제(부동산)": 9
+        "한국경제(부동산)": 3,
+        "매일경제(부동산)": 6,
+        "헤럴드경제(부동산)": 10
       }
     },
     "hf": {
@@ -75,13 +75,13 @@
         "issues": 1
       },
       "monthly": {
-        "items": 53,
+        "items": 50,
         "issues": 5
       }
     },
     "finance": {
       "daily": {
-        "raw": 15,
+        "raw": 12,
         "cards": 2
       },
       "weekly": {
@@ -96,10 +96,10 @@
     "semiconductor": {
       "daily": {
         "raw": 3,
-        "cards": 3
+        "cards": 2
       },
       "weekly": {
-        "items": 8,
+        "items": 10,
         "issues": 5
       },
       "monthly": {
@@ -109,15 +109,15 @@
     },
     "ev": {
       "daily": {
-        "raw": 15,
+        "raw": 4,
         "cards": 2
       },
       "weekly": {
-        "items": 8,
+        "items": 9,
         "issues": 5
       },
       "monthly": {
-        "items": 45,
+        "items": 46,
         "issues": 5
       }
     },
@@ -127,7 +127,7 @@
         "cards": 5
       },
       "weekly": {
-        "items": 18,
+        "items": 20,
         "issues": 5
       },
       "monthly": {

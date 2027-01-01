@@ -1,0 +1,77 @@
+{
+  "range": {
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+  },
+  "kpis": {
+    "collected": 1,
+    "deduped": 1,
+    "uniqueTopics": 1
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 1
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "Gemini 모델용 전담 암호분석 안전장치 도입",
+      "summary": "구글 딥마인드는 Gemini 모델이 암호 관련 작업에 악용되지 않도록 전담 암호분석(cryptanalysis) 안전장치를 구축했다. 전문 팀이 모델이 생성하는 암호 해독·취약점 탐지 출력 등을 사전 점검하고, 위험 패턴을 탐지해 차단하는 체계를 마련해 향후 대형 언어모델의 보안·암호 분야 남용을 줄이려는 시도가 진행 중이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    }
+  ]
+}

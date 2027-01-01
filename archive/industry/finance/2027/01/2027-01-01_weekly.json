@@ -1,0 +1,138 @@
+{
+  "range": {
+    "from": "2026-12-26",
+    "to": "2027-01-01"
+  },
+  "kpis": {
+    "collected": 11,
+    "deduped": 11,
+    "uniqueTopics": 1
+  },
+  "topTopics": [
+    {
+      "name": "Regulation",
+      "count": 11
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "topic": "Regulation",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Regulation",
+      "count": 3
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-29",
+      "dayOfWeek": "Tue",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "Regulation",
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Regulation",
+      "count": 2
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Regulation",
+      "count": 2
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "finance-1",
+      "status": "NEW",
+      "title": "미국 30년물 금리 45년 만의 기록적 상승과 글로벌 자산배분 영향",
+      "summary": "미국 30년물 국채금리가 10거래일 연속 상승해 5.47%까지 오르며 1981년 이후 45년 만의 최고 수준을 기록했다. 경기 둔화 우려에도 장기 금리가 강세를 보이면서 인플레이션 지속, 재정적자 확대, 장기물 수급 불균형 등이 복합적으로 작용한 것으로 해석된다. 이는 글로벌 채권·주식·대체자산 간 자산배분 전략과 금융시장 밸류에이션 조정에 중대한 변수가 되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "30년물 금리 연속 상승 ... 45년만에 신기록 왜",
+          "url": "https://www.mk.co.kr/news/stock/12246675"
+        }
+      ]
+    },
+    {
+      "id": "finance-2",
+      "status": "NEW",
+      "title": "국내 ETF 시장 폭발적 성장과 ‘1조 클럽’ 확대",
+      "summary": "국내 상장지수펀드(ETF) 시장에서 순자산 1조원을 넘긴 이른바 ‘1조 클럽’ ETF가 1년 새 66개에서 85개로 19개 늘어났다. 일부 대형 ETF는 순자산 20조원을 넘기며 사실상 시장 대표 상품으로 자리 잡았고, HANARO Fn K-반도체 등 특정 섹터 ETF는 1년 수익률이 80%를 웃돌며 자금 유입을 견인했다. ETF가 공·사모 펀드 대비 저비용·투명성을 앞세워 국내 투자자의 핵심 투자수단으로 정착하는 흐름이 강화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
+          "url": "https://www.mk.co.kr/news/stock/12247586"
+        }
+      ]
+    },
+    {
+      "id": "finance-3",
+      "status": "NEW",
+      "title": "개인투자자, ETF에 86조 베팅…반도체에서 미국 지수·머니마켓으로 회전",
+      "summary": "올해 국내 ETF 시장에는 개인 순매수 자금이 전년 대비 2.4배 수준인 86조원가량 유입됐다. 상반기에는 AI 반도체·레버리지 상품에 매수세가 집중됐지만, 하반기로 갈수록 미국 주요 지수 ETF와 머니마켓·단기금융 ETF 등 상대적으로 방어적인·현금성 자산으로 투자 방향을 틀었다. 개인들이 ETF를 통해 성장주 단기 매매에서 글로벌 지수·현금성 자산을 활용한 포트폴리오 운용으로 이동하는 흐름이 뚜렷해지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "ETF에 86조 쏟아부은 개미들…반도체서 ‘이것’으로 방향 틀었다는데",
+          "url": "https://www.mk.co.kr/news/stock/12244943"
+        }
+      ]
+    },
+    {
+      "id": "finance-4",
+      "status": "NEW",
+      "title": "중국 태양광 저가 공세 둔화 조짐과 국내 태양광주 급등",
+      "summary": "중국의 공격적인 태양광 모듈 저가 공세가 진정될 수 있다는 기대가 커지면서 국내 태양광 관련주가 동반 강세를 보이고 있다. 중국의 상반기 태양광 모듈 생산량이 약 35% 감소한 데다 글로벌 보급 확대 기대까지 겹치며 국내 대표 종목인 HD현대에너지솔루션 주가가 사흘 새 36% 급등, 코스피 상승률 1위를 기록했다. 중국발 공급 과잉 완화 가능성이 부각되면서 태양광 밸류체인 전반의 실적·밸류에이션 회복 기대가 커지는 모습이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
+          "url": "https://www.mk.co.kr/news/stock/12247622"
+        }
+      ]
+    },
+    {
+      "id": "finance-5",
+      "status": "NEW",
+      "title": "국내 손해보험 업종, 밸류업 정책·M&A 기대에 재평가 움직임",
+      "summary": "국내 손해보험주가 정부의 밸류업 정책과 해외 보험사 인수 등 성장 전략에 힘입어 재평가 기대를 받고 있다. DB손해보험은 포테그라 인수 추진과 밸류업 정책 수혜 전망이 부각되며 AI 추천 이후 12% 이상 상승했고, 글로벌 손해보험사 트래블러스(TRV)도 매수 신호가 포착되는 등 보험 업종 전반에 대한 관심이 확대되고 있다. 안정적인 이익과 배당, 자본 효율성 제고가 맞물리며 방어주에서 ‘성장+배당’ 조합 업종으로 재조명되는 흐름이다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[MK시그널] 손해보험 기업 트레블러스, 매수신호 발생",
+          "url": "https://www.mk.co.kr/news/stock/12246725"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "[MK시그널] DB손해보험, 밸류업 정책과 포테그라 인수 등에 주가 상승세... MK시그널 추천 후 상승률 12.89% 기록",
+          "url": "https://www.mk.co.kr/news/stock/12243917"
+        }
+      ]
+    }
+  ]
+}

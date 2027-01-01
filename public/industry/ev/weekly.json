@@ -1,16 +1,20 @@
 {
   "range": {
-    "from": "2026-12-25",
-    "to": "2026-12-31"
+    "from": "2026-12-26",
+    "to": "2027-01-01"
   },
   "kpis": {
-    "collected": 8,
-    "deduped": 8,
+    "collected": 9,
+    "deduped": 9,
     "uniqueTopics": 7
   },
   "topTopics": [
     {
       "name": "Roadmap",
+      "count": 7
+    },
+    {
+      "name": "Demand",
       "count": 6
     },
     {
@@ -18,40 +22,12 @@
       "count": 6
     },
     {
-      "name": "Demand",
-      "count": 5
-    },
-    {
       "name": "Investment",
-      "count": 4
+      "count": 5
     }
   ],
   "topicTrend": [
     {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Competition",
-      "count": 1
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Demand",
-      "count": 1
-    },
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Investment",
-      "count": 0
-    },
-    {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
       "topic": "Roadmap",
@@ -60,13 +36,13 @@
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
@@ -84,13 +60,13 @@
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
@@ -108,18 +84,18 @@
     {
       "date": "2026-12-28",
       "dayOfWeek": "Mon",
+      "topic": "Demand",
+      "count": 2
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
       "topic": "Competition",
       "count": 3
     },
     {
       "date": "2026-12-28",
       "dayOfWeek": "Mon",
-      "topic": "Demand",
-      "count": 2
-    },
-    {
-      "date": "2026-12-28",
-      "dayOfWeek": "Mon",
       "topic": "Investment",
       "count": 1
     },
@@ -132,14 +108,14 @@
     {
       "date": "2026-12-29",
       "dayOfWeek": "Tue",
-      "topic": "Competition",
-      "count": 0
+      "topic": "Demand",
+      "count": 1
     },
     {
       "date": "2026-12-29",
       "dayOfWeek": "Tue",
-      "topic": "Demand",
-      "count": 1
+      "topic": "Competition",
+      "count": 0
     },
     {
       "date": "2026-12-29",
@@ -156,13 +132,13 @@
     {
       "date": "2026-12-30",
       "dayOfWeek": "Wed",
-      "topic": "Competition",
+      "topic": "Demand",
       "count": 0
     },
     {
       "date": "2026-12-30",
       "dayOfWeek": "Wed",
-      "topic": "Demand",
+      "topic": "Competition",
       "count": 0
     },
     {
@@ -175,33 +151,71 @@
       "date": "2026-12-31",
       "dayOfWeek": "Thu",
       "topic": "Roadmap",
-      "count": 1
-    },
-    {
-      "date": "2026-12-31",
-      "dayOfWeek": "Thu",
-      "topic": "Competition",
-      "count": 2
+      "count": 3
     },
     {
       "date": "2026-12-31",
       "dayOfWeek": "Thu",
       "topic": "Demand",
-      "count": 1
+      "count": 3
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Competition",
+      "count": 3
     },
     {
       "date": "2026-12-31",
       "dayOfWeek": "Thu",
       "topic": "Investment",
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Investment",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
+      "status": "ONGOING",
+      "title": "상용 전기 트럭 전환으로 운행비 대폭 절감 가시화",
+      "summary": "스페인 물류사 트랜스버날이 메르세데스 eActros 600 전기 트럭 7대로 85만 km를 운행한 결과, 디젤 대비 100km당 약 20유로를 절감하며 대형 상용차 부문에서 전기화의 직접적인 비용 우위를 입증하고 있습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+          "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
       "status": "NEW",
-      "title": "중국 전기차 보조금 부활과 내연기관 차량 축소 정책",
-      "summary": "중국이 2027년부터 전기차·플러그인 하이브리드 구매 보조금을 최대 1만3,000위안(차량가의 6%)까지 재도입하고, 내연기관 차량 중심 구조에서 전동화 차량 중심으로 전환하는 정책을 강화한다. 기존 노후차 교체 여부와 무관하게 신규 EV 구매자에게 직접 보조금을 지급해 수요를 재자극하고 글로벌 EV 경쟁 구도를 흔들 가능성이 크다.",
+      "title": "중국, EV·PHEV 보조금 부활과 내연기관 차량 단계적 차단 본격화",
+      "summary": "중국이 2027년부터 전기차·플러그인 하이브리드 구매자에게 최대 1만3,000위안, 차량가 6% 수준의 보조금을 재도입하고 내연기관차 규제를 강화하면서 글로벌 전기차 수요와 가격 경쟁에 중대한 변화를 예고하고 있습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -212,10 +226,10 @@
       ]
     },
     {
-      "id": "ev-2",
+      "id": "ev-3",
       "status": "ONGOING",
-      "title": "테슬라 2026년 Q4 인도 실적과 성장 둔화 우려",
-      "summary": "테슬라는 2026년 4분기에 48만3,900대 인도를 달성해야 2023년 연간 기록과 동일 수준을 유지할 수 있으나, 월가 컨센서스는 47만9,600대로 소폭 하회하는 전망이다. 실적 발표를 앞두고 성장 정체와 수요 둔화 가능성이 재조명되면서 테슬라의 가격 전략, 신차 로드맵, 경쟁 심화 대응력이 핵심 이슈로 부상하고 있다.",
+      "title": "테슬라 2026년 Q4 인도 실적, 2023년 기록 재현 여부 주목",
+      "summary": "테슬라는 2026년 4분기에 48만3,900대를 인도해야 2023년 연간 인도 기록과 같아지지만, 월가 컨센서스는 4만여 대 부족한 47만9,600대로 예상하며 테슬라 성장세 둔화 및 수요 모멘텀에 대한 시장의 경계가 이어지고 있습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -226,44 +240,30 @@
       ]
     },
     {
-      "id": "ev-3",
-      "status": "ONGOING",
-      "title": "BYD 초급속 충전 인프라 확장과 혹한기 신뢰성 검증",
-      "summary": "BYD가 중국에서 3,000번째 고속도로 플래시 충전소를 열고 1,500kW급 초급속 충전 인프라를 혹한 지역까지 확대하고 있다. 극저온 고속도로 구간에서의 운영을 통해 충전 설비 내구성과 가동성을 입증하려는 전략으로, 장거리·저온 환경에서 전기차 실사용성을 높여 경쟁 브랜드 대비 인프라 우위를 강화하는 단계로 해석된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
-        }
-      ]
-    },
-    {
       "id": "ev-4",
       "status": "ONGOING",
-      "title": "고성능 전기 스포츠 세단 경쟁: 전기 BMW M3 사례",
-      "summary": "BMW가 전기 M3 프로토타입을 레이스카 M4 GT4 EVO와 비교 테스트한 결과, 전기 모델이 더 빠른 성능을 보여주며 고성능 전기 스포츠 세단 시장의 상징적 이슈가 됐다. 이는 전동화가 단순 연비·친환경을 넘어 퍼포먼스 영역까지 내연기관을 대체할 수 있음을 보여주며, 테슬라·포르쉐·아우디 등과의 프리미엄 EV 성능 경쟁을 가속할 전망이다.",
+      "title": "Stellantis 판매 부진, EV 탓 아닌 전 라인업 경쟁력 문제로 부각",
+      "summary": "Stellantis가 판매 부진을 EV 수요 둔화로 돌리고 있으나, 실제로는 내연기관 포함 전 차종 수요가 약하며 북미 9개 공장 생산 중단이 예고되는 등 파워트레인과 무관한 전반적 제품 경쟁력 저하가 구조적 리스크로 드러나고 있습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
-          "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
+          "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+          "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/"
         }
       ]
     },
     {
       "id": "ev-5",
       "status": "ONGOING",
-      "title": "전기 자전거·마이크로 모빌리티 규제 및 시장 트렌드",
-      "summary": "Wheel-E 팟캐스트는 2026년 한 해 전기 자전거 및 비전통 전기 모빌리티 관련 주요 이슈를 정리하며, 신규 전기 자전거 법규, Juiced Nomadix e-moto, 혼다 전기 모페드 출시 등 규제 변화와 제품 다변화를 짚었다. 도심 교통 수단으로서 e-바이크·e-모페드의 비중이 커지며 안전 규제, 인프라, 보험 체계 등 정책·수요 환경이 빠르게 재편되고 있다.",
+      "title": "BMW 전기 M3, 레이스카 수준 성능으로 고성능 EV 이미지 강화",
+      "summary": "BMW 전기 M3 프로토타입이 M4 GT4 EVO 레이스카보다 빠른 랩타임을 기록한 영상이 공개되며, 고성능 전기 세단이 내연기관 기반 레이스카를 능가하는 퍼포먼스를 실증해 프리미엄 EV 수요와 브랜드 전동화 전략에 힘을 보태고 있습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
-          "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/"
+          "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+          "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
         }
       ]
     }

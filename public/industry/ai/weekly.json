@@ -1,7 +1,7 @@
 {
   "range": {
-    "from": "2026-12-25",
-    "to": "2026-12-31"
+    "from": "2026-12-26",
+    "to": "2027-01-01"
   },
   "kpis": {
     "collected": 1,
@@ -15,12 +15,6 @@
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-25",
-      "dayOfWeek": "Fri",
-      "topic": "Models",
-      "count": 0
-    },
     {
       "date": "2026-12-26",
       "dayOfWeek": "Sat",
@@ -56,14 +50,20 @@
       "dayOfWeek": "Thu",
       "topic": "Models",
       "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": "ai-1",
       "status": "NEW",
-      "title": "Gemini 모델 전용 암호해독 보안 장치 도입",
-      "summary": "Google DeepMind가 Gemini 모델에 특화된 암호해독(크립토애널리시스) 안전장치를 구축해, 모델이 암호 알고리즘 약점 분석이나 악용에 사용되는 것을 사전에 통제하려는 주간 AI 보안 이슈다. 전담 검증·감사 체계를 통해 고급 암호 관련 질의 처리 시 안전 필터를 강화하고, 모델 개발 단계에서부터 보안 취약점 악용 가능성을 차단하는 점이 핵심이다.",
+      "title": "Gemini 모델용 전담 암호분석 안전장치 도입",
+      "summary": "구글 딥마인드는 Gemini 모델이 암호 관련 작업에 악용되지 않도록 전담 암호분석(cryptanalysis) 안전장치를 구축했다. 전문 팀이 모델이 생성하는 암호 해독·취약점 탐지 출력 등을 사전 점검하고, 위험 패턴을 탐지해 차단하는 체계를 마련해 향후 대형 언어모델의 보안·암호 분야 남용을 줄이려는 시도가 진행 중이다.",
       "articleCount": 1,
       "relatedArticles": [
         {
