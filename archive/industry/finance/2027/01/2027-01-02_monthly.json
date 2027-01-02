@@ -1,0 +1,158 @@
+{
+  "range": {
+    "from": "2026-12-04",
+    "to": "2027-01-02"
+  },
+  "kpis": {
+    "collected": 55,
+    "deduped": 55,
+    "uniqueTopics": 8,
+    "marketShare": {
+      "Regulation": 62,
+      "MarketInfra": 18,
+      "Policy": 14,
+      "Compliance": 4,
+      "Security": 3,
+      "Other": 0
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (12/04-12/10)",
+      "topicCounts": {
+        "Regulation": 4,
+        "MarketInfra": 10,
+        "Policy": 8,
+        "Compliance": 3,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 2 (12/11-12/17)",
+      "topicCounts": {
+        "Regulation": 8,
+        "MarketInfra": 3,
+        "Policy": 2,
+        "Compliance": 0,
+        "Security": 1
+      }
+    },
+    {
+      "week": "Week 3 (12/18-12/24)",
+      "topicCounts": {
+        "Regulation": 14,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 4 (12/25-12/31)",
+      "topicCounts": {
+        "Regulation": 11,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    },
+    {
+      "week": "Week 5 (01/01-01/02)",
+      "topicCounts": {
+        "Regulation": 2,
+        "MarketInfra": 0,
+        "Policy": 0,
+        "Compliance": 0,
+        "Security": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "글로벌 에너지·원자재 자산 재부각: 중동 리스크 속 유가·금 선호 확대",
+      "summary": "미국 에너지주는 지난해 S&P500과 AI 대형주를 크게 웃도는 수익률을 기록했고, 이란 대공습 등 중동 지정학적 리스크가 이어지며 유가 민감 에너지 섹터에 대한 관심이 다시 커지고 있다. 동시에 해킹·사이버 보안 우려 확산과 금융 디지털화 심화로 ‘실물 금’ 보유 수요가 늘고 있으며, 런던 귀금속협회 재고량이 10년 만에 최고 수준으로 증가하는 등 안전자산·원자재로의 헤지 수요가 글로벌 자산배분의 주요 이슈로 부상하고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
+          "url": "https://www.mk.co.kr/news/business/12247967"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
+          "url": "https://www.mk.co.kr/news/world/12232593"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "미국·국내 주식시장 구조 변화: 나스닥100 편입과 섹터·테마 재편",
+      "summary": "글로벌 호텔 체인 힐튼이 뉴욕거래소에서 나스닥으로 이전한 데 이어 나스닥100 지수에 편입되면서, 자산보유보다 브랜드·수수료 중심의 ‘라이트 애셋’ 비즈니스 모델이 지수 구성에서도 비중을 키우고 있다. 국내에서는 반도체, 조선, 방산, 전기차 등 주도 섹터의 성과가 ETF를 통해 재조명되며, 특정 산업·테마에 집중된 ‘1조 클럽’ 대형 ETF가 1년 새 급증해 지수·섹터 중심의 패시브 투자 구조 변화가 가속화되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
+          "url": "https://www.mk.co.kr/news/stock/12233945"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
+          "url": "https://www.mk.co.kr/news/stock/12247586"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "SHIFTING",
+      "title": "국내 상장·분할 및 거래 인프라 이슈: 카카오 인적분할 지연과 암호화폐 변동성",
+      "summary": "카카오의 인적분할 기일과 카카오AI 재상장 심사가 내년 3월로 다시 연기되면서 대형 기술주의 지배구조 개편과 상장 구조가 불확실성을 키우고 있다. 한편 비트코인은 연중 고점 대비 약 50% 급락하며 거래소 유동성과 자금 흐름에 대한 우려가 커졌고, 암호화폐 시장의 변동성이 전통 금융시장과의 연계 리스크, 규제 환경 변화 가능성 등과 맞물려 금융 인프라 전반의 취약 요인으로 재조명되고 있다.",
+      "articleCount": 2,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+          "url": "https://www.mk.co.kr/news/it/12228910"
+        },
+        {
+          "source": "매일경제(증권)",
+          "title": "비트코인 반토막 났는데 … “그 많던 돈은 다 어디로 갔나요?”",
+          "url": "https://www.mk.co.kr/news/stock/12226212"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "투자자 보호와 디지털 브로커리지 규제 공백 논란",
+      "summary": "일부 증권사 모바일 주식앱에서 미수거래를 별도 선택하지 않아도 현금보다 초과 주문이 체결되는 관행이 확인됐음에도, 지난 3년간 관련 제재는 전무했던 것으로 나타났다. 금융당국은 주문 경고창, 추가 동의 등 투자자 보호장치 강화를 권고했으나 증권사별 적용 수준이 제각각이고, 미성년자 반대매매 규모도 증가해 디지털 브로커리지 환경에서 레버리지 노출, 불완전판매, 청소년 투자 보호를 둘러싼 규제 정비 필요성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
+          "url": "https://www.mk.co.kr/news/stock/12247966"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "태양광·재생에너지 업종 반등 조짐과 중국 공급과잉 완화 기대",
+      "summary": "HD현대에너지솔루션이 단기간 30% 이상 급등하며 코스피 상승률 1위를 기록하는 등 국내 태양광 관련 종목이 동반 강세를 보이고 있다. 상반기 중국의 태양광 모듈 생산량이 크게 줄어들면서 그간 글로벌 가격을 짓눌러온 중국발 저가 공세가 완화될 조짐을 보이고, 각국 정책적 보급 확대 기대가 더해지며 재생에너지 업종의 수익성 회복과 밸류에이션 재평가 가능성이 부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(증권)",
+          "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
+          "url": "https://www.mk.co.kr/news/stock/12247622"
+        }
+      ]
+    }
+  ]
+}

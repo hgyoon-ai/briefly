@@ -1,56 +1,32 @@
 {
   "range": {
-    "from": "2026-12-26",
-    "to": "2027-01-01"
+    "from": "2026-12-27",
+    "to": "2027-01-02"
   },
   "kpis": {
-    "collected": 20,
-    "deduped": 20,
+    "collected": 25,
+    "deduped": 25,
     "uniqueTopics": 8
   },
   "topTopics": [
     {
       "name": "Policy",
-      "count": 12
+      "count": 16
     },
     {
       "name": "Market",
-      "count": 9
+      "count": 13
     },
     {
       "name": "Supply",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Rental",
-      "count": 6
+      "count": 7
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Policy",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Market",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Supply",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Rental",
-      "count": 0
-    },
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
@@ -175,23 +151,47 @@
       "date": "2027-01-01",
       "dayOfWeek": "Fri",
       "topic": "Policy",
-      "count": 2
+      "count": 6
     },
     {
       "date": "2027-01-01",
       "dayOfWeek": "Fri",
       "topic": "Market",
-      "count": 1
+      "count": 5
     },
     {
       "date": "2027-01-01",
       "dayOfWeek": "Fri",
       "topic": "Supply",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2027-01-01",
       "dayOfWeek": "Fri",
+      "topic": "Rental",
+      "count": 1
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Policy",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Market",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Supply",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
       "topic": "Rental",
       "count": 0
     }
@@ -199,59 +199,58 @@
   "topIssues": [
     {
       "id": "realestate-1",
-      "status": "ONGOING",
-      "title": "정부·서울시, 대규모 주택공급 가속전과 규제 완화 기조 강화",
-      "summary": "국토부와 서울시가 공공·민간을 모두 동원한 ‘주택공급 전격전’을 예고하며 공급 속도전과 규제 완화를 병행하고 있다. 홍지선 국토부 장관은 공공주택 확대와 민간 사업 촉진을 통해 주거 안정을 최우선 과제로 제시했고, 서울시는 재개발·재건축을 핵심 해법으로 보며 도시재생 중심 정책에서 정비사업 중심으로의 전환을 정부에 공식 제안했다. 이는 향후 수도권 정비사업 활성화, 인허가 절차 완화, 공공·민간 공급 물량 동시 확대 등 구조적 변화로 이어질 가능성이 크다.",
-      "articleCount": 3,
+      "status": "NEW",
+      "title": "이재명 정부 부동산 정책 성적 논란",
+      "summary": "이재명 정부 출범 이후 부동산 정책 전반에 대한 평가가 100점 만점에 41점 수준이라는 혹평이 나오며, 시장 안정·공급 확대·세제·규제 완화 등 전 영역에서 정책 방향성과 효과를 둘러싼 논쟁이 확대되고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "홍지선 국토장관 “주택공급 전격전…한층 속도”",
-          "url": "https://biz.heraldcorp.com/article/10985877"
-        },
-        {
-          "source": "매일경제(부동산)",
-          "title": "“도시재생에 1조 써도 탈 서울 심화... 정비사업이 근본 해법”... 정부에 백서 전달한 서울시",
-          "url": "https://www.mk.co.kr/news/realestate/12246744"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“전셋값 계속 오르는데 내년 6.5만 계약 만료”…서울시, 전세난 대응 총력 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10985705"
+          "source": "한국경제(부동산)",
+          "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+          "url": "https://www.hankyung.com/article/2027010152171"
         }
       ]
     },
     {
       "id": "realestate-2",
-      "status": "ONGOING",
-      "title": "내년 민간 아파트 27만 가구 공급, 수도권 중심 물량 쏠림",
-      "summary": "내년 민간부문에서 약 27만 가구의 아파트가 공급될 예정이며, 이 중 절반가량이 수도권, 특히 서울 1만7000채 수준으로 계획돼 있다. 공공·정비사업 확대 기조와 맞물리며 수도권 중심 공급이 강화되는 양상으로, 지역 간 수급 불균형과 특정 권역 청약 쏠림 현상이 심화될 수 있다. 동시에 대규모 입주 물량은 중장기적으로 매매·전세 가격 조정 압력과 분양시장 양극화를 불러올 수 있어 수요자들의 청약 전략 재점검이 요구된다.",
+      "status": "NEW",
+      "title": "재건축초과이익환수제 부담금 급등으로 정비사업 불확실성 확대",
+      "summary": "경기도를 중심으로 재건축초과이익환수제 부담금이 두 달 새 수억 원씩 뛰는 등 산정 기준과 행정 운용의 불투명성이 드러나면서, 강남·수도권을 넘어 지방까지 재건축 사업성이 악화되고 공급 차질 우려가 커지고 있다.",
       "articleCount": 2,
       "relatedArticles": [
         {
-          "source": "한국경제(부동산)",
-          "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
-          "url": "https://www.hankyung.com/article/2026122741881"
+          "source": "매일경제(부동산)",
+          "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+          "url": "https://www.mk.co.kr/news/realestate/12247860"
         },
         {
-          "source": "헤럴드경제(부동산)",
-          "title": "“전셋값 계속 오르는데 내년 6.5만 계약 만료”…서울시, 전세난 대응 총력 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10985705"
+          "source": "매일경제(부동산)",
+          "title": "천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요",
+          "url": "https://www.mk.co.kr/news/realestate/12247843"
         }
       ]
     },
     {
       "id": "realestate-3",
-      "status": "ONGOING",
-      "title": "서울 아파트 매매 약세 지속과 비규제·외곽 지역 ‘풍선효과’ 대비 심화",
-      "summary": "서울 아파트값은 5주 연속 하락세를 보이며 단기 조정 국면이 이어지는 반면, 규제가 덜한 비규제 지역과 외곽 수도권에서는 ‘풍선효과’로 집값 상승이 두드러진다. 군포는 최근 집값 상승률 1위를 기록하며 대표적인 수혜 지역으로 부상했다. 금리·경기 불확실성 속에서 핵심지 매수 심리는 위축되는 반면, 상대적으로 저렴하고 규제가 완화된 지역으로 투자 수요가 이동해 지역 간 가격 양극화와 변동성이 확대되는 구도가 형성되고 있다.",
-      "articleCount": 2,
+      "status": "NEW",
+      "title": "서울 집값 약세 전환과 전세 상승세 둔화",
+      "summary": "서울 아파트 매매가격이 5주 연속 하락세를 이어가며 약세 국면이 뚜렷해지는 가운데, 그동안 가파르게 올랐던 전세가격도 상승세가 멈추며 매매·전세 시장 모두 관망세가 강화되고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "서울 집값 5주째↓…전세가 상승 멈춰",
           "url": "https://www.hankyung.com/article/2026123138501"
-        },
+        }
+      ]
+    },
+    {
+      "id": "realestate-4",
+      "status": "NEW",
+      "title": "비규제지역 풍선효과로 군포 등 수도권 외곽 집값 급등",
+      "summary": "투기·조정대상 지역 밖 비규제지역으로 수요가 몰리면서 군포 등 일부 수도권 외곽 지역의 집값 상승률이 전국 1위를 기록하는 등 규제 회피 수요가 특정 지역으로 집중되는 풍선효과가 재부각되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
@@ -260,40 +259,16 @@
       ]
     },
     {
-      "id": "realestate-4",
-      "status": "ONGOING",
-      "title": "서울 전세난 우려와 지방정부 중심의 전·월세 안정 대책 확대",
-      "summary": "서울 전셋값 상승세가 진정 기미를 보이고 있으나, 내년 만료 예정 전세계약이 6만5000건에 달해 재계약·이주 수요가 한꺼번에 몰릴 전세난 가능성이 제기된다. 이에 서울시는 청년·신혼부부 대상 1만2000호 공급, 무주택 임차인 8만6000명 주거비 지원 등 전·월세 가격 급등을 완화하기 위한 4대 대책을 내놓았고, 규제 완화와 공급 확대를 병행하겠다는 방침이다. 단기 수급 압박과 중장기 공공·민간 공급 확대가 충돌하는 구간에서 세입자 보호정책의 실효성이 관건이 될 전망이다.",
-      "articleCount": 2,
+      "id": "realestate-5",
+      "status": "NEW",
+      "title": "2027년까지 민간 분양 27만가구…수도권·서울 공급 집중",
+      "summary": "내년 민간 부문에서만 27만여 가구의 주택이 공급될 예정이며, 이 중 절반이 수도권, 1만7000채는 서울에 배정되면서 단기 공급 확대가 집값·전세 시장 안정에 어떤 영향을 줄지에 시장의 관심이 쏠리고 있다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
-          "title": "서울 집값 5주째↓…전세가 상승 멈춰",
-          "url": "https://www.hankyung.com/article/2026123138501"
-        },
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "“전셋값 계속 오르는데 내년 6.5만 계약 만료”…서울시, 전세난 대응 총력 [부동산360]",
-          "url": "https://biz.heraldcorp.com/article/10985705"
-        }
-      ]
-    },
-    {
-      "id": "realestate-5",
-      "status": "NEW",
-      "title": "고가 아파트 실거래와 중장기 ‘매수 vs 관망’ 전략 재점검",
-      "summary": "강남 압구정 현대7차 전용 157㎡가 69억원에 거래되는 등 일부 핵심지 고가 아파트는 여전히 높은 실거래가를 유지하고 있다. 동시에 시장 불확실성이 커지며 무주택·다주택 모두에 ‘언제 사고, 얼마를 줄여야 하는가’를 묻는 포지셔닝 전략 논의가 활발해졌다. 급등기 이후 조정이 진행되는 가운데, 실수요자는 자금 여력과 거주 기간을 기준으로 보수적 접근이 강조되고, 다주택자는 규제·세제 변화와 임대수익성, 환금성을 함께 고려한 포트폴리오 재구성이 필요하다는 분석이 나온다.",
-      "articleCount": 2,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "강남구 압구정동 현대7차 69억원 거래… 서울 아파트 실거래가 [MAI부동산]",
-          "url": "https://www.mk.co.kr/news/realestate/12247653"
-        },
-        {
-          "source": "매일경제(부동산)",
-          "title": "무주택은 ‘숏’ 다주택은 ‘롱’ … 2027년 내 집 포지션 점검표",
-          "url": "https://www.mk.co.kr/news/realestate/12246919"
+          "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
+          "url": "https://www.hankyung.com/article/2026122741881"
         }
       ]
     }

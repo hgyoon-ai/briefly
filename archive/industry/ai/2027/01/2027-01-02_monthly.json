@@ -1,0 +1,143 @@
+{
+  "range": {
+    "from": "2026-12-04",
+    "to": "2027-01-02"
+  },
+  "kpis": {
+    "collected": 45,
+    "deduped": 45,
+    "uniqueTopics": 10,
+    "marketShare": {
+      "Models": 35,
+      "Tooling": 19,
+      "Product": 18,
+      "Infra": 14,
+      "Research": 13,
+      "Other": 1
+    }
+  },
+  "weeklyData": [
+    {
+      "week": "Week 1 (12/04-12/10)",
+      "topicCounts": {
+        "Models": 6,
+        "Tooling": 5,
+        "Product": 5,
+        "Infra": 6,
+        "Research": 3
+      }
+    },
+    {
+      "week": "Week 2 (12/11-12/17)",
+      "topicCounts": {
+        "Models": 8,
+        "Tooling": 2,
+        "Product": 5,
+        "Infra": 2,
+        "Research": 1
+      }
+    },
+    {
+      "week": "Week 3 (12/18-12/24)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 5,
+        "Product": 1,
+        "Infra": 1,
+        "Research": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/25-12/31)",
+      "topicCounts": {
+        "Models": 1,
+        "Tooling": 0,
+        "Product": 0,
+        "Infra": 0,
+        "Research": 0
+      }
+    },
+    {
+      "week": "Week 5 (01/01-01/02)",
+      "topicCounts": {
+        "Models": 0,
+        "Tooling": 0,
+        "Product": 0,
+        "Infra": 0,
+        "Research": 0
+      }
+    }
+  ],
+  "topIssues": [
+    {
+      "id": 1,
+      "status": "NEW",
+      "title": "대형 모델용 암호해독(크립토분석) 전담 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델을 대상으로 암호해독 악용을 막기 위한 전담 크립토분석 안전장치를 구축했습니다. 모델이 암호·보안 체계를 공격적으로 분석·악용하지 못하도록 전문 검증과 모니터링 체계를 마련한 것이 핵심입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "금융 특화 ChatGPT: GPT-6.3 Astra로 강화된 금융 추론",
+      "summary": "OpenAI가 금융 서비스 전용 ChatGPT를 GPT-6.3 Astra 기반으로 업그레이드했습니다. 향상된 재무·리스크 분석 능력과 업계 규제 요구사항을 고려한 도메인 특화 기능을 통해 금융 기관의 실무 적용을 겨냥합니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "훈련 시작·중단을 결정하는 OpenAI ‘세이프티 케이스’ 프레임워크",
+      "summary": "OpenAI가 대규모 모델 훈련을 시작하거나 중단할지 결정할 때 사용하는 세이프티 케이스 접근 방식을 업데이트했습니다. 정렬·안전성 평가 기준과 내부 검토 프로세스를 체계화해, 위험 관리와 책임 있는 모델 개발 절차를 구체적으로 공개했습니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "OpenAI Voyager: 차세대 AI 역량에 대한 조기 액세스 프로그램",
+      "summary": "OpenAI가 기업과 연구자를 대상으로 차세대 AI 기능을 조기에 제공하는 Voyager 프로그램을 발표했습니다. 향후 주요 모델·에이전트 기능을 실제 현장에서 시험·공동 개발할 수 있는 파트너십 성격의 이니셔티브입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "OpenAI Blog",
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "NEW",
+      "title": "RTX GPU에서 디퓨전 모델 지연 시간 대폭 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 확산(디퓨전) 기반 생성형 AI 모델의 추론 지연을 줄이는 최적화 기법을 공개했습니다. 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성 워크로드의 처리 속도 향상이 핵심입니다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "NVIDIA Developer Blog",
+          "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+        }
+      ]
+    }
+  ]
+}

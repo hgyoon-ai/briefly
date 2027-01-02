@@ -1,64 +1,64 @@
 {
   "range": {
-    "from": "2026-12-03",
-    "to": "2027-01-01"
+    "from": "2026-12-04",
+    "to": "2027-01-02"
   },
   "kpis": {
-    "collected": 57,
-    "deduped": 57,
+    "collected": 59,
+    "deduped": 59,
     "uniqueTopics": 7,
     "marketShare": {
-      "Earnings": 27,
-      "Roadmap": 27,
-      "Manufacturing": 18,
-      "Demand": 14,
+      "Earnings": 29,
+      "Roadmap": 26,
+      "Manufacturing": 17,
+      "Demand": 15,
       "Investment": 14,
       "Other": 0
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (12/03-12/09)",
+      "week": "Week 1 (12/04-12/10)",
       "topicCounts": {
         "Earnings": 0,
-        "Roadmap": 7,
-        "Manufacturing": 5,
+        "Roadmap": 6,
+        "Manufacturing": 4,
         "Demand": 4,
-        "Investment": 5
+        "Investment": 4
       }
     },
     {
-      "week": "Week 2 (12/10-12/16)",
+      "week": "Week 2 (12/11-12/17)",
       "topicCounts": {
-        "Earnings": 4,
-        "Roadmap": 4,
-        "Manufacturing": 4,
+        "Earnings": 9,
+        "Roadmap": 6,
+        "Manufacturing": 6,
+        "Demand": 3,
+        "Investment": 3
+      }
+    },
+    {
+      "week": "Week 3 (12/18-12/24)",
+      "topicCounts": {
+        "Earnings": 8,
+        "Roadmap": 6,
+        "Manufacturing": 2,
         "Demand": 3,
         "Investment": 2
       }
     },
     {
-      "week": "Week 3 (12/17-12/23)",
+      "week": "Week 4 (12/25-12/31)",
       "topicCounts": {
-        "Earnings": 11,
-        "Roadmap": 5,
-        "Manufacturing": 3,
-        "Demand": 3,
-        "Investment": 4
-      }
-    },
-    {
-      "week": "Week 4 (12/24-12/30)",
-      "topicCounts": {
-        "Earnings": 2,
-        "Roadmap": 4,
-        "Manufacturing": 1,
+        "Earnings": 3,
+        "Roadmap": 3,
+        "Manufacturing": 2,
         "Demand": 2,
-        "Investment": 1
+        "Investment": 0
       }
     },
     {
-      "week": "Week 5 (12/31-01/01)",
+      "week": "Week 5 (01/01-01/02)",
       "topicCounts": {
         "Earnings": 2,
         "Roadmap": 0,
@@ -70,24 +70,38 @@
   ],
   "topIssues": [
     {
-      "id": "semi-1",
+      "id": 1,
       "status": "NEW",
-      "title": "2026년 반도체·전자 인수합병 동향: AI 인프라·포토닉스·엣지 AI 중심 재편",
-      "summary": "2026년 한 해 동안 진행된 주요 반도체 및 전자 업계 10대 인수·합병 사례를 통해, AI 인프라, 포토닉스, 엣지 AI, 소프트웨어 역량이 기업 전략의 핵심 축으로 부상했음을 보여준다. 시스템·파운드리·장비·IP 업체 전반에서 AI 워크로드와 데이터센터, 지능형 엣지 수요를 선점하기 위한 수직·수평 통합이 가속화되고 있으며, 이는 공정·패키징·설계 생태계 전반의 구조 재편으로 이어지고 있다.",
+      "title": "AI 전환기에 선제 대응을 강조한 반도체 기업 리더십 메시지",
+      "summary": "SK하이닉스 CEO의 2027년 신년 메시지는 AI 시대를 또 다른 대전환점으로 규정하며, 메모리·AI 인프라 수요 확대 속에서 기술 경쟁력과 실행력 강화를 강조했다. 동시에 치열해지는 글로벌 반도체 경쟁 구도에서 조직 민첩성과 선제 투자, 선택과 집중 전략이 필수라는 점을 재확인해 향후 1~3년간의 기업·산업 전략 방향성을 시사했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
-          "source": "EE Times",
-          "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
-          "url": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/"
+          "source": "SK hynix Newsroom",
+          "title": "CEO’s 2027 New Year Message",
+          "url": "https://news.skhynix.com/en/2027-new-year-message/"
         }
       ]
     },
     {
-      "id": "semi-2",
+      "id": 2,
       "status": "NEW",
-      "title": "유럽 RISC-V 주권 슈퍼컴퓨터 추진: 바르셀로나 Sargantana 4.0",
-      "summary": "바르셀로나슈퍼컴퓨팅센터(BSC)를 중심으로 유럽이 RISC-V 기반 슈퍼컴퓨터를 직접 설계·구축해 연산 인프라 주권을 확보하려는 움직임이 본격화되고 있다. BSC는 Sargantana 4.0 프로세서를 공개하며 범용 CPU를 넘어 HPC·AI 워크로드까지 RISC-V로 대체하려는 로드맵을 제시했고, 이는 미국·아시아 중심 CPU 의존도를 줄이고 유럽 내 반도체 설계·제조 생태계를 강화하기 위한 전략적 시도로 평가된다.",
+      "title": "장수 시스템·단명 칩 간 수명 격차와 반도체 수명주기 관리 이슈",
+      "summary": "산업·네트워크 장비처럼 10년 이상 사용하는 시스템과 수년 주기로 단종되는 반도체 칩 사이의 수명 불일치가 커지면서, 설계 단계에서부터 부품 단종·대체 전략을 포함한 ‘오브솔리선스(Obsolescence) 관리’가 핵심 과제로 부상하고 있다. 이는 장기 공급계약, 핀·패키지 호환 설계, IP 재사용, 재설계 비용 관리 등 시스템 업체와 반도체 공급사 간 새로운 협업 모델을 요구한다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "EE Times",
+          "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
+          "url": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "유럽 RISC-V 기반 슈퍼컴퓨터와 반도체 주권 확보 전략",
+      "summary": "바르셀로나슈퍼컴퓨팅센터(BSC)는 RISC-V 기반 ‘Sargantana 4.0’ 프로세서와 실리콘 로드맵을 공개하며, x86·ARM에 대한 의존도를 낮추고 유럽 독자 아키텍처 기반의 슈퍼컴퓨터 생태계 구축을 촉구했다. 이는 개방형 ISA를 활용한 반도체 주권 강화, HPC·AI 인프라의 자립, 지역 내 설계·제조 역량 결집이라는 점에서 유럽형 시스템 반도체 전략의 시험대가 되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +112,10 @@
       ]
     },
     {
-      "id": "semi-3",
+      "id": 4,
       "status": "NEW",
-      "title": "SiC·GaN 전력반도체 패키징의 인도 확장: EV·데이터센터 수요 대응",
-      "summary": "MacDermid Alpha가 인도 벵갈루루에 애플리케이션 랩을 구축하고 SiC·GaN 패키징 소재 현지화를 추진하면서, 인도가 전력반도체 패키징 허브로 부상하고 있다. 전기차, 데이터센터, 재생에너지 등 고효율 전력 변환 수요가 급증하는 가운데, 소재·패키징 단계에서의 현지 공급망 구축은 인도 내 반도체 제조 역량 확장과 더불어 글로벌 전력반도체 공급 구조에도 변화를 예고한다.",
+      "title": "인도 전기차·데이터센터 수요를 겨냥한 SiC·GaN 패키징 투자 확대",
+      "summary": "MacDermid Alpha가 인도 벵갈루루에 SiC·GaN 패키징 소재 애플리케이션 랩을 구축하고 현지화 전략을 추진하면서, 인도 내 전기차, 데이터센터, 재생에너지 인버터용 전력반도체 수요 대응에 나섰다. 전력 효율과 고전압 동작이 필수인 차세대 전력반도체 시장에서 인도를 글로벌 패키징·소재 허브로 키우려는 움직임으로, 파운드리·OSAT·소재 기업의 동반 투자가 가속될 가능성이 크다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,30 +126,16 @@
       ]
     },
     {
-      "id": "semi-4",
+      "id": 5,
       "status": "NEW",
-      "title": "스페인 반도체·포토닉스 국가 전략: 통합 광집적 기술 중심 투자",
-      "summary": "스페인 SETT의 하비에르 폰세 국장은 국가 반도체 전략의 핵심으로 포토닉스 역량 강화를 제시하며, 기존 광통신·센싱 기술을 반도체 공정·패키징과 통합하는 방향의 투자를 강조했다. 이는 전통적인 CMOS 중심 전략에 더해 포토닉스 기반 칩·모듈 개발을 육성해 데이터센터, 양자, 고속 인터커넥트 등 차세대 응용 시장에서 경쟁력을 확보하려는 유럽 내 지역 전략의 일환이다.",
+      "title": "스페인의 포토닉스 중심 반도체·광집적 전략",
+      "summary": "스페인 전략기업공공기금(SETT)은 국가 반도체 전략의 축으로 포토닉스 역량을 전면에 내세우며, 광집적 회로(PIC), 데이터센터용 광링크, 양자·센서용 광소자에 대한 투자를 확대하겠다고 밝혔다. 이는 범유럽 반도체법(EU Chips Act)과의 정합성을 유지하면서도, 스페인이 강점을 가진 포토닉스 분야에 특화해 글로벌 공급망에서 차별화된 역할을 확보하려는 시도로 해석된다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "EE Times",
           "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
           "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/"
-        }
-      ]
-    },
-    {
-      "id": "semi-5",
-      "status": "NEW",
-      "title": "FDX 퓨전 공정의 북미 진출 가능성: GlobalFoundries의 전략적 시험대",
-      "summary": "GlobalFoundries가 유럽에서 개발된 FDX(fully depleted SOI 기반) 퓨전 공정을 북미 시장으로 확대 적용할 수 있을지에 관심이 모이고 있다. 물리 AI 외 영역에서의 초기 수요 발굴, 전력·비용 효율이 중요한 엣지·혼합신호 응용처 타깃이 거론되는 가운데, 이는 유럽 개발 공정의 글로벌 스케일업 시험이자, 미국·아시아 중심 파운드리 지형에 변화를 줄 잠재 요인으로 평가된다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "EE Times",
-          "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
-          "url": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/"
         }
       ]
     }

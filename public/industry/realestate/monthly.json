@@ -1,86 +1,123 @@
 {
   "range": {
-    "from": "2026-12-03",
-    "to": "2027-01-01"
+    "from": "2026-12-04",
+    "to": "2027-01-02"
   },
   "kpis": {
-    "collected": 109,
-    "deduped": 109,
+    "collected": 113,
+    "deduped": 113,
     "uniqueTopics": 10,
     "marketShare": {
       "Market": 29,
       "Policy": 26,
-      "Supply": 20,
-      "Rental": 14,
+      "Supply": 19,
+      "Rental": 13,
       "UrbanRenewal": 12,
-      "Other": 0
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (12/03-12/09)",
+      "week": "Week 1 (12/04-12/10)",
       "topicCounts": {
-        "Market": 18,
-        "Policy": 7,
-        "Supply": 9,
-        "Rental": 6,
+        "Market": 19,
+        "Policy": 9,
+        "Supply": 12,
+        "Rental": 8,
+        "UrbanRenewal": 11
+      }
+    },
+    {
+      "week": "Week 2 (12/11-12/17)",
+      "topicCounts": {
+        "Market": 14,
+        "Policy": 15,
+        "Supply": 12,
+        "Rental": 4,
         "UrbanRenewal": 8
       }
     },
     {
-      "week": "Week 2 (12/10-12/16)",
+      "week": "Week 3 (12/18-12/24)",
       "topicCounts": {
-        "Market": 10,
-        "Policy": 8,
-        "Supply": 8,
-        "Rental": 3,
-        "UrbanRenewal": 6
-      }
-    },
-    {
-      "week": "Week 3 (12/17-12/23)",
-      "topicCounts": {
-        "Market": 15,
-        "Policy": 10,
-        "Supply": 6,
-        "Rental": 9,
+        "Market": 17,
+        "Policy": 11,
+        "Supply": 7,
+        "Rental": 10,
         "UrbanRenewal": 3
       }
     },
     {
-      "week": "Week 4 (12/24-12/30)",
+      "week": "Week 4 (12/25-12/31)",
       "topicCounts": {
-        "Market": 7,
-        "Policy": 11,
-        "Supply": 7,
-        "Rental": 3,
-        "UrbanRenewal": 2
+        "Market": 9,
+        "Policy": 12,
+        "Supply": 6,
+        "Rental": 4,
+        "UrbanRenewal": 4
       }
     },
     {
-      "week": "Week 5 (12/31-01/01)",
+      "week": "Week 5 (01/01-01/02)",
       "topicCounts": {
-        "Market": 2,
-        "Policy": 3,
-        "Supply": 2,
-        "Rental": 2,
-        "UrbanRenewal": 0
+        "Market": 4,
+        "Policy": 4,
+        "Supply": 1,
+        "Rental": 1,
+        "UrbanRenewal": 2
       }
     }
   ],
   "topIssues": [
     {
-      "id": "realestate-1",
-      "status": "ONGOING",
-      "title": "서울·수도권 집값 조정과 비규제지역 풍선효과의 동시 진행",
-      "summary": "서울 아파트값이 5주 연속 하락하고 전세 상승세도 멈추는 등 핵심 지역의 가격 조정이 이어지는 한편, 규제에서 비교적 자유로운 군포 등 비규제지역에는 매수 수요가 몰리며 집값 상승률이 전국 1위를 기록하는 풍선효과가 뚜렷해지고 있습니다. 규제 강도와 수요 이동에 따른 지역 간 격차 확대 국면이 지속되는지가 향후 주요 관전 포인트입니다.",
-      "articleCount": 2,
+      "id": 1,
+      "status": "NEW",
+      "title": "이재명 정부 부동산 정책 평가 논란",
+      "summary": "이재명 정부의 부동산 정책 종합 점수가 100점 만점에 41점으로 평가되면서 공급·규제·세제 전반에 대한 정책 효과와 시장 신뢰도에 의문이 제기되고 있다. 향후 추가 규제 완화·세제 조정 여부가 시장 방향성의 핵심 변수로 부상했다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "한국경제(부동산)",
+          "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+          "url": "https://www.hankyung.com/article/2027010152171"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "NEW",
+      "title": "경기도 재건축초과이익환수제 산정 혼선",
+      "summary": "경기도 재건축초과이익환수제 부담금이 두 달 사이 8000만원에서 3억원 수준으로 급등하는 등 시·군별 통계 관리와 산정 방식이 들쭉날쭉해 재건축 사업성 불확실성이 크게 확대되고 있다. 재초환 제도가 수도권 공급 차질 요인으로 부각되며 제도 개선 논의가 불가피한 상황이다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "매일경제(부동산)",
+          "title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+          "url": "https://www.mk.co.kr/news/realestate/12247860"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "NEW",
+      "title": "서울 매매·전세 동반 둔화로 시장 관망세 확대",
+      "summary": "서울 아파트값이 5주 연속 하락하고 전세가격 상승세도 멈추면서 매매·전월세 시장 모두에서 관망 기조가 강화되고 있다. 고금리와 경기 불확실성이 수요를 제약하는 가운데, 추가 하락 기대 심리가 거래 위축으로 이어지는 양상이다.",
+      "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "서울 집값 5주째↓…전세가 상승 멈춰",
           "url": "https://www.hankyung.com/article/2026123138501"
-        },
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "NEW",
+      "title": "비규제지역 풍선효과로 군포 집값 급등",
+      "summary": "규제가 상대적으로 약한 군포 등 비규제지역에 수요가 몰리며 군포가 집값 상승률 1위를 기록하는 등 ‘풍선효과’가 재확인되고 있다. 특정 지역으로 매수세가 쏠리며 규제 체계의 형평성과 실효성에 대한 재검토 필요성이 커지고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "비규제지역 '풍선효과'…군포 집값 상승률 1위",
@@ -89,58 +126,16 @@
       ]
     },
     {
-      "id": "realestate-2",
+      "id": 5,
       "status": "NEW",
-      "title": "정부, 공공·민간 총동원한 주택공급 ‘전격전’ 추진",
-      "summary": "홍지선 국토교통부 장관이 국토 대전환과 주거 안정을 위해 공공·민간 공급 역량을 총동원하는 주택공급 ‘전격전’을 예고하며 5대 중점 과제를 제시했습니다. 공공주택과 민간 분양을 동시 확대하는 정책 기조가 강화될 것으로 보여, 향후 분양 일정·공급 지역·규제 완화 방향 등이 시장에 미치는 영향에 대한 모니터링이 필요합니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "헤럴드경제(부동산)",
-          "title": "홍지선 국토장관 “주택공급 전격전…한층 속도”",
-          "url": "https://biz.heraldcorp.com/article/10985877"
-        }
-      ]
-    },
-    {
-      "id": "realestate-3",
-      "status": "ONGOING",
-      "title": "내년 민간 아파트 27만 가구 공급 계획과 수도권 집중",
-      "summary": "내년 민간 분양 아파트가 27만여 가구 수준으로 계획된 가운데, 이 중 절반가량이 수도권에, 서울만 1.7만 채가 공급될 예정입니다. 최근 정부의 공급 확대 기조와 맞물려 수도권 신규 분양 물량이 크게 늘어날 전망으로, 청약 수요 분산, 기존 매매시장 압력, 분양가 수준 등이 핵심 변수로 부각되고 있습니다.",
+      "title": "내년 민간 분양 27만 가구…수도권 공급 집중",
+      "summary": "내년 민간 분양 물량이 27만여 가구 수준으로 예상되는 가운데 절반이 수도권, 약 1만7000가구가 서울에 공급될 전망이다. 금리·분양가·미분양 리스크 속에서 대규모 공급이 실제 착공·분양으로 이어질지와 수요 흡수력이 핵심 변수로 떠오르고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "한국경제(부동산)",
           "title": "내년 27만여 가구 민간 공급, 절반이 수도권…서울 1.7만채",
           "url": "https://www.hankyung.com/article/2026122741881"
-        }
-      ]
-    },
-    {
-      "id": "realestate-4",
-      "status": "NEW",
-      "title": "압구정·여의도 등 대형 재건축 사업으로 도시정비 수주 경쟁 격화",
-      "summary": "올해 도시정비 시장에서 서울 압구정과 여의도, 목동 등 대형 재건축 사업이 본격화되면서 현대·삼성 등 대형 건설사가 12조원대 이상 일감을 확보하는 등 수주 경쟁이 치열해지고 있습니다. 민간 재건축 활성화와 함께 향후 추가 규제·완화 여부, 일반분양 물량과 분담금 수준이 강남·여의도권 집값 및 정비사업 속도에 영향을 줄 전망입니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-          "url": "https://www.mk.co.kr/news/realestate/12238442"
-        }
-      ]
-    },
-    {
-      "id": "realestate-5",
-      "status": "NEW",
-      "title": "GTX-C 평택 구간, 지제역 유지·추가 역 별도 검토 ‘투트랙’ 전략",
-      "summary": "평택시는 GTX-C 노선과 관련해 평택지제역 정차는 기존 계획대로 추진하되, 서정리·평택역 추가 정차 여부는 경부선 3복선화 사업과 연계해 별도 타당성을 검토하는 투트랙 방식을 택했습니다. 광역교통망 확충이 평택 및 인근 지역의 주거 수요와 토지가격, 신규 개발 사업에 어떤 파급효과를 가져올지에 대한 시장 관심이 커지고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "매일경제(부동산)",
-          "title": "지제역은 그대로, 서정리·평택역은 별도 검토…평택시 GTX-C 대응 방향",
-          "url": "https://www.mk.co.kr/news/society/12238022"
         }
       ]
     }

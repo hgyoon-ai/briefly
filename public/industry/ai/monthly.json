@@ -1,79 +1,79 @@
 {
   "range": {
-    "from": "2026-12-03",
-    "to": "2027-01-01"
+    "from": "2026-12-04",
+    "to": "2027-01-02"
   },
   "kpis": {
-    "collected": 50,
-    "deduped": 50,
+    "collected": 45,
+    "deduped": 45,
     "uniqueTopics": 10,
     "marketShare": {
-      "Models": 33,
-      "Tooling": 21,
-      "Product": 19,
-      "Research": 14,
-      "Infra": 13,
-      "Other": 0
+      "Models": 35,
+      "Tooling": 19,
+      "Product": 18,
+      "Infra": 14,
+      "Research": 13,
+      "Other": 1
     }
   },
   "weeklyData": [
     {
-      "week": "Week 1 (12/03-12/09)",
+      "week": "Week 1 (12/04-12/10)",
       "topicCounts": {
-        "Models": 9,
-        "Tooling": 9,
-        "Product": 8,
-        "Research": 6,
-        "Infra": 7
+        "Models": 6,
+        "Tooling": 5,
+        "Product": 5,
+        "Infra": 6,
+        "Research": 3
       }
     },
     {
-      "week": "Week 2 (12/10-12/16)",
-      "topicCounts": {
-        "Models": 9,
-        "Tooling": 2,
-        "Product": 4,
-        "Research": 5,
-        "Infra": 2
-      }
-    },
-    {
-      "week": "Week 3 (12/17-12/23)",
+      "week": "Week 2 (12/11-12/17)",
       "topicCounts": {
         "Models": 8,
-        "Tooling": 7,
-        "Product": 3,
-        "Research": 2,
-        "Infra": 2
+        "Tooling": 2,
+        "Product": 5,
+        "Infra": 2,
+        "Research": 1
       }
     },
     {
-      "week": "Week 4 (12/24-12/30)",
+      "week": "Week 3 (12/18-12/24)",
+      "topicCounts": {
+        "Models": 4,
+        "Tooling": 5,
+        "Product": 1,
+        "Infra": 1,
+        "Research": 2
+      }
+    },
+    {
+      "week": "Week 4 (12/25-12/31)",
       "topicCounts": {
         "Models": 1,
         "Tooling": 0,
         "Product": 0,
-        "Research": 0,
-        "Infra": 0
+        "Infra": 0,
+        "Research": 0
       }
     },
     {
-      "week": "Week 5 (12/31-01/01)",
+      "week": "Week 5 (01/01-01/02)",
       "topicCounts": {
         "Models": 0,
         "Tooling": 0,
         "Product": 0,
-        "Research": 0,
-        "Infra": 0
+        "Infra": 0,
+        "Research": 0
       }
     }
   ],
   "topIssues": [
     {
-      "id": "ai-1",
+      "id": 1,
       "status": "NEW",
-      "title": "Gemini 전용 암호분석 안전장치 도입",
-      "summary": "Google DeepMind가 Gemini 모델에 특화된 암호분석(cryptanalysis) 안전장치를 구축해, 모델이 암호 해독·취약점 탐색 등에 악용되지 않도록 별도 방어 계층과 모니터링 체계를 강화했다는 내용입니다. 이는 대형 모델의 보안·암호 관련 오남용을 예방하기 위한 신규 안전 프레임워크 업데이트입니다.",
+      "title": "대형 모델용 암호해독(크립토분석) 전담 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델을 대상으로 암호해독 악용을 막기 위한 전담 크립토분석 안전장치를 구축했습니다. 모델이 암호·보안 체계를 공격적으로 분석·악용하지 못하도록 전문 검증과 모니터링 체계를 마련한 것이 핵심입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,10 +84,10 @@
       ]
     },
     {
-      "id": "ai-2",
+      "id": 2,
       "status": "NEW",
-      "title": "금융 특화 ChatGPT와 GPT-6.3 Astra로 강화된 금융 추론",
-      "summary": "OpenAI가 금융 산업 전용 ChatGPT에 GPT-6.3 Astra를 적용해 복잡한 금융 추론과 규제·리스크 관련 질의에 대한 정확도와 설명력을 높였습니다. 금융 데이터 이해, 시나리오 분석, 보고서 생성 등 금융 워크플로를 겨냥한 도메인 특화형 AI 도입이 핵심 업데이트입니다.",
+      "title": "금융 특화 ChatGPT: GPT-6.3 Astra로 강화된 금융 추론",
+      "summary": "OpenAI가 금융 서비스 전용 ChatGPT를 GPT-6.3 Astra 기반으로 업그레이드했습니다. 향상된 재무·리스크 분석 능력과 업계 규제 요구사항을 고려한 도메인 특화 기능을 통해 금융 기관의 실무 적용을 겨냥합니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -98,10 +98,10 @@
       ]
     },
     {
-      "id": "ai-3",
+      "id": 3,
       "status": "NEW",
-      "title": "OpenAI의 모델 학습 중단·승인용 ‘세이프티 케이스’ 프레임워크 고도화",
-      "summary": "OpenAI가 대규모 모델 학습을 시작하거나 중단할지 결정할 때 사용하는 ‘세이프티 케이스’ 접근법을 업데이트했습니다. 정렬·안전 리스크를 사전에 구조화해 평가하고, 특정 위험 임계값을 넘으면 학습을 일시 중지하도록 하는 절차와 책임 주체를 보다 명확히 한 것이 골자입니다.",
+      "title": "훈련 시작·중단을 결정하는 OpenAI ‘세이프티 케이스’ 프레임워크",
+      "summary": "OpenAI가 대규모 모델 훈련을 시작하거나 중단할지 결정할 때 사용하는 세이프티 케이스 접근 방식을 업데이트했습니다. 정렬·안전성 평가 기준과 내부 검토 프로세스를 체계화해, 위험 관리와 책임 있는 모델 개발 절차를 구체적으로 공개했습니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "id": "ai-4",
+      "id": 4,
       "status": "NEW",
-      "title": "OpenAI Voyager: 차세대 AI 능력 조기 접근 프로그램",
-      "summary": "OpenAI가 기업·연구자를 대상으로 차세대 대규모 모델과 에이전트 기능을 조기에 시험하고 공동 연구할 수 있는 프로그램 ‘OpenAI Voyager’를 공개했습니다. 이를 통해 실사용 환경에서의 성능·안전성 피드백을 수집하고, 파트너와 함께 새로운 AI 활용 사례를 발굴하는 것이 목적입니다.",
+      "title": "OpenAI Voyager: 차세대 AI 역량에 대한 조기 액세스 프로그램",
+      "summary": "OpenAI가 기업과 연구자를 대상으로 차세대 AI 기능을 조기에 제공하는 Voyager 프로그램을 발표했습니다. 향후 주요 모델·에이전트 기능을 실제 현장에서 시험·공동 개발할 수 있는 파트너십 성격의 이니셔티브입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -126,10 +126,10 @@
       ]
     },
     {
-      "id": "ai-5",
+      "id": 5,
       "status": "NEW",
-      "title": "RTX GPU용 Torch-TensorRT-RTX로 확산 모델 추론 지연 대폭 단축",
-      "summary": "NVIDIA가 RTX GPU에서 확산(디퓨전) 기반 생성 모델의 추론 성능을 높이기 위해 Torch-TensorRT-RTX 통합을 공개했습니다. 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 생성형 시각 AI 워크로드에서 레이턴시를 줄이고 처리량을 높이는 최적화 기법과 레퍼런스 파이프라인이 제공됩니다.",
+      "title": "RTX GPU에서 디퓨전 모델 지연 시간 대폭 단축",
+      "summary": "NVIDIA가 Torch-TensorRT-RTX 통합을 통해 RTX GPU에서 확산(디퓨전) 기반 생성형 AI 모델의 추론 지연을 줄이는 최적화 기법을 공개했습니다. 텍스트-투-이미지, 이미지 편집, 비디오 복원 등 시각 생성 워크로드의 처리 속도 향상이 핵심입니다.",
       "articleCount": 1,
       "relatedArticles": [
         {

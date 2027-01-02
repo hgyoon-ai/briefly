@@ -1,0 +1,77 @@
+{
+  "range": {
+    "from": "2026-12-27",
+    "to": "2027-01-02"
+  },
+  "kpis": {
+    "collected": 1,
+    "deduped": 1,
+    "uniqueTopics": 1
+  },
+  "topTopics": [
+    {
+      "name": "Models",
+      "count": 1
+    }
+  ],
+  "topicTrend": [
+    {
+      "date": "2026-12-27",
+      "dayOfWeek": "Sun",
+      "topic": "Models",
+      "count": 1
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfWeek": "Mon",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "dayOfWeek": "Tue",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfWeek": "Wed",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfWeek": "Thu",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
+      "dayOfWeek": "Fri",
+      "topic": "Models",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Models",
+      "count": 0
+    }
+  ],
+  "topIssues": [
+    {
+      "id": "ai-1",
+      "status": "NEW",
+      "title": "Gemini 모델을 위한 전용 암호해독 방지 안전장치 도입",
+      "summary": "Google DeepMind가 Gemini 모델이 암호체계 약점 분석이나 악의적 암호해독 시도에 악용되지 않도록 전용 크립토애널리시스(암호해독) 안전장치를 구축했다. 이 업데이트는 모델이 민감한 암호 보안과 직접적으로 연결되는 요청을 식별·차단하거나 안전한 연구 목적에만 응답하도록 제어하는 메커니즘 강화에 초점을 맞추고 있으며, AI 보안·안전성 거버넌스를 한층 정교화하는 움직임으로 볼 수 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Google DeepMind Blog",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "range": {
-    "from": "2026-12-03",
-    "to": "2027-01-01"
+    "from": "2026-12-04",
+    "to": "2027-01-02"
   },
   "kpis": {
-    "collected": 46,
-    "deduped": 46,
+    "collected": 44,
+    "deduped": 44,
     "uniqueTopics": 7,
     "marketShare": {
       "Roadmap": 24,
@@ -18,52 +18,52 @@
   },
   "weeklyData": [
     {
-      "week": "Week 1 (12/03-12/09)",
-      "topicCounts": {
-        "Roadmap": 6,
-        "Competition": 8,
-        "Investment": 7,
-        "Demand": 4,
-        "Policy": 5
-      }
-    },
-    {
-      "week": "Week 2 (12/10-12/16)",
+      "week": "Week 1 (12/04-12/10)",
       "topicCounts": {
         "Roadmap": 5,
         "Competition": 6,
-        "Investment": 7,
-        "Demand": 7,
+        "Investment": 5,
+        "Demand": 3,
+        "Policy": 4
+      }
+    },
+    {
+      "week": "Week 2 (12/11-12/17)",
+      "topicCounts": {
+        "Roadmap": 7,
+        "Competition": 6,
+        "Investment": 6,
+        "Demand": 6,
         "Policy": 3
       }
     },
     {
-      "week": "Week 3 (12/17-12/23)",
+      "week": "Week 3 (12/18-12/24)",
       "topicCounts": {
-        "Roadmap": 11,
-        "Competition": 7,
+        "Roadmap": 12,
+        "Competition": 6,
         "Investment": 10,
         "Demand": 8,
-        "Policy": 7
+        "Policy": 5
       }
     },
     {
-      "week": "Week 4 (12/24-12/30)",
+      "week": "Week 4 (12/25-12/31)",
       "topicCounts": {
         "Roadmap": 6,
-        "Competition": 5,
-        "Investment": 2,
+        "Competition": 6,
+        "Investment": 4,
         "Demand": 5,
-        "Policy": 2
+        "Policy": 3
       }
     },
     {
-      "week": "Week 5 (12/31-01/01)",
+      "week": "Week 5 (01/01-01/02)",
       "topicCounts": {
-        "Roadmap": 2,
-        "Competition": 1,
-        "Investment": 1,
-        "Demand": 2,
+        "Roadmap": 0,
+        "Competition": 0,
+        "Investment": 0,
+        "Demand": 0,
         "Policy": 0
       }
     }
@@ -71,9 +71,23 @@
   "topIssues": [
     {
       "id": "ev-1",
+      "status": "ONGOING",
+      "title": "전기 트럭 전환으로 상용 물류 운영비 절감 가속",
+      "summary": "스페인 물류업체 트랜스버날이 메르세데스 eActros 600 전기 트럭 7대로 약 85만 km를 운행한 결과, 디젤 대비 100km당 약 20유로(약 35달러)를 절감하며 대형 트럭 전기화가 실질적인 비용 경쟁력을 입증하고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+          "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
       "status": "NEW",
-      "title": "중국, 전기차 보조금 부활 및 내연기관 신규 등록 축소로 EV 전환 재가속",
-      "summary": "중국이 2027년부터 전기차·플러그인 하이브리드 구매에 최대 1만3,000위안(약 1,950달러, 차량가의 6%)까지 직접 보조금을 재도입하고, 내연기관 승용차 신규 판매·등록을 단계적으로 축소하는 정책을 추진한다. 기존 차량 보유나 노후차 교체 조건 없이 신규 EV 구매자에게도 현금성 혜택이 돌아가면서, 글로벌 최대 시장에서 전기차 수요 재점화와 가격 경쟁 심화가 예상된다.",
+      "title": "중국, 2027년 전기차 직접 보조금 부활 및 내연기관차 억제 강화",
+      "summary": "중국은 2027년부터 전기차·플러그인 하이브리드 구매자에게 차량가의 최대 6%, 최대 1만3,000위안(약 1,950달러)을 직접 지원하는 보조금을 재도입하고, 기존 보유 차량과 무관하게 신규 구매에 폭넓게 적용해 내연기관차 수요 전환을 가속하려 한다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -84,24 +98,10 @@
       ]
     },
     {
-      "id": "ev-2",
-      "status": "ONGOING",
-      "title": "테슬라 Q4 인도량, 2023년 기록 재도전에 촉각",
-      "summary": "테슬라는 2026년 4분기에 48만3,900대를 인도해야 2023년 연간 인도 기록과 맞출 수 있으나, 월가 컨센서스는 47만9,600대로 소폭 못 미치는 수준이다. 고금리·경쟁 심화로 전 세계 EV 수요 성장세가 둔화되는 가운데, 테슬라의 분기 실적이 향후 가격 전략과 설비 투자 속도 조정의 바로미터가 될 전망이다.",
-      "articleCount": 1,
-      "relatedArticles": [
-        {
-          "source": "Electrek",
-          "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
-          "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
-        }
-      ]
-    },
-    {
       "id": "ev-3",
       "status": "NEW",
-      "title": "BMW·BYD, 5분 충전 기술 경쟁으로 EV 충전 패러다임 전환 예고",
-      "summary": "BYD가 사실상 주유 시간에 근접한 5분대 초고속 충전 기술을 선보이면서 충전 인프라·배터리 기술 경쟁이 한 단계 격화되고 있다. BMW의 차세대 전기차 역시 효율과 성능을 개선하며 BYD 기술과 비교 대상이 되고 있어, 유럽·중국 완성차 간 초급속 충전 표준 주도권 싸움이 본격화되는 국면이다.",
+      "title": "BYD 5분 충전 기술 부상으로 글로벌 충전 경쟁 격화",
+      "summary": "BYD가 5분 내 충전을 표방하는 초고속 충전 기술을 선보이면서 내연기관 주유 시간에 근접한 충전 편의성이 부각되고 있고, BMW를 비롯한 글로벌 완성차들의 차세대 EV 개발과 충전 인프라 전략에 새로운 기술 경쟁 압박을 주고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -114,28 +114,28 @@
     {
       "id": "ev-4",
       "status": "ONGOING",
-      "title": "Stellantis, EV 탓 대신 제품 경쟁력 부진이 본질로 부각",
-      "summary": "Stellantis가 실적 악화를 EV 수요 둔화 탓으로 돌리고 있으나, 실제로는 가솔린·디젤차까지 포함한 전 차종 판매가 부진한 것으로 분석된다. EV와 내연기관을 함께 생산하는 북미 9개 공장 생산 중단이 예정되며, 이는 파워트레인 전환 문제가 아니라 라인업 전반의 상품성·브랜드 경쟁력 약화가 핵심 원인이라는 평가다.",
+      "title": "테슬라, 2026년 Q4 인도 실적으로 2023년 기록 재도전",
+      "summary": "테슬라는 2026년 4분기에 48만3,900대를 인도해야 2023년 연간 인도 기록과 같아지지만, 월가 예상치는 47만9,600대로 약 4,300대 부족한 수준으로, 성장 둔화 여부와 수요·가격 전략 조정이 핵심 관전 포인트가 되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
-          "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/"
+          "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
+          "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
         }
       ]
     },
     {
       "id": "ev-5",
       "status": "ONGOING",
-      "title": "전기 트럭, 실주행 데이터로 디젤 대비 경제성 입증",
-      "summary": "스페인 물류업체 트랜스버날이 메르세데스 eActros 600 전기 트럭 7대로 약 85만 km를 운행한 결과, 디젤 대비 100km당 약 20유로(약 35달러)를 절감한 것으로 나타났다. 장거리 상용차 영역에서도 총소유비용(TCO) 측면의 경제성이 수치로 검증되면서, 전기 트럭 전환이 물류업계의 비용 절감 전략으로 부상하고 있다.",
+      "title": "Stellantis 판매 부진, EV 수요가 아닌 제품 경쟁력 문제로 부각",
+      "summary": "Stellantis가 실적 부진을 전기차 수요 탓으로 돌리지만, 실제로는 내연기관 포함 전 차종 수요가 약해 북미 9개 공장 생산 중단이 진행되는 등 파워트레인보다는 브랜드·제품 경쟁력 전반이 구조적 문제로 지적되고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
-          "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
-          "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/"
+          "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+          "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/"
         }
       ]
     }

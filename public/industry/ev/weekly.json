@@ -1,11 +1,11 @@
 {
   "range": {
-    "from": "2026-12-26",
-    "to": "2027-01-01"
+    "from": "2026-12-27",
+    "to": "2027-01-02"
   },
   "kpis": {
-    "collected": 9,
-    "deduped": 9,
+    "collected": 8,
+    "deduped": 8,
     "uniqueTopics": 7
   },
   "topTopics": [
@@ -27,30 +27,6 @@
     }
   ],
   "topicTrend": [
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Roadmap",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Demand",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Competition",
-      "count": 0
-    },
-    {
-      "date": "2026-12-26",
-      "dayOfWeek": "Sat",
-      "topic": "Investment",
-      "count": 0
-    },
     {
       "date": "2026-12-27",
       "dayOfWeek": "Sun",
@@ -194,14 +170,38 @@
       "dayOfWeek": "Fri",
       "topic": "Investment",
       "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Roadmap",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Demand",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Competition",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "dayOfWeek": "Sat",
+      "topic": "Investment",
+      "count": 0
     }
   ],
   "topIssues": [
     {
       "id": "ev-1",
       "status": "ONGOING",
-      "title": "상용 전기 트럭 전환으로 운행비 대폭 절감 가시화",
-      "summary": "스페인 물류사 트랜스버날이 메르세데스 eActros 600 전기 트럭 7대로 85만 km를 운행한 결과, 디젤 대비 100km당 약 20유로를 절감하며 대형 상용차 부문에서 전기화의 직접적인 비용 우위를 입증하고 있습니다.",
+      "title": "전기 트럭 전환으로 물류 비용 대폭 절감 가시화",
+      "summary": "스페인 물류업체 트랜스버날이 메르세데스 eActros 600 전기 트럭 7대로 약 85만 km를 운행한 결과, 디젤 대비 100km당 약 20유로(약 35달러)를 절감하며 대형 상용차 전기화의 직접적인 비용 절감 효과를 입증했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -214,8 +214,8 @@
     {
       "id": "ev-2",
       "status": "NEW",
-      "title": "중국, EV·PHEV 보조금 부활과 내연기관 차량 단계적 차단 본격화",
-      "summary": "중국이 2027년부터 전기차·플러그인 하이브리드 구매자에게 최대 1만3,000위안, 차량가 6% 수준의 보조금을 재도입하고 내연기관차 규제를 강화하면서 글로벌 전기차 수요와 가격 경쟁에 중대한 변화를 예고하고 있습니다.",
+      "title": "중국, 2027년 전기차 보조금 부활로 내연기관 퇴출 가속",
+      "summary": "중국이 2027년부터 전기차·플러그인 하이브리드 구매가의 최대 6%, 최대 1만3,000위안(약 1,950달러)을 직접 지원하는 보조금을 재도입하며, 기존 차량 보유·노후차 교체 조건 없이 신규 EV 구매자까지 포괄해 내연기관 차량 퇴출을 가속하려는 정책 방향을 분명히 했다.",
       "articleCount": 1,
       "relatedArticles": [
         {
@@ -228,24 +228,15 @@
     {
       "id": "ev-3",
       "status": "ONGOING",
-      "title": "테슬라 2026년 Q4 인도 실적, 2023년 기록 재현 여부 주목",
-      "summary": "테슬라는 2026년 4분기에 48만3,900대를 인도해야 2023년 연간 인도 기록과 같아지지만, 월가 컨센서스는 4만여 대 부족한 47만9,600대로 예상하며 테슬라 성장세 둔화 및 수요 모멘텀에 대한 시장의 경계가 이어지고 있습니다.",
-      "articleCount": 1,
+      "title": "글로벌 EV 메이커 실적·수요 격차 심화",
+      "summary": "테슬라는 2026년 4분기에 48만3,900대 인도가 필요할 정도로 여전히 높은 수준의 물량을 소화하는 반면, 스텔란티스는 EV 수요 둔화를 탓하면서도 내연기관까지 포함한 전반적 판매 부진과 북미 9개 공장 생산 중단에 직면해, 업체별 전기차 전환 성과와 수요 경쟁력이 뚜렷이 갈리고 있다.",
+      "articleCount": 2,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "Tesla (TSLA) needs 483,900 Q4 deliveries to match its 2023 record",
           "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
-        }
-      ]
-    },
-    {
-      "id": "ev-4",
-      "status": "ONGOING",
-      "title": "Stellantis 판매 부진, EV 탓 아닌 전 라인업 경쟁력 문제로 부각",
-      "summary": "Stellantis가 판매 부진을 EV 수요 둔화로 돌리고 있으나, 실제로는 내연기관 포함 전 차종 수요가 약하며 북미 9개 공장 생산 중단이 예고되는 등 파워트레인과 무관한 전반적 제품 경쟁력 저하가 구조적 리스크로 드러나고 있습니다.",
-      "articleCount": 1,
-      "relatedArticles": [
+        },
         {
           "source": "Electrek",
           "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
@@ -254,16 +245,30 @@
       ]
     },
     {
-      "id": "ev-5",
+      "id": "ev-4",
       "status": "ONGOING",
-      "title": "BMW 전기 M3, 레이스카 수준 성능으로 고성능 EV 이미지 강화",
-      "summary": "BMW 전기 M3 프로토타입이 M4 GT4 EVO 레이스카보다 빠른 랩타임을 기록한 영상이 공개되며, 고성능 전기 세단이 내연기관 기반 레이스카를 능가하는 퍼포먼스를 실증해 프리미엄 EV 수요와 브랜드 전동화 전략에 힘을 보태고 있습니다.",
+      "title": "하이엔드 퍼포먼스 전기차, 내연기관 레이스카 성능 추월",
+      "summary": "BMW 전기 M3 프로토타입이 M4 GT4 EVO 레이스카보다 빠른 것으로 나타나면서, 고성능 EV가 서킷 영역에서도 내연기관을 능가하는 성능을 입증해 프리미엄·퍼포먼스 세그먼트 내 전기차 수요 확대 가능성을 키우고 있다.",
       "articleCount": 1,
       "relatedArticles": [
         {
           "source": "Electrek",
           "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
           "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
+        }
+      ]
+    },
+    {
+      "id": "ev-5",
+      "status": "ONGOING",
+      "title": "극한 기후 대응 초급속 충전 인프라 경쟁 심화",
+      "summary": "BYD가 중국에서 3,000번째 고속도로 플래시 충전소를 개설하고, 혹한 지역 고속도로 구간에 1,500kW급 초급속 충전 설비를 배치하면서 극저온 환경에서도 안정적으로 작동하는 하이파워 충전 인프라 구축 경쟁이 본격화되고 있다.",
+      "articleCount": 1,
+      "relatedArticles": [
+        {
+          "source": "Electrek",
+          "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+          "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
         }
       ]
     }
