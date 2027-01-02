@@ -1,0 +1,675 @@
+{
+  "date": "2027-01-02",
+  "kpis": {
+    "clusters": 20,
+    "sources": 2,
+    "new": 15
+  },
+  "clusters": [
+    {
+      "id": "508d73dcd7702a3abd93adcbe42b605b445c3b30",
+      "name": "openai/codex",
+      "section": "trending",
+      "status": "NEW",
+      "score": 6672.88,
+      "oneLiner": "Coding agent that runs in your terminal",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "141,003"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "22,358"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        },
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "972p · 2c"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/codex"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+        },
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51143884"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "ea6b1290c2608d1069c47f96ad110cd00e954208",
+      "name": "What if the bottleneck is software demand, not supply?",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 835.2,
+      "oneLiner": "What if the bottleneck is software demand, not supply?에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "478p · 457c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51147917"
+        },
+        {
+          "label": "Source",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d2d8fe0ad7bec25a6fe55459f73a507d33fa08c3",
+      "name": "localhost has automatic subdomains",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 772.2,
+      "oneLiner": "localhost has automatic subdomains에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "889p · 199c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51146184"
+        },
+        {
+          "label": "Source",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "8b61606cda419cee935085cdc0868e43906da89c",
+      "name": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 724.8,
+      "oneLiner": "Silicon Valley's obsession with AI looks a lot like religion (2024)에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "434p · 387c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51147543"
+        },
+        {
+          "label": "Source",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c11a26ca19cf1fd554896c1541be512581d66ec4",
+      "name": "TRELLIS.3",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 694.8,
+      "oneLiner": "TRELLIS.3에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "692p · 233c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51148915"
+        },
+        {
+          "label": "Source",
+          "url": "https://microsoft.github.io/TRELLIS.3/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "d09a4f7751de6922bcd5a74c3c54c52dc641a2eb",
+      "name": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 633.0,
+      "oneLiner": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "607p · 224c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51143406"
+        },
+        {
+          "label": "Source",
+          "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "6efc2fe9cf9b50bfa40e9549c3046551cec95cfa",
+      "name": "The frustrations of Show HN in the AI age",
+      "section": "discussions",
+      "status": "NEW",
+      "score": 401.4,
+      "oneLiner": "The frustrations of Show HN in the AI age에 대한 공유/분석 글입니다.",
+      "whyNow": "커뮤니티 반응이 커져 관련 사례 공유가 급증하고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "297p · 186c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51147905"
+        },
+        {
+          "label": "Source",
+          "url": "https://timjansen.id/p/feed/post/21"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "5dfdcc888e6f3c7cd5f24bccefe7ba111d336814",
+      "name": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "section": "trending",
+      "status": "NEW",
+      "score": 339.0,
+      "oneLiner": "A toy phone sold on Amazon had a hidden program in it to check in and send texts에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "335p · 115c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51144190"
+        },
+        {
+          "label": "Source",
+          "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "37f6396eba76cad4c0558d6016f28c289c1e0bc5",
+      "name": "Newer Claude seems more willing to implement user tracking",
+      "section": "trending",
+      "status": "NEW",
+      "score": 271.2,
+      "oneLiner": "Newer Claude seems more willing to implement user tracking에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "262p · 95c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51148557"
+        },
+        {
+          "label": "Source",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "ccd6f36e181695ba171aa893ec044f2da681c4bb",
+      "name": "SpaceX takes ownership of all inputs to Grok",
+      "section": "trending",
+      "status": "NEW",
+      "score": 266.4,
+      "oneLiner": "SpaceX takes ownership of all inputs to Grok에 대한 공유/분석 글입니다.",
+      "whyNow": "토론이 커지면서 비교/반박/후기 링크가 몰리는 구간입니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "272p · 86c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51149357"
+        },
+        {
+          "label": "Source",
+          "url": "https://twitter.com/Senerman/status/2138786177440219534"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "dc0d5413532e33325d29cf7ec8322ca2c72eb1f1",
+      "name": "zhinea/tinydroid",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 249.02,
+      "oneLiner": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "whyNow": "업데이트가 트리거가 되어 레퍼런스가 모이는 구간입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "5,447"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "557"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.11.5"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhinea/tinydroid"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/zhinea/tinydroid/releases/tag/v0.11.5"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "4cce33ca73fad259b541c36ec8d5b2613256e7a5",
+      "name": "everettjf/PocketNT",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 239.22,
+      "oneLiner": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "5,282"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "397"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.6.3"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/everettjf/PocketNT"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/everettjf/PocketNT/releases/tag/v0.6.3"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "e02b904cf3eda7137ad3b8c3fc5ff5e1799cd290",
+      "name": "DeadInternetStudios/wet-pixels",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 218.76,
+      "oneLiner": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "5,333"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "272"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "82ecef6f6419d9d31038b3926778e5666c1e6edf",
+      "name": "NarYuki/Droidmony",
+      "section": "releases",
+      "status": "ONGOING",
+      "score": 172.58,
+      "oneLiner": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "whyNow": "릴리즈 직후라 적용/마이그레이션 경험이 모이고 있습니다. 성능/안정성 관점 논의가 빠르게 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,646"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "337"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v0.3.0"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NarYuki/Droidmony"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/NarYuki/Droidmony/releases/tag/v0.3.0"
+        }
+      ],
+      "tags": [
+        "runtime"
+      ]
+    },
+    {
+      "id": "0e26f507cc0e5cbb072864e6c1cd6779ff3ee050",
+      "name": "OoOpsie: watch a CPU run code out of order",
+      "section": "trending",
+      "status": "NEW",
+      "score": 168.0,
+      "oneLiner": "OoOpsie: watch a CPU run code out of order에 대한 공유/분석 글입니다.",
+      "whyNow": "반응이 빠르게 커지며 검증/재현 피드백이 늘고 있습니다. 원문 공개 이후 후속 해석이 붙고 있습니다.",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "metric": "signal",
+          "value": "274p · 3c"
+        }
+      ],
+      "links": [
+        {
+          "label": "HN Thread",
+          "url": "https://news.ycombinator.com/item?id=51150192"
+        },
+        {
+          "label": "Source",
+          "url": "https://ooopsie.dev/#program=sum-array"
+        }
+      ],
+      "tags": [
+        "infra"
+      ]
+    },
+    {
+      "id": "80697fb65e0d8ee3e033d827966fdbaec8122c75",
+      "name": "constantterm/gln",
+      "section": "trending",
+      "status": "ONGOING",
+      "score": 139.08,
+      "oneLiner": "오픈 소스 개발 도구/프로젝트입니다.",
+      "whyNow": "커밋/업데이트가 이어져 당분간 추이를 보기에 좋습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "3,148"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "658"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/constantterm/gln"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "fa9f1b8c77556308b4ccfce6cad0b9e3af28c9ee",
+      "name": "colombo-77/Trapman",
+      "section": "releases",
+      "status": "NEW",
+      "score": 126.32,
+      "oneLiner": "Endless honeypot maze for AI attack agents",
+      "whyNow": "최근 릴리즈가 나오며 실사용 공유가 빠르게 늘고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,487"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "342"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        },
+        {
+          "source": "GitHub",
+          "metric": "release",
+          "value": "v1.0.5"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/colombo-77/Trapman"
+        },
+        {
+          "label": "Release",
+          "url": "https://github.com/colombo-77/Trapman/releases/tag/v1.0.5"
+        }
+      ],
+      "tags": [
+        "agent tooling"
+      ]
+    },
+    {
+      "id": "f8a59009657a7e2cb07cb0e33768ae3f8c01024a",
+      "name": "mino-minomushi/NatuPy",
+      "section": "trending",
+      "status": "NEW",
+      "score": 106.48,
+      "oneLiner": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,539"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "246"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mino-minomushi/NatuPy"
+        }
+      ],
+      "tags": []
+    },
+    {
+      "id": "c51f5899abcbf2c5b4ca9afbac60ae86f05be23d",
+      "name": "andrew-babo/gflow4ai",
+      "section": "trending",
+      "status": "NEW",
+      "score": 88.46,
+      "oneLiner": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다. 워크플로우 자동화 관점에서 재평가가 진행 중입니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,177"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "69"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andrew-babo/gflow4ai"
+        }
+      ],
+      "tags": [
+        "agent tooling",
+        "editor"
+      ]
+    },
+    {
+      "id": "7cfba049c90da4786cb14fd7951916684030ac08",
+      "name": "anomalyco/bleed",
+      "section": "trending",
+      "status": "NEW",
+      "score": 87.56,
+      "oneLiner": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "whyNow": "개발 신호가 이어지면서 사용 사례가 늘고 있습니다. 에이전트 활용 흐름과 맞물려 주목이 커지고 있습니다.",
+      "evidence": [
+        {
+          "source": "GitHub",
+          "metric": "stars",
+          "value": "2,130"
+        },
+        {
+          "source": "GitHub",
+          "metric": "forks",
+          "value": "118"
+        },
+        {
+          "source": "GitHub",
+          "metric": "updated",
+          "value": "2027-01-02"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anomalyco/bleed"
+        }
+      ],
+      "tags": [
+        "agent tooling",
+        "local-first"
+      ]
+    }
+  ]
+}
